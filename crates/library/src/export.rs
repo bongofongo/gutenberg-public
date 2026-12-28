@@ -21,12 +21,17 @@ pub struct Entry {
     pub source: String,
     /// Key of the cover put on it, or null when it is as published.
     pub cover: Option<String>,
+    /// Whether the copy's metadata was rewritten from the catalog.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub tidy: bool,
 }
 #[derive(Debug, Default, Serialize, Deserialize)]
 pub struct Manifest {
     pub selection: Vec<Selector>,
     pub covers: Option<String>,
     pub flat: bool,
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub tidy: bool,
     pub files: BTreeMap<String, Entry>,
 }
 impl Manifest {
@@ -41,6 +46,8 @@ pub struct Options {
     pub to: PathBuf,
     pub flat: bool,
     pub covers: Option<Style>,
+    /// Write the catalog's title, author, year and series into each copy.
+    pub tidy: bool,
     /// Remove books this tool put there earlier that are no longer selected.
     pub prune: bool,
     pub dry_run: bool,
@@ -53,6 +60,7 @@ pub struct Summary {
     pub removed: usize,
     pub failed: usize,
     pub dressed: usize,
+    pub tidied: usize,
     pub bytes: u64,
     pub warnings: Vec<String>,
 }
@@ -77,10 +85,23 @@ pub fn run(lib: &Library, selection: &[Selector], o: &Options) -> Result<Summary
     let (books, cols) = (lib.books()?, Collections::load(lib)?);
     let r = Resolver::new(&books);
     let bs = r.resolve(selection, &cols)?;
+    let dest = expand(&o.to);
+    // a folder keeps the way it was first filled, so adding to it never undoes the books already there
+    let kept;
+    let o = match Manifest::load(&dest).filter(|_| !dest.extension().is_some_and(|e| e.eq_ignore_ascii_case("zip"))) {
+        Some(m) => {
+            let covers = match (o.covers, &m.covers) { (None, Some(c)) => c.parse::<Style>().ok(), (c, _) => c };
+            kept = Options { to: o.to.clone(), flat: m.flat, covers, tidy: o.tidy || m.tidy, prune: o.prune, dry_run: o.dry_run };
+            if kept.flat != o.flat { eprintln!("(this folder holds books as {}; keeping that)", if m.flat { "\"Author - Title.epub\"" } else { "Author/Title.epub" }); }
+            if kept.covers != o.covers { eprintln!("(this folder uses the {} covers; keeping that)", m.covers.as_deref().unwrap_or("")); }
+            if kept.tidy != o.tidy { eprintln!("(this folder's books have tidied metadata; keeping that)"); }
+            &kept
+        }
+        None => o,
+    };
     let covers = if o.covers.is_some() { CoverIndex::load(lib)? } else { CoverIndex::default() };
     let picks = Picks::load(lib)?;
     let planned = plan(&bs, &covers, &picks, o.covers);
-    let dest = expand(&o.to);
     let store = CoverStore::new(lib);
     let mut source = BookSource::new(lib);
     let mut sum = Summary::default();
@@ -91,7 +112,7 @@ pub fn run(lib: &Library, selection: &[Selector], o: &Options) -> Result<Summary
     let mut todo = Vec::new();
     for (b, rec) in &planned {
         let rel = rel_path(b, o.flat);
-        let want = Entry { id: b.id, source: b.sha256.clone(), cover: rec.map(|r| r.key.clone()) };
+        let want = Entry { id: b.id, source: b.sha256.clone(), cover: rec.map(|r| r.key.clone()), tidy: o.tidy };
         let same = old.as_ref().is_some_and(|m| m.files.get(&rel) == Some(&want)) && dest.join(&rel).is_file();
         if same { sum.unchanged += 1; } else { todo.push((*b, *rec, rel.clone())); }
         files.insert(rel, want);
@@ -104,6 +125,7 @@ pub fn run(lib: &Library, selection: &[Selector], o: &Options) -> Result<Summary
         sum.written = todo.len();
         sum.removed = stale.len();
         sum.dressed = todo.iter().filter(|t| t.1.is_some()).count();
+        if o.tidy { sum.tidied = todo.len(); }
         sum.bytes = todo.iter().map(|t| t.0.bytes).sum();
         return Ok(sum);
     }
@@ -132,6 +154,11 @@ pub fn run(lib: &Library, selection: &[Selector], o: &Options) -> Result<Summary
         let (data, used, warn) = dress(b, data, *rec, &store);
         if let Some(w) = warn { sum.warnings.push(w); }
         if used.is_some() { sum.dressed += 1; } else if let Some(e) = files.get_mut(rel) { e.cover = None; }
+        let data = if o.tidy {
+            let (data, warn) = library_core::covers::tidy(b, data);
+            match warn { Some(w) => { sum.warnings.push(w); if let Some(e) = files.get_mut(rel) { e.tidy = false; } } None => sum.tidied += 1 }
+            data
+        } else { data };
         match &mut zip {
             Some(z) => z.add(&format!("{top}/{rel}"), &data)?,
             None => {
@@ -153,7 +180,7 @@ pub fn run(lib: &Library, selection: &[Selector], o: &Options) -> Result<Summary
         if let Some(d) = f.parent() { if d != dest { let _ = std::fs::remove_dir(d); } }   // only succeeds when empty
     }
     // without pruning, what was there before is still there: keep it on the books and in the selection
-    let mut m = Manifest { selection: selection.to_vec(), covers: o.covers.map(|s| s.name().to_string()), flat: o.flat, files };
+    let mut m = Manifest { selection: selection.to_vec(), covers: o.covers.map(|s| s.name().to_string()), flat: o.flat, tidy: o.tidy, files };
     if let (Some(old), false) = (old, o.prune) {
         for (k, v) in old.files { m.files.entry(k).or_insert(v); }
         for s in old.selection.into_iter().rev() { if !m.selection.contains(&s) { m.selection.insert(0, s); } }
@@ -187,15 +214,20 @@ pub fn report(sum: &Summary, dest: &Path, covers: Option<Style>, dry: bool) {
     if let Some(s) = covers {
         if sum.dressed > 0 { say!("{} of them {} a different cover ({s}); those copies no longer match the catalog checksums.", sum.dressed, if dry { "would get" } else { "were given" }); }
     }
+    if sum.tidied > 0 {
+        let also = if covers.is_some() && sum.dressed > 0 { "" } else { "; those copies no longer match the catalog checksums" };
+        say!("{} {} the catalog's title, author, year and series written in{also}.", sum.tidied, if dry { "would get" } else { "had" });
+    }
     if sum.failed > 0 { say!("{} could not be copied.", plural(sum.failed, "book")); }
 }
 
 pub fn export_cmd(ctx: &Ctx, a: &crate::ExportArgs) -> Result<()> {
     let cols = Collections::load(&ctx.lib)?;
     let selection = a.sel.selectors(&cols, true)?;
-    let o = Options { to: a.to.clone(), flat: a.flat, covers: a.covers, prune: a.prune, dry_run: a.dry_run };
+    let o = Options { to: a.to.clone(), flat: a.flat, covers: a.covers, tidy: a.tidy, prune: a.prune, dry_run: a.dry_run };
+    let covers = a.covers.or_else(|| Manifest::load(&expand(&a.to)).and_then(|m| m.covers).and_then(|c| c.parse().ok()));
     let sum = run(&ctx.lib, &selection, &o)?;
-    if ctx.json { crate::out::json(&sum); } else { report(&sum, &expand(&a.to), a.covers, a.dry_run); }
+    if ctx.json { crate::out::json(&sum); } else { report(&sum, &expand(&a.to), covers, a.dry_run); }
     Ok(())
 }
 
@@ -208,7 +240,7 @@ pub fn sync_cmd(ctx: &Ctx, dirs: &[PathBuf], dry_run: bool) -> Result<()> {
             continue;
         };
         let covers = match &m.covers { Some(s) => Some(s.parse::<Style>()?), None => None };
-        let o = Options { to: d.clone(), flat: m.flat, covers, prune: true, dry_run };
+        let o = Options { to: d.clone(), flat: m.flat, covers, tidy: m.tidy, prune: true, dry_run };
         match run(&ctx.lib, &m.selection, &o) {
             Ok(sum) => { say!("{}  [{}]", d.display(), m.selection.iter().map(|s| s.describe()).collect::<Vec<_>>().join(", ")); report(&sum, &d, covers, dry_run); }
             Err(e) => say!("{}: {e:#}", d.display()),

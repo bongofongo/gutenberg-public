@@ -24,7 +24,7 @@ A small clone: indexes and tools but no books until `get`. First run of `./libra
 | `./library search whale` | books by title or author or description |
 | `./library show dickens-essentials` | one collection with a note per book |
 | `./library get dickens-essentials` | download into `books/` |
-| `./library export NAME --to /path/to/ereader --covers best` | a copy with covers · `--flat` for a single folder |
+| `./library export NAME --to /path/to/ereader --covers best` | a copy with covers · `--flat` for a single folder · `--tidy` for clean titles and authors |
 | `./library sync` | exported folders up to date again |
 | `./library serve` | the library in a browser: covers by click · zips · OPDS for reading apps |
 | `./library download NAME --covers original` | one ready-made zip from the releases |

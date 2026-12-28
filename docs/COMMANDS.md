@@ -210,6 +210,7 @@ library export [OPTIONS] --to <FOLDER|FILE.zip> [NAME]...
 | `--to FOLDER|FILE.zip` | Folder to copy into, or a file ending in .zip to write one zip |
 | `--flat` | "Author - Title.epub" in one folder instead of a folder per author |
 | `--covers SET` | Put covers on the copies; SET is best (default), designed, original or picked |
+| `--tidy` | Write the catalog's title, author, first-publication year and series into each copy  Reading devices then shelve an author under one name, sort by the year the book came out and group the volumes of a set. Only the copy's description of itself changes, never its text; like a changed cover, it means the copy no longer matches the catalog checksum. |
 | `--prune` | Also remove books this program put in the folder earlier that are no longer selected |
 | `--dry-run` | Say what would happen without copying anything |
 
@@ -318,6 +319,7 @@ library covers browse [OPTIONS] [NAME]...
 | `--lan` | Also answer other devices on your network (an e-reader or phone), read-only |
 | `--no-open` | Do not open a browser window |
 | `--covers SET` | Cover set to start with |
+| `--tidy` | Hand out every book with the catalog's title, author, year and series written in (see export --tidy) |
 
 
 ## `library covers pick`
@@ -371,6 +373,7 @@ library serve [OPTIONS] [NAME]...
 | `--lan` | Also answer other devices on your network (an e-reader or phone), read-only |
 | `--no-open` | Do not open a browser window |
 | `--covers SET` | Cover set to start with |
+| `--tidy` | Hand out every book with the catalog's title, author, year and series written in (see export --tidy) |
 
 
 ## `library my list`

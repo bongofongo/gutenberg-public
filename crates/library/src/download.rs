@@ -101,7 +101,7 @@ fn merge(ctx: &Ctx, a: &crate::DownloadArgs, cols: &Collections, style: Option<S
     let r = Resolver::new(&books);
     let covers = if style.is_some() { CoverIndex::load(&ctx.lib)? } else { CoverIndex::default() };
     let style_name = style.map(|s| s.name().to_string());
-    let mut m = Manifest::load(dest).unwrap_or(Manifest { selection: Vec::new(), covers: style_name.clone(), flat: false, files: Default::default() });
+    let mut m = Manifest::load(dest).unwrap_or(Manifest { selection: Vec::new(), covers: style_name.clone(), flat: false, tidy: false, files: Default::default() });
     if m.flat { bail!("{} holds books as \"Author - Title.epub\"; the zips unpack as Author/Title.epub, which would give you each book twice.\nUse another folder, or: library export NAME --to {} --flat", dest.display(), dest.display()); }
     if m.covers != style_name {
         let say_set = |c: &Option<String>| c.as_ref().map(|s| format!("the {s} covers")).unwrap_or("the covers as published".into());
@@ -125,7 +125,7 @@ fn merge(ctx: &Ctx, a: &crate::DownloadArgs, cols: &Collections, style: Option<S
                 let rel = rel_path(b, false);
                 if written.contains(&rel) {
                     let cover = style.and_then(|s| choose(covers.of(b.id), None, s)).map(|c| c.key.clone());
-                    m.files.insert(rel, Entry { id: b.id, source: b.sha256.clone(), cover });
+                    m.files.insert(rel, Entry { id: b.id, source: b.sha256.clone(), cover, tidy: false });
                 }
             }
             say!("{}: {} books, {} already there, {} added.", col.slug, bs.len(), bs.len() - missing, written.len());

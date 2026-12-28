@@ -142,6 +142,13 @@ pub struct ExportArgs {
     /// Put covers on the copies; SET is best (default), designed, original or picked
     #[arg(long, value_name = "SET", num_args = 0..=1, default_missing_value = "best", require_equals = true)]
     pub covers: Option<Style>,
+    /// Write the catalog's title, author, first-publication year and series into each copy
+    ///
+    /// Reading devices then shelve an author under one name, sort by the year the book came out and
+    /// group the volumes of a set. Only the copy's description of itself changes, never its text;
+    /// like a changed cover, it means the copy no longer matches the catalog checksum.
+    #[arg(long)]
+    pub tidy: bool,
     /// Also remove books this program put in the folder earlier that are no longer selected
     #[arg(long)]
     pub prune: bool,
@@ -220,6 +227,9 @@ pub struct ServeArgs {
     /// Cover set to start with
     #[arg(long, value_name = "SET", default_value = "best", require_equals = true)]
     pub covers: Style,
+    /// Hand out every book with the catalog's title, author, year and series written in (see export --tidy)
+    #[arg(long)]
+    pub tidy: bool,
 }
 
 #[derive(Subcommand)]

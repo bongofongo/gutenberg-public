@@ -29,6 +29,8 @@ struct App<'a> {
     store: CoverStore<'a>,
     source: Mutex<BookSource<'a>>,
     style: Style,
+    /// Hand out every book with the catalog's metadata written in.
+    tidy: bool,
     repository: String,
     counter: AtomicUsize,
 }
@@ -176,8 +178,9 @@ impl<'a> App<'a> {
             src.prepare(&[b])?;
             src.bytes(b).ok_or_else(|| anyhow!("could not get {}", b.path))?
         };
-        Ok(dress(b, data, choose(self.covers.of(b.id), picks.get(b.id), style), &self.store).0)
+        Ok(self.finish(b, dress(b, data, choose(self.covers.of(b.id), picks.get(b.id), style), &self.store).0))
     }
+    fn finish(&self, b: &Book, data: Vec<u8>) -> Vec<u8> { if self.tidy { library_core::covers::tidy(b, data).0 } else { data } }
 
     fn zip(&self, q: &Query) -> Result<(std::path::PathBuf, String)> {
         let (chosen, bs) = {
@@ -204,7 +207,7 @@ impl<'a> App<'a> {
         let mut entries: Vec<(String, &Book)> = bs.iter().map(|b| (format!("{name}/{}", export::rel_path(b, flat)), *b)).collect();
         entries.sort_by(|a, b| a.0.cmp(&b.0));
         for (path, b) in entries {
-            let data = match style { Some(s) => self.dressed(b, s, &picks)?, None => self.source.lock().unwrap().bytes(b).ok_or_else(|| anyhow!("could not get {}", b.path))? };
+            let data = match style { Some(s) => self.dressed(b, s, &picks)?, None => self.finish(b, self.source.lock().unwrap().bytes(b).ok_or_else(|| anyhow!("could not get {}", b.path))?) };
             z.add(&path, &data)?;
         }
         z.finish()?;
@@ -240,7 +243,7 @@ impl<'a> App<'a> {
                 let q = Query::parse(body["query"].as_str().unwrap_or(""));
                 let chosen = selection(&q, &self.cols.read().unwrap())?;
                 let to = body["to"].as_str().filter(|s| !s.trim().is_empty()).context("say which folder to copy to")?;
-                let o = export::Options { to: to.trim().into(), flat: body["flat"].as_bool().unwrap_or(false), covers: body["covers"].as_str().and_then(Style::parse), prune: false, dry_run: false };
+                let o = export::Options { to: to.trim().into(), flat: body["flat"].as_bool().unwrap_or(false), covers: body["covers"].as_str().and_then(Style::parse), tidy: self.tidy, prune: false, dry_run: false };
                 let sum = export::run(self.lib, &chosen.selectors, &o)?;
                 Ok(json!({"summary": sum, "to": export::expand(&o.to)}))
             }
@@ -387,7 +390,7 @@ pub fn run(ctx: &Ctx, a: &ServeArgs) -> Result<()> {
     let cols = Collections::load(&ctx.lib)?;
     let start = a.sel.selectors(&cols, false)?;
     let app = App { lib: &ctx.lib, books: &books, resolver: Resolver::new(&books), hay: haystacks(&books, &cols), covers: CoverIndex::load(&ctx.lib)?, cols: RwLock::new(cols),
-                    store: CoverStore::new(&ctx.lib), source: Mutex::new(BookSource::new(&ctx.lib)), style: a.covers, repository: ctx.lib.repository().unwrap_or_default(), counter: AtomicUsize::new(0) };
+                    store: CoverStore::new(&ctx.lib), source: Mutex::new(BookSource::new(&ctx.lib)), style: a.covers, tidy: a.tidy, repository: ctx.lib.repository().unwrap_or_default(), counter: AtomicUsize::new(0) };
     let bind = if a.lan { "0.0.0.0" } else { "127.0.0.1" };
     let listener = std::net::TcpListener::bind((bind, a.port)).map_err(|e| anyhow!("could not listen on port {} ({e}); try --port with another number", a.port))?;
     let base = format!("http://127.0.0.1:{}/", a.port);

@@ -25,7 +25,7 @@ short-classics — Short classics
 **3. Copy it to the device.** Plug the reader in and give its folder:
 
 ```bash
-./library export short-classics --to /Volumes/KOBOeReader --flat --covers best
+./library export short-classics --to /Volumes/KOBOeReader --flat --covers best --tidy
 ```
 
 ```
@@ -33,9 +33,9 @@ Copied 52 books (25 MB) to /Volumes/KOBOeReader
 35 of them were given a different cover (best)
 ```
 
-`--flat` writes `Author - Title.epub` into one folder. `--covers best` gives each book the best cover there is; leave it out to keep the files exactly as Project Gutenberg made them.
+`--flat` writes `Author - Title.epub` into one folder. `--covers best` gives each book the best cover there is; `--tidy` writes the catalog's title, author, year of first publication and series into each copy, so the reader shelves an author under one name and groups the volumes of a set. Leave both out to keep the files exactly as Project Gutenberg made them.
 
-**4. Add more, any time.** Name several things at once: collections, authors, filters.
+**4. Add more, any time.** Name several things at once: collections, authors, filters. The folder keeps the covers and tidying it was first filled with.
 
 ```bash
 ./library export dickens-essentials --author "Austen, Jane" --to /Volumes/KOBOeReader --flat --covers best
