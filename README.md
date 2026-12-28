@@ -1,6 +1,6 @@
 # Gutenberg Library: public domain edition
 
-Project Gutenberg english-language literature epubs from *Beowulf* to the early twentieth century, also offering "collections," packs of books to handle fewer at a time. Only books by authors dead by the end of 1955. A generated mirror of a larger source library: no direct edits here. Is paired here with an inuitive CLI interface for easy interfacing with collections, files, and covers.
+Project Gutenberg english-language literature epubs from *Beowulf* to the early twentieth century, also offering "collections," packs of books to handle fewer at a time. Only books by authors dead by the end of 1955. A generated mirror of a larger private library with some books not yet public outside the US. It's paired here with an inuitive CLI interface for easy interfacing with collections, files, and covers.
 
 **7614 books · 1592 authors · 327 collections · 3.7 GB.** EPUBs byte-identical to Project Gutenberg's.
 
