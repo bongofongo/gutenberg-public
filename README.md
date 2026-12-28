@@ -31,7 +31,7 @@ A small clone: indexes and tools but no books until `get`. First run of `./libra
 
 `NAME`: a collection by any unambiguous part of its name (`dickens`) or a filter: `--author Austen` · `--tier 1` · `--form poetry` · `--from 1850 --until 1900` · `--worldwide`. Several at once too.
 
-**Every command and flag: [docs/COMMANDS.md](docs/COMMANDS.md).**
+**Commands and flags: [docs/COMMANDS.md](docs/COMMANDS.md).**
 
 One-page guides: [e-reader](docs/guides/ereader.md) · [browser](docs/guides/browser.md) · [scripting](docs/guides/scripting.md) · [maintaining](docs/guides/maintaining.md).
 
@@ -52,4 +52,4 @@ One-page guides: [e-reader](docs/guides/ereader.md) · [browser](docs/guides/bro
 
 ## Rights
 
-Every book by authors dead by the end of 1955: public domain in the United States and under terms of life plus 70 years or less. Longer terms in a few countries. A guide and not legal advice: [details](docs/ABOUT.md#copyright).
+Every book is by authors dead by the end of 1955: public domain in the United States and under terms of life plus 70 years or less. Longer terms in a few countries: [details](docs/ABOUT.md#copyright).
