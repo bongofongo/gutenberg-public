@@ -1,0 +1,64 @@
+# Women writers: the essential books
+
+Novels, poems, memoirs and arguments by women from the fourteenth century to 1929, British, Irish, American and from further afield. (9 of the 66 titles on the full list are not in this edition.)
+
+58 books, 32 MB. Fetch just these with `./library get women-writers`.
+
+- Dorothy Osborne — [Love Letters to Sir William Temple](../../books/O/Osborne%2C%20Dorothy/Love%20Letters%20to%20Sir%20William%20Temple.epub) (1654) — Letters written in the 1650s by a young woman to the man her family would not let her marry.
+- Aphra Behn — [The Works of Aphra Behn, vol. 5](../../books/B/Behn%2C%20Aphra/The%20Works%20of%20Aphra%20Behn%20-%20Vol%205.epub) (1688) — Read Oroonoko, the story of an African prince sold into slavery; her other short novels are here too.
+- Lady Mary Wortley Montagu — [Turkish Embassy Letters](../../books/M/Montagu%2C%20Mary%20Wortley%2C%20Lady/Turkish%20Embassy%20Letters.epub) (1763) — A diplomat's wife writes home about baths, harems and smallpox inoculation in the Ottoman Empire.
+- Phillis Wheatley — [Poems on Various Subjects, Religious and Moral](../../books/W/Wheatley%2C%20Phillis/Poems%20on%20Various%20Subjects%2C%20Religious%20and%20Moral.epub) (1773) — Poems by a young enslaved woman in Boston; the first book of poetry published by an African American.
+- Frances Burney — [Evelina](../../books/B/Burney%2C%20Frances/Evelina.epub) (1778) — A young woman's first season in London, told in letters; comic and often excruciating.
+- Mary Wollstonecraft — [A Vindication of the Rights of Woman](../../books/W/Wollstonecraft%2C%20Mary/A%20Vindication%20of%20the%20Rights%20of%20Woman.epub) (1792) — An early and forceful argument for women's education and independence.
+- Ann Radcliffe — [The Mysteries of Udolpho](../../books/R/Radcliffe%2C%20Ann/The%20Mysteries%20of%20Udolpho.epub) (1794) — An orphan is shut in an Italian castle; long, atmospheric, and the Gothic novel Austen teased.
+- Maria Edgeworth — [Castle Rackrent](../../books/E/Edgeworth%2C%20Maria/Castle%20Rackrent.epub) (1800) — An old servant tells how several generations of landlords ruined an Irish estate; short and sly.
+- Jane Austen — [Pride and Prejudice](../../books/A/Austen%2C%20Jane/Pride%20and%20Prejudice.epub) (1813) — Elizabeth Bennet misjudges Mr Darcy, and he her.
+- Jane Austen — [Emma](../../books/A/Austen%2C%20Jane/Emma.epub) (1815) — A clever young woman with nothing to do manages other people's love lives, badly.
+- Jane Austen — [Persuasion](../../books/A/Austen%2C%20Jane/Persuasion.epub) (1817) — Eight years after being talked out of an engagement, Anne Elliot meets the man again.
+- Mary Shelley — [Frankenstein (1818 text)](../../books/S/Shelley%2C%20Mary/Frankenstein%20%281818%20text%29.epub) (1818) — A young scientist abandons what he has made; the original 1818 text.
+- Mary Prince — [The History of Mary Prince](../../books/P/Prince%2C%20Mary/The%20History%20of%20Mary%20Prince.epub) (1831) — A woman enslaved in Bermuda and Antigua tells her life; short and direct.
+- Charlotte Brontë — [Jane Eyre](../../books/B/Bronte%2C%20Charlotte/Jane%20Eyre.epub) (1847) — A governess with a will of her own falls for an employer with a secret.
+- Emily Brontë — [Wuthering Heights](../../books/B/Bronte%2C%20Emily/Wuthering%20Heights.epub) (1847) — Two generations wrecked by one obsessive attachment on the Yorkshire moors.
+- Anne Brontë — [The Tenant of Wildfell Hall](../../books/B/Bronte%2C%20Anne/The%20Tenant%20of%20Wildfell%20Hall.epub) (1848) — A woman runs from a drunken husband with her son; the frankest of the Brontë novels.
+- Harriet Beecher Stowe — [Uncle Tom's Cabin](../../books/S/Stowe%2C%20Harriet%20Beecher/Uncle%20Tom%27s%20Cabin.epub) (1852) — The anti-slavery novel that shook America; its characters are not the caricatures they became.
+- Charlotte Brontë — [Villette](../../books/B/Bronte%2C%20Charlotte/Villette.epub) (1853) — A lonely teacher in a foreign town keeps secrets, even from the reader.
+- Elizabeth Gaskell — [Cranford](../../books/G/Gaskell%2C%20Elizabeth/Cranford.epub) (1853) — The small economies and loyalties of a town run by elderly women.
+- Elizabeth Gaskell — [North and South](../../books/G/Gaskell%2C%20Elizabeth/North%20and%20South.epub) (1855) — A southern clergyman's daughter and a mill owner clash in a strike-bound town.
+- Elizabeth Barrett Browning — [Aurora Leigh](../../books/B/Browning%2C%20Elizabeth%20Barrett/Aurora%20Leigh.epub) (1856) — A novel in verse about a woman who chooses to be a poet.
+- Mary Seacole — [Wonderful Adventures of Mrs. Seacole in Many Lands](../../books/S/Seacole%2C%20Mary/Wonderful%20Adventures%20of%20Mrs.%20Seacole%20in%20Many%20Lands.epub) (1857) — A Jamaican healer sets up her own hotel for soldiers in the Crimean War.
+- Elizabeth Gaskell — [The Life of Charlotte Brontë, vol. 1](../../books/G/Gaskell%2C%20Elizabeth/The%20Life%20of%20Charlotte%20Bronte%20-%20Vol%201.epub) (1857) — A novelist's life of her friend, and the source of most of what people picture about the Brontës.
+- Elizabeth Gaskell — [The Life of Charlotte Brontë, vol. 2](../../books/G/Gaskell%2C%20Elizabeth/The%20Life%20of%20Charlotte%20Bronte%20-%20Vol%202.epub) (1857) — A novelist's life of her friend, and the source of most of what people picture about the Brontës.
+- George Eliot — [The Mill on the Floss](../../books/E/Eliot%2C%20George/The%20Mill%20on%20the%20Floss.epub) (1860) — A clever girl and her rigid brother grow up beside a river.
+- Harriet Jacobs — [Incidents in the Life of a Slave Girl](../../books/J/Jacobs%2C%20Harriet/Incidents%20in%20the%20Life%20of%20a%20Slave%20Girl.epub) (1861) — A woman hides for seven years to escape her owner; a slave narrative that faces sexual abuse directly.
+- Christina Rossetti — [Goblin Market, The Prince's Progress, and Other Poems](../../books/R/Rossetti%2C%20Christina/Goblin%20Market%2C%20The%20Prince%27s%20Progress%2C%20and%20Other%20Poems.epub) (1862) — Goblin Market, a strange tale of two sisters and forbidden fruit, with many of her best lyrics.
+- Margaret Oliphant — [Miss Marjoribanks](../../books/O/Oliphant%2C%20Margaret/Miss%20Marjoribanks.epub) (1866) — A managing young woman sets out to improve the society of her small town; dry comedy.
+- Louisa May Alcott — [Little Women](../../books/A/Alcott%2C%20Louisa%20May/Little%20Women.epub) (1868) — Four sisters grow up during and after the Civil War; both parts, illustrated.
+- George Eliot — [Middlemarch](../../books/E/Eliot%2C%20George/Middlemarch.epub) (1871) — Marriages, money and thwarted hopes in a provincial town, seen from inside many minds.
+- Olive Schreiner — [The Story of an African Farm](../../books/S/Schreiner%2C%20Olive/The%20Story%20of%20an%20African%20Farm.epub) (1883) — Three children grow up on a Karoo farm; an early novel of feminism and lost faith.
+- Emily Dickinson — [Poems: Three Series, Complete](../../books/D/Dickinson%2C%20Emily/Poems%20-%20Three%20Series%2C%20Complete.epub) (1890) — The first three posthumous selections in one book; early editors smoothed her punctuation.
+- Charlotte Perkins Gilman — [The Yellow Wallpaper](../../books/G/Gilman%2C%20Charlotte%20Perkins/The%20Yellow%20Wallpaper.epub) (1892) — A woman confined for her nerves begins to see someone in the wallpaper; a story of a few pages.
+- Somerville and Ross — [The Real Charlotte](../../books/S/Somerville%20and%20Ross/The%20Real%20Charlotte.epub) (1894) — A plain, clever woman schemes for land and love in the west of Ireland; the best novel by the two cousins.
+- Ida B. Wells — [The Red Record](../../books/W/Wells%2C%20Ida%20B/The%20Red%20Record.epub) (1895) — A journalist documents lynching with the white press's own figures.
+- Sarah Orne Jewett — [The Country of the Pointed Firs](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Country%20of%20the%20Pointed%20Firs.epub) (1896) — A writer spends a summer among the old people of a Maine fishing village.
+- Dorothy Wordsworth — [Journals, vol. 1](../../books/W/Wordsworth%2C%20Dorothy/Journals%20-%20Vol%201.epub) (1897) — Daily life at Alfoxden and Grasmere around 1800, in exact prose her brother borrowed from.
+- Kate Chopin — [The Awakening and Selected Short Stories](../../books/C/Chopin%2C%20Kate/The%20Awakening%20and%20Selected%20Short%20Stories.epub) (1899) — A married woman in Louisiana discovers what she wants; condemned in 1899. Stories follow.
+- Miles Franklin — [My Brilliant Career](../../books/F/Franklin%2C%20Miles/My%20Brilliant%20Career.epub) (1901) — A teenage girl on a failing farm wants more than marriage; written before the author was twenty-one.
+- Edith Wharton — [The House of Mirth](../../books/W/Wharton%2C%20Edith/The%20House%20of%20Mirth.epub) (1905) — A beautiful woman with expensive tastes and no money runs out of friends.
+- L. M. Montgomery — [Anne of Green Gables](../../books/M/Montgomery%2C%20L.%20M/Anne%20of%20Green%20Gables.epub) (1908) — A talkative red-haired orphan is sent by mistake to a brother and sister who wanted a boy.
+- Gertrude Stein — [Three Lives](../../books/S/Stein%2C%20Gertrude/Three%20Lives.epub) (1909) — Three portraits of working women, in prose that loops and repeats like speech.
+- Edith Wharton — [Ethan Frome](../../books/W/Wharton%2C%20Edith/Ethan%20Frome.epub) (1911) — A winter tragedy on a poor New England farm; very short.
+- Frances Hodgson Burnett — [The Secret Garden](../../books/B/Burnett%2C%20Frances%20Hodgson/The%20Secret%20Garden.epub) (1911) — A sour orphan, a hidden garden and a boy who thinks he is dying.
+- Edith Wharton — [The Custom of the Country](../../books/W/Wharton%2C%20Edith/The%20Custom%20of%20the%20Country.epub) (1913) — A Midwestern beauty marries her way upward and is never satisfied.
+- Emmeline Pankhurst — [My Own Story](../../books/P/Pankhurst%2C%20Emmeline/My%20Own%20Story.epub) (1914) — The suffragette leader's account of prisons, hunger strikes and window-breaking.
+- Willa Cather — [My Ántonia](../../books/C/Cather%2C%20Willa/My%20Antonia.epub) (1918) — A Bohemian immigrant girl in Nebraska, remembered by the man who grew up beside her.
+- Edith Wharton — [The Age of Innocence](../../books/W/Wharton%2C%20Edith/The%20Age%20of%20Innocence.epub) (1920) — A New York lawyer engaged to the right girl falls for her cousin.
+- Katherine Mansfield — [Bliss, and Other Stories](../../books/M/Mansfield%2C%20Katherine/Bliss%2C%20and%20Other%20Stories.epub) (1920) — Stories in which a small shift of feeling changes everything; includes Prelude.
+- Edna St. Vincent Millay — [A Few Figs from Thistles](../../books/M/Millay%2C%20Edna%20St.%20Vincent/A%20Few%20Figs%20from%20Thistles.epub) (1920) — The impudent short poems that made Millay a voice of the twenties.
+- Zitkala-Ša — [American Indian Stories](../../books/Z/Zitkala-Sa/American%20Indian%20Stories.epub) (1921) — A Dakota writer on boarding school, tradition and being caught between.
+- Katherine Mansfield — [The Garden Party, and Other Stories](../../books/M/Mansfield%2C%20Katherine/The%20Garden%20Party%2C%20and%20Other%20Stories.epub) (1922) — Fifteen stories, most of them about the moment someone sees clearly.
+- May Sinclair — [Life and Death of Harriett Frean](../../books/S/Sinclair%2C%20May/Life%20and%20Death%20of%20Harriett%20Frean.epub) (1922) — A devoted daughter wastes her life being good; a very short, unsparing novel.
+- Susan Glaspell — [Trifles, The Outside, The Verge, Inheritors](../../books/G/Glaspell%2C%20Susan/Trifles%2C%20The%20Outside%2C%20The%20Verge%2C%20Inheritors.epub) (1922) — Four plays; read Trifles, where two women solve a murder the men cannot see.
+- Elizabeth von Arnim — [The Enchanted April](../../books/V/von%20Arnim%2C%20Elizabeth/The%20Enchanted%20April.epub) (1922) — Four unhappy women rent an Italian castle for a month.
+- Virginia Woolf — [Mrs. Dalloway](../../books/W/Woolf%2C%20Virginia/Mrs.%20Dalloway.epub) (1925) — One June day in London, moving between a hostess and a shell-shocked veteran.
+- Virginia Woolf — [The Common Reader](../../books/W/Woolf%2C%20Virginia/The%20Common%20Reader.epub) (1925) — Essays on books and readers from Chaucer to Conrad, written for pleasure rather than scholars.
+- Willa Cather — [Death Comes for the Archbishop](../../books/C/Cather%2C%20Willa/Death%20Comes%20for%20the%20Archbishop.epub) (1927) — Two French priests in the deserts of New Mexico; calm and episodic.

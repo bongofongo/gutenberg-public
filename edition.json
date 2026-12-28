@@ -1,0 +1,8 @@
+{
+ "edition": "public",
+ "title": "Gutenberg Library: public domain edition",
+ "books": 7614,
+ "note": "This repository is generated from a source library and is never edited directly; changes made here are overwritten by the next publication.",
+ "public_domain_life_plus_70_only": true,
+ "covers": "title-pages"
+}

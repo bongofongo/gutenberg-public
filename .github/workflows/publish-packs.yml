@@ -1,0 +1,52 @@
+# Builds the zip packs and attaches them to releases, where size and bandwidth are not limited.
+# Run it by hand: Actions tab -> Publish packs -> Run workflow. Re-running only uploads what changed.
+#   collections            one zip per collection, as Project Gutenberg published the books  -> release collections-v1
+#   collections-designed   the same with Standard Ebooks covers where they exist             -> release collections-designed-v1
+#   collections-original   the same with period covers                                       -> release collections-original-v1
+#   covers                 the cover images by author initial, from the covers branch        -> release covers-v1
+name: Publish packs
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: Which packs to publish
+        type: choice
+        options: [all, collections, collections-original, covers]
+        default: all
+permissions:
+  contents: write
+jobs:
+  publish:
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [collections, collections-original, covers]
+    runs-on: ubuntu-latest
+    env:
+      WANTED: ${{ inputs.what == 'all' || inputs.what == matrix.kind }}
+    steps:
+      - name: Check out the library
+        if: env.WANTED == 'true' && matrix.kind != 'covers'
+        uses: actions/checkout@v4
+      - name: Check out the library without its books
+        if: env.WANTED == 'true' && matrix.kind == 'covers'
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/books/
+      - name: Check out the cover images
+        if: env.WANTED == 'true' && matrix.kind != 'collections'
+        uses: actions/checkout@v4
+        with:
+          ref: covers
+          path: data/covers
+      - name: Build the maintainer's tool
+        if: env.WANTED == 'true'
+        run: cargo build --release --locked -p librarian
+      - name: Build and upload
+        if: env.WANTED == 'true'
+        run: target/release/librarian pack publish ${{ matrix.kind }}
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,39 @@
+# Builds the `library` program for the common platforms and attaches the results to the release
+# `cli-latest`, where the ./library launcher looks when cargo is not installed.
+# Runs when the program's source changes on main, or by hand from the Actions tab.
+name: Build the library program
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['crates/core/**', 'crates/library/**', 'crates/shared/**', 'Cargo.toml', 'Cargo.lock']
+permissions:
+  contents: write
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, asset: library-linux-x86_64, bin: library }
+          - { os: ubuntu-24.04-arm, asset: library-linux-aarch64, bin: library }
+          - { os: macos-latest, asset: library-macos-arm64, bin: library }
+          - { os: macos-13, asset: library-macos-x86_64, bin: library }
+          - { os: windows-latest, asset: library-windows-x86_64.exe, bin: library.exe }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/books/
+      - run: cargo build --release --locked -p library
+      - name: Attach to the release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp "target/release/${{ matrix.bin }}" "${{ matrix.asset }}"
+          gh release view cli-latest -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create cli-latest -R "$GITHUB_REPOSITORY" --title "The library program" --notes "Ready-made builds of the library command-line program, rebuilt whenever its source changes. The ./library launcher fetches the one for your platform when cargo is not installed." --target main || true
+          gh release upload cli-latest "${{ matrix.asset }}" -R "$GITHUB_REPOSITORY" --clobber

@@ -1,0 +1,44 @@
+#!/bin/sh
+# Runs the library program from this clone, so `./library list` works without installing anything.
+# The program is written in Rust (crates/library). The first run builds it, which needs cargo
+# (https://rustup.rs); without cargo, a ready-made program is fetched from the repository's releases.
+# To have `library` on your PATH instead: cargo install --path crates/library
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+bin="$here/target/release/library"
+
+# a fresh `git clone --sparse` has only the top-level files: bring in everything but the books
+if [ ! -d "$here/crates" ] && [ "$(git -C "$here" config --get core.sparseCheckout 2>/dev/null)" = "true" ]; then
+  echo "Setting up: fetching the indexes, collections and program source (no books yet)..." >&2
+  git -C "$here" sparse-checkout set --no-cone '/*' '!/books/' || exit 1
+fi
+
+stale() { [ ! -x "$bin" ] || [ -n "$(find "$here/crates" "$here/Cargo.toml" -newer "$bin" -print 2>/dev/null | head -n 1)" ]; }
+
+if stale; then
+  if command -v cargo >/dev/null 2>&1; then
+    echo "Building the library program (about a minute, only when it has changed)..." >&2
+    cargo build --release --quiet --manifest-path "$here/Cargo.toml" -p library || exit 1
+    touch "$bin"  # cargo leaves an up-to-date program alone; mark it checked
+  elif [ ! -x "$bin" ]; then
+    case "$(uname -s)-$(uname -m)" in
+      Linux-x86_64) asset=library-linux-x86_64 ;;
+      Linux-aarch64 | Linux-arm64) asset=library-linux-aarch64 ;;
+      Darwin-arm64) asset=library-macos-arm64 ;;
+      Darwin-x86_64) asset=library-macos-x86_64 ;;
+      *) asset= ;;
+    esac
+    repo=$(sed -n 's/.*"repository": *"\([^"]*\)".*/\1/p' "$here/packs.json" | head -n 1)
+    mkdir -p "$here/target/release"
+    if [ -n "$asset" ] && command -v gh >/dev/null 2>&1 && gh release download cli-latest -R "$repo" -p "$asset" -O "$bin" --clobber 2>/dev/null; then
+      chmod +x "$bin"
+    elif [ -n "$asset" ] && command -v curl >/dev/null 2>&1 && curl -fsSL -o "$bin" "https://github.com/$repo/releases/download/cli-latest/$asset"; then
+      chmod +x "$bin"
+    else
+      rm -f "$bin"
+      echo "The library program is not built yet, and no ready-made one could be fetched." >&2
+      echo "Install Rust (https://rustup.rs) and run this again." >&2
+      exit 1
+    fi
+  fi
+fi
+GUTENBERG_LIBRARY="${GUTENBERG_LIBRARY:-$here}" exec "$bin" "$@"

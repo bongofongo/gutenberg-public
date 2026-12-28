@@ -1,0 +1,20 @@
+[package]
+name = "library"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Take a shelf instead of the whole building: choose, download, dress and export books from the gutenberg-library"
+
+[[bin]]
+name = "library"
+path = "src/main.rs"
+
+[dependencies]
+library-core.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+zip.workspace = true
+clap = { version = "4", features = ["derive", "wrap_help"] }
+clap_complete = "4"
+ureq = { version = "2", default-features = false, features = ["tls", "native-certs"] }

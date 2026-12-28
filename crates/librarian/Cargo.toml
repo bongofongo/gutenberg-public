@@ -1,0 +1,20 @@
+[package]
+name = "librarian"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "The maintainer's tool for the gutenberg-library: build the catalog, harvest covers, package releases, publish editions"
+
+[[bin]]
+name = "librarian"
+path = "src/main.rs"
+
+[dependencies]
+library-core.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+clap = { version = "4", features = ["derive", "wrap_help"] }
+librarian-catalog = { path = "../librarian-catalog" }
+librarian-covers = { path = "../librarian-covers" }

@@ -1,0 +1,7 @@
+/data
+/downloads
+data/
+downloads/
+__pycache__/
+*.part*
+/target

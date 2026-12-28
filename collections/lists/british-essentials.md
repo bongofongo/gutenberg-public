@@ -1,0 +1,90 @@
+# British literature: the essentials
+
+About eighty books that give a general reader the best of British writing from Beowulf to 1929, in date order. Irish writers such as Swift, Wilde and Joyce have their own list. (7 of the 85 titles on the full list are not in this edition.)
+
+84 books, 82 MB. Fetch just these with `./library get british-essentials`.
+
+- Pearl Poet — [Sir Gawain and the Green Knight](../../books/P/Pearl%20Poet/Sir%20Gawain%20and%20the%20Green%20Knight.epub) (1390) — A knight's strange New Year bargain with a stranger who survives beheading; Jessie Weston's modern prose version.
+- Geoffrey Chaucer — [The Canterbury Tales and Other Poems](../../books/C/Chaucer%2C%20Geoffrey/The%20Canterbury%20Tales%20and%20Other%20Poems.epub) (1400) — Pilgrims swap stories bawdy, pious and comic; the spelling is lightly modernised and hard words are explained.
+- Thomas Malory — [Le Morte d'Arthur, vol. 1](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%201.epub) (1485) — The source of most later Arthur stories: Lancelot, Guinevere, the Grail and the fall of the Round Table.
+- Thomas Malory — [Le Morte d'Arthur, vol. 2](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%202.epub) (1485) — The source of most later Arthur stories: Lancelot, Guinevere, the Grail and the fall of the Round Table.
+- Christopher Marlowe — [Doctor Faustus (1604 Text)](../../books/M/Marlowe%2C%20Christopher/Doctor%20Faustus%20%281604%20Text%29.epub) (1592) — A scholar sells his soul for twenty-four years of power; the shorter 1604 text.
+- William Shakespeare — [Romeo and Juliet](../../books/S/Shakespeare%2C%20William/Romeo%20and%20Juliet.epub) (1595) — Two teenagers from feuding families, from meeting to tomb in under a week.
+- William Shakespeare — [A Midsummer Night's Dream](../../books/S/Shakespeare%2C%20William/A%20Midsummer%20Night%27s%20Dream.epub) (1595) — Runaway lovers, quarrelling fairies and amateur actors lost in one wood overnight.
+- William Shakespeare — [Henry IV, Part 1](../../books/S/Shakespeare%2C%20William/Henry%20IV%2C%20Part%201.epub) (1597) — A prince divides his time between his father's wars and Falstaff's tavern.
+- William Shakespeare — [Hamlet](../../books/S/Shakespeare%2C%20William/Hamlet.epub) (1600) — A prince is told by a ghost to avenge his father, and cannot simply do it.
+- William Shakespeare — [Twelfth Night](../../books/S/Shakespeare%2C%20William/Twelfth%20Night.epub) (1601) — A shipwrecked woman disguised as a man causes a tangle of misplaced love; the most melancholy of the comedies.
+- William Shakespeare — [Othello](../../books/S/Shakespeare%2C%20William/Othello.epub) (1604) — A general is talked into jealousy by the officer he trusts most.
+- William Shakespeare — [King Lear](../../books/S/Shakespeare%2C%20William/King%20Lear.epub) (1606) — An old king divides his realm between his daughters and loses everything.
+- William Shakespeare — [Macbeth](../../books/S/Shakespeare%2C%20William/Macbeth.epub) (1606) — A Scottish soldier murders his way to the throne; the shortest and fastest of the tragedies.
+- Ben Jonson — [Volpone](../../books/J/Jonson%2C%20Ben/Volpone.epub) (1606) — A rich Venetian pretends to be dying so that legacy-hunters will shower him with gifts.
+- William Shakespeare — [Sonnets](../../books/S/Shakespeare%2C%20William/Sonnets.epub) (1609) — 154 poems on love, time, jealousy and betrayal, addressed to a young man and a dark-haired woman.
+- William Shakespeare — [The Tempest](../../books/S/Shakespeare%2C%20William/The%20Tempest.epub) (1611) — An exiled magician strands his enemies on his island; a late play about power and letting it go.
+- John Donne — [Poems, vol. 1](../../books/D/Donne%2C%20John/Poems%20-%20Vol%201.epub) (1633) — Love poems and holy sonnets that argue, joke and plead; original spelling, with The Flea and Death be not proud.
+- John Milton — [Paradise Lost](../../books/M/Milton%2C%20John/Paradise%20Lost.epub) (1667) — Satan's rebellion and the fall of Adam and Eve, told in blank verse.
+- John Bunyan — [The Pilgrim's Progress](../../books/B/Bunyan%2C%20John/The%20Pilgrim%27s%20Progress.epub) (1678) — A man walks from the City of Destruction to the Celestial City; plain, vivid allegory by a jailed preacher.
+- Alexander Pope — [The Rape of the Lock, and Other Poems](../../books/P/Pope%2C%20Alexander/The%20Rape%20of%20the%20Lock%2C%20and%20Other%20Poems.epub) (1714) — A stolen lock of hair becomes a mock-epic; with other poems in Pope's couplets.
+- Daniel Defoe — [Robinson Crusoe](../../books/D/Defoe%2C%20Daniel/Robinson%20Crusoe.epub) (1719) — A castaway builds a life on an island; still absorbing for its practical detail.
+- Henry Fielding — [Tom Jones](../../books/F/Fielding%2C%20Henry/Tom%20Jones.epub) (1749) — A foundling's adventures on the road to London, told by a genial, interfering narrator.
+- Laurence Sterne — [Tristram Shandy](../../books/S/Sterne%2C%20Laurence/Tristram%20Shandy.epub) (1759) — A man tries to write his life and takes volumes to reach his own birth; a comic novel full of tricks.
+- Robert Burns — [Poems and Songs](../../books/B/Burns%2C%20Robert/Poems%20and%20Songs.epub) (1786) — Songs, satires and Tam o' Shanter, in Scots and English; the complete poems.
+- James Boswell — [The Life of Samuel Johnson, vol. 1](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%201.epub) (1791) — The great portrait of a talker, built from years of notes; six volumes, easy to dip into.
+- James Boswell — [The Life of Samuel Johnson, vol. 2](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%202.epub) (1791) — The great portrait of a talker, built from years of notes; six volumes, easy to dip into.
+- James Boswell — [The Life of Samuel Johnson, vol. 3](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%203.epub) (1791) — The great portrait of a talker, built from years of notes; six volumes, easy to dip into.
+- James Boswell — [The Life of Samuel Johnson, vol. 4](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%204.epub) (1791) — The great portrait of a talker, built from years of notes; six volumes, easy to dip into.
+- James Boswell — [The Life of Samuel Johnson, vol. 5](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%205.epub) (1791) — The great portrait of a talker, built from years of notes; six volumes, easy to dip into.
+- James Boswell — [The Life of Samuel Johnson, vol. 6](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%206.epub) (1791) — The great portrait of a talker, built from years of notes; six volumes, easy to dip into.
+- Mary Wollstonecraft — [A Vindication of the Rights of Woman](../../books/W/Wollstonecraft%2C%20Mary/A%20Vindication%20of%20the%20Rights%20of%20Woman.epub) (1792) — An early and forceful argument for women's education and independence.
+- William Blake — [Songs of Innocence and of Experience](../../books/B/Blake%2C%20William/Songs%20of%20Innocence%20and%20of%20Experience.epub) (1794) — Short lyrics, including The Tyger and London, shown with Blake's own illuminated plates.
+- William Wordsworth — [Lyrical Ballads (1798)](../../books/W/Wordsworth%2C%20William/Lyrical%20Ballads%20%281798%29.epub) (1798) — The 1798 volume that opened a new era in English poetry; has Tintern Abbey and The Ancient Mariner.
+- Jane Austen — [Pride and Prejudice](../../books/A/Austen%2C%20Jane/Pride%20and%20Prejudice.epub) (1813) — Elizabeth Bennet misjudges Mr Darcy, and he her.
+- Jane Austen — [Emma](../../books/A/Austen%2C%20Jane/Emma.epub) (1815) — A clever young woman with nothing to do manages other people's love lives, badly.
+- Jane Austen — [Persuasion](../../books/A/Austen%2C%20Jane/Persuasion.epub) (1817) — Eight years after being talked out of an engagement, Anne Elliot meets the man again.
+- Mary Shelley — [Frankenstein (1818 text)](../../books/S/Shelley%2C%20Mary/Frankenstein%20%281818%20text%29.epub) (1818) — A young scientist abandons what he has made; the original 1818 text.
+- Lord Byron — [Don Juan](../../books/B/Byron%2C%20Lord/Don%20Juan.epub) (1819) — A long, funny, digressive poem about a young man whom women keep seducing.
+- Walter Scott — [Ivanhoe](../../books/S/Scott%2C%20Walter/Ivanhoe.epub) (1820) — Knights, outlaws and a persecuted Jewish heroine in the England of Richard I.
+- John Keats — [Lamia, Isabella, The Eve of St. Agnes, and Other Poems](../../books/K/Keats%2C%20John/Lamia%2C%20Isabella%2C%20The%20Eve%20of%20St.%20Agnes%2C%20and%20Other%20Poems.epub) (1820) — The 1820 volume: the great odes, The Eve of St Agnes and Hyperion.
+- Thomas De Quincey — [Confessions of an English Opium-Eater](../../books/D/De%20Quincey%2C%20Thomas/Confessions%20of%20an%20English%20Opium-Eater.epub) (1821) — A runaway schoolboy's account of London poverty, opium pleasures and opium nightmares.
+- James Hogg — [The Private Memoirs and Confessions of a Justified Sinner](../../books/H/Hogg%2C%20James/The%20Private%20Memoirs%20and%20Confessions%20of%20a%20Justified%20Sinner.epub) (1824) — A religious fanatic, sure he is saved, is led to murder by a stranger; told twice, two ways.
+- Percy Bysshe Shelley — [Complete Poetical Works](../../books/S/Shelley%2C%20Percy%20Bysshe/Complete%20Poetical%20Works.epub) (1839) — Ozymandias, the odes, Adonais and Prometheus Unbound in one volume, with Mary Shelley's notes.
+- Alfred Tennyson — [Early Poems](../../books/T/Tennyson%2C%20Alfred/Early%20Poems.epub) (1842) — The early poems, including The Lady of Shalott, Ulysses and The Lotos-Eaters.
+- Charles Dickens — [A Christmas Carol](../../books/D/Dickens%2C%20Charles/A%20Christmas%20Carol.epub) (1843) — A miser is visited by three spirits; short enough for one evening.
+- Charlotte Brontë — [Jane Eyre](../../books/B/Bronte%2C%20Charlotte/Jane%20Eyre.epub) (1847) — A governess with a will of her own falls for an employer with a secret.
+- Emily Brontë — [Wuthering Heights](../../books/B/Bronte%2C%20Emily/Wuthering%20Heights.epub) (1847) — Two generations wrecked by one obsessive attachment on the Yorkshire moors.
+- William Makepeace Thackeray — [Vanity Fair](../../books/T/Thackeray%2C%20William%20Makepeace/Vanity%20Fair.epub) (1848) — Becky Sharp climbs through Regency society on charm and nerve.
+- Charles Dickens — [David Copperfield](../../books/D/Dickens%2C%20Charles/David%20Copperfield.epub) (1850) — A boy's hard childhood and slow growing-up, close to Dickens's own.
+- Charles Dickens — [Bleak House](../../books/D/Dickens%2C%20Charles/Bleak%20House.epub) (1853) — A lawsuit swallows everyone near it; fog, a detective, and an attack on the law.
+- Elizabeth Gaskell — [Cranford](../../books/G/Gaskell%2C%20Elizabeth/Cranford.epub) (1853) — The small economies and loyalties of a town run by elderly women.
+- Robert Browning — [Men and Women](../../books/B/Browning%2C%20Robert/Men%20and%20Women.epub) (1855) — Speakers who give themselves away: Fra Lippo Lippi, Andrea del Sarto and others.
+- Anthony Trollope — [Barchester Towers](../../books/T/Trollope%2C%20Anthony/Barchester%20Towers.epub) (1857) — A new bishop, his wife and his chaplain fight for control of a cathedral town.
+- Charles Darwin — [On the Origin of Species](../../books/D/Darwin%2C%20Charles/On%20the%20Origin%20of%20Species.epub) (1859) — Natural selection set out patiently for general readers; this is the 1859 text.
+- John Stuart Mill — [On Liberty](../../books/M/Mill%2C%20John%20Stuart/On%20Liberty.epub) (1859) — Why a society should let people think, say and live as they choose; short and still argued over.
+- Wilkie Collins — [The Woman in White](../../books/C/Collins%2C%20Wilkie/The%20Woman%20in%20White.epub) (1860) — A midnight meeting on a road opens a plot about stolen identity and an asylum.
+- George Eliot — [The Mill on the Floss](../../books/E/Eliot%2C%20George/The%20Mill%20on%20the%20Floss.epub) (1860) — A clever girl and her rigid brother grow up beside a river.
+- Charles Dickens — [Great Expectations](../../books/D/Dickens%2C%20Charles/Great%20Expectations.epub) (1861) — A blacksmith's boy comes into money from an unknown source and learns to be ashamed.
+- Christina Rossetti — [Goblin Market, The Prince's Progress, and Other Poems](../../books/R/Rossetti%2C%20Christina/Goblin%20Market%2C%20The%20Prince%27s%20Progress%2C%20and%20Other%20Poems.epub) (1862) — Goblin Market, a strange tale of two sisters and forbidden fruit, with many of her best lyrics.
+- Lewis Carroll — [Alice's Adventures in Wonderland](../../books/C/Carroll%2C%20Lewis/Alice%27s%20Adventures%20in%20Wonderland.epub) (1865) — A girl falls into a world where logic has gone wrong.
+- Wilkie Collins — [The Moonstone](../../books/C/Collins%2C%20Wilkie/The%20Moonstone.epub) (1868) — A cursed diamond vanishes from a country house, and several narrators explain what they saw.
+- George Eliot — [Middlemarch](../../books/E/Eliot%2C%20George/Middlemarch.epub) (1871) — Marriages, money and thwarted hopes in a provincial town, seen from inside many minds.
+- Thomas Hardy — [Far from the Madding Crowd](../../books/H/Hardy%2C%20Thomas/Far%20from%20the%20Madding%20Crowd.epub) (1874) — A woman farmer and three suitors; the most hopeful of Hardy's major novels.
+- Robert Louis Stevenson — [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) — Jim Hawkins, Long John Silver and a map; quick, dangerous and well made.
+- Robert Louis Stevenson — [The Strange Case of Dr. Jekyll and Mr. Hyde](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Strange%20Case%20of%20Dr.%20Jekyll%20and%20Mr.%20Hyde.epub) (1886) — A respectable doctor finds a way to separate out his worse self.
+- Jerome K. Jerome — [Three Men in a Boat](../../books/J/Jerome%2C%20Jerome%20K/Three%20Men%20in%20a%20Boat.epub) (1889) — Three clerks and a dog go up the Thames and are defeated by tins, tents and weather.
+- Thomas Hardy — [Tess of the d'Urbervilles](../../books/H/Hardy%2C%20Thomas/Tess%20of%20the%20d%27Urbervilles.epub) (1891) — A country girl is wronged by two men and by what society calls purity.
+- Arthur Conan Doyle — [The Adventures of Sherlock Holmes](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Adventures%20of%20Sherlock%20Holmes.epub) (1892) — The first twelve short stories, and the best place to meet Holmes and Watson.
+- H. G. Wells — [The Time Machine](../../books/W/Wells%2C%20H.%20G/The%20Time%20Machine.epub) (1895) — A Victorian inventor visits the far future and finds the human race split in two.
+- A. E. Housman — [A Shropshire Lad](../../books/H/Housman%2C%20A.%20E/A%20Shropshire%20Lad.epub) (1896) — Short, singable poems about young men, countryside and early death.
+- Joseph Conrad — [Heart of Darkness](../../books/C/Conrad%2C%20Joseph/Heart%20of%20Darkness.epub) (1899) — A steamer captain travels up an African river towards a company agent gone wrong.
+- Rudyard Kipling — [Kim](../../books/K/Kipling%2C%20Rudyard/Kim.epub) (1901) — An orphan boy roams India with a holy man and is drawn into spying; Kipling's best novel.
+- Samuel Butler — [The Way of All Flesh](../../books/B/Butler%2C%20Samuel/The%20Way%20of%20All%20Flesh.epub) (1903) — A savage account of growing up under a pious father, held back until after the author's death.
+- Joseph Conrad — [The Secret Agent](../../books/C/Conrad%2C%20Joseph/The%20Secret%20Agent.epub) (1907) — An embassy orders a double agent to blow up Greenwich Observatory; grim, ironic London.
+- Kenneth Grahame — [The Wind in the Willows](../../books/G/Grahame%2C%20Kenneth/The%20Wind%20in%20the%20Willows.epub) (1908) — Mole, Rat, Badger and the unspeakable Toad on their stretch of river.
+- Arnold Bennett — [The Old Wives' Tale](../../books/B/Bennett%2C%20Arnold/The%20Old%20Wives%27%20Tale.epub) (1908) — Two draper's daughters, one who stays home and one who runs to Paris, followed to old age.
+- D. H. Lawrence — [Sons and Lovers](../../books/L/Lawrence%2C%20D.%20H/Sons%20and%20Lovers.epub) (1913) — A miner's son is held between his mother and the women he loves; close to Lawrence's own youth.
+- Ford Madox Ford — [The Good Soldier](../../books/F/Ford%2C%20Ford%20Madox/The%20Good%20Soldier.epub) (1915) — A husband slowly reveals what was going on among two well-bred couples; do not trust him.
+- Edward Thomas — [Poems](../../books/T/Thomas%2C%20Edward/Poems.epub) (1917) — Quiet, precise poems of country and unease, including Adlestrop; he was killed at Arras in 1917.
+- Gerard Manley Hopkins — [Poems](../../books/H/Hopkins%2C%20Gerard%20Manley/Poems.epub) (1918) — Compressed, strange poems by a Jesuit, mostly written in the 1870s and 80s but not collected until 1918.
+- Lytton Strachey — [Eminent Victorians](../../books/S/Strachey%2C%20Lytton/Eminent%20Victorians.epub) (1918) — Four short lives, including Florence Nightingale, that ended the respectful biography.
+- Wilfred Owen — [Poems](../../books/O/Owen%2C%20Wilfred/Poems.epub) (1920) — Dulce et Decorum Est, Strange Meeting and the other war poems, published after his death.
+- D. H. Lawrence — [Women in Love](../../books/L/Lawrence%2C%20D.%20H/Women%20in%20Love.epub) (1920) — Two sisters and two men test how close people can be; tense and combative.
+- Virginia Woolf — [Mrs. Dalloway](../../books/W/Woolf%2C%20Virginia/Mrs.%20Dalloway.epub) (1925) — One June day in London, moving between a hostess and a shell-shocked veteran.

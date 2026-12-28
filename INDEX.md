@@ -1,0 +1,1675 @@
+# Index of authors
+
+7614 books by 1592 authors. Each author links to their folder; the letter headings link to a full list of that letter's books. ★ marks the core canon (tier 1). Years are first publication.
+
+Other ways in: [the essentials](indexes/essentials.md) · [by period](indexes/by-period/README.md) · [by form](indexes/by-form/README.md) · [by national tradition](indexes/by-tradition/README.md)
+
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y) · [Z](#z)
+
+## [A](indexes/authors/A.md)
+
+- [À Beckett, Gilbert Abbott](books/A/A%20Beckett%2C%20Gilbert%20Abbott) (1811–1856) — 1 book
+- [Abbott, Edwin A.](books/A/Abbott%2C%20Edwin%20A) (1838–1926) — 4 books, 1 ★
+- [Abercrombie, Lascelles](books/A/Abercrombie%2C%20Lascelles) (1881–1938) — 2 books
+- [Acton, Lord](books/A/Acton%2C%20Lord) (1834–1902) — 4 books
+- [Adams, Andy](books/A/Adams%2C%20Andy) (1859–1935) — 2 books, 1 ★
+- [Adams, Brooks](books/A/Adams%2C%20Brooks) (1848–1927) — 3 books
+- [Adams, Francis](books/A/Adams%2C%20Francis) (1862–1893) — 2 books
+- [Adams, Henry](books/A/Adams%2C%20Henry) (1838–1918) — 14 books, 12 ★
+- [Adams, James Truslow](books/A/Adams%2C%20James%20Truslow) (1878–1949) — 2 books
+- [Adams, John](books/A/Adams%2C%20John) (1735–1826) — 2 books, 1 ★
+- [Addams, Jane](books/A/Addams%2C%20Jane) (1860–1935) — 6 books, 1 ★
+- [Addison, Joseph](books/A/Addison%2C%20Joseph) (1672–1719) — 3 books, 2 ★
+- [Ade, George](books/A/Ade%2C%20George) (1866–1944) — 6 books, 1 ★
+- [AE](books/A/AE) — 7 books
+- [Ælfric of Eynsham](books/A/AElfric%20of%20Eynsham) — 1 book
+- [Aguilar, Grace](books/A/Aguilar%2C%20Grace) (1816–1847) — 2 books
+- [Aikin, John](books/A/Aikin%2C%20John) (1747–1822) — 2 books
+- [Ainsworth, William Harrison](books/A/Ainsworth%2C%20William%20Harrison) (1805–1882) — 14 books, 1 ★
+- [Akenside, Mark](books/A/Akenside%2C%20Mark) (1721–1770) — 1 book
+- [Alcott, Bronson](books/A/Alcott%2C%20Bronson) (1799–1888) — 3 books
+- [Alcott, Louisa May](books/A/Alcott%2C%20Louisa%20May) (1832–1888) — 34 books, 2 ★
+- [Aldrich, Thomas Bailey](books/A/Aldrich%2C%20Thomas%20Bailey) (1836–1907) — 7 books, 1 ★
+- [Alfred, King](books/A/Alfred%2C%20King) — 1 book
+- [Alger, Horatio](books/A/Alger%2C%20Horatio) (1832–1899) — 6 books, 1 ★
+- [Allen, Ethan](books/A/Allen%2C%20Ethan) (1738–1789) — 1 book
+- [Allen, Grant](books/A/Allen%2C%20Grant) (1848–1899) — 14 books, 1 ★
+- [Allen, James Lane](books/A/Allen%2C%20James%20Lane) (1849–1925) — 4 books
+- [Allingham, William](books/A/Allingham%2C%20William) (1824–1889) — 2 books
+- [Allston, Washington](books/A/Allston%2C%20Washington) (1779–1843) — 2 books
+- [Anderson, Sherwood](books/A/Anderson%2C%20Sherwood) (1876–1941) — 10 books, 1 ★
+- [Anson, George](books/A/Anson%2C%20George) (1697–1762) — 1 book
+- [Anstey, F.](books/A/Anstey%2C%20F) (1856–1934) — 11 books, 1 ★
+- [Antin, Mary](books/A/Antin%2C%20Mary) (1881–1949) — 3 books, 1 ★
+- [Apess, William](books/A/Apess%2C%20William) (1798–1839) — 1 book
+- [Arbuthnot, John](books/A/Arbuthnot%2C%20John) (1667–1735) — 1 book
+- [Archer, William](books/A/Archer%2C%20William) (1856–1924) — 3 books
+- [Armstrong, John](books/A/Armstrong%2C%20John) (1709–1779) — 1 book
+- [Arnold, Edwin](books/A/Arnold%2C%20Edwin) (1832–1904) — 1 book
+- [Arnold, Edwin Lester](books/A/Arnold%2C%20Edwin%20Lester) (1857–1935) — 2 books
+- [Arnold, Matthew](books/A/Arnold%2C%20Matthew) (1822–1888) — 7 books, 3 ★
+- [Arthur, T. S.](books/A/Arthur%2C%20T.%20S) (1809–1885) — 1 book
+- [Ascham, Roger](books/A/Ascham%2C%20Roger) (1515–1568) — 1 book
+- [Asquith, Margot](books/A/Asquith%2C%20Margot) (1864–1945) — 1 book
+- [Astell, Mary](books/A/Astell%2C%20Mary) (1666–1731) — 2 books
+- [Atherton, Gertrude](books/A/Atherton%2C%20Gertrude) (1857–1948) — 6 books
+- [Aubrey, John](books/A/Aubrey%2C%20John) (1626–1697) — 4 books, 2 ★
+- [Audubon, John James](books/A/Audubon%2C%20John%20James) (1785–1851) — 2 books
+- [Aumonier, Stacy](books/A/Aumonier%2C%20Stacy) (1887–1928) — 3 books
+- [Austen, Jane](books/A/Austen%2C%20Jane) (1775–1817) — 10 books, 6 ★
+- [Austen-Leigh, James Edward](books/A/Austen-Leigh%2C%20James%20Edward) (1798–1874) — 1 book
+- [Austin, Mary](books/A/Austin%2C%20Mary) (1868–1934) — 8 books, 1 ★
+- [Aytoun, W. E.](books/A/Aytoun%2C%20W.%20E) (1813–1865) — 2 books
+
+## [B](indexes/authors/B.md)
+
+- [Babbage, Charles](books/B/Babbage%2C%20Charles) (1791–1871) — 3 books
+- [Babbitt, Irving](books/B/Babbitt%2C%20Irving) (1865–1933) — 2 books
+- [Bacheller, Irving](books/B/Bacheller%2C%20Irving) (1859–1950) — 1 book
+- [Bacon, Francis](books/B/Bacon%2C%20Francis) (1561–1626) — 5 books, 3 ★
+- [Baden-Powell, Robert](books/B/Baden-Powell%2C%20Robert) (1857–1941) — 1 book
+- [Bagehot, Walter](books/B/Bagehot%2C%20Walter) (1826–1877) — 5 books, 1 ★
+- [Baillie, Joanna](books/B/Baillie%2C%20Joanna) (1762–1851) — 1 book
+- [Bain, F. W.](books/B/Bain%2C%20F.%20W) (1863–1940) — 1 book
+- [Baker, Samuel White](books/B/Baker%2C%20Samuel%20White) (1821–1893) — 3 books
+- [Ballantyne, R. M.](books/B/Ballantyne%2C%20R.%20M) (1825–1894) — 9 books, 1 ★
+- [Bangs, John Kendrick](books/B/Bangs%2C%20John%20Kendrick) (1862–1922) — 5 books
+- [Bannerman, Helen](books/B/Bannerman%2C%20Helen) (1862–1946) — 1 book
+- [Barbauld, Anna Laetitia](books/B/Barbauld%2C%20Anna%20Laetitia) (1743–1825) — 1 book
+- [Barbellion, W. N. P.](books/B/Barbellion%2C%20W.%20N.%20P) (1889–1919) — 2 books, 1 ★
+- [Barbour, John](books/B/Barbour%2C%20John) (-1395) — 1 book
+- [Barclay, Florence L.](books/B/Barclay%2C%20Florence%20L) (1862–1921) — 1 book
+- [Barclay, Robert](books/B/Barclay%2C%20Robert) (1648–1690) — 1 book
+- [Barham, Richard Harris](books/B/Barham%2C%20Richard%20Harris) — 1 book
+- [Baring, Maurice](books/B/Baring%2C%20Maurice) (1874–1945) — 11 books
+- [Baring-Gould, Sabine](books/B/Baring-Gould%2C%20Sabine) (1834–1924) — 19 books, 1 ★
+- [Barker, James Nelson](books/B/Barker%2C%20James%20Nelson) (1784–1858) — 1 book
+- [Barker, Lady](books/B/Barker%2C%20Lady) (1831–1911) — 3 books, 1 ★
+- [Barlow, Jane](books/B/Barlow%2C%20Jane) (1856–1917) — 4 books
+- [Barlow, Joel](books/B/Barlow%2C%20Joel) (1754–1812) — 1 book
+- [Barnes, William](books/B/Barnes%2C%20William) (1801–1886) — 2 books
+- [Barnfield, Richard](books/B/Barnfield%2C%20Richard) (1574–1627) — 1 book
+- [Barr, Amelia E.](books/B/Barr%2C%20Amelia%20E) (1831–1919) — 2 books
+- [Barr, Robert](books/B/Barr%2C%20Robert) (1850–1912) — 1 book
+- [Barrett, Eaton Stannard](books/B/Barrett%2C%20Eaton%20Stannard) (1786–1820) — 1 book
+- [Barrie, J. M.](books/B/Barrie%2C%20J.%20M) (1860–1937) — 26 books, 4 ★
+- [Barrington, Jonah](books/B/Barrington%2C%20Jonah) (1760–1834) — 3 books
+- [Barrow, John](books/B/Barrow%2C%20John) (1764–1848) — 1 book
+- [Bartram, William](books/B/Bartram%2C%20William) (1739–1823) — 1 book
+- [Bates, Henry Walter](books/B/Bates%2C%20Henry%20Walter) (1825–1892) — 1 book, 1 ★
+- [Baum, L. Frank](books/B/Baum%2C%20L.%20Frank) (1856–1919) — 27 books, 1 ★
+- [Baxter, Richard](books/B/Baxter%2C%20Richard) (1615–1691) — 1 book
+- [Baynton, Barbara](books/B/Baynton%2C%20Barbara) (1857–1929) — 1 book, 1 ★
+- [Beach, Rex](books/B/Beach%2C%20Rex) (1877–1949) — 1 book
+- [Beard, Charles A.](books/B/Beard%2C%20Charles%20A) (1874–1948) — 1 book, 1 ★
+- [Beardsley, Aubrey](books/B/Beardsley%2C%20Aubrey) (1872–1898) — 2 books, 1 ★
+- [Beattie, James](books/B/Beattie%2C%20James) (1735–1803) — 1 book
+- [Becke, Louis](books/B/Becke%2C%20Louis) (1855–1913) — 5 books
+- [Beckford, William](books/B/Beckford%2C%20William) (1760–1844) — 3 books, 1 ★
+- [Bede](books/B/Bede) (673–735) — 1 book
+- [Bede, Cuthbert](books/B/Bede%2C%20Cuthbert) (1827–1889) — 1 book
+- [Beecher, Catharine E.](books/B/Beecher%2C%20Catharine%20E) (1800–1878) — 1 book
+- [Beeton, Isabella](books/B/Beeton%2C%20Isabella) (1836–1865) — 1 book, 1 ★
+- [Behn, Aphra](books/B/Behn%2C%20Aphra) (1640–1689) — 7 books, 6 ★
+- [Belasco, David](books/B/Belasco%2C%20David) (1853–1931) — 2 books
+- [Bell, Gertrude](books/B/Bell%2C%20Gertrude) (1868–1926) — 2 books, 1 ★
+- [Bellamy, Edward](books/B/Bellamy%2C%20Edward) (1850–1898) — 8 books, 1 ★
+- [Belloc, Hilaire](books/B/Belloc%2C%20Hilaire) (1870–1953) — 61 books, 4 ★
+- [Belt, Thomas](books/B/Belt%2C%20Thomas) (1832–1878) — 1 book
+- [Benchley, Robert](books/B/Benchley%2C%20Robert) (1889–1945) — 3 books
+- [Benét, Stephen Vincent](books/B/Benet%2C%20Stephen%20Vincent) (1898–1943) — 5 books
+- [Benét, William Rose](books/B/Benet%2C%20William%20Rose) (1886–1950) — 1 book
+- [Bennett, Arnold](books/B/Bennett%2C%20Arnold) (1867–1931) — 48 books, 6 ★
+- [Benson, A. C.](books/B/Benson%2C%20A.%20C) (1862–1925) — 9 books
+- [Benson, E. F.](books/B/Benson%2C%20E.%20F) (1867–1940) — 30 books, 4 ★
+- [Benson, Robert Hugh](books/B/Benson%2C%20Robert%20Hugh) (1871–1914) — 9 books
+- [Benson, Stella](books/B/Benson%2C%20Stella) (1892–1933) — 6 books
+- [Beresford, J. D.](books/B/Beresford%2C%20J.%20D) (1873–1947) — 6 books
+- [Berkeley, George](books/B/Berkeley%2C%20George) (1685–1753) — 5 books, 2 ★
+- [Berkman, Alexander](books/B/Berkman%2C%20Alexander) (1870–1936) — 1 book
+- [Besant, Annie](books/B/Besant%2C%20Annie) (1847–1933) — 5 books
+- [Besant, Walter](books/B/Besant%2C%20Walter) (1836–1901) — 9 books, 1 ★
+- [Besier, Rudolf](books/B/Besier%2C%20Rudolf) (1878–1942) — 1 book
+- [Bewick, Thomas](books/B/Bewick%2C%20Thomas) (1753–1828) — 1 book
+- [Bibb, Henry](books/B/Bibb%2C%20Henry) (1815–1854) — 1 book
+- [Bierce, Ambrose](books/B/Bierce%2C%20Ambrose) (1842–1913) — 17 books, 3 ★
+- [Biggers, Earl Derr](books/B/Biggers%2C%20Earl%20Derr) (1884–1933) — 3 books
+- [Billings, Josh](books/B/Billings%2C%20Josh) (1818–1885) — 1 book
+- [Binyon, Laurence](books/B/Binyon%2C%20Laurence) (1869–1943) — 2 books
+- [Bird, Isabella](books/B/Bird%2C%20Isabella) (1831–1904) — 10 books, 1 ★
+- [Bird, Robert Montgomery](books/B/Bird%2C%20Robert%20Montgomery) (1806–1854) — 7 books
+- [Birmingham, George A.](books/B/Birmingham%2C%20George%20A) (1865–1950) — 10 books
+- [Birrell, Augustine](books/B/Birrell%2C%20Augustine) (1850–1933) — 4 books
+- [Bisland, Elizabeth](books/B/Bisland%2C%20Elizabeth) (1861–1929) — 2 books
+- [Black Hawk](books/B/Black%20Hawk) (1767–1838) — 1 book
+- [Black, Jack](books/B/Black%2C%20Jack) (1871–1932) — 1 book
+- [Black, William](books/B/Black%2C%20William) (1841–1898) — 4 books
+- [Blackmore, R. D.](books/B/Blackmore%2C%20R.%20D) (1825–1900) — 19 books, 1 ★
+- [Blackstone, William](books/B/Blackstone%2C%20William) (1723–1780) — 1 book
+- [Blackwood, Algernon](books/B/Blackwood%2C%20Algernon) (1869–1951) — 21 books, 3 ★
+- [Blake, William](books/B/Blake%2C%20William) (1757–1827) — 5 books, 3 ★
+- [Blavatsky, Helena](books/B/Blavatsky%2C%20Helena) (1831–1891) — 7 books
+- [Bligh, William](books/B/Bligh%2C%20William) (1754–1817) — 2 books
+- [Blind, Mathilde](books/B/Blind%2C%20Mathilde) (1841–1896) — 2 books
+- [Bloomfield, Robert](books/B/Bloomfield%2C%20Robert) (1766–1823) — 2 books
+- [Blunt, Anne](books/B/Blunt%2C%20Anne) (1837–1917) — 2 books
+- [Blunt, Wilfrid Scawen](books/B/Blunt%2C%20Wilfrid%20Scawen) (1840–1922) — 5 books
+- [Bly, Nellie](books/B/Bly%2C%20Nellie) (1864–1922) — 2 books
+- [Boas, Franz](books/B/Boas%2C%20Franz) (1858–1942) — 2 books, 1 ★
+- [Bodenheim, Maxwell](books/B/Bodenheim%2C%20Maxwell) (1893–1954) — 7 books
+- [Bok, Edward](books/B/Bok%2C%20Edward) (1863–1930) — 1 book
+- [Boker, George Henry](books/B/Boker%2C%20George%20Henry) (1823–1890) — 1 book
+- [Boldrewood, Rolf](books/B/Boldrewood%2C%20Rolf) (1826–1915) — 8 books, 1 ★
+- [Bolingbroke, Henry St. John, Viscount](books/B/Bolingbroke%2C%20Henry%20St.%20John%2C%20Viscount) (1678–1751) — 1 book
+- [Booth, William](books/B/Booth%2C%20William) (1829–1912) — 1 book
+- [Boothby, Guy](books/B/Boothby%2C%20Guy) (1867–1905) — 2 books
+- [Borrow, George](books/B/Borrow%2C%20George) (1803–1881) — 7 books, 4 ★
+- [Bosanquet, Bernard](books/B/Bosanquet%2C%20Bernard) (1848–1923) — 2 books
+- [Boswell, James](books/B/Boswell%2C%20James) (1740–1795) — 10 books, 7 ★
+- [Bottomley, Gordon](books/B/Bottomley%2C%20Gordon) (1874–1948) — 1 book
+- [Boucicault, Dion](books/B/Boucicault%2C%20Dion) (1820–1890) — 2 books, 1 ★
+- [Bourke, John G.](books/B/Bourke%2C%20John%20G) (1846–1896) — 1 book
+- [Bourne, Randolph](books/B/Bourne%2C%20Randolph) (1886–1918) — 5 books
+- [Bowen, Marjorie](books/B/Bowen%2C%20Marjorie) (1888–1952) — 2 books
+- [Bower, B. M.](books/B/Bower%2C%20B.%20M) (1871–1940) — 1 book
+- [Bowles, William Lisle](books/B/Bowles%2C%20William%20Lisle) (1762–1850) — 2 books
+- [Boxall, George](books/B/Boxall%2C%20George) (1836–1918) — 1 book
+- [Boyd, Thomas](books/B/Boyd%2C%20Thomas) (1898–1935) — 1 book
+- [Boyle, Robert](books/B/Boyle%2C%20Robert) (1627–1691) — 2 books
+- [Brackenridge, Hugh Henry](books/B/Brackenridge%2C%20Hugh%20Henry) (1748–1816) — 1 book
+- [Braddon, Mary Elizabeth](books/B/Braddon%2C%20Mary%20Elizabeth) (1835–1915) — 19 books, 1 ★
+- [Bradford, Sarah H.](books/B/Bradford%2C%20Sarah%20H) (1818–1912) — 2 books
+- [Bradford, William](books/B/Bradford%2C%20William) (1590–1657) — 2 books, 1 ★
+- [Bradlaugh, Charles](books/B/Bradlaugh%2C%20Charles) (1833–1891) — 2 books
+- [Bradley, A. C.](books/B/Bradley%2C%20A.%20C) (1851–1935) — 2 books, 1 ★
+- [Bramah, Ernest](books/B/Bramah%2C%20Ernest) (1868–1942) — 6 books
+- [Brand, Max](books/B/Brand%2C%20Max) (1892–1944) — 3 books
+- [Brandeis, Louis D.](books/B/Brandeis%2C%20Louis%20D) (1856–1941) — 2 books
+- [Brawley, Benjamin](books/B/Brawley%2C%20Benjamin) (1882–1939) — 2 books
+- [Brazil, Angela](books/B/Brazil%2C%20Angela) (1869–1947) — 2 books
+- [Brewer, Ebenezer Cobham](books/B/Brewer%2C%20Ebenezer%20Cobham) (1810–1897) — 5 books
+- [Bridges, Robert](books/B/Bridges%2C%20Robert) (1844–1930) — 7 books, 1 ★
+- [Brontë, Anne](books/B/Bronte%2C%20Anne) (1820–1849) — 2 books, 2 ★
+- [Brontë, Charlotte](books/B/Bronte%2C%20Charlotte) (1816–1855) — 8 books, 4 ★
+- [Brontë, Emily](books/B/Bronte%2C%20Emily) (1818–1848) — 1 book, 1 ★
+- [Brontë, Patrick](books/B/Bronte%2C%20Patrick) (1777–1861) — 1 book
+- [Brooke, Frances](books/B/Brooke%2C%20Frances) (-1789) — 1 book
+- [Brooke, L. Leslie](books/B/Brooke%2C%20L.%20Leslie) (1862–1940) — 2 books
+- [Brooke, Rupert](books/B/Brooke%2C%20Rupert) (1887–1915) — 3 books, 1 ★
+- [Brooke, Stopford](books/B/Brooke%2C%20Stopford) (1832–1916) — 1 book
+- [Broughton, Rhoda](books/B/Broughton%2C%20Rhoda) (1840–1920) — 5 books
+- [Broun, Heywood](books/B/Broun%2C%20Heywood) (1888–1939) — 3 books
+- [Brown, Alice](books/B/Brown%2C%20Alice) (1857–1948) — 3 books
+- [Brown, Charles Brockden](books/B/Brown%2C%20Charles%20Brockden) (1771–1810) — 8 books, 1 ★
+- [Brown, George Douglas](books/B/Brown%2C%20George%20Douglas) (1869–1902) — 1 book, 1 ★
+- [Brown, Henry Box](books/B/Brown%2C%20Henry%20Box) (1815–1897) — 1 book
+- [Brown, John (of Edinburgh)](books/B/Brown%2C%20John%20%28of%20Edinburgh%29) (1810–1882) — 1 book
+- [Brown, William Hill](books/B/Brown%2C%20William%20Hill) (1765–1793) — 1 book
+- [Brown, William Wells](books/B/Brown%2C%20William%20Wells) (-1884) — 8 books, 1 ★
+- [Browne, Frances](books/B/Browne%2C%20Frances) (1816–1879) — 1 book
+- [Browne, Mattie Griffith](books/B/Browne%2C%20Mattie%20Griffith) (1828–1906) — 1 book
+- [Browne, Thomas](books/B/Browne%2C%20Thomas) (1605–1682) — 5 books, 1 ★
+- [Browning, Elizabeth Barrett](books/B/Browning%2C%20Elizabeth%20Barrett) (1806–1861) — 7 books, 2 ★
+- [Browning, Robert](books/B/Browning%2C%20Robert) (1812–1889) — 6 books, 5 ★
+- [Brownson, Orestes](books/B/Brownson%2C%20Orestes) (1803–1876) — 2 books
+- [Bruce, James](books/B/Bruce%2C%20James) (1730–1794) — 5 books
+- [Brunton, Mary](books/B/Brunton%2C%20Mary) (1778–1818) — 2 books
+- [Bryant, Louise](books/B/Bryant%2C%20Louise) (1885–1936) — 1 book
+- [Bryant, William Cullen](books/B/Bryant%2C%20William%20Cullen) (1794–1878) — 2 books, 1 ★
+- [Bryce, James](books/B/Bryce%2C%20James) (1838–1922) — 3 books
+- [Buchan, John](books/B/Buchan%2C%20John) (1875–1940) — 18 books, 2 ★
+- [Buchanan, Robert](books/B/Buchanan%2C%20Robert) (1841–1901) — 2 books
+- [Buckle, Henry Thomas](books/B/Buckle%2C%20Henry%20Thomas) (1821–1862) — 3 books
+- [Bulfinch, Thomas](books/B/Bulfinch%2C%20Thomas) (1796–1867) — 1 book, 1 ★
+- [Bullen, Frank T.](books/B/Bullen%2C%20Frank%20T) (1857–1915) — 1 book
+- [Bullock, Shan](books/B/Bullock%2C%20Shan) (1865–1935) — 1 book
+- [Bulwer Lytton, Rosina](books/B/Bulwer%20Lytton%2C%20Rosina) — 1 book
+- [Bulwer-Lytton, Edward](books/B/Bulwer-Lytton%2C%20Edward) — 32 books, 6 ★
+- [Bunner, H. C.](books/B/Bunner%2C%20H.%20C) (1855–1896) — 2 books
+- [Bunyan, John](books/B/Bunyan%2C%20John) (1628–1688) — 5 books, 2 ★
+- [Burgess, Gelett](books/B/Burgess%2C%20Gelett) (1866–1951) — 4 books
+- [Burgoyne, John](books/B/Burgoyne%2C%20John) (1722–1792) — 1 book
+- [Burke, Edmund](books/B/Burke%2C%20Edmund) (1729–1797) — 12 books, 3 ★
+- [Burke, Thomas](books/B/Burke%2C%20Thomas) (1886–1945) — 2 books
+- [Burnand, F. C.](books/B/Burnand%2C%20F.%20C) (1836–1917) — 1 book
+- [Burnet, Thomas](books/B/Burnet%2C%20Thomas) (-1715) — 2 books
+- [Burnett, Frances Hodgson](books/B/Burnett%2C%20Frances%20Hodgson) (1849–1924) — 22 books, 3 ★
+- [Burney, Frances](books/B/Burney%2C%20Frances) (1752–1840) — 17 books, 8 ★
+- [Burns, Robert](books/B/Burns%2C%20Robert) (1759–1796) — 2 books, 1 ★
+- [Burroughs, Edgar Rice](books/B/Burroughs%2C%20Edgar%20Rice) (1875–1950) — 39 books, 3 ★
+- [Burroughs, John](books/B/Burroughs%2C%20John) (1837–1921) — 16 books
+- [Burton, Richard Francis](books/B/Burton%2C%20Richard%20Francis) (1821–1890) — 24 books, 2 ★
+- [Burton, Robert](books/B/Burton%2C%20Robert) (1577–1640) — 1 book, 1 ★
+- [Bury, J. B.](books/B/Bury%2C%20J.%20B) (1861–1927) — 3 books, 1 ★
+- [Butler, Ellis Parker](books/B/Butler%2C%20Ellis%20Parker) (1869–1937) — 2 books
+- [Butler, Joseph](books/B/Butler%2C%20Joseph) (1692–1752) — 2 books
+- [Butler, Josephine](books/B/Butler%2C%20Josephine) (1828–1906) — 3 books
+- [Butler, Samuel](books/B/Butler%2C%20Samuel) (1835–1902) — 18 books, 3 ★
+- [Butler, Samuel (1612–1680)](books/B/Butler%2C%20Samuel%20%281612-1680%29) (1612–1680) — 1 book, 1 ★
+- [Butler, William Francis](books/B/Butler%2C%20William%20Francis) (1838–1910) — 2 books
+- [Butterworth, Hezekiah](books/B/Butterworth%2C%20Hezekiah) (1839–1905) — 1 book
+- [Byrne, Donn](books/B/Byrne%2C%20Donn) (1889–1928) — 3 books
+- [Byron, John](books/B/Byron%2C%20John) (1723–1786) — 1 book
+- [Byron, Lord](books/B/Byron%2C%20Lord) (1788–1824) — 12 books, 9 ★
+
+## [C](indexes/authors/C.md)
+
+- [Cable, George Washington](books/C/Cable%2C%20George%20Washington) (1844–1925) — 14 books, 2 ★
+- [Cahan, Abraham](books/C/Cahan%2C%20Abraham) (1860–1951) — 4 books, 2 ★
+- [Caine, Hall](books/C/Caine%2C%20Hall) (1853–1931) — 10 books
+- [Caird, Mona](books/C/Caird%2C%20Mona) (1854–1932) — 3 books
+- [Caldecott, Randolph](books/C/Caldecott%2C%20Randolph) (1846–1886) — 4 books
+- [Calef, Robert](books/C/Calef%2C%20Robert) (1648–1719) — 3 books
+- [Calverley, C. S.](books/C/Calverley%2C%20C.%20S) (1831–1884) — 2 books
+- [Cambridge, Ada](books/C/Cambridge%2C%20Ada) (1844–1926) — 5 books
+- [Cameron, Agnes Deans](books/C/Cameron%2C%20Agnes%20Deans) (1863–1912) — 1 book
+- [Campbell, John Gregorson](books/C/Campbell%2C%20John%20Gregorson) (1836–1891) — 1 book
+- [Campbell, Joseph](books/C/Campbell%2C%20Joseph) (1879–1944) — 2 books
+- [Campbell, Thomas](books/C/Campbell%2C%20Thomas) (1777–1844) — 1 book
+- [Campbell, Wilfred](books/C/Campbell%2C%20Wilfred) (-1918) — 2 books
+- [Cannan, Gilbert](books/C/Cannan%2C%20Gilbert) (1884–1955) — 6 books
+- [Carew, Richard](books/C/Carew%2C%20Richard) (1555–1620) — 1 book
+- [Carleton, William](books/C/Carleton%2C%20William) (1794–1869) — 19 books, 8 ★
+- [Carlyle, Thomas](books/C/Carlyle%2C%20Thomas) (1795–1881) — 34 books, 4 ★
+- [Carman, Bliss](books/C/Carman%2C%20Bliss) (1861–1929) — 8 books, 1 ★
+- [Carnegie, Andrew](books/C/Carnegie%2C%20Andrew) (1835–1919) — 2 books
+- [Carpenter, Edward](books/C/Carpenter%2C%20Edward) (1844–1929) — 11 books
+- [Carroll, Lewis](books/C/Carroll%2C%20Lewis) (1832–1898) — 16 books, 3 ★
+- [Carryl, Charles E.](books/C/Carryl%2C%20Charles%20E) (1841–1920) — 2 books
+- [Carryl, Guy Wetmore](books/C/Carryl%2C%20Guy%20Wetmore) (1873–1904) — 2 books
+- [Carton, R. C.](books/C/Carton%2C%20R.%20C) (1853–1928) — 1 book
+- [Casement, Roger](books/C/Casement%2C%20Roger) (1864–1916) — 3 books
+- [Cather, Willa](books/C/Cather%2C%20Willa) (1873–1947) — 13 books, 8 ★
+- [Catherwood, Mary Hartwell](books/C/Catherwood%2C%20Mary%20Hartwell) (1847–1902) — 2 books
+- [Catlin, George](books/C/Catlin%2C%20George) (1796–1872) — 2 books
+- [Cavendish, Margaret](books/C/Cavendish%2C%20Margaret) — 3 books
+- [Cawein, Madison](books/C/Cawein%2C%20Madison) (1865–1914) — 2 books
+- [Centlivre, Susanna](books/C/Centlivre%2C%20Susanna) (1666–1723) — 3 books
+- [Chambers, C. Haddon](books/C/Chambers%2C%20C.%20Haddon) (1860–1921) — 1 book
+- [Chambers, Robert](books/C/Chambers%2C%20Robert) (1802–1871) — 2 books
+- [Chambers, Robert W.](books/C/Chambers%2C%20Robert%20W) (1865–1933) — 8 books, 1 ★
+- [Channing, William Ellery](books/C/Channing%2C%20William%20Ellery) (1780–1842) — 1 book
+- [Chapman, George](books/C/Chapman%2C%20George) (-1634) — 1 book
+- [Chapman, John Jay](books/C/Chapman%2C%20John%20Jay) (1862–1933) — 2 books
+- [Chapone, Hester](books/C/Chapone%2C%20Hester) (1727–1801) — 1 book
+- [Charles I](books/C/Charles%20I) (1600–1649) — 1 book
+- [Chase, Owen](books/C/Chase%2C%20Owen) (1797–1869) — 1 book
+- [Chatterton, Thomas](books/C/Chatterton%2C%20Thomas) (1752–1770) — 1 book, 1 ★
+- [Chaucer, Geoffrey](books/C/Chaucer%2C%20Geoffrey) (1342–1400) — 9 books, 4 ★
+- [Chesnut, Mary Boykin](books/C/Chesnut%2C%20Mary%20Boykin) (1823–1886) — 1 book, 1 ★
+- [Chesnutt, Charles W.](books/C/Chesnutt%2C%20Charles%20W) (1858–1932) — 6 books, 4 ★
+- [Chester, George Randolph](books/C/Chester%2C%20George%20Randolph) (1869–1924) — 1 book
+- [Chesterfield, Philip Stanhope, Earl of](books/C/Chesterfield%2C%20Philip%20Stanhope%2C%20Earl%20of) (1694–1773) — 1 book, 1 ★
+- [Chesterton, G. K.](books/C/Chesterton%2C%20G.%20K) (1874–1936) — 58 books, 11 ★
+- [Child, Lydia Maria](books/C/Child%2C%20Lydia%20Maria) (1802–1880) — 7 books
+- [Childers, Erskine](books/C/Childers%2C%20Erskine) (1870–1922) — 3 books, 1 ★
+- [Cholmondeley, Mary](books/C/Cholmondeley%2C%20Mary) (1859–1925) — 8 books
+- [Chopin, Kate](books/C/Chopin%2C%20Kate) (1850–1904) — 4 books, 3 ★
+- [Chrisman, Arthur Bowie](books/C/Chrisman%2C%20Arthur%20Bowie) (1889–1953) — 1 book
+- [Church, R. W.](books/C/Church%2C%20R.%20W) (1815–1890) — 4 books
+- [Churchill, Charles](books/C/Churchill%2C%20Charles) (1731–1764) — 1 book
+- [Churchill, Winston (novelist)](books/C/Churchill%2C%20Winston%20%28novelist%29) (1871–1947) — 7 books
+- [Cibber, Colley](books/C/Cibber%2C%20Colley) (1671–1757) — 3 books
+- [Cibber, Theophilus](books/C/Cibber%2C%20Theophilus) (1703–1758) — 5 books
+- [Clare, John](books/C/Clare%2C%20John) (1793–1864) — 3 books, 1 ★
+- [Clarke, Marcus](books/C/Clarke%2C%20Marcus) (1846–1881) — 1 book, 1 ★
+- [Clarkson, Thomas](books/C/Clarkson%2C%20Thomas) (1760–1846) — 1 book
+- [Cleland, John](books/C/Cleland%2C%20John) (1709–1789) — 1 book
+- [Clerke, Agnes Mary](books/C/Clerke%2C%20Agnes%20Mary) (1842–1907) — 1 book
+- [Clifford, Hugh](books/C/Clifford%2C%20Hugh) (1866–1941) — 1 book
+- [Clifford, Mrs. W. K.](books/C/Clifford%2C%20Mrs.%20W.%20K) (1846–1929) — 2 books
+- [Clifford, W. K.](books/C/Clifford%2C%20W.%20K) (1845–1879) — 1 book
+- [Clough, Arthur Hugh](books/C/Clough%2C%20Arthur%20Hugh) (1819–1861) — 3 books, 1 ★
+- [Cobbe, Frances Power](books/C/Cobbe%2C%20Frances%20Power) (1822–1904) — 1 book
+- [Cobbett, William](books/C/Cobbett%2C%20William) (1763–1835) — 3 books, 1 ★
+- [Cochrane, Thomas](books/C/Cochrane%2C%20Thomas) — 2 books
+- [Coleridge, Samuel Taylor](books/C/Coleridge%2C%20Samuel%20Taylor) (1772–1834) — 17 books, 4 ★
+- [Collier, Jeremy](books/C/Collier%2C%20Jeremy) (1650–1726) — 1 book
+- [Collingwood, W. G.](books/C/Collingwood%2C%20W.%20G) (1854–1932) — 1 book
+- [Collins, David](books/C/Collins%2C%20David) (1756–1810) — 2 books
+- [Collins, John Churton](books/C/Collins%2C%20John%20Churton) (1848–1908) — 1 book
+- [Collins, Wilkie](books/C/Collins%2C%20Wilkie) (1824–1889) — 35 books, 4 ★
+- [Collins, William](books/C/Collins%2C%20William) (1721–1759) — 1 book, 1 ★
+- [Colman, George, the Younger](books/C/Colman%2C%20George%2C%20the%20Younger) (1762–1836) — 2 books
+- [Colvin, Sidney](books/C/Colvin%2C%20Sidney) (1845–1927) — 1 book
+- [Congreve, William](books/C/Congreve%2C%20William) (1670–1729) — 5 books, 2 ★
+- [Connington, J. J.](books/C/Connington%2C%20J.%20J) (1880–1947) — 2 books
+- [Connor, Ralph](books/C/Connor%2C%20Ralph) (1860–1937) — 8 books, 2 ★
+- [Conrad, Joseph](books/C/Conrad%2C%20Joseph) (1857–1924) — 34 books, 11 ★
+- [Conwell, Russell](books/C/Conwell%2C%20Russell) (1843–1925) — 1 book
+- [Cook, James](books/C/Cook%2C%20James) (1728–1779) — 6 books, 1 ★
+- [Coolidge, Susan](books/C/Coolidge%2C%20Susan) (1835–1905) — 5 books, 1 ★
+- [Cooper, James Fenimore](books/C/Cooper%2C%20James%20Fenimore) (1789–1851) — 42 books, 6 ★
+- [Cooper, Thomas](books/C/Cooper%2C%20Thomas) (1805–1892) — 2 books
+- [Corbet, Richard](books/C/Corbet%2C%20Richard) (1582–1635) — 1 book
+- [Corelli, Marie](books/C/Corelli%2C%20Marie) (1855–1924) — 17 books, 1 ★
+- [Cornwall, Barry](books/C/Cornwall%2C%20Barry) (1787–1874) — 1 book
+- [Cory, William Johnson](books/C/Cory%2C%20William%20Johnson) (1823–1892) — 1 book
+- [Cottle, Joseph](books/C/Cottle%2C%20Joseph) (1770–1853) — 1 book
+- [Cowan, James](books/C/Cowan%2C%20James) (1870–1943) — 1 book
+- [Cowley, Abraham](books/C/Cowley%2C%20Abraham) (1618–1667) — 1 book
+- [Cowley, Hannah](books/C/Cowley%2C%20Hannah) (1743–1809) — 2 books
+- [Cowper, William](books/C/Cowper%2C%20William) (1731–1800) — 3 books, 2 ★
+- [Cox, Palmer](books/C/Cox%2C%20Palmer) (1840–1924) — 2 books
+- [Crabbe, George](books/C/Crabbe%2C%20George) (1754–1832) — 5 books
+- [Crackanthorpe, Hubert](books/C/Crackanthorpe%2C%20Hubert) (1870–1896) — 1 book
+- [Craft, William](books/C/Craft%2C%20William) (-1900) — 1 book
+- [Craik, Dinah](books/C/Craik%2C%20Dinah) (1826–1887) — 12 books, 1 ★
+- [Crane, Hart](books/C/Crane%2C%20Hart) (1899–1932) — 2 books, 1 ★
+- [Crane, Stephen](books/C/Crane%2C%20Stephen) (1871–1900) — 14 books, 6 ★
+- [Crane, Walter](books/C/Crane%2C%20Walter) (1845–1915) — 4 books
+- [Crapsey, Adelaide](books/C/Crapsey%2C%20Adelaide) (1878–1914) — 1 book
+- [Crashaw, Richard](books/C/Crashaw%2C%20Richard) (-1649) — 2 books
+- [Crawford, F. Marion](books/C/Crawford%2C%20F.%20Marion) (1854–1909) — 14 books, 1 ★
+- [Crawford, Isabella Valancy](books/C/Crawford%2C%20Isabella%20Valancy) (1850–1887) — 1 book, 1 ★
+- [Creasy, Edward](books/C/Creasy%2C%20Edward) (1812–1878) — 1 book
+- [Crèvecoeur, J. Hector St. John de](books/C/Crevecoeur%2C%20J.%20Hector%20St.%20John%20de) — 1 book, 1 ★
+- [Crockett, Davy](books/C/Crockett%2C%20Davy) (1786–1836) — 1 book
+- [Crockett, S. R.](books/C/Crockett%2C%20S.%20R) (1860–1914) — 8 books
+- [Croker, B. M.](books/C/Croker%2C%20B.%20M) (1848–1920) — 2 books
+- [Croker, Thomas Crofton](books/C/Croker%2C%20Thomas%20Crofton) (1798–1854) — 1 book, 1 ★
+- [Croly, George](books/C/Croly%2C%20George) (1780–1860) — 1 book
+- [Croly, Herbert](books/C/Croly%2C%20Herbert) (1869–1930) — 1 book
+- [Crosby, Ernest](books/C/Crosby%2C%20Ernest) (1856–1907) — 1 book
+- [Crothers, Samuel McChord](books/C/Crothers%2C%20Samuel%20McChord) (1857–1927) — 1 book
+- [Crow, Martha Foote](books/C/Crow%2C%20Martha%20Foote) — 2 books
+- [Crowe, Catherine](books/C/Crowe%2C%20Catherine) (1790–1876) — 2 books
+- [Crowley, Aleister](books/C/Crowley%2C%20Aleister) (1875–1947) — 3 books
+- [Crummell, Alexander](books/C/Crummell%2C%20Alexander) (1819–1898) — 1 book
+- [Cullen, Countee](books/C/Cullen%2C%20Countee) (1903–1946) — 2 books, 1 ★
+- [Culpeper, Nicholas](books/C/Culpeper%2C%20Nicholas) (1616–1654) — 1 book, 1 ★
+- [Cummins, Maria Susanna](books/C/Cummins%2C%20Maria%20Susanna) (1827–1866) — 1 book
+- [Cunninghame Graham, R. B.](books/C/Cunninghame%20Graham%2C%20R.%20B) (1852–1936) — 4 books
+- [Curtin, Jeremiah](books/C/Curtin%2C%20Jeremiah) (1835–1906) — 1 book
+- [Curtis, George William](books/C/Curtis%2C%20George%20William) (1824–1892) — 4 books
+- [Curwood, James Oliver](books/C/Curwood%2C%20James%20Oliver) (1878–1927) — 4 books
+- [Curzon, Robert](books/C/Curzon%2C%20Robert) (1810–1873) — 1 book
+- [Custance, Olive](books/C/Custance%2C%20Olive) (1874–1944) — 1 book
+- [Custer, Elizabeth B.](books/C/Custer%2C%20Elizabeth%20B) (1842–1933) — 2 books
+
+## [D](indexes/authors/D.md)
+
+- [D'Israeli, Isaac](books/D/D%27Israeli%2C%20Isaac) — 6 books
+- [Dacre, Charlotte](books/D/Dacre%2C%20Charlotte) (-1825) — 4 books
+- [Dampier, William](books/D/Dampier%2C%20William) (1651–1715) — 2 books
+- [Dana, Richard Henry, Jr.](books/D/Dana%2C%20Richard%20Henry%2C%20Jr) (1815–1882) — 3 books, 1 ★
+- [Darrow, Clarence](books/D/Darrow%2C%20Clarence) (1857–1938) — 4 books
+- [Darwin, Charles](books/D/Darwin%2C%20Charles) (1809–1882) — 19 books, 6 ★
+- [Darwin, Erasmus](books/D/Darwin%2C%20Erasmus) (1731–1802) — 5 books
+- [Davidson, John](books/D/Davidson%2C%20John) (1857–1909) — 2 books
+- [Davies, John](books/D/Davies%2C%20John) (1569–1626) — 2 books
+- [Davies, W. H.](books/D/Davies%2C%20W.%20H) (1871–1940) — 3 books, 1 ★
+- [Davis, Rebecca Harding](books/D/Davis%2C%20Rebecca%20Harding) (1831–1910) — 3 books, 1 ★
+- [Davis, Richard Harding](books/D/Davis%2C%20Richard%20Harding) (1864–1916) — 10 books
+- [Davis, Thomas](books/D/Davis%2C%20Thomas) (1814–1845) — 1 book
+- [Davy, Humphry](books/D/Davy%2C%20Humphry) (1778–1829) — 2 books
+- [Day, Clarence](books/D/Day%2C%20Clarence) (1874–1935) — 2 books
+- [Day, Lal Behari](books/D/Day%2C%20Lal%20Behari) (1826–1894) — 1 book
+- [Day, Thomas](books/D/Day%2C%20Thomas) (1748–1789) — 1 book
+- [de Cleyre, Voltairine](books/D/de%20Cleyre%2C%20Voltairine) (1866–1912) — 1 book
+- [De Forest, John William](books/D/De%20Forest%2C%20John%20William) (1826–1906) — 2 books
+- [de Lisser, H. G.](books/D/de%20Lisser%2C%20H.%20G) (1878–1944) — 1 book
+- [De Mille, James](books/D/De%20Mille%2C%20James) (1833–1880) — 5 books, 1 ★
+- [De Morgan, Augustus](books/D/De%20Morgan%2C%20Augustus) (1806–1871) — 2 books
+- [De Morgan, Mary](books/D/De%20Morgan%2C%20Mary) (1850–1907) — 2 books
+- [De Morgan, William](books/D/De%20Morgan%2C%20William) (1839–1917) — 4 books
+- [De Quincey, Thomas](books/D/De%20Quincey%2C%20Thomas) (1785–1859) — 15 books, 2 ★
+- [de Vere, Aubrey](books/D/de%20Vere%2C%20Aubrey) (1814–1902) — 4 books
+- [Debs, Eugene V.](books/D/Debs%2C%20Eugene%20V) (1855–1926) — 2 books
+- [Dee, John](books/D/Dee%2C%20John) (1527–1608) — 2 books
+- [Defoe, Daniel](books/D/Defoe%2C%20Daniel) (-1731) — 36 books, 4 ★
+- [Dekker, Thomas](books/D/Dekker%2C%20Thomas) (-1632) — 2 books, 1 ★
+- [Delafield, E. M.](books/D/Delafield%2C%20E.%20M) (1890–1943) — 10 books
+- [Deland, Margaret](books/D/Deland%2C%20Margaret) (1857–1945) — 4 books
+- [Delany, Martin R.](books/D/Delany%2C%20Martin%20R) (1812–1885) — 2 books
+- [Dell, Ethel M.](books/D/Dell%2C%20Ethel%20M) (1881–1939) — 1 book
+- [Dennis, C. J.](books/D/Dennis%2C%20C.%20J) (1876–1938) — 4 books, 1 ★
+- [Dewey, John](books/D/Dewey%2C%20John) (1859–1952) — 16 books, 5 ★
+- [Dibdin, Thomas Frognall](books/D/Dibdin%2C%20Thomas%20Frognall) (1776–1847) — 1 book
+- [Dickens, Charles](books/D/Dickens%2C%20Charles) (1812–1870) — 60 books, 14 ★
+- [Dickens, Mamie](books/D/Dickens%2C%20Mamie) (1838–1896) — 1 book
+- [Dickinson, Emily](books/D/Dickinson%2C%20Emily) (1830–1886) — 1 book, 1 ★
+- [Dickinson, Goldsworthy Lowes](books/D/Dickinson%2C%20Goldsworthy%20Lowes) (1862–1932) — 5 books
+- [Dickinson, John](books/D/Dickinson%2C%20John) (1732–1808) — 1 book
+- [Digby, Kenelm](books/D/Digby%2C%20Kenelm) (1603–1665) — 1 book
+- [Disraeli, Benjamin](books/D/Disraeli%2C%20Benjamin) (1804–1881) — 17 books, 2 ★
+- [Diver, Maud](books/D/Diver%2C%20Maud) (1867–1945) — 1 book
+- [Dixon, Thomas](books/D/Dixon%2C%20Thomas) (1864–1946) — 2 books
+- [Dobson, Austin](books/D/Dobson%2C%20Austin) (1840–1921) — 6 books
+- [Dodge, Mary Mapes](books/D/Dodge%2C%20Mary%20Mapes) (1830–1905) — 1 book, 1 ★
+- [Dodsley, Robert](books/D/Dodsley%2C%20Robert) (1703–1764) — 1 book
+- [Doheny, Michael](books/D/Doheny%2C%20Michael) (1805–1862) — 1 book
+- [Donne, John](books/D/Donne%2C%20John) (1572–1631) — 5 books, 2 ★
+- [Donnelly, Ignatius](books/D/Donnelly%2C%20Ignatius) (1831–1901) — 3 books
+- [Dougall, Lily](books/D/Dougall%2C%20Lily) (1858–1923) — 1 book
+- [Douglas, Alfred](books/D/Douglas%2C%20Alfred) (1870–1945) — 1 book
+- [Douglas, Norman](books/D/Douglas%2C%20Norman) (1868–1952) — 6 books, 2 ★
+- [Douglass, Frederick](books/D/Douglass%2C%20Frederick) (1818–1895) — 8 books, 2 ★
+- [Dowden, Edward](books/D/Dowden%2C%20Edward) (1843–1913) — 4 books
+- [Dowson, Ernest](books/D/Dowson%2C%20Ernest) (1867–1900) — 2 books, 1 ★
+- [Doyle, Arthur Conan](books/D/Doyle%2C%20Arthur%20Conan) (1859–1930) — 60 books, 10 ★
+- [Drake, Joseph Rodman](books/D/Drake%2C%20Joseph%20Rodman) (1795–1820) — 1 book
+- [Drayton, Michael](books/D/Drayton%2C%20Michael) (1563–1631) — 2 books
+- [Dreiser, Theodore](books/D/Dreiser%2C%20Theodore) (1871–1945) — 15 books, 6 ★
+- [Drinkwater, John](books/D/Drinkwater%2C%20John) (1882–1937) — 9 books
+- [Drummond, Henry](books/D/Drummond%2C%20Henry) (1851–1897) — 2 books
+- [Drummond, William Henry](books/D/Drummond%2C%20William%20Henry) (1854–1907) — 2 books, 1 ★
+- [Drury, Robert](books/D/Drury%2C%20Robert) (1687–1743) — 1 book
+- [Dryden, John](books/D/Dryden%2C%20John) (1631–1700) — 18 books, 3 ★
+- [du Maurier, George](books/D/du%20Maurier%2C%20George) (1834–1896) — 5 books, 1 ★
+- [Duff Gordon, Lucie](books/D/Duff%20Gordon%2C%20Lucie) (1821–1869) — 2 books
+- [Duffy, Charles Gavan](books/D/Duffy%2C%20Charles%20Gavan) (1816–1903) — 1 book
+- [Dunbar, Paul Laurence](books/D/Dunbar%2C%20Paul%20Laurence) (1872–1906) — 6 books, 2 ★
+- [Dunbar-Nelson, Alice](books/D/Dunbar-Nelson%2C%20Alice) (1875–1935) — 2 books
+- [Duncan, Norman](books/D/Duncan%2C%20Norman) (1871–1916) — 1 book
+- [Duncan, Sara Jeannette](books/D/Duncan%2C%20Sara%20Jeannette) (1861–1922) — 10 books, 1 ★
+- [Dunderdale, George](books/D/Dunderdale%2C%20George) (1822–1903) — 1 book
+- [Dunlap, William](books/D/Dunlap%2C%20William) (1766–1839) — 1 book
+- [Dunne, Finley Peter](books/D/Dunne%2C%20Finley%20Peter) (1867–1936) — 5 books, 1 ★
+- [Dutt, Toru](books/D/Dutt%2C%20Toru) (1856–1877) — 1 book, 1 ★
+- [Dyson, Edward](books/D/Dyson%2C%20Edward) (1865–1931) — 2 books
+
+## [E](indexes/authors/E.md)
+
+- [Earle, Augustus](books/E/Earle%2C%20Augustus) (1793–1838) — 1 book
+- [Earle, John](books/E/Earle%2C%20John) (-1665) — 1 book
+- [Eastman, Charles](books/E/Eastman%2C%20Charles) (1858–1939) — 7 books, 2 ★
+- [Ebbutt, M. I.](books/E/Ebbutt%2C%20M.%20I) (1867–1934) — 1 book
+- [Eddington, Arthur](books/E/Eddington%2C%20Arthur) (1882–1944) — 3 books, 1 ★
+- [Eddison, E. R.](books/E/Eddison%2C%20E.%20R) (1882–1945) — 1 book, 1 ★
+- [Eddy, Mary Baker](books/E/Eddy%2C%20Mary%20Baker) (1821–1910) — 1 book
+- [Eden, Emily](books/E/Eden%2C%20Emily) (1797–1869) — 2 books
+- [Edgeworth, Maria](books/E/Edgeworth%2C%20Maria) (1768–1849) — 17 books, 3 ★
+- [Edward, Duke of York](books/E/Edward%2C%20Duke%20of%20York) (-1415) — 1 book
+- [Edwards, Amelia B.](books/E/Edwards%2C%20Amelia%20B) (1831–1892) — 4 books, 1 ★
+- [Edwards, Harry Stillwell](books/E/Edwards%2C%20Harry%20Stillwell) (1855–1938) — 1 book
+- [Edwards, Jonathan](books/E/Edwards%2C%20Jonathan) (1703–1758) — 1 book, 1 ★
+- [Egerton, George](books/E/Egerton%2C%20George) (1859–1945) — 1 book, 1 ★
+- [Eggleston, Edward](books/E/Eggleston%2C%20Edward) (1837–1902) — 8 books, 1 ★
+- [Eliot, George](books/E/Eliot%2C%20George) (1819–1880) — 16 books, 7 ★
+- [Ellet, Elizabeth F.](books/E/Ellet%2C%20Elizabeth%20F) (1818–1877) — 2 books
+- [Ellis, Edward S.](books/E/Ellis%2C%20Edward%20S) (1840–1916) — 2 books
+- [Ellis, Havelock](books/E/Ellis%2C%20Havelock) (1859–1939) — 13 books
+- [Ellwood, Thomas](books/E/Ellwood%2C%20Thomas) (1639–1713) — 1 book
+- [Emerson, Ralph Waldo](books/E/Emerson%2C%20Ralph%20Waldo) (1803–1882) — 12 books, 6 ★
+- [England, George Allan](books/E/England%2C%20George%20Allan) (1877–1936) — 1 book
+- [Equiano, Olaudah](books/E/Equiano%2C%20Olaudah) (1745–1797) — 1 book, 1 ★
+- [Evans, Augusta Jane](books/E/Evans%2C%20Augusta%20Jane) (1835–1909) — 3 books
+- [Evans, Donald](books/E/Evans%2C%20Donald) (1884–1921) — 1 book
+- [Evelyn, John](books/E/Evelyn%2C%20John) (1620–1706) — 4 books, 2 ★
+- [Ewing, Juliana Horatia](books/E/Ewing%2C%20Juliana%20Horatia) (1841–1885) — 9 books
+- [Eyre, Edward John](books/E/Eyre%2C%20Edward%20John) (1815–1901) — 1 book
+
+## [F](indexes/authors/F.md)
+
+- [Fairless, Michael](books/F/Fairless%2C%20Michael) (1869–1901) — 2 books
+- [Falconer, Lanoe](books/F/Falconer%2C%20Lanoe) (1848–1908) — 1 book
+- [Falconer, William](books/F/Falconer%2C%20William) (1732–1769) — 2 books
+- [Falkner, J. Meade](books/F/Falkner%2C%20J.%20Meade) (1858–1932) — 3 books, 1 ★
+- [Fanshawe, Ann](books/F/Fanshawe%2C%20Ann) (1625–1680) — 1 book
+- [Faraday, Michael](books/F/Faraday%2C%20Michael) (1791–1867) — 3 books, 1 ★
+- [Farmer, Fannie](books/F/Farmer%2C%20Fannie) (1857–1915) — 1 book
+- [Farnol, Jeffery](books/F/Farnol%2C%20Jeffery) (1878–1952) — 3 books
+- [Farquhar, George](books/F/Farquhar%2C%20George) (-1707) — 4 books, 2 ★
+- [Farrar, F. W.](books/F/Farrar%2C%20F.%20W) (1831–1903) — 4 books
+- [Farrow, G. E.](books/F/Farrow%2C%20G.%20E) (1862–1919) — 1 book
+- [Favenc, Ernest](books/F/Favenc%2C%20Ernest) (1846–1908) — 1 book
+- [Fawcett, Millicent Garrett](books/F/Fawcett%2C%20Millicent%20Garrett) (1847–1929) — 2 books
+- [Fenwick, Eliza](books/F/Fenwick%2C%20Eliza) (1766–1840) — 1 book
+- [Ferguson, Adam](books/F/Ferguson%2C%20Adam) (1723–1816) — 1 book
+- [Ferguson, Samuel](books/F/Ferguson%2C%20Samuel) (1810–1886) — 1 book
+- [Fern, Fanny](books/F/Fern%2C%20Fanny) (1811–1872) — 6 books, 1 ★
+- [Ferrier, Susan](books/F/Ferrier%2C%20Susan) (1782–1854) — 1 book
+- [Field, Eugene](books/F/Field%2C%20Eugene) (1850–1895) — 8 books, 1 ★
+- [Fielding, Henry](books/F/Fielding%2C%20Henry) (1707–1754) — 10 books, 5 ★
+- [Fielding, Sarah](books/F/Fielding%2C%20Sarah) (1710–1768) — 2 books
+- [Fiennes, Celia](books/F/Fiennes%2C%20Celia) (1662–1741) — 1 book
+- [Figgis, Darrell](books/F/Figgis%2C%20Darrell) (1882–1925) — 2 books
+- [Finger, Charles J.](books/F/Finger%2C%20Charles%20J) (1869–1941) — 1 book
+- [Finley, Martha](books/F/Finley%2C%20Martha) (1828–1909) — 1 book
+- [Firbank, Ronald](books/F/Firbank%2C%20Ronald) (1886–1926) — 4 books
+- [Fish, Simon](books/F/Fish%2C%20Simon) (-1531) — 1 book
+- [Fiske, John](books/F/Fiske%2C%20John) (1842–1901) — 5 books
+- [Fitch, Clyde](books/F/Fitch%2C%20Clyde) (1865–1909) — 2 books
+- [FitzGerald, Edward](books/F/FitzGerald%2C%20Edward) (1809–1883) — 4 books, 1 ★
+- [Fitzgerald, F. Scott](books/F/Fitzgerald%2C%20F.%20Scott) (1896–1940) — 7 books, 4 ★
+- [Fitzhugh, George](books/F/Fitzhugh%2C%20George) (1806–1881) — 1 book
+- [FitzPatrick, Percy](books/F/FitzPatrick%2C%20Percy) (1862–1931) — 3 books, 1 ★
+- [Flecker, James Elroy](books/F/Flecker%2C%20James%20Elroy) (1884–1915) — 4 books, 2 ★
+- [Fletcher, J. S.](books/F/Fletcher%2C%20J.%20S) (1863–1935) — 1 book
+- [Fletcher, John](books/F/Fletcher%2C%20John) (1579–1625) — 24 books, 3 ★
+- [Fletcher, John Gould](books/F/Fletcher%2C%20John%20Gould) (1886–1950) — 5 books
+- [Flinders, Matthew](books/F/Flinders%2C%20Matthew) (1774–1814) — 2 books
+- [Flint, Homer Eon](books/F/Flint%2C%20Homer%20Eon) (1888–1924) — 1 book
+- [Foote, Mary Hallock](books/F/Foote%2C%20Mary%20Hallock) (1847–1938) — 2 books
+- [Foote, Samuel](books/F/Foote%2C%20Samuel) (1720–1777) — 1 book
+- [Ford, Ford Madox](books/F/Ford%2C%20Ford%20Madox) (1873–1939) — 13 books, 3 ★
+- [Ford, Henry](books/F/Ford%2C%20Henry) (1863–1947) — 1 book
+- [Ford, Paul Leicester](books/F/Ford%2C%20Paul%20Leicester) (1865–1902) — 2 books
+- [Forster, John](books/F/Forster%2C%20John) (1812–1876) — 1 book, 1 ★
+- [Fort, Charles](books/F/Fort%2C%20Charles) (1874–1932) — 2 books
+- [Fortune, Robert](books/F/Fortune%2C%20Robert) (1813–1880) — 1 book
+- [Foster, Hannah Webster](books/F/Foster%2C%20Hannah%20Webster) (1759–1840) — 2 books
+- [Foster, R. F.](books/F/Foster%2C%20R.%20F) (1853–1945) — 1 book
+- [Fothergill, Jessie](books/F/Fothergill%2C%20Jessie) (1851–1891) — 1 book
+- [Fowler, H. W.](books/F/Fowler%2C%20H.%20W) (1858–1933) — 1 book, 1 ★
+- [Fox, George](books/F/Fox%2C%20George) (1624–1691) — 2 books
+- [Fox, John, Jr.](books/F/Fox%2C%20John%2C%20Jr) (1862–1919) — 3 books
+- [Foxe, John](books/F/Foxe%2C%20John) (1516–1587) — 1 book, 1 ★
+- [Frankau, Gilbert](books/F/Frankau%2C%20Gilbert) (1884–1952) — 1 book
+- [Franklin, Benjamin](books/F/Franklin%2C%20Benjamin) (1706–1790) — 7 books, 1 ★
+- [Franklin, John](books/F/Franklin%2C%20John) (1786–1847) — 1 book
+- [Franklin, Miles](books/F/Franklin%2C%20Miles) (1879–1954) — 2 books, 1 ★
+- [Fraser, William Alexander](books/F/Fraser%2C%20William%20Alexander) (1859–1933) — 1 book
+- [Frazer, James George](books/F/Frazer%2C%20James%20George) (1854–1941) — 14 books, 1 ★
+- [Frederic, Harold](books/F/Frederic%2C%20Harold) (1856–1898) — 14 books, 1 ★
+- [Freeman, Edward A.](books/F/Freeman%2C%20Edward%20A) (1823–1892) — 3 books
+- [Freeman, John](books/F/Freeman%2C%20John) (1880–1929) — 1 book
+- [Freeman, Mary E. Wilkins](books/F/Freeman%2C%20Mary%20E.%20Wilkins) (1852–1930) — 22 books, 2 ★
+- [Freeman, R. Austin](books/F/Freeman%2C%20R.%20Austin) (1862–1943) — 14 books, 3 ★
+- [Frémont, John C.](books/F/Fremont%2C%20John%20C) (1813–1890) — 1 book
+- [Freneau, Philip](books/F/Freneau%2C%20Philip) (1752–1832) — 3 books
+- [Froude, J. A.](books/F/Froude%2C%20J.%20A) (1818–1894) — 11 books
+- [Fry, Roger](books/F/Fry%2C%20Roger) (1866–1934) — 1 book, 1 ★
+- [Fuller, Henry Blake](books/F/Fuller%2C%20Henry%20Blake) (1857–1929) — 5 books, 1 ★
+- [Fuller, Margaret](books/F/Fuller%2C%20Margaret) (1810–1850) — 6 books, 1 ★
+- [Fullerton, Georgiana](books/F/Fullerton%2C%20Georgiana) (1812–1885) — 1 book
+- [Furphy, Joseph](books/F/Furphy%2C%20Joseph) (1843–1912) — 1 book, 1 ★
+- [Fuseli, Henry](books/F/Fuseli%2C%20Henry) (1741–1825) — 1 book
+- [Futrelle, Jacques](books/F/Futrelle%2C%20Jacques) (1875–1912) — 3 books, 1 ★
+
+## [G](indexes/authors/G.md)
+
+- [Gág, Wanda](books/G/Gag%2C%20Wanda) (1893–1946) — 1 book, 1 ★
+- [Gage, Thomas](books/G/Gage%2C%20Thomas) (-1656) — 1 book
+- [Gale, Zona](books/G/Gale%2C%20Zona) (1874–1938) — 15 books, 1 ★
+- [Galsworthy, John](books/G/Galsworthy%2C%20John) (1867–1933) — 24 books, 2 ★
+- [Galt, John](books/G/Galt%2C%20John) (1779–1839) — 7 books
+- [Galton, Francis](books/G/Galton%2C%20Francis) (1822–1911) — 4 books
+- [Gandhi, Mohandas K.](books/G/Gandhi%2C%20Mohandas%20K) (1869–1948) — 4 books, 1 ★
+- [Gardiner, A. G.](books/G/Gardiner%2C%20A.%20G) (1865–1946) — 4 books
+- [Gardiner, S. R.](books/G/Gardiner%2C%20S.%20R) (1829–1902) — 1 book
+- [Garland, Hamlin](books/G/Garland%2C%20Hamlin) (1860–1940) — 14 books, 2 ★
+- [Garrison, William Lloyd](books/G/Garrison%2C%20William%20Lloyd) (1805–1879) — 2 books
+- [Gaskell, Elizabeth](books/G/Gaskell%2C%20Elizabeth) (1810–1865) — 15 books, 7 ★
+- [Gay, John](books/G/Gay%2C%20John) (1685–1732) — 2 books, 1 ★
+- [Gayley, Charles Mills](books/G/Gayley%2C%20Charles%20Mills) (1858–1932) — 1 book
+- [George, Henry](books/G/George%2C%20Henry) (1839–1897) — 1 book, 1 ★
+- [Geronimo](books/G/Geronimo) (1829–1909) — 1 book
+- [Gerould, Katharine Fullerton](books/G/Gerould%2C%20Katharine%20Fullerton) (1879–1944) — 3 books
+- [Gibbon, Edward](books/G/Gibbon%2C%20Edward) (1737–1794) — 4 books, 2 ★
+- [Gibbon, Perceval](books/G/Gibbon%2C%20Perceval) (1879–1926) — 1 book
+- [Gibran, Kahlil](books/G/Gibran%2C%20Kahlil) (1883–1931) — 3 books, 1 ★
+- [Gilbert, W. S.](books/G/Gilbert%2C%20W.%20S) (1836–1911) — 5 books, 2 ★
+- [Giles, Ernest](books/G/Giles%2C%20Ernest) (1835–1897) — 1 book
+- [Gillman, James](books/G/Gillman%2C%20James) (1782–1839) — 1 book
+- [Gilman, Charlotte Perkins](books/G/Gilman%2C%20Charlotte%20Perkins) (1860–1935) — 12 books, 3 ★
+- [Gissing, George](books/G/Gissing%2C%20George) (1857–1903) — 24 books, 5 ★
+- [Glanville, Ernest](books/G/Glanville%2C%20Ernest) (1856–1925) — 1 book
+- [Glasgow, Ellen](books/G/Glasgow%2C%20Ellen) (1873–1945) — 15 books, 1 ★
+- [Glaspell, Susan](books/G/Glaspell%2C%20Susan) (1876–1948) — 6 books, 1 ★
+- [Gleig, George Robert](books/G/Gleig%2C%20George%20Robert) (1796–1888) — 1 book
+- [Glyn, Elinor](books/G/Glyn%2C%20Elinor) (1864–1943) — 2 books
+- [Godfrey, Thomas](books/G/Godfrey%2C%20Thomas) (1736–1763) — 1 book
+- [Godwin, Francis](books/G/Godwin%2C%20Francis) (1562–1633) — 1 book
+- [Godwin, William](books/G/Godwin%2C%20William) (1756–1836) — 9 books, 1 ★
+- [Goldman, Emma](books/G/Goldman%2C%20Emma) (1869–1940) — 4 books, 1 ★
+- [Goldsmith, Oliver](books/G/Goldsmith%2C%20Oliver) (-1774) — 5 books, 3 ★
+- [Gordon, Adam Lindsay](books/G/Gordon%2C%20Adam%20Lindsay) (1833–1870) — 1 book, 1 ★
+- [Gore, Catherine](books/G/Gore%2C%20Catherine) (1799–1861) — 1 book
+- [Gosse, Edmund](books/G/Gosse%2C%20Edmund) (1849–1928) — 9 books, 1 ★
+- [Gosse, Philip Henry](books/G/Gosse%2C%20Philip%20Henry) (1810–1888) — 2 books
+- [Gower, John](books/G/Gower%2C%20John) (-1408) — 1 book
+- [Graham, Harry](books/G/Graham%2C%20Harry) (1874–1936) — 2 books
+- [Grahame, Kenneth](books/G/Grahame%2C%20Kenneth) (1859–1932) — 5 books, 3 ★
+- [Grand, Sarah](books/G/Grand%2C%20Sarah) (1854–1943) — 3 books, 1 ★
+- [Grant, James](books/G/Grant%2C%20James) (1822–1887) — 3 books
+- [Grant, Robert](books/G/Grant%2C%20Robert) (1852–1940) — 1 book
+- [Grant, Ulysses S.](books/G/Grant%2C%20Ulysses%20S) (1822–1885) — 2 books, 1 ★
+- [Granville-Barker, Harley](books/G/Granville-Barker%2C%20Harley) (1877–1946) — 2 books, 1 ★
+- [Graves, Alfred Perceval](books/G/Graves%2C%20Alfred%20Perceval) (1846–1931) — 1 book
+- [Gray, John](books/G/Gray%2C%20John) (1866–1934) — 1 book
+- [Gray, Thomas](books/G/Gray%2C%20Thomas) (1716–1771) — 2 books, 1 ★
+- [Grayson, David](books/G/Grayson%2C%20David) (1870–1946) — 1 book
+- [Greeley, Horace](books/G/Greeley%2C%20Horace) (1811–1872) — 1 book
+- [Green, Alice Stopford](books/G/Green%2C%20Alice%20Stopford) (1848–1929) — 2 books
+- [Green, Anna Katharine](books/G/Green%2C%20Anna%20Katharine) (1846–1935) — 6 books, 1 ★
+- [Green, J. R.](books/G/Green%2C%20J.%20R) (1837–1883) — 8 books
+- [Green, T. H.](books/G/Green%2C%20T.%20H) (1836–1882) — 1 book
+- [Greenaway, Kate](books/G/Greenaway%2C%20Kate) (1846–1901) — 4 books
+- [Greene, Robert](books/G/Greene%2C%20Robert) (-1592) — 2 books
+- [Greenwood, James](books/G/Greenwood%2C%20James) (1832–1929) — 1 book
+- [Greg, Percy](books/G/Greg%2C%20Percy) (1836–1889) — 1 book
+- [Gregory, John](books/G/Gregory%2C%20John) (1724–1773) — 1 book
+- [Gregory, Lady](books/G/Gregory%2C%20Lady) (1852–1932) — 10 books, 3 ★
+- [Grenfell, Wilfred](books/G/Grenfell%2C%20Wilfred) (1865–1940) — 2 books
+- [Greville, Charles](books/G/Greville%2C%20Charles) (1794–1865) — 8 books
+- [Grey, Zane](books/G/Grey%2C%20Zane) (1872–1939) — 17 books, 1 ★
+- [Griffith, George](books/G/Griffith%2C%20George) (1857–1906) — 3 books
+- [Griffiths, Arthur](books/G/Griffiths%2C%20Arthur) (1838–1908) — 2 books
+- [Griggs, Sutton E.](books/G/Griggs%2C%20Sutton%20E) (1872–1933) — 4 books, 1 ★
+- [Grimké, Angelina](books/G/Grimke%2C%20Angelina) (1805–1879) — 2 books
+- [Grimké, Sarah](books/G/Grimke%2C%20Sarah) (1792–1873) — 1 book
+- [Grinnell, George Bird](books/G/Grinnell%2C%20George%20Bird) (1849–1938) — 1 book
+- [Gronow, Rees Howell](books/G/Gronow%2C%20Rees%20Howell) (1794–1865) — 1 book
+- [Grose, Francis](books/G/Grose%2C%20Francis) (-1791) — 1 book
+- [Grossmith, George](books/G/Grossmith%2C%20George) (1847–1912) — 1 book
+- [Grossmith, George and Weedon](books/G/Grossmith%2C%20George%20and%20Weedon) (1847–1912) — 1 book, 1 ★
+- [Grote, George](books/G/Grote%2C%20George) (1794–1871) — 12 books
+- [Grove, Frederick Philip](books/G/Grove%2C%20Frederick%20Philip) (1879–1948) — 1 book, 1 ★
+- [Gruelle, Johnny](books/G/Gruelle%2C%20Johnny) (1880–1938) — 2 books
+- [Grundy, Sydney](books/G/Grundy%2C%20Sydney) (1848–1914) — 1 book
+- [Guerber, H. A.](books/G/Guerber%2C%20H.%20A) (1859–1929) — 1 book
+- [Guiney, Louise Imogen](books/G/Guiney%2C%20Louise%20Imogen) (1861–1920) — 4 books
+- [Gurney, Ivor](books/G/Gurney%2C%20Ivor) (1890–1937) — 2 books, 1 ★
+- [Gwynn, Stephen](books/G/Gwynn%2C%20Stephen) (1864–1950) — 3 books
+
+## [H](indexes/authors/H.md)
+
+- [Habberton, John](books/H/Habberton%2C%20John) (1842–1921) — 1 book
+- [Habington, William](books/H/Habington%2C%20William) (1605–1654) — 1 book
+- [Haggard, H. Rider](books/H/Haggard%2C%20H.%20Rider) (1856–1925) — 47 books, 3 ★
+- [Hake, Thomas Gordon](books/H/Hake%2C%20Thomas%20Gordon) (1809–1895) — 1 book
+- [Hakluyt, Richard](books/H/Hakluyt%2C%20Richard) (-1616) — 14 books
+- [Haldeman-Julius, E.](books/H/Haldeman-Julius%2C%20E) (1888–1951) — 1 book
+- [Hale, Edward Everett](books/H/Hale%2C%20Edward%20Everett) (1822–1909) — 4 books, 1 ★
+- [Hale, Lucretia P.](books/H/Hale%2C%20Lucretia%20P) (1820–1900) — 2 books
+- [Haliburton, Thomas Chandler](books/H/Haliburton%2C%20Thomas%20Chandler) (1796–1865) — 3 books, 1 ★
+- [Halifax, George Savile, Marquis of](books/H/Halifax%2C%20George%20Savile%2C%20Marquis%20of) (1633–1695) — 1 book
+- [Hall, Mrs. S. C.](books/H/Hall%2C%20Mrs.%20S.%20C) (1800–1881) — 1 book
+- [Hall, Radclyffe](books/H/Hall%2C%20Radclyffe) (1886–1943) — 5 books, 1 ★
+- [Hallam, Henry](books/H/Hallam%2C%20Henry) (1777–1859) — 3 books
+- [Halleck, Fitz-Greene](books/H/Halleck%2C%20Fitz-Greene) (1790–1867) — 1 book
+- [Halliwell, James Orchard](books/H/Halliwell%2C%20James%20Orchard) (1820–1889) — 1 book
+- [Hamerton, Philip Gilbert](books/H/Hamerton%2C%20Philip%20Gilbert) (1834–1894) — 1 book
+- [Hamilton, Alexander](books/H/Hamilton%2C%20Alexander) (1757–1804) — 1 book, 1 ★
+- [Hamilton, Cicely](books/H/Hamilton%2C%20Cicely) (1872–1952) — 3 books
+- [Hamilton, Ian](books/H/Hamilton%2C%20Ian) (1853–1947) — 2 books
+- [Hankin, St. John](books/H/Hankin%2C%20St.%20John) (1869–1909) — 2 books
+- [Hanshew, Thomas W.](books/H/Hanshew%2C%20Thomas%20W) (1857–1914) — 1 book
+- [Hapgood, Hutchins](books/H/Hapgood%2C%20Hutchins) (1869–1944) — 3 books
+- [Harben, Will N.](books/H/Harben%2C%20Will%20N) (1858–1919) — 1 book
+- [Hardy, Thomas](books/H/Hardy%2C%20Thomas) (1840–1928) — 25 books, 10 ★
+- [Hare, Augustus](books/H/Hare%2C%20Augustus) (1834–1903) — 3 books
+- [Harland, Henry](books/H/Harland%2C%20Henry) (1861–1905) — 7 books
+- [Harper, Frances E. W.](books/H/Harper%2C%20Frances%20E.%20W) (1825–1911) — 8 books, 1 ★
+- [Harper, Ida Husted](books/H/Harper%2C%20Ida%20Husted) (1851–1931) — 2 books
+- [Harraden, Beatrice](books/H/Harraden%2C%20Beatrice) (1864–1936) — 1 book
+- [Harrington, James](books/H/Harrington%2C%20James) (1611–1677) — 1 book
+- [Harriot, Thomas](books/H/Harriot%2C%20Thomas) (1560–1621) — 1 book
+- [Harris, Frank](books/H/Harris%2C%20Frank) (1856–1931) — 5 books
+- [Harris, Joel Chandler](books/H/Harris%2C%20Joel%20Chandler) (1848–1908) — 16 books, 2 ★
+- [Harrison, Frederic](books/H/Harrison%2C%20Frederic) (1831–1923) — 1 book
+- [Harrison, Hubert](books/H/Harrison%2C%20Hubert) (1883–1927) — 2 books
+- [Harrison, Jane Ellen](books/H/Harrison%2C%20Jane%20Ellen) (1850–1928) — 4 books, 1 ★
+- [Harrison, William](books/H/Harrison%2C%20William) (1534–1593) — 1 book
+- [Harte, Bret](books/H/Harte%2C%20Bret) (1836–1902) — 44 books, 1 ★
+- [Hartland, Edwin Sidney](books/H/Hartland%2C%20Edwin%20Sidney) (1848–1927) — 1 book
+- [Hartley, Marsden](books/H/Hartley%2C%20Marsden) (1877–1943) — 1 book
+- [Hawes, Charles Boardman](books/H/Hawes%2C%20Charles%20Boardman) (1889–1923) — 2 books
+- [Hawker, R. S.](books/H/Hawker%2C%20R.%20S) (-1875) — 1 book
+- [Hawkesworth, John](books/H/Hawkesworth%2C%20John) (1714–1773) — 1 book
+- [Hawthorne, Julian](books/H/Hawthorne%2C%20Julian) (1846–1934) — 1 book
+- [Hawthorne, Nathaniel](books/H/Hawthorne%2C%20Nathaniel) (1804–1864) — 24 books, 10 ★
+- [Hay, John](books/H/Hay%2C%20John) (1838–1905) — 3 books
+- [Hays, Mary](books/H/Hays%2C%20Mary) (1759–1843) — 1 book
+- [Haywood, Eliza](books/H/Haywood%2C%20Eliza) (-1756) — 4 books
+- [Hazlitt, William](books/H/Hazlitt%2C%20William) (1778–1830) — 18 books, 3 ★
+- [Hazlitt, William Carew](books/H/Hazlitt%2C%20William%20Carew) — 3 books
+- [Hearn, Lafcadio](books/H/Hearn%2C%20Lafcadio) (1850–1904) — 22 books, 4 ★
+- [Hearne, Samuel](books/H/Hearne%2C%20Samuel) (1745–1792) — 1 book
+- [Helper, Hinton Rowan](books/H/Helper%2C%20Hinton%20Rowan) (1829–1909) — 1 book
+- [Helps, Arthur](books/H/Helps%2C%20Arthur) (1813–1875) — 1 book
+- [Hemans, Felicia](books/H/Hemans%2C%20Felicia) (1793–1835) — 1 book
+- [Hendrick, Burton J.](books/H/Hendrick%2C%20Burton%20J) (1870–1949) — 2 books
+- [Henley, W. E.](books/H/Henley%2C%20W.%20E) (1849–1903) — 4 books
+- [Henry VIII](books/H/Henry%20VIII) (1491–1547) — 1 book
+- [Henry, O.](books/H/Henry%2C%20O) (1862–1910) — 16 books, 2 ★
+- [Henson, Josiah](books/H/Henson%2C%20Josiah) (1789–1883) — 2 books
+- [Henson, Matthew](books/H/Henson%2C%20Matthew) (1866–1955) — 1 book
+- [Henty, G. A.](books/H/Henty%2C%20G.%20A) (1832–1902) — 10 books
+- [Hentz, Caroline Lee](books/H/Hentz%2C%20Caroline%20Lee) (1800–1856) — 1 book
+- [Herford, Oliver](books/H/Herford%2C%20Oliver) (1863–1935) — 3 books
+- [Hergesheimer, Joseph](books/H/Hergesheimer%2C%20Joseph) (1880–1954) — 13 books
+- [Herrick, Robert](books/H/Herrick%2C%20Robert) (1591–1674) — 1 book, 1 ★
+- [Herrick, Robert (novelist)](books/H/Herrick%2C%20Robert%20%28novelist%29) (1868–1938) — 6 books
+- [Herschel, John](books/H/Herschel%2C%20John) (1792–1871) — 1 book
+- [Hewlett, Maurice](books/H/Hewlett%2C%20Maurice) (1861–1923) — 17 books
+- [Heyward, DuBose](books/H/Heyward%2C%20DuBose) (1885–1940) — 3 books, 1 ★
+- [Heywood, Thomas](books/H/Heywood%2C%20Thomas) (-1641) — 1 book
+- [Hichens, Robert](books/H/Hichens%2C%20Robert) (1864–1950) — 5 books
+- [Higginson, Thomas Wentworth](books/H/Higginson%2C%20Thomas%20Wentworth) (1823–1911) — 1 book
+- [Hill, Octavia](books/H/Hill%2C%20Octavia) (1838–1912) — 1 book
+- [Hislop, Alexander](books/H/Hislop%2C%20Alexander) (1807–1865) — 1 book
+- [Hobbes, John Oliver](books/H/Hobbes%2C%20John%20Oliver) (1867–1906) — 1 book
+- [Hobbes, Thomas](books/H/Hobbes%2C%20Thomas) (1588–1679) — 7 books, 1 ★
+- [Hobhouse, L. T.](books/H/Hobhouse%2C%20L.%20T) (1864–1929) — 1 book, 1 ★
+- [Hobson, J. A.](books/H/Hobson%2C%20J.%20A) (1858–1940) — 2 books
+- [Hodgson, William Hope](books/H/Hodgson%2C%20William%20Hope) (1877–1918) — 5 books, 2 ★
+- [Hogarth, William](books/H/Hogarth%2C%20William) (1697–1764) — 1 book, 1 ★
+- [Hogg, James](books/H/Hogg%2C%20James) (1770–1835) — 7 books, 1 ★
+- [Hogg, Thomas Jefferson](books/H/Hogg%2C%20Thomas%20Jefferson) (1792–1862) — 1 book
+- [Holcroft, Thomas](books/H/Holcroft%2C%20Thomas) (1745–1809) — 2 books
+- [Holland, J. G.](books/H/Holland%2C%20J.%20G) (1819–1881) — 1 book
+- [Holley, Marietta](books/H/Holley%2C%20Marietta) (1836–1926) — 3 books
+- [Holme, Constance](books/H/Holme%2C%20Constance) (1880–1955) — 6 books
+- [Holmes, Oliver Wendell, Jr.](books/H/Holmes%2C%20Oliver%20Wendell%2C%20Jr) (1841–1935) — 2 books, 2 ★
+- [Holmes, Oliver Wendell, Sr.](books/H/Holmes%2C%20Oliver%20Wendell%2C%20Sr) (1809–1894) — 13 books, 1 ★
+- [Holtby, Winifred](books/H/Holtby%2C%20Winifred) (1898–1935) — 2 books
+- [Holyoake, George Jacob](books/H/Holyoake%2C%20George%20Jacob) (1817–1906) — 1 book
+- [Hone, William](books/H/Hone%2C%20William) (1780–1842) — 3 books
+- [Hood, Thomas](books/H/Hood%2C%20Thomas) (1799–1845) — 2 books
+- [Hook, Theodore](books/H/Hook%2C%20Theodore) (1788–1841) — 1 book
+- [Hooke, Robert](books/H/Hooke%2C%20Robert) (1635–1703) — 1 book, 1 ★
+- [Hooker, Joseph Dalton](books/H/Hooker%2C%20Joseph%20Dalton) (1817–1911) — 1 book
+- [Hope, Anthony](books/H/Hope%2C%20Anthony) (1863–1933) — 6 books, 1 ★
+- [Hope, Laurence](books/H/Hope%2C%20Laurence) (1865–1904) — 1 book
+- [Hopkins, Gerard Manley](books/H/Hopkins%2C%20Gerard%20Manley) (1844–1889) — 1 book, 1 ★
+- [Hopkins, Matthew](books/H/Hopkins%2C%20Matthew) (-1647) — 1 book
+- [Hopkins, Pauline](books/H/Hopkins%2C%20Pauline) (1859–1930) — 2 books, 1 ★
+- [Hornaday, William T.](books/H/Hornaday%2C%20William%20T) (1854–1937) — 1 book
+- [Hornung, E. W.](books/H/Hornung%2C%20E.%20W) (1866–1921) — 6 books, 1 ★
+- [Hotten, John Camden](books/H/Hotten%2C%20John%20Camden) (1832–1873) — 1 book
+- [Hough, Emerson](books/H/Hough%2C%20Emerson) (1857–1923) — 2 books
+- [Housman, A. E.](books/H/Housman%2C%20A.%20E) (1859–1936) — 2 books, 2 ★
+- [Housman, Clemence](books/H/Housman%2C%20Clemence) (1861–1955) — 2 books
+- [Hovey, Richard](books/H/Hovey%2C%20Richard) (1864–1900) — 1 book
+- [Howard, Bronson](books/H/Howard%2C%20Bronson) (1842–1908) — 1 book
+- [Howard, Ebenezer](books/H/Howard%2C%20Ebenezer) (1850–1928) — 1 book
+- [Howard, Edward](books/H/Howard%2C%20Edward) (-1841) — 1 book
+- [Howard, Robert E.](books/H/Howard%2C%20Robert%20E) (1906–1936) — 11 books
+- [Howard, Sidney](books/H/Howard%2C%20Sidney) (1891–1939) — 1 book
+- [Howe, E. W.](books/H/Howe%2C%20E.%20W) (1853–1937) — 1 book, 1 ★
+- [Howe, Julia Ward](books/H/Howe%2C%20Julia%20Ward) (1819–1910) — 2 books
+- [Howells, William Dean](books/H/Howells%2C%20William%20Dean) (1837–1920) — 68 books, 7 ★
+- [Howie, John](books/H/Howie%2C%20John) (1735–1793) — 1 book
+- [Howitt, William](books/H/Howitt%2C%20William) (1792–1879) — 1 book
+- [Hubbard, Elbert](books/H/Hubbard%2C%20Elbert) (1856–1915) — 1 book
+- [Hudson, W. H.](books/H/Hudson%2C%20W.%20H) (1841–1922) — 18 books, 3 ★
+- [Hughes, Thomas](books/H/Hughes%2C%20Thomas) (1822–1896) — 4 books, 1 ★
+- [Hull, E. M.](books/H/Hull%2C%20E.%20M) (1880–1947) — 1 book
+- [Hull, Eleanor](books/H/Hull%2C%20Eleanor) (1860–1935) — 1 book
+- [Hume, David](books/H/Hume%2C%20David) (1711–1776) — 12 books, 5 ★
+- [Hume, Fergus](books/H/Hume%2C%20Fergus) (1859–1932) — 1 book
+- [Huneker, James](books/H/Huneker%2C%20James) (1857–1921) — 5 books
+- [Hungerford, Margaret Wolfe](books/H/Hungerford%2C%20Margaret%20Wolfe) — 1 book
+- [Hunt, Leigh](books/H/Hunt%2C%20Leigh) (1784–1859) — 5 books
+- [Hunt, Violet](books/H/Hunt%2C%20Violet) (1862–1942) — 1 book
+- [Hurd, Richard](books/H/Hurd%2C%20Richard) (1720–1808) — 1 book
+- [Hutton, James](books/H/Hutton%2C%20James) (1726–1797) — 2 books
+- [Hutton, R. H.](books/H/Hutton%2C%20R.%20H) (1826–1897) — 1 book
+- [Huxley, T. H.](books/H/Huxley%2C%20T.%20H) (1825–1895) — 17 books, 3 ★
+- [Hyde, Douglas](books/H/Hyde%2C%20Douglas) (1860–1949) — 1 book, 1 ★
+- [Hyne, C. J. Cutcliffe](books/H/Hyne%2C%20C.%20J.%20Cutcliffe) (1866–1944) — 2 books
+
+## [I](indexes/authors/I.md)
+
+- [Inchbald, Elizabeth](books/I/Inchbald%2C%20Elizabeth) (1753–1821) — 6 books
+- [Inge, W. R.](books/I/Inge%2C%20W.%20R) (1860–1954) — 2 books
+- [Ingelow, Jean](books/I/Ingelow%2C%20Jean) (1820–1897) — 4 books
+- [Ingersoll, Robert G.](books/I/Ingersoll%2C%20Robert%20G) (1833–1899) — 4 books
+- [Ingraham, Joseph Holt](books/I/Ingraham%2C%20Joseph%20Holt) (1809–1860) — 1 book
+- [Iota](books/I/Iota) — 3 books
+- [Irving, Washington](books/I/Irving%2C%20Washington) (1783–1859) — 20 books, 3 ★
+- [Ives, Charles](books/I/Ives%2C%20Charles) (1874–1954) — 1 book
+
+## [J](indexes/authors/J.md)
+
+- [Jackson, Helen Hunt](books/J/Jackson%2C%20Helen%20Hunt) (1830–1885) — 9 books, 2 ★
+- [Jacob, Violet](books/J/Jacob%2C%20Violet) (1863–1946) — 5 books
+- [Jacobs, Harriet](books/J/Jacobs%2C%20Harriet) (1813–1897) — 1 book, 1 ★
+- [Jacobs, Joseph](books/J/Jacobs%2C%20Joseph) (1854–1916) — 1 book
+- [Jacobs, W. W.](books/J/Jacobs%2C%20W.%20W) (1863–1943) — 18 books, 1 ★
+- [James I, King](books/J/James%20I%2C%20King) (1566–1625) — 2 books
+- [James, G. P. R.](books/J/James%2C%20G.%20P.%20R) (-1860) — 8 books
+- [James, Henry](books/J/James%2C%20Henry) (1843–1916) — 76 books, 31 ★
+- [James, M. R.](books/J/James%2C%20M.%20R) (1862–1936) — 7 books, 2 ★
+- [James, Will](books/J/James%2C%20Will) (1892–1942) — 1 book
+- [James, William](books/J/James%2C%20William) (1842–1910) — 13 books, 5 ★
+- [Jameson, Anna](books/J/Jameson%2C%20Anna) (1794–1860) — 8 books
+- [Jeans, James](books/J/Jeans%2C%20James) (1877–1946) — 1 book
+- [Jefferies, Richard](books/J/Jefferies%2C%20Richard) (1848–1887) — 18 books, 3 ★
+- [Jefferson, Thomas](books/J/Jefferson%2C%20Thomas) (1743–1826) — 10 books, 2 ★
+- [Jemison, Mary](books/J/Jemison%2C%20Mary) — 1 book
+- [Jenkins, Edward](books/J/Jenkins%2C%20Edward) (1838–1910) — 1 book
+- [Jenner, Edward](books/J/Jenner%2C%20Edward) (1749–1823) — 1 book
+- [Jerome, Jerome K.](books/J/Jerome%2C%20Jerome%20K) (1859–1927) — 32 books, 3 ★
+- [Jerrold, Douglas](books/J/Jerrold%2C%20Douglas) (1803–1857) — 4 books
+- [Jevons, W. S.](books/J/Jevons%2C%20W.%20S) (1835–1882) — 2 books
+- [Jewett, Sarah Orne](books/J/Jewett%2C%20Sarah%20Orne) (1849–1909) — 13 books, 4 ★
+- [Johnson, Charles](books/J/Johnson%2C%20Charles) — 1 book, 1 ★
+- [Johnson, James Weldon](books/J/Johnson%2C%20James%20Weldon) (1871–1938) — 3 books, 1 ★
+- [Johnson, Lionel](books/J/Johnson%2C%20Lionel) (1867–1902) — 1 book
+- [Johnson, Owen](books/J/Johnson%2C%20Owen) (1878–1952) — 3 books
+- [Johnson, Pauline](books/J/Johnson%2C%20Pauline) (1861–1913) — 5 books, 2 ★
+- [Johnson, Samuel](books/J/Johnson%2C%20Samuel) (1709–1784) — 16 books, 10 ★
+- [Johnston, Annie Fellows](books/J/Johnston%2C%20Annie%20Fellows) (1863–1931) — 1 book
+- [Johnston, Mary](books/J/Johnston%2C%20Mary) (1870–1936) — 4 books
+- [Jones, Henry Arthur](books/J/Jones%2C%20Henry%20Arthur) (1851–1929) — 2 books
+- [Jonson, Ben](books/J/Jonson%2C%20Ben) (-1637) — 12 books, 6 ★
+- [Joyce, James](books/J/Joyce%2C%20James) (1882–1941) — 5 books, 3 ★
+- [Joyce, P. W.](books/J/Joyce%2C%20P.%20W) (1827–1914) — 1 book
+
+## [K](indexes/authors/K.md)
+
+- [Kames, Henry Home, Lord](books/K/Kames%2C%20Henry%20Home%2C%20Lord) (1696–1782) — 3 books
+- [Kavanagh, Julia](books/K/Kavanagh%2C%20Julia) (1824–1877) — 1 book
+- [Keable, Robert](books/K/Keable%2C%20Robert) (1887–1927) — 1 book
+- [Keats, John](books/K/Keats%2C%20John) (1795–1821) — 5 books, 4 ★
+- [Keble, John](books/K/Keble%2C%20John) (1792–1866) — 2 books
+- [Keckley, Elizabeth](books/K/Keckley%2C%20Elizabeth) (1818–1907) — 1 book
+- [Keightley, Thomas](books/K/Keightley%2C%20Thomas) (1789–1872) — 1 book
+- [Kemble, Fanny](books/K/Kemble%2C%20Fanny) (1809–1893) — 3 books
+- [Kendall, Henry](books/K/Kendall%2C%20Henry) (1839–1882) — 1 book, 1 ★
+- [Kennan, George](books/K/Kennan%2C%20George) (1845–1924) — 1 book
+- [Kennedy, Charles Rann](books/K/Kennedy%2C%20Charles%20Rann) (1871–1950) — 2 books
+- [Kennedy, John Pendleton](books/K/Kennedy%2C%20John%20Pendleton) (1795–1870) — 2 books
+- [Ker, W. P.](books/K/Ker%2C%20W.%20P) (1855–1923) — 2 books
+- [Kerlin, Robert Thomas](books/K/Kerlin%2C%20Robert%20Thomas) (1866–1950) — 1 book
+- [Kettle, Tom](books/K/Kettle%2C%20Tom) (1880–1916) — 3 books
+- [Keynes, John Maynard](books/K/Keynes%2C%20John%20Maynard) (1883–1946) — 4 books, 1 ★
+- [Killigrew, Anne](books/K/Killigrew%2C%20Anne) (1660–1685) — 1 book
+- [Kilmer, Joyce](books/K/Kilmer%2C%20Joyce) (1886–1918) — 3 books
+- [Kilner, Dorothy](books/K/Kilner%2C%20Dorothy) (1755–1836) — 1 book
+- [Kincaid, John](books/K/Kincaid%2C%20John) (1787–1862) — 1 book
+- [King, Basil](books/K/King%2C%20Basil) (1859–1928) — 1 book
+- [King, Clarence](books/K/King%2C%20Clarence) (1842–1901) — 1 book
+- [King, Grace](books/K/King%2C%20Grace) (1852–1932) — 1 book
+- [Kinglake, A. W.](books/K/Kinglake%2C%20A.%20W) (1809–1891) — 1 book, 1 ★
+- [Kingsley, Charles](books/K/Kingsley%2C%20Charles) (1819–1875) — 27 books, 5 ★
+- [Kingsley, Henry](books/K/Kingsley%2C%20Henry) (1830–1876) — 2 books
+- [Kingsley, Mary](books/K/Kingsley%2C%20Mary) (1862–1900) — 2 books, 1 ★
+- [Kingston, W. H. G.](books/K/Kingston%2C%20W.%20H.%20G) (1814–1880) — 3 books
+- [Kipling, Rudyard](books/K/Kipling%2C%20Rudyard) (1865–1936) — 47 books, 14 ★
+- [Kirby, William](books/K/Kirby%2C%20William) (1817–1906) — 1 book
+- [Kitchiner, William](books/K/Kitchiner%2C%20William) (-1827) — 1 book
+- [Knight, E. F.](books/K/Knight%2C%20E.%20F) (1852–1925) — 1 book
+- [Knox, John](books/K/Knox%2C%20John) (-1572) — 2 books
+- [Kyd, Thomas](books/K/Kyd%2C%20Thomas) (1558–1594) — 1 book, 1 ★
+
+## [L](indexes/authors/L.md)
+
+- [La Flesche, Francis](books/L/La%20Flesche%2C%20Francis) (1857–1932) — 1 book
+- [Lajpat Rai, Lala](books/L/Lajpat%20Rai%2C%20Lala) (1865–1928) — 1 book
+- [Lamb, Caroline](books/L/Lamb%2C%20Caroline) (1785–1828) — 3 books
+- [Lamb, Charles](books/L/Lamb%2C%20Charles) (1775–1834) — 8 books, 2 ★
+- [Lampman, Archibald](books/L/Lampman%2C%20Archibald) (1861–1899) — 3 books, 1 ★
+- [Landor, Walter Savage](books/L/Landor%2C%20Walter%20Savage) (1775–1864) — 3 books, 1 ★
+- [Lane, Edward William](books/L/Lane%2C%20Edward%20William) (1801–1876) — 1 book
+- [Lane, Lunsford](books/L/Lane%2C%20Lunsford) (1803–1879) — 1 book
+- [Lang, Andrew](books/L/Lang%2C%20Andrew) (1844–1912) — 53 books, 1 ★
+- [Lanier, Sidney](books/L/Lanier%2C%20Sidney) (1842–1881) — 3 books, 1 ★
+- [Larcom, Lucy](books/L/Larcom%2C%20Lucy) (1824–1893) — 1 book
+- [Lardner, Ring](books/L/Lardner%2C%20Ring) (1885–1933) — 8 books
+- [Laski, Harold J.](books/L/Laski%2C%20Harold%20J) (1893–1950) — 2 books
+- [Latimer, Hugh](books/L/Latimer%2C%20Hugh) (-1555) — 1 book
+- [Lauder, Thomas Dick](books/L/Lauder%2C%20Thomas%20Dick) (1784–1848) — 1 book
+- [Laut, Agnes C.](books/L/Laut%2C%20Agnes%20C) (1871–1936) — 1 book
+- [Lawless, Emily](books/L/Lawless%2C%20Emily) (1845–1913) — 4 books, 1 ★
+- [Lawrence, D. H.](books/L/Lawrence%2C%20D.%20H) (1885–1930) — 32 books, 9 ★
+- [Lawrence, George Alfred](books/L/Lawrence%2C%20George%20Alfred) (1827–1876) — 2 books
+- [Lawrence, T. E.](books/L/Lawrence%2C%20T.%20E) (1888–1935) — 1 book, 1 ★
+- [Lawson, Henry](books/L/Lawson%2C%20Henry) (1867–1922) — 8 books, 4 ★
+- [Layard, Austen Henry](books/L/Layard%2C%20Austen%20Henry) (1817–1894) — 1 book
+- [Lazarus, Emma](books/L/Lazarus%2C%20Emma) (1849–1887) — 3 books, 1 ★
+- [Le Fanu, Joseph Sheridan](books/L/Le%20Fanu%2C%20Joseph%20Sheridan) (1814–1873) — 28 books, 6 ★
+- [Le Gallienne, Richard](books/L/Le%20Gallienne%2C%20Richard) (1866–1947) — 11 books
+- [Le Queux, William](books/L/Le%20Queux%2C%20William) (1864–1927) — 2 books
+- [Lea, Henry Charles](books/L/Lea%2C%20Henry%20Charles) (1825–1909) — 3 books
+- [Leacock, Stephen](books/L/Leacock%2C%20Stephen) (1869–1944) — 12 books, 3 ★
+- [Leamy, Edmund](books/L/Leamy%2C%20Edmund) (1848–1904) — 1 book
+- [Lear, Edward](books/L/Lear%2C%20Edward) (1812–1888) — 4 books, 3 ★
+- [Lecky, W. E. H.](books/L/Lecky%2C%20W.%20E.%20H) (1838–1903) — 4 books
+- [Ledwidge, Francis](books/L/Ledwidge%2C%20Francis) (1887–1917) — 1 book, 1 ★
+- [Lee, Vernon](books/L/Lee%2C%20Vernon) (1856–1935) — 15 books, 1 ★
+- [Lee-Hamilton, Eugene](books/L/Lee-Hamilton%2C%20Eugene) (1845–1907) — 1 book
+- [Lefèvre, Edwin](books/L/Lefevre%2C%20Edwin) (1871–1943) — 2 books
+- [Leichhardt, Ludwig](books/L/Leichhardt%2C%20Ludwig) (1813–1848) — 1 book
+- [Lemprière, John](books/L/Lempriere%2C%20John) (-1824) — 1 book
+- [Lennox, Charlotte](books/L/Lennox%2C%20Charlotte) (-1804) — 1 book, 1 ★
+- [Leonowens, Anna](books/L/Leonowens%2C%20Anna) (1831–1915) — 2 books
+- [Leprohon, Rosanna](books/L/Leprohon%2C%20Rosanna) (1829–1879) — 1 book
+- [Lever, Charles](books/L/Lever%2C%20Charles) (1806–1872) — 29 books
+- [Leverson, Ada](books/L/Leverson%2C%20Ada) (1862–1933) — 6 books
+- [Levy, Amy](books/L/Levy%2C%20Amy) (1861–1889) — 5 books, 1 ★
+- [Lewes, George Henry](books/L/Lewes%2C%20George%20Henry) (1817–1878) — 1 book
+- [Lewis, Alfred Henry](books/L/Lewis%2C%20Alfred%20Henry) (1857–1914) — 1 book
+- [Lewis, Matthew Gregory](books/L/Lewis%2C%20Matthew%20Gregory) (1775–1818) — 2 books, 1 ★
+- [Lewis, Meriwether](books/L/Lewis%2C%20Meriwether) (1774–1809) — 1 book, 1 ★
+- [Lewis, Sinclair](books/L/Lewis%2C%20Sinclair) (1885–1951) — 10 books, 4 ★
+- [Lincoln, Abraham](books/L/Lincoln%2C%20Abraham) (1809–1865) — 2 books, 1 ★
+- [Lincoln, Joseph C.](books/L/Lincoln%2C%20Joseph%20C) (1870–1944) — 1 book
+- [Lindsay, David](books/L/Lindsay%2C%20David) (1876–1945) — 1 book, 1 ★
+- [Lindsay, Vachel](books/L/Lindsay%2C%20Vachel) (1879–1931) — 9 books
+- [Linton, Eliza Lynn](books/L/Linton%2C%20Eliza%20Lynn) (1822–1898) — 3 books
+- [Lippard, George](books/L/Lippard%2C%20George) (1822–1854) — 2 books
+- [Livingstone, David](books/L/Livingstone%2C%20David) (1813–1873) — 4 books, 1 ★
+- [Lloyd, Henry Demarest](books/L/Lloyd%2C%20Henry%20Demarest) (1847–1903) — 1 book
+- [Locke, David Ross](books/L/Locke%2C%20David%20Ross) (1833–1888) — 1 book
+- [Locke, John](books/L/Locke%2C%20John) (1632–1704) — 3 books, 3 ★
+- [Locke, William J.](books/L/Locke%2C%20William%20J) (1863–1930) — 3 books
+- [Locker-Lampson, Frederick](books/L/Locker-Lampson%2C%20Frederick) (1821–1895) — 1 book
+- [Lockhart, John Gibson](books/L/Lockhart%2C%20John%20Gibson) (1794–1854) — 6 books
+- [Lodge, Thomas](books/L/Lodge%2C%20Thomas) (-1625) — 1 book
+- [Lofting, Hugh](books/L/Lofting%2C%20Hugh) (1886–1947) — 6 books, 2 ★
+- [London, Jack](books/L/London%2C%20Jack) (1876–1916) — 49 books, 11 ★
+- [Longfellow, Henry Wadsworth](books/L/Longfellow%2C%20Henry%20Wadsworth) (1807–1882) — 6 books, 3 ★
+- [Longstreet, James](books/L/Longstreet%2C%20James) (1821–1904) — 1 book
+- [Lorimer, George Horace](books/L/Lorimer%2C%20George%20Horace) (1869–1937) — 1 book
+- [Loudon, Jane](books/L/Loudon%2C%20Jane) (1807–1858) — 1 book
+- [Love, Nat](books/L/Love%2C%20Nat) (1854–1921) — 1 book
+- [Lovecraft, H. P.](books/L/Lovecraft%2C%20H.%20P) (1890–1937) — 21 books, 6 ★
+- [Lovelace, Ada](books/L/Lovelace%2C%20Ada) — 1 book
+- [Lovelace, Richard](books/L/Lovelace%2C%20Richard) (1618–1658) — 1 book
+- [Lover, Samuel](books/L/Lover%2C%20Samuel) (1797–1868) — 2 books
+- [Lowell, Amy](books/L/Lowell%2C%20Amy) (1874–1925) — 4 books
+- [Lowell, James Russell](books/L/Lowell%2C%20James%20Russell) (1819–1891) — 11 books
+- [Lowell, Percival](books/L/Lowell%2C%20Percival) (1855–1916) — 2 books
+- [Lowndes, Marie Belloc](books/L/Lowndes%2C%20Marie%20Belloc) (1868–1947) — 4 books, 1 ★
+- [Lowth, Robert](books/L/Lowth%2C%20Robert) (1710–1787) — 1 book
+- [Lubbock, John](books/L/Lubbock%2C%20John) (1834–1913) — 1 book
+- [Lucas, E. V.](books/L/Lucas%2C%20E.%20V) (1868–1938) — 13 books
+- [Lummis, Charles F.](books/L/Lummis%2C%20Charles%20F) (1859–1928) — 1 book
+- [Lyall, Edna](books/L/Lyall%2C%20Edna) (1857–1903) — 5 books
+- [Lyell, Charles](books/L/Lyell%2C%20Charles) (1797–1875) — 2 books, 1 ★
+- [Lynch, Hannah](books/L/Lynch%2C%20Hannah) (1859–1904) — 1 book
+- [Lynd, Robert](books/L/Lynd%2C%20Robert) (1879–1949) — 5 books
+- [Lyttelton, George](books/L/Lyttelton%2C%20George) (1709–1773) — 1 book
+- [Lytton, Constance](books/L/Lytton%2C%20Constance) (1869–1923) — 1 book
+
+## [M](indexes/authors/M.md)
+
+- [Macaulay, Thomas Babington](books/M/Macaulay%2C%20Thomas%20Babington) (1800–1859) — 12 books, 8 ★
+- [MacDonald, George](books/M/MacDonald%2C%20George) (1824–1905) — 52 books, 5 ★
+- [Machen, Arthur](books/M/Machen%2C%20Arthur) (1863–1947) — 11 books, 4 ★
+- [Mackay, Charles](books/M/Mackay%2C%20Charles) (1814–1889) — 1 book, 1 ★
+- [Mackenzie, Alexander](books/M/Mackenzie%2C%20Alexander) (1764–1820) — 2 books
+- [Mackenzie, Henry](books/M/Mackenzie%2C%20Henry) (1745–1831) — 1 book, 1 ★
+- [Macklin, Charles](books/M/Macklin%2C%20Charles) (-1797) — 1 book
+- [MacLane, Mary](books/M/MacLane%2C%20Mary) (1881–1929) — 3 books
+- [Maclaren, Ian](books/M/Maclaren%2C%20Ian) (1850–1907) — 2 books
+- [Macleod, Fiona](books/M/Macleod%2C%20Fiona) — 6 books
+- [MacNeill, Eoin](books/M/MacNeill%2C%20Eoin) — 1 book
+- [Macpherson, James](books/M/Macpherson%2C%20James) (1736–1796) — 2 books, 1 ★
+- [Mahaffy, J. P.](books/M/Mahaffy%2C%20J.%20P) (1839–1919) — 2 books
+- [Mahan, A. T.](books/M/Mahan%2C%20A.%20T) (1840–1914) — 4 books, 1 ★
+- [Maine, Henry Sumner](books/M/Maine%2C%20Henry%20Sumner) (1822–1888) — 1 book
+- [Mair, Charles](books/M/Mair%2C%20Charles) (1838–1927) — 1 book
+- [Maitland, F. W.](books/M/Maitland%2C%20F.%20W) (1850–1906) — 2 books
+- [Major, Charles](books/M/Major%2C%20Charles) (1856–1913) — 1 book
+- [Malet, Lucas](books/M/Malet%2C%20Lucas) (1852–1931) — 3 books
+- [Malinowski, Bronislaw](books/M/Malinowski%2C%20Bronislaw) (1884–1942) — 2 books, 1 ★
+- [Mallock, W. H.](books/M/Mallock%2C%20W.%20H) (1849–1923) — 4 books
+- [Malory, Thomas](books/M/Malory%2C%20Thomas) (-1471) — 2 books, 2 ★
+- [Malthus, Thomas Robert](books/M/Malthus%2C%20Thomas%20Robert) (1766–1834) — 3 books, 1 ★
+- [Mandeville, Bernard](books/M/Mandeville%2C%20Bernard) (1670–1733) — 5 books, 1 ★
+- [Maning, Frederick Edward](books/M/Maning%2C%20Frederick%20Edward) (1812–1883) — 1 book, 1 ★
+- [Mann, Horace](books/M/Mann%2C%20Horace) (1796–1859) — 1 book
+- [Manning, Anne](books/M/Manning%2C%20Anne) (1807–1879) — 3 books
+- [Manning, Frederic](books/M/Manning%2C%20Frederic) (1882–1935) — 1 book
+- [Manningham, John](books/M/Manningham%2C%20John) (-1622) — 1 book
+- [Mansfield, Katherine](books/M/Mansfield%2C%20Katherine) (1888–1923) — 5 books, 2 ★
+- [Marden, Orison Swett](books/M/Marden%2C%20Orison%20Swett) (1848–1924) — 1 book
+- [Markham, Edwin](books/M/Markham%2C%20Edwin) (1852–1940) — 2 books
+- [Marlowe, Christopher](books/M/Marlowe%2C%20Christopher) (1564–1593) — 10 books, 6 ★
+- [Marquis, Don](books/M/Marquis%2C%20Don) (1878–1937) — 7 books
+- [Marryat, Florence](books/M/Marryat%2C%20Florence) (1833–1899) — 2 books
+- [Marryat, Frederick](books/M/Marryat%2C%20Frederick) (1792–1848) — 25 books, 4 ★
+- [Marsh, George Perkins](books/M/Marsh%2C%20George%20Perkins) (1801–1882) — 1 book
+- [Marsh, Richard](books/M/Marsh%2C%20Richard) (1857–1915) — 2 books, 1 ★
+- [Marshall, Archibald](books/M/Marshall%2C%20Archibald) (1866–1934) — 2 books
+- [Marshall, Julian](books/M/Marshall%2C%20Julian) (1843–1922) — 2 books
+- [Marston, John](books/M/Marston%2C%20John) (-1634) — 3 books
+- [Martin, Catherine](books/M/Martin%2C%20Catherine) (1848–1937) — 1 book
+- [Martineau, Harriet](books/M/Martineau%2C%20Harriet) (1802–1876) — 23 books, 3 ★
+- [Martyn, Edward](books/M/Martyn%2C%20Edward) (1859–1923) — 1 book
+- [Mason, A. E. W.](books/M/Mason%2C%20A.%20E.%20W) (1865–1948) — 8 books, 1 ★
+- [Massinger, Philip](books/M/Massinger%2C%20Philip) (1583–1640) — 1 book
+- [Masterman, C. F. G.](books/M/Masterman%2C%20C.%20F.%20G) (1873–1927) — 1 book
+- [Masters, Edgar Lee](books/M/Masters%2C%20Edgar%20Lee) (1868–1950) — 9 books, 1 ★
+- [Mather, Cotton](books/M/Mather%2C%20Cotton) (1663–1728) — 1 book, 1 ★
+- [Matthews, Brander](books/M/Matthews%2C%20Brander) (1852–1929) — 2 books
+- [Maturin, Charles](books/M/Maturin%2C%20Charles) (1780–1824) — 4 books, 4 ★
+- [Maxwell, James Clerk](books/M/Maxwell%2C%20James%20Clerk) (1831–1879) — 1 book
+- [Maxwell, W. H.](books/M/Maxwell%2C%20W.%20H) (1792–1850) — 1 book
+- [Mayhew, Henry](books/M/Mayhew%2C%20Henry) (1812–1887) — 5 books, 4 ★
+- [Mayor, F. M.](books/M/Mayor%2C%20F.%20M) (1872–1932) — 1 book
+- [McArthur, Peter](books/M/McArthur%2C%20Peter) (1866–1924) — 2 books
+- [McCarthy, Justin Huntly](books/M/McCarthy%2C%20Justin%20Huntly) (1860–1936) — 1 book
+- [McClung, Nellie L.](books/M/McClung%2C%20Nellie%20L) (1873–1951) — 6 books
+- [McCrae, John](books/M/McCrae%2C%20John) (1872–1918) — 1 book, 1 ★
+- [McCutcheon, George Barr](books/M/McCutcheon%2C%20George%20Barr) (1866–1928) — 2 books
+- [McGuffey, William Holmes](books/M/McGuffey%2C%20William%20Holmes) (1800–1873) — 7 books
+- [McKay, Claude](books/M/McKay%2C%20Claude) (1890–1948) — 2 books, 1 ★
+- [McKechnie, William Sharp](books/M/McKechnie%2C%20William%20Sharp) (1863–1930) — 1 book
+- [Meade, L. T.](books/M/Meade%2C%20L.%20T) (1854–1914) — 2 books
+- [Melville, Herman](books/M/Melville%2C%20Herman) (1819–1891) — 15 books, 5 ★
+- [Mercer, Cavalié](books/M/Mercer%2C%20Cavalie) (1783–1868) — 2 books
+- [Meredith, George](books/M/Meredith%2C%20George) (1828–1909) — 20 books, 7 ★
+- [Meredith, Owen](books/M/Meredith%2C%20Owen) — 1 book
+- [Merrick, Leonard](books/M/Merrick%2C%20Leonard) (1864–1939) — 5 books
+- [Merriman, Henry Seton](books/M/Merriman%2C%20Henry%20Seton) (1862–1903) — 3 books
+- [Merritt, A.](books/M/Merritt%2C%20A) (1884–1943) — 4 books
+- [Merwin, Samuel](books/M/Merwin%2C%20Samuel) (1874–1936) — 1 book
+- [Mew, Charlotte](books/M/Mew%2C%20Charlotte) (1869–1928) — 1 book, 1 ★
+- [Meynell, Alice](books/M/Meynell%2C%20Alice) (1847–1922) — 10 books
+- [Micheaux, Oscar](books/M/Micheaux%2C%20Oscar) (1884–1951) — 3 books
+- [Middleton, Richard](books/M/Middleton%2C%20Richard) (1882–1911) — 2 books
+- [Mill, John Stuart](books/M/Mill%2C%20John%20Stuart) (1806–1873) — 10 books, 5 ★
+- [Millay, Edna St. Vincent](books/M/Millay%2C%20Edna%20St.%20Vincent) (1892–1950) — 7 books, 4 ★
+- [Miller, Hugh](books/M/Miller%2C%20Hugh) (1802–1856) — 5 books
+- [Miller, Joaquin](books/M/Miller%2C%20Joaquin) (1837–1913) — 5 books
+- [Mills, Enos](books/M/Mills%2C%20Enos) (1870–1922) — 1 book
+- [Milton, John](books/M/Milton%2C%20John) (1608–1674) — 10 books, 6 ★
+- [Mitchell, Donald Grant](books/M/Mitchell%2C%20Donald%20Grant) (1822–1908) — 2 books
+- [Mitchell, John Ames](books/M/Mitchell%2C%20John%20Ames) (1845–1918) — 2 books
+- [Mitchell, Langdon](books/M/Mitchell%2C%20Langdon) (1862–1935) — 1 book
+- [Mitchell, S. Weir](books/M/Mitchell%2C%20S.%20Weir) (1829–1914) — 4 books
+- [Mitchell, Thomas](books/M/Mitchell%2C%20Thomas) (1792–1855) — 3 books
+- [Mitford, Bertram](books/M/Mitford%2C%20Bertram) (1855–1914) — 2 books
+- [Mitford, Mary Russell](books/M/Mitford%2C%20Mary%20Russell) (1787–1855) — 1 book
+- [Moir, David Macbeth](books/M/Moir%2C%20David%20Macbeth) (1798–1851) — 1 book
+- [Molesworth, Mrs.](books/M/Molesworth%2C%20Mrs) (1839–1921) — 6 books, 1 ★
+- [Monkhouse, Allan](books/M/Monkhouse%2C%20Allan) (1858–1936) — 1 book
+- [Montagu, Elizabeth](books/M/Montagu%2C%20Elizabeth) (1718–1800) — 1 book
+- [Montagu, Mary Wortley, Lady](books/M/Montagu%2C%20Mary%20Wortley%2C%20Lady) (1689–1762) — 1 book, 1 ★
+- [Montague, C. E.](books/M/Montague%2C%20C.%20E) (1867–1928) — 1 book, 1 ★
+- [Montgomery, Florence](books/M/Montgomery%2C%20Florence) (1843–1923) — 1 book
+- [Montgomery, L. M.](books/M/Montgomery%2C%20L.%20M) (1874–1942) — 19 books, 3 ★
+- [Moodie, Susanna](books/M/Moodie%2C%20Susanna) (1803–1885) — 6 books, 1 ★
+- [Moody, William Vaughn](books/M/Moody%2C%20William%20Vaughn) (1869–1910) — 2 books
+- [Moon, Lorna](books/M/Moon%2C%20Lorna) (1886–1930) — 1 book
+- [Mooney, James](books/M/Mooney%2C%20James) (1861–1921) — 2 books
+- [Moore, Clement Clarke](books/M/Moore%2C%20Clement%20Clarke) (1779–1863) — 1 book, 1 ★
+- [Moore, Edward](books/M/Moore%2C%20Edward) (1712–1757) — 1 book
+- [Moore, George](books/M/Moore%2C%20George) (1852–1933) — 16 books, 3 ★
+- [Moore, T. Sturge](books/M/Moore%2C%20T.%20Sturge) (1870–1944) — 1 book
+- [Moore, Thomas](books/M/Moore%2C%20Thomas) (1779–1852) — 11 books, 1 ★
+- [More, Hannah](books/M/More%2C%20Hannah) (1745–1833) — 6 books
+- [More, Henry](books/M/More%2C%20Henry) (1614–1687) — 1 book
+- [More, Paul Elmer](books/M/More%2C%20Paul%20Elmer) (1864–1937) — 1 book
+- [More, Thomas](books/M/More%2C%20Thomas) (1478–1535) — 2 books, 1 ★
+- [Morel, E. D.](books/M/Morel%2C%20E.%20D) (1873–1924) — 1 book
+- [Morgan, Lady](books/M/Morgan%2C%20Lady) (1783–1859) — 6 books
+- [Morgan, Lewis Henry](books/M/Morgan%2C%20Lewis%20Henry) (1818–1881) — 1 book
+- [Morier, James](books/M/Morier%2C%20James) (-1849) — 1 book
+- [Morley, John](books/M/Morley%2C%20John) (1838–1923) — 10 books
+- [Morris, Edward Ellis](books/M/Morris%2C%20Edward%20Ellis) (1843–1901) — 1 book
+- [Morris, George Pope](books/M/Morris%2C%20George%20Pope) (1802–1864) — 1 book
+- [Morris, Lewis](books/M/Morris%2C%20Lewis) (1833–1907) — 1 book
+- [Morris, William](books/M/Morris%2C%20William) (1834–1896) — 22 books, 5 ★
+- [Morrison, Arthur](books/M/Morrison%2C%20Arthur) (1863–1945) — 9 books, 2 ★
+- [Morton, Thomas](books/M/Morton%2C%20Thomas) (1575–1646) — 1 book
+- [Motley, John Lothrop](books/M/Motley%2C%20John%20Lothrop) (1814–1877) — 3 books, 1 ★
+- [Muir, John](books/M/Muir%2C%20John) (1838–1914) — 11 books, 3 ★
+- [Mukerji, Dhan Gopal](books/M/Mukerji%2C%20Dhan%20Gopal) (1890–1936) — 3 books
+- [Mulcaster, Richard](books/M/Mulcaster%2C%20Richard) (-1611) — 1 book
+- [Mulholland, Rosa](books/M/Mulholland%2C%20Rosa) — 1 book
+- [Müller, Max](books/M/Muller%2C%20Max) (1823–1900) — 7 books
+- [Mundy, Talbot](books/M/Mundy%2C%20Talbot) (1879–1940) — 3 books
+- [Munro, Neil](books/M/Munro%2C%20Neil) (1864–1930) — 7 books
+- [Murfree, Mary Noailles](books/M/Murfree%2C%20Mary%20Noailles) — 6 books, 1 ★
+- [Murphy, Arthur](books/M/Murphy%2C%20Arthur) (1727–1805) — 1 book
+- [Murphy, Emily](books/M/Murphy%2C%20Emily) (1868–1933) — 1 book
+
+## [N](indexes/authors/N.md)
+
+- [Naidu, Sarojini](books/N/Naidu%2C%20Sarojini) (1879–1949) — 1 book, 1 ★
+- [Napier, William](books/N/Napier%2C%20William) (1785–1860) — 7 books
+- [Nashe, Thomas](books/N/Nashe%2C%20Thomas) — 2 books
+- [Naunton, Robert](books/N/Naunton%2C%20Robert) (1563–1635) — 1 book
+- [Neal, John](books/N/Neal%2C%20John) (1793–1876) — 1 book
+- [Nesbit, E.](books/N/Nesbit%2C%20E) (1858–1924) — 27 books, 7 ★
+- [Neville, Henry](books/N/Neville%2C%20Henry) (1620–1694) — 1 book
+- [Nevinson, Henry W.](books/N/Nevinson%2C%20Henry%20W) (1856–1941) — 2 books
+- [Newbolt, Henry](books/N/Newbolt%2C%20Henry) (1862–1938) — 1 book
+- [Newman, John Henry](books/N/Newman%2C%20John%20Henry) (1801–1890) — 10 books, 3 ★
+- [Newton, Isaac](books/N/Newton%2C%20Isaac) (1642–1727) — 3 books, 1 ★
+- [Newton, John](books/N/Newton%2C%20John) (1725–1807) — 1 book
+- [Nichols, Robert](books/N/Nichols%2C%20Robert) (1893–1944) — 1 book
+- [Nicholson, Meredith](books/N/Nicholson%2C%20Meredith) (1866–1947) — 1 book
+- [Nightingale, Florence](books/N/Nightingale%2C%20Florence) (1820–1910) — 2 books, 1 ★
+- [Nitobe, Inazō](books/N/Nitobe%2C%20Inazo) (1862–1933) — 1 book, 1 ★
+- [Noguchi, Yone](books/N/Noguchi%2C%20Yone) (1875–1947) — 2 books
+- [Norris, Charles G.](books/N/Norris%2C%20Charles%20G) (1881–1945) — 1 book
+- [Norris, Frank](books/N/Norris%2C%20Frank) (1870–1902) — 10 books, 3 ★
+- [Nowlan, Philip Francis](books/N/Nowlan%2C%20Philip%20Francis) (1888–1940) — 2 books
+- [Nye, Bill](books/N/Nye%2C%20Bill) (1850–1896) — 3 books
+
+## [O](indexes/authors/O.md)
+
+- [O'Donovan Rossa, Jeremiah](books/O/O%27Donovan%20Rossa%2C%20Jeremiah) (1831–1915) — 1 book
+- [O'Grady, Standish](books/O/O%27Grady%2C%20Standish) (1846–1928) — 2 books
+- [O'Keeffe, John](books/O/O%27Keeffe%2C%20John) (1747–1833) — 1 book
+- [O'Kelly, Seumas](books/O/O%27Kelly%2C%20Seumas) (-1918) — 1 book
+- [O'Neill, Eugene](books/O/O%27Neill%2C%20Eugene) (1888–1953) — 7 books, 3 ★
+- [O'Neill, Moira](books/O/O%27Neill%2C%20Moira) (1864–1955) — 1 book
+- [O'Shaughnessy, Arthur](books/O/O%27Shaughnessy%2C%20Arthur) (1844–1881) — 1 book
+- [Okakura Kakuzō](books/O/Okakura%20Kakuzo) — 1 book, 1 ★
+- [Oliphant, Laurence](books/O/Oliphant%2C%20Laurence) (1829–1888) — 1 book
+- [Oliphant, Margaret](books/O/Oliphant%2C%20Margaret) (1828–1897) — 36 books, 5 ★
+- [Ollivant, Alfred](books/O/Ollivant%2C%20Alfred) (1874–1927) — 1 book
+- [Olmsted, Frederick Law](books/O/Olmsted%2C%20Frederick%20Law) (1822–1903) — 4 books
+- [Opie, Amelia](books/O/Opie%2C%20Amelia) (1769–1853) — 3 books
+- [Oppenheim, E. Phillips](books/O/Oppenheim%2C%20E.%20Phillips) (1866–1946) — 3 books, 1 ★
+- [Orage, A. R.](books/O/Orage%2C%20A.%20R) (1873–1934) — 1 book
+- [Orczy, Baroness](books/O/Orczy%2C%20Baroness) (1865–1947) — 14 books, 2 ★
+- [Orr, Alexandra](books/O/Orr%2C%20Alexandra) (1828–1903) — 2 books
+- [Osborne, Dorothy](books/O/Osborne%2C%20Dorothy) (1627–1695) — 1 book
+- [Otway, Thomas](books/O/Otway%2C%20Thomas) (1652–1685) — 1 book, 1 ★
+- [Ouida](books/O/Ouida) (1839–1908) — 19 books, 2 ★
+- [Owen, Wilfred](books/O/Owen%2C%20Wilfred) (1893–1918) — 1 book, 1 ★
+- [Oxenham, John](books/O/Oxenham%2C%20John) (1852–1941) — 1 book
+
+## [P](indexes/authors/P.md)
+
+- [Packard, Frank L.](books/P/Packard%2C%20Frank%20L) (1877–1942) — 1 book
+- [Page, Thomas Nelson](books/P/Page%2C%20Thomas%20Nelson) (1853–1922) — 4 books
+- [Paget, Francis Edward](books/P/Paget%2C%20Francis%20Edward) (1806–1882) — 1 book
+- [Pain, Barry](books/P/Pain%2C%20Barry) (1864–1928) — 4 books
+- [Paine, Albert Bigelow](books/P/Paine%2C%20Albert%20Bigelow) (1861–1937) — 3 books
+- [Paine, Thomas](books/P/Paine%2C%20Thomas) (1737–1809) — 6 books, 4 ★
+- [Paley, William](books/P/Paley%2C%20William) (1743–1805) — 1 book
+- [Palgrave, Francis Turner](books/P/Palgrave%2C%20Francis%20Turner) (1824–1897) — 1 book
+- [Paltock, Robert](books/P/Paltock%2C%20Robert) (1697–1767) — 1 book
+- [Pankhurst, Emmeline](books/P/Pankhurst%2C%20Emmeline) (1858–1928) — 1 book, 1 ★
+- [Park, Mungo](books/P/Park%2C%20Mungo) (1771–1806) — 3 books, 1 ★
+- [Parker, Gilbert](books/P/Parker%2C%20Gilbert) (1862–1932) — 10 books, 1 ★
+- [Parker, K. Langloh](books/P/Parker%2C%20K.%20Langloh) (1856–1940) — 2 books
+- [Parker, Louis N.](books/P/Parker%2C%20Louis%20N) (1852–1944) — 1 book
+- [Parker, Theodore](books/P/Parker%2C%20Theodore) (1810–1860) — 4 books
+- [Parkes, Fanny](books/P/Parkes%2C%20Fanny) — 2 books
+- [Parkman, Francis](books/P/Parkman%2C%20Francis) (1823–1893) — 11 books, 1 ★
+- [Parrington, Vernon Louis](books/P/Parrington%2C%20Vernon%20Louis) (1871–1929) — 1 book
+- [Pater, Walter](books/P/Pater%2C%20Walter) (1839–1894) — 12 books, 5 ★
+- [Paterson, Banjo](books/P/Paterson%2C%20Banjo) (1864–1941) — 5 books, 2 ★
+- [Patmore, Coventry](books/P/Patmore%2C%20Coventry) (1823–1896) — 4 books, 1 ★
+- [Pattison, Mark](books/P/Pattison%2C%20Mark) (1813–1884) — 1 book
+- [Paulding, James Kirke](books/P/Paulding%2C%20James%20Kirke) (1778–1860) — 1 book
+- [Payn, James](books/P/Payn%2C%20James) (1830–1898) — 4 books
+- [Peabody, Elizabeth Palmer](books/P/Peabody%2C%20Elizabeth%20Palmer) (1804–1894) — 1 book
+- [Peabody, Josephine Preston](books/P/Peabody%2C%20Josephine%20Preston) (1874–1922) — 1 book
+- [Peacock, Thomas Love](books/P/Peacock%2C%20Thomas%20Love) (1785–1866) — 6 books, 1 ★
+- [Pearl Poet](books/P/Pearl%20Poet) — 2 books, 2 ★
+- [Pearse, Padraic](books/P/Pearse%2C%20Padraic) (1879–1916) — 2 books, 1 ★
+- [Peck, George W.](books/P/Peck%2C%20George%20W) (1840–1916) — 1 book
+- [Peirce, Charles S.](books/P/Peirce%2C%20Charles%20S) (1839–1914) — 1 book, 1 ★
+- [Pemberton, Max](books/P/Pemberton%2C%20Max) (1863–1950) — 1 book
+- [Penn, William](books/P/Penn%2C%20William) (1644–1718) — 1 book
+- [Pennington, James W. C.](books/P/Pennington%2C%20James%20W.%20C) (1809–1870) — 1 book
+- [Pepys, Samuel](books/P/Pepys%2C%20Samuel) (1633–1703) — 1 book, 1 ★
+- [Petty, William](books/P/Petty%2C%20William) (1623–1687) — 1 book
+- [Phelps, Elizabeth Stuart](books/P/Phelps%2C%20Elizabeth%20Stuart) (1844–1911) — 8 books, 1 ★
+- [Philip, Michel Maxwell](books/P/Philip%2C%20Michel%20Maxwell) (1829–1888) — 2 books
+- [Phillip, Arthur](books/P/Phillip%2C%20Arthur) (1738–1814) — 1 book
+- [Phillips, David Graham](books/P/Phillips%2C%20David%20Graham) (1867–1911) — 5 books
+- [Phillips, Stephen](books/P/Phillips%2C%20Stephen) (1864–1915) — 2 books
+- [Pickthall, Marjorie](books/P/Pickthall%2C%20Marjorie) (1883–1922) — 2 books
+- [Pickthall, Marmaduke](books/P/Pickthall%2C%20Marmaduke) (1875–1936) — 5 books
+- [Pinero, Arthur Wing](books/P/Pinero%2C%20Arthur%20Wing) (1855–1934) — 13 books, 3 ★
+- [Piozzi, Hester Lynch](books/P/Piozzi%2C%20Hester%20Lynch) (1741–1821) — 4 books
+- [Plaatje, Sol](books/P/Plaatje%2C%20Sol) (1876–1932) — 1 book, 1 ★
+- [Plunkett, Horace](books/P/Plunkett%2C%20Horace) (1854–1932) — 1 book
+- [Plunkitt, George Washington](books/P/Plunkitt%2C%20George%20Washington) (1842–1924) — 1 book
+- [Poe, Edgar Allan](books/P/Poe%2C%20Edgar%20Allan) (1809–1849) — 6 books, 3 ★
+- [Pokagon, Simon](books/P/Pokagon%2C%20Simon) (1830–1899) — 1 book
+- [Polidori, John William](books/P/Polidori%2C%20John%20William) (1795–1821) — 2 books
+- [Poole, Ernest](books/P/Poole%2C%20Ernest) (1880–1950) — 3 books
+- [Pope, Alexander](books/P/Pope%2C%20Alexander) (1688–1744) — 5 books, 5 ★
+- [Porter, Eleanor H.](books/P/Porter%2C%20Eleanor%20H) (1868–1920) — 3 books, 1 ★
+- [Porter, Jane](books/P/Porter%2C%20Jane) (1776–1850) — 6 books
+- [Post, Melville Davisson](books/P/Post%2C%20Melville%20Davisson) (1869–1930) — 3 books
+- [Potter, Beatrix](books/P/Potter%2C%20Beatrix) (1866–1943) — 21 books, 10 ★
+- [Powell, John Wesley](books/P/Powell%2C%20John%20Wesley) (1834–1902) — 1 book, 1 ★
+- [Powys, Llewelyn](books/P/Powys%2C%20Llewelyn) (1884–1939) — 1 book
+- [Praed, Rosa](books/P/Praed%2C%20Rosa) (1851–1935) — 1 book
+- [Praed, Winthrop Mackworth](books/P/Praed%2C%20Winthrop%20Mackworth) (1802–1839) — 2 books
+- [Prescott, William H.](books/P/Prescott%2C%20William%20H) (1796–1859) — 10 books, 5 ★
+- [Price, Richard](books/P/Price%2C%20Richard) (1723–1791) — 1 book
+- [Priestley, Joseph](books/P/Priestley%2C%20Joseph) (1733–1804) — 2 books
+- [Prince, Mary](books/P/Prince%2C%20Mary) (-1833) — 1 book
+- [Procter, Adelaide Anne](books/P/Procter%2C%20Adelaide%20Anne) (1825–1864) — 2 books
+- [Purdon, K. F.](books/P/Purdon%2C%20K.%20F) (1852–1920) — 1 book
+- [Puttenham, George](books/P/Puttenham%2C%20George) (1529–1590) — 1 book
+- [Pyle, Howard](books/P/Pyle%2C%20Howard) (1853–1911) — 16 books, 3 ★
+
+## [Q](indexes/authors/Q.md)
+
+- [Quiller-Couch, Arthur](books/Q/Quiller-Couch%2C%20Arthur) (1863–1944) — 39 books, 1 ★
+
+## [R](indexes/authors/R.md)
+
+- [Radcliffe, Ann](books/R/Radcliffe%2C%20Ann) (1764–1823) — 7 books, 4 ★
+- [Raleigh, Walter](books/R/Raleigh%2C%20Walter) (-1618) — 2 books
+- [Raleigh, Walter (critic)](books/R/Raleigh%2C%20Walter%20%28critic%29) (1861–1922) — 4 books
+- [Ramsay, Allan](books/R/Ramsay%2C%20Allan) (1684–1758) — 1 book
+- [Raspe, Rudolf Erich](books/R/Raspe%2C%20Rudolf%20Erich) (1737–1794) — 1 book, 1 ★
+- [Rauschenbusch, Walter](books/R/Rauschenbusch%2C%20Walter) (1861–1918) — 1 book
+- [Reade, Charles](books/R/Reade%2C%20Charles) (1814–1884) — 14 books, 1 ★
+- [Reed, John](books/R/Reed%2C%20John) (1887–1920) — 2 books, 1 ★
+- [Reed, Talbot Baines](books/R/Reed%2C%20Talbot%20Baines) (1852–1893) — 1 book
+- [Reeve, Arthur B.](books/R/Reeve%2C%20Arthur%20B) (1880–1936) — 1 book
+- [Reeve, Clara](books/R/Reeve%2C%20Clara) (1729–1807) — 1 book
+- [Reeves, William Pember](books/R/Reeves%2C%20William%20Pember) (1857–1932) — 1 book
+- [Reid, Forrest](books/R/Reid%2C%20Forrest) (1875–1947) — 4 books
+- [Reid, Mayne](books/R/Reid%2C%20Mayne) (1818–1883) — 6 books
+- [Repplier, Agnes](books/R/Repplier%2C%20Agnes) (1855–1950) — 4 books
+- [Reynolds, G. W. M.](books/R/Reynolds%2C%20G.%20W.%20M) (1814–1879) — 5 books
+- [Reynolds, Joshua](books/R/Reynolds%2C%20Joshua) (1723–1792) — 1 book, 1 ★
+- [Reynolds, Stephen](books/R/Reynolds%2C%20Stephen) (1881–1919) — 1 book
+- [Rhys, John](books/R/Rhys%2C%20John) (1840–1915) — 2 books
+- [Ricardo, David](books/R/Ricardo%2C%20David) (1772–1823) — 1 book
+- [Rice, Alice Hegan](books/R/Rice%2C%20Alice%20Hegan) (1870–1942) — 1 book
+- [Richards, Laura E.](books/R/Richards%2C%20Laura%20E) (1850–1943) — 3 books
+- [Richardson, Henry Handel](books/R/Richardson%2C%20Henry%20Handel) (1870–1946) — 3 books, 3 ★
+- [Richardson, John](books/R/Richardson%2C%20John) (1796–1852) — 2 books, 1 ★
+- [Richardson, Samuel](books/R/Richardson%2C%20Samuel) (1689–1761) — 12 books, 10 ★
+- [Riddell, Charlotte](books/R/Riddell%2C%20Charlotte) (1832–1906) — 3 books
+- [Ridge, Lola](books/R/Ridge%2C%20Lola) (1873–1941) — 2 books
+- [Riggs, Lynn](books/R/Riggs%2C%20Lynn) (1899–1954) — 1 book
+- [Rihani, Ameen](books/R/Rihani%2C%20Ameen) (1876–1940) — 1 book
+- [Riis, Jacob](books/R/Riis%2C%20Jacob) (1849–1914) — 6 books, 1 ★
+- [Riley, James Whitcomb](books/R/Riley%2C%20James%20Whitcomb) (1849–1916) — 9 books, 1 ★
+- [Ritchie, Anne Thackeray](books/R/Ritchie%2C%20Anne%20Thackeray) (1837–1919) — 2 books
+- [Rivers, W. H. R.](books/R/Rivers%2C%20W.%20H.%20R) (1864–1922) — 1 book
+- [Robert, Henry M.](books/R/Robert%2C%20Henry%20M) (1837–1923) — 1 book
+- [Roberts, Charles G. D.](books/R/Roberts%2C%20Charles%20G.%20D) (1860–1943) — 16 books, 1 ★
+- [Roberts, Elizabeth Madox](books/R/Roberts%2C%20Elizabeth%20Madox) (1881–1941) — 3 books
+- [Roberts, Theodore Goodridge](books/R/Roberts%2C%20Theodore%20Goodridge) (1877–1953) — 1 book
+- [Robertson, Morgan](books/R/Robertson%2C%20Morgan) (1861–1915) — 1 book
+- [Robins, Elizabeth](books/R/Robins%2C%20Elizabeth) (1862–1952) — 5 books, 1 ★
+- [Robinson, A. Mary F.](books/R/Robinson%2C%20A.%20Mary%20F) (1857–1944) — 2 books
+- [Robinson, Edwin Arlington](books/R/Robinson%2C%20Edwin%20Arlington) (1869–1935) — 7 books, 1 ★
+- [Robinson, Mary](books/R/Robinson%2C%20Mary) (1758–1800) — 2 books
+- [Robison, John](books/R/Robison%2C%20John) (1739–1805) — 1 book
+- [Roby, John](books/R/Roby%2C%20John) (1793–1850) — 2 books
+- [Roche, Regina Maria](books/R/Roche%2C%20Regina%20Maria) (-1845) — 1 book
+- [Rochester, John Wilmot, Earl of](books/R/Rochester%2C%20John%20Wilmot%2C%20Earl%20of) (1647–1680) — 1 book
+- [Roe, E. P.](books/R/Roe%2C%20E.%20P) (1838–1888) — 1 book
+- [Rogers, Robert](books/R/Rogers%2C%20Robert) (1731–1795) — 1 book
+- [Rogers, Samuel](books/R/Rogers%2C%20Samuel) (1763–1855) — 1 book
+- [Rogers, Will](books/R/Rogers%2C%20Will) (1879–1935) — 1 book
+- [Rogers, Woodes](books/R/Rogers%2C%20Woodes) (-1732) — 1 book
+- [Roget, Peter Mark](books/R/Roget%2C%20Peter%20Mark) (1779–1869) — 1 book, 1 ★
+- [Rolfe, Frederick](books/R/Rolfe%2C%20Frederick) (1860–1913) — 2 books, 1 ★
+- [Rolle, Richard](books/R/Rolle%2C%20Richard) (-1349) — 1 book
+- [Rolleston, T. W.](books/R/Rolleston%2C%20T.%20W) (1857–1920) — 3 books, 1 ★
+- [Roosevelt, Theodore](books/R/Roosevelt%2C%20Theodore) (1858–1919) — 19 books, 2 ★
+- [Ros, Amanda McKittrick](books/R/Ros%2C%20Amanda%20McKittrick) (1860–1939) — 1 book
+- [Roscoe, William](books/R/Roscoe%2C%20William) (1753–1831) — 1 book
+- [Rosenberg, Isaac](books/R/Rosenberg%2C%20Isaac) (1890–1918) — 1 book, 1 ★
+- [Rosenfeld, Paul](books/R/Rosenfeld%2C%20Paul) (1890–1946) — 1 book
+- [Rossetti, Christina](books/R/Rossetti%2C%20Christina) (1830–1894) — 5 books, 2 ★
+- [Rossetti, Dante Gabriel](books/R/Rossetti%2C%20Dante%20Gabriel) (1828–1882) — 2 books, 1 ★
+- [Rossetti, William Michael](books/R/Rossetti%2C%20William%20Michael) (1829–1919) — 2 books
+- [Rowe, Nicholas](books/R/Rowe%2C%20Nicholas) (1674–1718) — 2 books
+- [Rowlandson, Mary](books/R/Rowlandson%2C%20Mary) (-1711) — 1 book, 1 ★
+- [Rowson, Susanna](books/R/Rowson%2C%20Susanna) (1762–1824) — 1 book
+- [Royce, Josiah](books/R/Royce%2C%20Josiah) (1855–1916) — 1 book
+- [Rudd, Steele](books/R/Rudd%2C%20Steele) (1868–1935) — 1 book, 1 ★
+- [Ruskin, John](books/R/Ruskin%2C%20John) (1819–1900) — 46 books, 13 ★
+- [Russell, W. Clark](books/R/Russell%2C%20W.%20Clark) (1844–1911) — 7 books
+- [Russell, William Howard](books/R/Russell%2C%20William%20Howard) (1820–1907) — 3 books
+- [Rutherford, Mark](books/R/Rutherford%2C%20Mark) — 9 books, 2 ★
+- [Rutherford, Samuel](books/R/Rutherford%2C%20Samuel) (-1661) — 1 book
+- [Rymer, James Malcolm](books/R/Rymer%2C%20James%20Malcolm) (-1884) — 3 books
+
+## [S](indexes/authors/S.md)
+
+- [Sabatini, Rafael](books/S/Sabatini%2C%20Rafael) (1875–1950) — 17 books, 3 ★
+- [Saintsbury, George](books/S/Saintsbury%2C%20George) (1845–1933) — 14 books
+- [Saki](books/S/Saki) (1870–1916) — 9 books, 2 ★
+- [Sala, George Augustus](books/S/Sala%2C%20George%20Augustus) (1828–1895) — 4 books
+- [Saltus, Edgar](books/S/Saltus%2C%20Edgar) (1855–1921) — 3 books
+- [Sancho, Ignatius](books/S/Sancho%2C%20Ignatius) (1729–1780) — 1 book
+- [Sangster, Charles](books/S/Sangster%2C%20Charles) (1822–1893) — 1 book
+- [Santayana, George](books/S/Santayana%2C%20George) (1863–1952) — 12 books, 5 ★
+- [Sapir, Edward](books/S/Sapir%2C%20Edward) (1884–1939) — 1 book, 1 ★
+- [Sapper](books/S/Sapper) — 2 books
+- [Sargent, Epes](books/S/Sargent%2C%20Epes) (1813–1880) — 1 book
+- [Saunders, Marshall](books/S/Saunders%2C%20Marshall) (1861–1947) — 1 book
+- [Schoolcraft, Henry Rowe](books/S/Schoolcraft%2C%20Henry%20Rowe) (1793–1864) — 4 books
+- [Schreiner, Olive](books/S/Schreiner%2C%20Olive) (1855–1920) — 7 books, 2 ★
+- [Scot, Reginald](books/S/Scot%2C%20Reginald) (-1599) — 1 book
+- [Scott, Duncan Campbell](books/S/Scott%2C%20Duncan%20Campbell) (1862–1947) — 4 books
+- [Scott, Michael](books/S/Scott%2C%20Michael) (1789–1835) — 3 books
+- [Scott, Robert Falcon](books/S/Scott%2C%20Robert%20Falcon) (1868–1912) — 1 book, 1 ★
+- [Scott, Sarah](books/S/Scott%2C%20Sarah) (1723–1795) — 1 book
+- [Scott, Walter](books/S/Scott%2C%20Walter) (1771–1832) — 41 books, 10 ★
+- [Scully, W. C.](books/S/Scully%2C%20W.%20C) (1855–1943) — 2 books
+- [Seacole, Mary](books/S/Seacole%2C%20Mary) (1805–1881) — 1 book, 1 ★
+- [Sedgwick, Anne Douglas](books/S/Sedgwick%2C%20Anne%20Douglas) (1873–1935) — 2 books
+- [Sedgwick, Catharine Maria](books/S/Sedgwick%2C%20Catharine%20Maria) (1789–1867) — 2 books
+- [Seebohm, Frederic](books/S/Seebohm%2C%20Frederic) (1833–1912) — 1 book
+- [Seeger, Alan](books/S/Seeger%2C%20Alan) (1888–1916) — 1 book
+- [Serviss, Garrett P.](books/S/Serviss%2C%20Garrett%20P) (1851–1929) — 3 books
+- [Seton, Ernest Thompson](books/S/Seton%2C%20Ernest%20Thompson) (1860–1946) — 5 books, 1 ★
+- [Seward, Anna](books/S/Seward%2C%20Anna) (1742–1809) — 1 book
+- [Sewell, Anna](books/S/Sewell%2C%20Anna) (1820–1878) — 1 book, 1 ★
+- [Sewell, Elizabeth Missing](books/S/Sewell%2C%20Elizabeth%20Missing) (1815–1906) — 1 book
+- [Seymour, St. John D.](books/S/Seymour%2C%20St.%20John%20D) (1880–1950) — 1 book
+- [Shackleton, Ernest](books/S/Shackleton%2C%20Ernest) (1874–1922) — 1 book, 1 ★
+- [Shakespeare, William](books/S/Shakespeare%2C%20William) (1564–1616) — 47 books, 23 ★
+- [Shanks, Edward](books/S/Shanks%2C%20Edward) (1892–1953) — 2 books
+- [Sharp, Evelyn](books/S/Sharp%2C%20Evelyn) (1869–1955) — 1 book
+- [Shaw, Anna Howard](books/S/Shaw%2C%20Anna%20Howard) (1847–1919) — 1 book
+- [Shaw, Bernard](books/S/Shaw%2C%20Bernard) (1856–1950) — 45 books, 15 ★
+- [Sheehan, Patrick Augustine](books/S/Sheehan%2C%20Patrick%20Augustine) (1852–1913) — 1 book
+- [Sheldon, Charles M.](books/S/Sheldon%2C%20Charles%20M) (1857–1946) — 1 book
+- [Shelley, Mary](books/S/Shelley%2C%20Mary) (1797–1851) — 20 books, 2 ★
+- [Shelley, Percy Bysshe](books/S/Shelley%2C%20Percy%20Bysshe) (1792–1822) — 5 books, 2 ★
+- [Sheppard, Elizabeth Sara](books/S/Sheppard%2C%20Elizabeth%20Sara) (1830–1862) — 2 books
+- [Sheridan, Frances](books/S/Sheridan%2C%20Frances) (1724–1766) — 1 book
+- [Sheridan, Philip H.](books/S/Sheridan%2C%20Philip%20H) (1831–1888) — 1 book
+- [Sheridan, Richard Brinsley](books/S/Sheridan%2C%20Richard%20Brinsley) (1751–1816) — 5 books, 3 ★
+- [Sherman, William T.](books/S/Sherman%2C%20William%20T) (1820–1891) — 1 book
+- [Sherwood, Mary Martha](books/S/Sherwood%2C%20Mary%20Martha) (1775–1851) — 1 book
+- [Shiel, M. P.](books/S/Shiel%2C%20M.%20P) (1865–1947) — 5 books, 1 ★
+- [Shirley, James](books/S/Shirley%2C%20James) (1596–1666) — 1 book
+- [Shorter, Clement K.](books/S/Shorter%2C%20Clement%20K) (1857–1926) — 1 book
+- [Shorter, Dora Sigerson](books/S/Shorter%2C%20Dora%20Sigerson) (1866–1918) — 2 books
+- [Shorthouse, J. H.](books/S/Shorthouse%2C%20J.%20H) (1834–1903) — 3 books, 2 ★
+- [Sidgwick, Frank](books/S/Sidgwick%2C%20Frank) (1879–1939) — 3 books
+- [Sidgwick, Henry](books/S/Sidgwick%2C%20Henry) (1838–1900) — 1 book
+- [Sidney, Margaret](books/S/Sidney%2C%20Margaret) (1844–1924) — 2 books
+- [Sidney, Philip](books/S/Sidney%2C%20Philip) (1554–1586) — 3 books, 3 ★
+- [Sigourney, Lydia Huntley](books/S/Sigourney%2C%20Lydia%20Huntley) (1791–1865) — 1 book
+- [Sikes, Wirt](books/S/Sikes%2C%20Wirt) (1836–1883) — 1 book
+- [Simms, William Gilmore](books/S/Simms%2C%20William%20Gilmore) (1806–1870) — 5 books
+- [Sims, George R.](books/S/Sims%2C%20George%20R) (1847–1922) — 1 book
+- [Sinclair, Catherine](books/S/Sinclair%2C%20Catherine) (1800–1864) — 1 book
+- [Sinclair, May](books/S/Sinclair%2C%20May) (1863–1946) — 22 books, 2 ★
+- [Skeat, Walter W.](books/S/Skeat%2C%20Walter%20W) (1835–1912) — 2 books
+- [Skelton, John](books/S/Skelton%2C%20John) (-1529) — 2 books
+- [Sleeman, W. H.](books/S/Sleeman%2C%20W.%20H) (1788–1856) — 1 book
+- [Slocum, Joshua](books/S/Slocum%2C%20Joshua) (1844–1909) — 2 books, 1 ★
+- [Slosson, Annie Trumbull](books/S/Slosson%2C%20Annie%20Trumbull) (1838–1926) — 1 book
+- [Smedley, Frank](books/S/Smedley%2C%20Frank) (1818–1864) — 2 books
+- [Smiles, Samuel](books/S/Smiles%2C%20Samuel) (1812–1904) — 8 books, 1 ★
+- [Smith, Adam](books/S/Smith%2C%20Adam) (1723–1790) — 3 books, 2 ★
+- [Smith, Alexander](books/S/Smith%2C%20Alexander) (1829–1867) — 4 books
+- [Smith, Charlotte](books/S/Smith%2C%20Charlotte) (1749–1806) — 1 book
+- [Smith, F. Hopkinson](books/S/Smith%2C%20F.%20Hopkinson) (1838–1915) — 3 books
+- [Smith, Harry](books/S/Smith%2C%20Harry) (1788–1860) — 1 book
+- [Smith, Horace](books/S/Smith%2C%20Horace) (1775–1839) — 1 book
+- [Smith, John](books/S/Smith%2C%20John) (1580–1631) — 2 books
+- [Smith, Logan Pearsall](books/S/Smith%2C%20Logan%20Pearsall) (1865–1946) — 3 books
+- [Smith, Sydney](books/S/Smith%2C%20Sydney) (1771–1845) — 1 book
+- [Smith, Thorne](books/S/Smith%2C%20Thorne) (1892–1934) — 1 book
+- [Smith, Venture](books/S/Smith%2C%20Venture) (-1805) — 1 book
+- [Smollett, Tobias](books/S/Smollett%2C%20Tobias) (1721–1771) — 7 books, 3 ★
+- [Somerville and Ross](books/S/Somerville%20and%20Ross) — 14 books, 2 ★
+- [Somerville, Mary](books/S/Somerville%2C%20Mary) (1780–1872) — 2 books
+- [Sorabji, Cornelia](books/S/Sorabji%2C%20Cornelia) (1866–1954) — 2 books
+- [Sorley, Charles Hamilton](books/S/Sorley%2C%20Charles%20Hamilton) (1895–1915) — 1 book, 1 ★
+- [Southey, Robert](books/S/Southey%2C%20Robert) (1774–1843) — 18 books
+- [Southworth, E. D. E. N.](books/S/Southworth%2C%20E.%20D.%20E.%20N) (1819–1899) — 4 books
+- [Speke, John Hanning](books/S/Speke%2C%20John%20Hanning) (1827–1864) — 2 books
+- [Spence, Catherine Helen](books/S/Spence%2C%20Catherine%20Helen) (1825–1910) — 2 books
+- [Spencer, Herbert](books/S/Spencer%2C%20Herbert) (1820–1903) — 10 books
+- [Spenser, Edmund](books/S/Spenser%2C%20Edmund) (1551–1599) — 4 books, 4 ★
+- [Spofford, Harriet Prescott](books/S/Spofford%2C%20Harriet%20Prescott) (1835–1921) — 2 books
+- [Stacpoole, H. de Vere](books/S/Stacpoole%2C%20H.%20de%20Vere) (1863–1951) — 3 books
+- [Stanhope, Hester](books/S/Stanhope%2C%20Hester) (1776–1839) — 3 books
+- [Stanley, Henry M.](books/S/Stanley%2C%20Henry%20M) (1841–1904) — 6 books, 1 ★
+- [Stanley, Thomas](books/S/Stanley%2C%20Thomas) (1625–1678) — 1 book
+- [Stanton, Elizabeth Cady](books/S/Stanton%2C%20Elizabeth%20Cady) (1815–1902) — 2 books, 1 ★
+- [Stapledon, Olaf](books/S/Stapledon%2C%20Olaf) (1886–1950) — 1 book, 1 ★
+- [Stedman, Edmund Clarence](books/S/Stedman%2C%20Edmund%20Clarence) (1833–1908) — 1 book
+- [Stedman, John Gabriel](books/S/Stedman%2C%20John%20Gabriel) (1744–1797) — 2 books
+- [Steel, Flora Annie](books/S/Steel%2C%20Flora%20Annie) (1847–1929) — 10 books, 1 ★
+- [Steele, Richard](books/S/Steele%2C%20Richard) (1672–1729) — 5 books, 4 ★
+- [Steffens, Lincoln](books/S/Steffens%2C%20Lincoln) (1866–1936) — 1 book, 1 ★
+- [Stein, Gertrude](books/S/Stein%2C%20Gertrude) (1874–1946) — 4 books, 2 ★
+- [Stephen, Leslie](books/S/Stephen%2C%20Leslie) (1832–1904) — 12 books
+- [Stephens, Ann S.](books/S/Stephens%2C%20Ann%20S) (1810–1886) — 1 book
+- [Stephens, James](books/S/Stephens%2C%20James) (1882–1950) — 9 books, 3 ★
+- [Stephens, John Lloyd](books/S/Stephens%2C%20John%20Lloyd) (1805–1852) — 2 books
+- [Sterling, George](books/S/Sterling%2C%20George) (1869–1926) — 1 book
+- [Sterne, Laurence](books/S/Sterne%2C%20Laurence) (1713–1768) — 4 books, 2 ★
+- [Steuart, James](books/S/Steuart%2C%20James) (1712–1780) — 2 books
+- [Stevens, Francis](books/S/Stevens%2C%20Francis) (1883–1948) — 1 book
+- [Stevens, Wallace](books/S/Stevens%2C%20Wallace) (1879–1955) — 1 book, 1 ★
+- [Stevenson, Robert Louis](books/S/Stevenson%2C%20Robert%20Louis) (1850–1894) — 48 books, 11 ★
+- [Steward, Austin](books/S/Steward%2C%20Austin) (1794–1860) — 1 book
+- [Still, William](books/S/Still%2C%20William) (1821–1902) — 1 book
+- [Stockton, Frank R.](books/S/Stockton%2C%20Frank%20R) (1834–1902) — 11 books, 1 ★
+- [Stoddard, Elizabeth](books/S/Stoddard%2C%20Elizabeth) (1823–1902) — 3 books
+- [Stoker, Bram](books/S/Stoker%2C%20Bram) (1847–1912) — 11 books, 1 ★
+- [Stone, Louis](books/S/Stone%2C%20Louis) (1871–1935) — 1 book
+- [Stow, John](books/S/Stow%2C%20John) (-1605) — 1 book
+- [Stowe, Harriet Beecher](books/S/Stowe%2C%20Harriet%20Beecher) (1811–1896) — 25 books, 1 ★
+- [Strachey, Lytton](books/S/Strachey%2C%20Lytton) (1880–1932) — 4 books, 2 ★
+- [Stratemeyer, Edward](books/S/Stratemeyer%2C%20Edward) (1862–1930) — 1 book
+- [Stratton-Porter, Gene](books/S/Stratton-Porter%2C%20Gene) (1863–1924) — 6 books, 1 ★
+- [Stretton, Hesba](books/S/Stretton%2C%20Hesba) (1832–1911) — 2 books
+- [Stringer, Arthur](books/S/Stringer%2C%20Arthur) (1874–1950) — 3 books
+- [Strunk, William](books/S/Strunk%2C%20William) (1869–1946) — 1 book, 1 ★
+- [Strutt, Joseph](books/S/Strutt%2C%20Joseph) (1749–1802) — 1 book
+- [Stuart, John McDouall](books/S/Stuart%2C%20John%20McDouall) (1815–1866) — 1 book
+- [Stuart, Ruth McEnery](books/S/Stuart%2C%20Ruth%20McEnery) (1856–1917) — 1 book
+- [Stukeley, William](books/S/Stukeley%2C%20William) (1687–1765) — 2 books
+- [Sturgis, Howard Overing](books/S/Sturgis%2C%20Howard%20Overing) (1855–1920) — 2 books
+- [Sturt, Charles](books/S/Sturt%2C%20Charles) (1795–1869) — 2 books
+- [Sturt, George](books/S/Sturt%2C%20George) (1863–1927) — 2 books, 1 ★
+- [Sui Sin Far](books/S/Sui%20Sin%20Far) (1865–1914) — 1 book, 1 ★
+- [Summers, Montague](books/S/Summers%2C%20Montague) (1880–1948) — 1 book
+- [Sumner, William Graham](books/S/Sumner%2C%20William%20Graham) (1840–1910) — 3 books, 1 ★
+- [Surtees, R. S.](books/S/Surtees%2C%20R.%20S) (1805–1864) — 3 books, 2 ★
+- [Sutro, Alfred](books/S/Sutro%2C%20Alfred) (1863–1933) — 2 books
+- [Swift, Jonathan](books/S/Swift%2C%20Jonathan) (1667–1745) — 15 books, 8 ★
+- [Swinburne, Algernon Charles](books/S/Swinburne%2C%20Algernon%20Charles) (1837–1909) — 26 books, 4 ★
+- [Symonds, John Addington](books/S/Symonds%2C%20John%20Addington) (1840–1893) — 14 books
+- [Symons, Arthur](books/S/Symons%2C%20Arthur) (1865–1945) — 10 books, 1 ★
+- [Synge, J. M.](books/S/Synge%2C%20J.%20M) (1871–1909) — 9 books, 5 ★
+- [Syrett, Netta](books/S/Syrett%2C%20Netta) (1865–1943) — 1 book
+
+## [T](indexes/authors/T.md)
+
+- [Tabb, John B.](books/T/Tabb%2C%20John%20B) (1845–1909) — 1 book
+- [Tagore, Rabindranath](books/T/Tagore%2C%20Rabindranath) (1861–1941) — 19 books, 8 ★
+- [Tanner, John](books/T/Tanner%2C%20John) (-1847) — 1 book
+- [Tarbell, Ida](books/T/Tarbell%2C%20Ida) (1857–1944) — 5 books, 1 ★
+- [Tarkington, Booth](books/T/Tarkington%2C%20Booth) (1869–1946) — 26 books, 3 ★
+- [Tautphoeus, Jemima von](books/T/Tautphoeus%2C%20Jemima%20von) (1807–1893) — 1 book
+- [Taylor, Ann and Jane](books/T/Taylor%2C%20Ann%20and%20Jane) (1783–1824) — 1 book
+- [Taylor, Bayard](books/T/Taylor%2C%20Bayard) (1825–1878) — 4 books
+- [Taylor, Frederick Winslow](books/T/Taylor%2C%20Frederick%20Winslow) (1856–1915) — 1 book
+- [Taylor, Jane](books/T/Taylor%2C%20Jane) (1782–1866) — 1 book
+- [Taylor, John](books/T/Taylor%2C%20John) (1580–1653) — 1 book
+- [Taylor, Philip Meadows](books/T/Taylor%2C%20Philip%20Meadows) (1808–1876) — 6 books, 1 ★
+- [Taylor, Richard](books/T/Taylor%2C%20Richard) (1826–1879) — 1 book
+- [Taylor, Tom](books/T/Taylor%2C%20Tom) (1817–1880) — 2 books
+- [Teasdale, Sara](books/T/Teasdale%2C%20Sara) (1884–1933) — 5 books
+- [Tench, Watkin](books/T/Tench%2C%20Watkin) (-1833) — 2 books, 2 ★
+- [Tennyson, Alfred](books/T/Tennyson%2C%20Alfred) (1809–1892) — 9 books, 5 ★
+- [Terhune, Albert Payson](books/T/Terhune%2C%20Albert%20Payson) (1872–1942) — 1 book
+- [Terry, Ellen](books/T/Terry%2C%20Ellen) (1847–1928) — 1 book
+- [Thackeray, William Makepeace](books/T/Thackeray%2C%20William%20Makepeace) (1811–1863) — 27 books, 6 ★
+- [Thanet, Octave](books/T/Thanet%2C%20Octave) (1850–1934) — 1 book
+- [Thaxter, Celia](books/T/Thaxter%2C%20Celia) (1835–1894) — 2 books
+- [Theobald, Lewis](books/T/Theobald%2C%20Lewis) (1688–1744) — 1 book
+- [Thomas, Edward](books/T/Thomas%2C%20Edward) (1878–1917) — 11 books, 4 ★
+- [Thomas, J. J.](books/T/Thomas%2C%20J.%20J) (1840–1889) — 1 book, 1 ★
+- [Thomason, John W.](books/T/Thomason%2C%20John%20W) (1893–1944) — 1 book
+- [Thompson, D'Arcy Wentworth](books/T/Thompson%2C%20D%27Arcy%20Wentworth) (1860–1948) — 1 book, 1 ★
+- [Thompson, Daniel Pierce](books/T/Thompson%2C%20Daniel%20Pierce) (1795–1868) — 1 book
+- [Thompson, Francis](books/T/Thompson%2C%20Francis) (1859–1907) — 5 books, 1 ★
+- [Thompson, Maurice](books/T/Thompson%2C%20Maurice) (1844–1901) — 1 book
+- [Thomson, Edward William](books/T/Thomson%2C%20Edward%20William) (1849–1924) — 1 book
+- [Thomson, James (B.V.)](books/T/Thomson%2C%20James%20%28B.V.%29) (1834–1882) — 2 books, 1 ★
+- [Thoreau, Henry David](books/T/Thoreau%2C%20Henry%20David) (1817–1862) — 11 books, 3 ★
+- [Thurman, Wallace](books/T/Thurman%2C%20Wallace) (1902–1934) — 2 books
+- [Thurston, E. Temple](books/T/Thurston%2C%20E.%20Temple) (1879–1933) — 1 book
+- [Thurston, Katherine Cecil](books/T/Thurston%2C%20Katherine%20Cecil) (1875–1911) — 1 book
+- [Tickell, Richard](books/T/Tickell%2C%20Richard) (1751–1793) — 1 book
+- [Ticknor, George](books/T/Ticknor%2C%20George) (1791–1871) — 3 books
+- [Tietjens, Eunice](books/T/Tietjens%2C%20Eunice) (1884–1944) — 1 book
+- [Timrod, Henry](books/T/Timrod%2C%20Henry) (1828–1867) — 1 book
+- [Torrence, Ridgely](books/T/Torrence%2C%20Ridgely) (1875–1950) — 1 book
+- [Tourgée, Albion W.](books/T/Tourgee%2C%20Albion%20W) (1838–1905) — 1 book
+- [Traherne, Thomas](books/T/Traherne%2C%20Thomas) (-1674) — 1 book
+- [Traill, Catharine Parr](books/T/Traill%2C%20Catharine%20Parr) (1802–1899) — 3 books
+- [Trench, Herbert](books/T/Trench%2C%20Herbert) (1865–1923) — 1 book
+- [Trench, Richard Chenevix](books/T/Trench%2C%20Richard%20Chenevix) (1807–1886) — 3 books
+- [Tressell, Robert](books/T/Tressell%2C%20Robert) (1870–1911) — 1 book, 1 ★
+- [Trevelyan, George Otto](books/T/Trevelyan%2C%20George%20Otto) (1838–1928) — 2 books
+- [Trollope, Anthony](books/T/Trollope%2C%20Anthony) (1815–1882) — 65 books, 16 ★
+- [Trollope, Frances](books/T/Trollope%2C%20Frances) (1780–1863) — 7 books, 1 ★
+- [Trollope, Thomas Adolphus](books/T/Trollope%2C%20Thomas%20Adolphus) (1810–1892) — 2 books
+- [Trotter, Catharine](books/T/Trotter%2C%20Catharine) (1679–1749) — 1 book
+- [Trowbridge, J. T.](books/T/Trowbridge%2C%20J.%20T) (1827–1916) — 1 book
+- [Tucker, George](books/T/Tucker%2C%20George) (1775–1861) — 1 book
+- [Turner, Frederick Jackson](books/T/Turner%2C%20Frederick%20Jackson) (1861–1932) — 1 book, 1 ★
+- [Turner, Nat](books/T/Turner%2C%20Nat) (-1831) — 1 book
+- [Turner, W. J.](books/T/Turner%2C%20W.%20J) (1884–1946) — 2 books
+- [Tusser, Thomas](books/T/Tusser%2C%20Thomas) (-1580) — 1 book
+- [Twain, Mark](books/T/Twain%2C%20Mark) (1835–1910) — 56 books, 15 ★
+- [Tyler, Royall](books/T/Tyler%2C%20Royall) (1757–1826) — 1 book
+- [Tylor, E. B.](books/T/Tylor%2C%20E.%20B) (1832–1917) — 4 books
+- [Tynan, Katharine](books/T/Tynan%2C%20Katharine) (1861–1931) — 3 books
+- [Tyndall, John](books/T/Tyndall%2C%20John) (1820–1893) — 6 books
+
+## [U](indexes/authors/U.md)
+
+- [Udall, Nicholas](books/U/Udall%2C%20Nicholas) (1505–1556) — 1 book
+- [Underhill, Evelyn](books/U/Underhill%2C%20Evelyn) (1875–1941) — 3 books
+- [Upton, Bertha](books/U/Upton%2C%20Bertha) (1849–1912) — 1 book
+
+## [V](indexes/authors/V.md)
+
+- [Vachell, Horace Annesley](books/V/Vachell%2C%20Horace%20Annesley) (1861–1955) — 1 book
+- [Van Dine, S. S.](books/V/Van%20Dine%2C%20S.%20S) (1888–1939) — 5 books
+- [Van Doren, Carl](books/V/Van%20Doren%2C%20Carl) (1885–1950) — 3 books
+- [van Dyke, Henry](books/V/van%20Dyke%2C%20Henry) (1852–1933) — 4 books
+- [Van Loon, Hendrik Willem](books/V/Van%20Loon%2C%20Hendrik%20Willem) (1882–1944) — 2 books
+- [Vanbrugh, John](books/V/Vanbrugh%2C%20John) (1664–1726) — 2 books
+- [Vaughan, Henry](books/V/Vaughan%2C%20Henry) (1621–1695) — 1 book
+- [Veblen, Thorstein](books/V/Veblen%2C%20Thorstein) (1857–1929) — 4 books, 1 ★
+- [Victoria, Queen](books/V/Victoria%2C%20Queen) (1819–1901) — 5 books
+- [Vivekananda, Swami](books/V/Vivekananda%2C%20Swami) (1863–1902) — 1 book
+- [von Arnim, Elizabeth](books/V/von%20Arnim%2C%20Elizabeth) (1866–1941) — 16 books, 3 ★
+
+## [W](indexes/authors/W.md)
+
+- [Waite, Arthur Edward](books/W/Waite%2C%20Arthur%20Edward) (1857–1942) — 1 book
+- [Walker, David](books/W/Walker%2C%20David) (-1830) — 1 book
+- [Wallace, Alfred Russel](books/W/Wallace%2C%20Alfred%20Russel) (1823–1913) — 8 books, 2 ★
+- [Wallace, Edgar](books/W/Wallace%2C%20Edgar) (1875–1932) — 11 books
+- [Wallace, Lew](books/W/Wallace%2C%20Lew) (1827–1905) — 4 books, 1 ★
+- [Wallas, Graham](books/W/Wallas%2C%20Graham) (1858–1932) — 1 book
+- [Waller, Edmund](books/W/Waller%2C%20Edmund) (1606–1687) — 1 book
+- [Walpole, Horace](books/W/Walpole%2C%20Horace) (1717–1797) — 15 books, 5 ★
+- [Walpole, Hugh](books/W/Walpole%2C%20Hugh) (1884–1941) — 18 books
+- [Walter, Eugene](books/W/Walter%2C%20Eugene) (1874–1941) — 1 book
+- [Walton, Izaak](books/W/Walton%2C%20Izaak) (1593–1683) — 4 books, 1 ★
+- [Walton, Mrs. O. F.](books/W/Walton%2C%20Mrs.%20O.%20F) (1849–1939) — 1 book
+- [Ward, Artemus](books/W/Ward%2C%20Artemus) (1834–1867) — 1 book
+- [Ward, Mrs. Humphry](books/W/Ward%2C%20Mrs.%20Humphry) (1851–1920) — 21 books, 1 ★
+- [Ware, William](books/W/Ware%2C%20William) (1797–1852) — 2 books
+- [Warner, Charles Dudley](books/W/Warner%2C%20Charles%20Dudley) (1829–1900) — 11 books
+- [Warner, Susan](books/W/Warner%2C%20Susan) (1819–1885) — 2 books
+- [Warren, Mercy Otis](books/W/Warren%2C%20Mercy%20Otis) (1728–1814) — 1 book
+- [Warren, Samuel](books/W/Warren%2C%20Samuel) (1807–1877) — 3 books
+- [Washington, Booker T.](books/W/Washington%2C%20Booker%20T) (1856–1915) — 8 books, 1 ★
+- [Washington, George](books/W/Washington%2C%20George) (1732–1799) — 1 book
+- [Watanna, Onoto](books/W/Watanna%2C%20Onoto) (1875–1954) — 6 books
+- [Waterton, Charles](books/W/Waterton%2C%20Charles) (1782–1865) — 1 book
+- [Watson, William](books/W/Watson%2C%20William) (1858–1935) — 1 book
+- [Watts, Isaac](books/W/Watts%2C%20Isaac) (1674–1748) — 3 books
+- [Watts-Dunton, Theodore](books/W/Watts-Dunton%2C%20Theodore) (1832–1914) — 2 books
+- [Weaver, Raymond M.](books/W/Weaver%2C%20Raymond%20M) (1888–1948) — 1 book
+- [Webb, Beatrice and Sidney](books/W/Webb%2C%20Beatrice%20and%20Sidney) (1859–1947) — 2 books
+- [Webb, Frank J.](books/W/Webb%2C%20Frank%20J) (1828–1894) — 1 book
+- [Webb, Mary](books/W/Webb%2C%20Mary) (1881–1927) — 2 books, 1 ★
+- [Webster, Daniel](books/W/Webster%2C%20Daniel) (1782–1852) — 1 book
+- [Webster, Jean](books/W/Webster%2C%20Jean) (1876–1916) — 4 books, 1 ★
+- [Webster, Noah](books/W/Webster%2C%20Noah) (1758–1843) — 2 books
+- [Weinbaum, Stanley G.](books/W/Weinbaum%2C%20Stanley%20G) (1902–1935) — 1 book
+- [Wells, Carolyn](books/W/Wells%2C%20Carolyn) (1862–1942) — 2 books
+- [Wells, H. G.](books/W/Wells%2C%20H.%20G) (1866–1946) — 68 books, 12 ★
+- [Wells, Ida B.](books/W/Wells%2C%20Ida%20B) (1862–1931) — 3 books, 2 ★
+- [Wesley, John](books/W/Wesley%2C%20John) (1703–1791) — 5 books
+- [Westcott, Edward Noyes](books/W/Westcott%2C%20Edward%20Noyes) (1847–1898) — 1 book
+- [Westermarck, Edvard](books/W/Westermarck%2C%20Edvard) (1862–1939) — 2 books
+- [Westmacott, Charles Molloy](books/W/Westmacott%2C%20Charles%20Molloy) (1787–1868) — 1 book
+- [Weston, Jessie L.](books/W/Weston%2C%20Jessie%20L) (1850–1928) — 2 books, 1 ★
+- [Weyman, Stanley J.](books/W/Weyman%2C%20Stanley%20J) (1855–1928) — 6 books
+- [Wharton, Edith](books/W/Wharton%2C%20Edith) (1862–1937) — 46 books, 9 ★
+- [Whately, Richard](books/W/Whately%2C%20Richard) (1787–1863) — 1 book
+- [Wheatley, Phillis](books/W/Wheatley%2C%20Phillis) (1753–1784) — 1 book, 1 ★
+- [Whewell, William](books/W/Whewell%2C%20William) (1794–1866) — 1 book
+- [Whibley, Charles](books/W/Whibley%2C%20Charles) (1859–1930) — 1 book
+- [White, Andrew Dickson](books/W/White%2C%20Andrew%20Dickson) (1832–1918) — 1 book
+- [White, Edward Lucas](books/W/White%2C%20Edward%20Lucas) (1866–1934) — 1 book
+- [White, Gilbert](books/W/White%2C%20Gilbert) (1720–1793) — 1 book, 1 ★
+- [White, Henry Kirke](books/W/White%2C%20Henry%20Kirke) (1785–1806) — 1 book
+- [White, Stewart Edward](books/W/White%2C%20Stewart%20Edward) (1873–1946) — 3 books
+- [White, Walter](books/W/White%2C%20Walter) (1893–1955) — 1 book
+- [White, William Allen](books/W/White%2C%20William%20Allen) (1868–1944) — 3 books
+- [Whitehead, Alfred North](books/W/Whitehead%2C%20Alfred%20North) (1861–1947) — 5 books, 2 ★
+- [Whiteing, Richard](books/W/Whiteing%2C%20Richard) (1840–1928) — 1 book
+- [Whitlock, Brand](books/W/Whitlock%2C%20Brand) (1869–1934) — 3 books
+- [Whitman, Walt](books/W/Whitman%2C%20Walt) (1819–1892) — 5 books, 2 ★
+- [Whittier, John Greenleaf](books/W/Whittier%2C%20John%20Greenleaf) (1807–1892) — 8 books, 1 ★
+- [Whymper, Edward](books/W/Whymper%2C%20Edward) (1840–1911) — 1 book
+- [Whyte-Melville, G. J.](books/W/Whyte-Melville%2C%20G.%20J) (1821–1878) — 5 books
+- [Wiggin, Kate Douglas](books/W/Wiggin%2C%20Kate%20Douglas) (1856–1923) — 7 books, 1 ★
+- [Wigglesworth, Michael](books/W/Wigglesworth%2C%20Michael) (1631–1705) — 1 book
+- [Wilberforce, William](books/W/Wilberforce%2C%20William) (1759–1833) — 1 book
+- [Wilcox, Ella Wheeler](books/W/Wilcox%2C%20Ella%20Wheeler) (1850–1919) — 4 books
+- [Wilde, Lady](books/W/Wilde%2C%20Lady) (1821–1896) — 2 books, 1 ★
+- [Wilde, Oscar](books/W/Wilde%2C%20Oscar) (1854–1900) — 28 books, 15 ★
+- [Wilkins, John](books/W/Wilkins%2C%20John) (1614–1672) — 1 book
+- [Williams, George Washington](books/W/Williams%2C%20George%20Washington) (1849–1891) — 2 books
+- [Williams, Margery](books/W/Williams%2C%20Margery) — 1 book, 1 ★
+- [Willis, Nathaniel Parker](books/W/Willis%2C%20Nathaniel%20Parker) (1806–1867) — 3 books
+- [Wills, William John](books/W/Wills%2C%20William%20John) (1834–1861) — 1 book
+- [Wilson, Harriet E.](books/W/Wilson%2C%20Harriet%20E) (1825–1900) — 1 book, 1 ★
+- [Wilson, Harriette](books/W/Wilson%2C%20Harriette) (1786–1846) — 1 book
+- [Wilson, Harry Leon](books/W/Wilson%2C%20Harry%20Leon) (1867–1939) — 2 books
+- [Wilson, John](books/W/Wilson%2C%20John) (1785–1854) — 3 books
+- [Wilson, Woodrow](books/W/Wilson%2C%20Woodrow) (1856–1924) — 6 books
+- [Winslow, Anna Green](books/W/Winslow%2C%20Anna%20Green) (1759–1779) — 1 book
+- [Winslow, Edward](books/W/Winslow%2C%20Edward) (1595–1655) — 1 book
+- [Winthrop, Theodore](books/W/Winthrop%2C%20Theodore) (1828–1861) — 2 books
+- [Wiseman, Nicholas](books/W/Wiseman%2C%20Nicholas) (1802–1865) — 1 book
+- [Wister, Owen](books/W/Wister%2C%20Owen) (1860–1938) — 9 books, 1 ★
+- [Wither, George](books/W/Wither%2C%20George) (1588–1667) — 1 book
+- [Wolfe, Humbert](books/W/Wolfe%2C%20Humbert) (1885–1940) — 4 books
+- [Wollstonecraft, Mary](books/W/Wollstonecraft%2C%20Mary) (1759–1797) — 9 books, 3 ★
+- [Wood, James](books/W/Wood%2C%20James) (1820–1901) — 1 book
+- [Wood, Mrs Henry](books/W/Wood%2C%20Mrs%20Henry) (1814–1887) — 11 books, 1 ★
+- [Woodberry, George Edward](books/W/Woodberry%2C%20George%20Edward) (1855–1930) — 2 books
+- [Woodson, Carter G.](books/W/Woodson%2C%20Carter%20G) (1875–1950) — 3 books
+- [Woolf, Virginia](books/W/Woolf%2C%20Virginia) (1882–1941) — 8 books, 6 ★
+- [Woolman, John](books/W/Woolman%2C%20John) (1720–1772) — 1 book, 1 ★
+- [Woolson, Constance Fenimore](books/W/Woolson%2C%20Constance%20Fenimore) (1840–1894) — 12 books, 4 ★
+- [Wordsworth, Dorothy](books/W/Wordsworth%2C%20Dorothy) (1771–1855) — 3 books, 2 ★
+- [Wordsworth, William](books/W/Wordsworth%2C%20William) (1770–1850) — 14 books, 9 ★
+- [Wren, P. C.](books/W/Wren%2C%20P.%20C) (1885–1941) — 2 books
+- [Wright, Harold Bell](books/W/Wright%2C%20Harold%20Bell) (1872–1944) — 2 books
+- [Wycherley, William](books/W/Wycherley%2C%20William) (1640–1716) — 1 book, 1 ★
+- [Wyckoff, Walter A.](books/W/Wyckoff%2C%20Walter%20A) (1865–1908) — 2 books
+- [Wycliffe, John](books/W/Wycliffe%2C%20John) (-1384) — 1 book
+- [Wylie, Elinor](books/W/Wylie%2C%20Elinor) (1885–1928) — 1 book
+
+## [Y](indexes/authors/Y.md)
+
+- [Yates, Edmund](books/Y/Yates%2C%20Edmund) (1831–1894) — 1 book
+- [Yeats, John Butler](books/Y/Yeats%2C%20John%20Butler) (1839–1922) — 2 books
+- [Yeats, W. B.](books/Y/Yeats%2C%20W.%20B) (1865–1939) — 36 books, 10 ★
+- [Yeats-Brown, Francis](books/Y/Yeats-Brown%2C%20Francis) (1886–1944) — 1 book
+- [Yogananda, Paramahansa](books/Y/Yogananda%2C%20Paramahansa) (1893–1952) — 1 book
+- [Yonge, Charlotte M.](books/Y/Yonge%2C%20Charlotte%20M) (1823–1901) — 40 books, 2 ★
+- [Young, Arthur](books/Y/Young%2C%20Arthur) (1741–1820) — 2 books
+- [Young, E. H.](books/Y/Young%2C%20E.%20H) (1880–1949) — 4 books
+- [Young, Edward](books/Y/Young%2C%20Edward) (1683–1765) — 3 books, 1 ★
+- [Young, Francis Brett](books/Y/Young%2C%20Francis%20Brett) (1884–1954) — 4 books
+- [Younghusband, Francis](books/Y/Younghusband%2C%20Francis) (1863–1942) — 1 book
+
+## [Z](indexes/authors/Z.md)
+
+- [Zangwill, Israel](books/Z/Zangwill%2C%20Israel) (1864–1926) — 15 books, 3 ★
+- [Zitkala-Ša](books/Z/Zitkala-Sa) (1876–1938) — 2 books, 1 ★
+
