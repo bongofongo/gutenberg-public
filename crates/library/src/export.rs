@@ -31,7 +31,7 @@ pub struct Manifest {
 }
 impl Manifest {
     pub fn load(dir: &Path) -> Option<Manifest> { serde_json::from_str(&std::fs::read_to_string(dir.join(MANIFEST)).ok()?).ok() }
-    fn save(&self, dir: &Path) -> Result<()> {
+    pub fn save(&self, dir: &Path) -> Result<()> {
         std::fs::write(dir.join(MANIFEST), pyjson::to_string(self, Some(1), false) + "\n")?;
         Ok(())
     }
@@ -168,7 +168,7 @@ fn registry(lib: &Library) -> Option<PathBuf> { Some(lib.git_dir().ok()?.join("i
 pub fn remembered(lib: &Library) -> Vec<PathBuf> {
     registry(lib).and_then(|p| std::fs::read_to_string(p).ok()).and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default()
 }
-fn remember(lib: &Library, dest: &Path) {
+pub fn remember(lib: &Library, dest: &Path) {
     let Some(p) = registry(lib) else { return };
     let mut all = remembered(lib);
     if !all.iter().any(|d| d == dest) {

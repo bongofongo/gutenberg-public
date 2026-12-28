@@ -265,6 +265,8 @@ library download [OPTIONS] <NAME>...
 | `--covers SET` | Take the zip with this cover set already applied: designed or original |
 | `--to FOLDER` | Folder to save into |
 | `--unzip` | Unpack the zip and delete it |
+| `--merge` | Unpack every zip into the one folder as Author/Title.epub, keeping books already there  A collection whose books are all there is not downloaded at all. The folder can then be added to with `library export` and kept current with `library sync`. |
+| `--from FOLDER` | Use zips already in this folder instead of downloading them |
 
 
 ## `library covers`

@@ -164,6 +164,15 @@ pub struct DownloadArgs {
     /// Unpack the zip and delete it
     #[arg(long)]
     pub unzip: bool,
+    /// Unpack every zip into the one folder as Author/Title.epub, keeping books already there
+    ///
+    /// A collection whose books are all there is not downloaded at all. The folder can then be
+    /// added to with `library export` and kept current with `library sync`.
+    #[arg(long)]
+    pub merge: bool,
+    /// Use zips already in this folder instead of downloading them
+    #[arg(long, value_name = "FOLDER")]
+    pub from: Option<PathBuf>,
 }
 
 #[derive(Args)]
