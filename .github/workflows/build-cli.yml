@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['crates/core/**', 'crates/library/**', 'crates/shared/**', 'Cargo.toml', 'Cargo.lock']
+    paths: ['crates/core/**', 'crates/library/**', 'crates/shared/**', 'Cargo.toml', 'Cargo.lock', '.github/workflows/build-cli.yml']
 permissions:
   contents: write
 jobs:
@@ -18,7 +18,7 @@ jobs:
           - { os: ubuntu-latest, asset: library-linux-x86_64, bin: library }
           - { os: ubuntu-24.04-arm, asset: library-linux-aarch64, bin: library }
           - { os: macos-latest, asset: library-macos-arm64, bin: library }
-          - { os: macos-13, asset: library-macos-x86_64, bin: library }
+          - { os: macos-latest, asset: library-macos-x86_64, bin: library, target: x86_64-apple-darwin }
           - { os: windows-latest, asset: library-windows-x86_64.exe, bin: library.exe }
     runs-on: ${{ matrix.os }}
     steps:
@@ -28,7 +28,18 @@ jobs:
           sparse-checkout: |
             /*
             !/books/
-      - run: cargo build --release --locked -p library
+      - name: Build
+        shell: bash
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          if [ -n "$TARGET" ]; then
+            rustup target add "$TARGET"
+            cargo build --release --locked -p library --target "$TARGET"
+            mkdir -p target/release && cp "target/$TARGET/release/${{ matrix.bin }}" target/release/
+          else
+            cargo build --release --locked -p library
+          fi
       - name: Attach to the release
         shell: bash
         env:
