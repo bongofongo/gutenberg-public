@@ -49,6 +49,7 @@ h1{font-size:28px;margin:0 0 6px;text-wrap:balance} h2{font-size:19px;margin:30p
 .cover.fit img{object-fit:contain}
 .ph{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:12px 10px;color:#fff;font-family:"Iowan Old Style",Palatino,Georgia,serif}
 .ph b{font-size:15px;line-height:1.2;overflow-wrap:anywhere} .ph span{font-size:12px;opacity:.85}
+.have{position:absolute;right:6px;top:6px;width:20px;height:20px;border-radius:50%;background:#2f7d4f;color:#fff;font:700 12px/20px system-ui;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.3)}
 .tag{position:absolute;left:6px;bottom:6px;background:var(--accent);color:var(--accent-ink);font:600 10px system-ui;border-radius:3px;padding:1px 5px}
 .book .t{margin-top:7px;font-weight:600;font-size:13.5px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .book .a{color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -165,10 +166,10 @@ function drawSet() {
     <b>Copy to a folder on this computer</b><input type="text" id="to" placeholder="/Volumes/KOBOeReader/Books" value="${esc(localStorage.folder || '')}">
     <label><input type="checkbox" id="flat"> one folder, “Author - Title.epub”</label><div class="bar"><button class="btn primary" id="go">Copy</button><span class="note">Only what changed is copied next time.</span></div></div></span>
   ${set.mine ? '<button class="btn" id="dellist">Delete this list</button>' : ''}
-  <span class="note">${mb(books.reduce((n, b) => n + b.bytes, 0))} · ${changed} of ${books.length} get a different cover with this set</span></div>
+  <span class="note">${mb(books.reduce((n, b) => n + b.bytes, 0))} · ${changed} of ${books.length} get a different cover with this set${home.partial ? ` · ${books.filter(b => b.here).length} of ${books.length} already downloaded` : ''}</span></div>
   ${us ? `<label class="note"><input type="checkbox" id="ww" ${onlyWorld ? 'checked' : ''}> Leave out the ${us} still in copyright where terms run 70 years from the author’s death (all are public domain in the USA)</label><br>` : ''}
   <span class="cmd">library export ${esc(set.command)}${onlyWorld ? ' --worldwide' : ''} --to FOLDER --covers ${style()}</span>
-  <div class="grid">` + books.map(b => `<div class="book" data-id="${b.id}" title="${esc(b.note || b.about)}"><div class="cover">${coverHtml(b, usedKey(b))}${b.pick ? '<span class="tag">your pick</span>' : ''}</div>
+  <div class="grid">` + books.map(b => `<div class="book" data-id="${b.id}" title="${esc(b.note || b.about)}"><div class="cover">${coverHtml(b, usedKey(b))}${b.pick ? '<span class="tag">your pick</span>' : ''}${home.partial && b.here ? '<span class="have" title="Already downloaded">✓</span>' : ''}</div>
     <div class="t">${esc(b.title)}</div><div class="a">${esc(b.author)} · ${b.year}</div></div>`).join('') + '</div>';
   if (!books.length) h += '<p class="note">No books here.</p>';
   main.innerHTML = h;

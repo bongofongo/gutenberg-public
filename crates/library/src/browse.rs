@@ -48,18 +48,24 @@ pub fn show(ctx: &Ctx, sel: &Select) -> Result<()> {
         let col = match s { library_core::lists::Selector::Name(n) => cols.get(n), _ => None };
         if ctx.json {
             out.push(json!({"selection": s.describe(), "title": col.map(|c| &c.title), "description": col.map(|c| &c.description),
-                            "books": bs.iter().map(|b| { let mut v = serde_json::to_value(b).unwrap(); v["collection_note"] = json!(col.and_then(|c| c.note(b.id))); v }).collect::<Vec<_>>()}));
+                            "books": bs.iter().map(|b| { let mut v = serde_json::to_value(b).unwrap(); v["collection_note"] = json!(col.and_then(|c| c.note(b.id))); v["downloaded"] = json!(ctx.lib.path(&b.path).exists()); v }).collect::<Vec<_>>()}));
             continue;
         }
         match col {
             Some(c) => say!("{} — {}\n{}\n", bold(&c.slug), c.title, c.description),
             None => say!("Books matching {}\n", s.describe()),
         }
+        // in a partial clone, mark what is already downloaded
+        let partial = ctx.lib.is_sparse();
+        let here = |b: &Book| partial && ctx.lib.path(&b.path).exists();
         for b in &bs {
-            say!("  {} — {} ({}){}", b.author, b.full_title(), b.year, dim(&format!("  #{}", b.id)));
+            say!("{} {} — {} ({}){}", if here(b) { "✓" } else { " " }, b.author, b.full_title(), b.year, dim(&format!("  #{}", b.id)));
             if let Some(n) = col.and_then(|c| c.note(b.id)) { say!("      {n}"); }
         }
+        let have: Vec<_> = bs.iter().filter(|b| here(b)).collect();
         say!("\n{}, {}", plural(bs.len(), "book"), mb(bs.iter().map(|b| b.bytes).sum()));
+        if partial && have.len() == bs.len() { say!("All downloaded (✓)."); }
+        else if partial { say!("{} already downloaded (✓); {} more to get, {}.", have.len(), bs.len() - have.len(), mb(bs.iter().filter(|b| !here(b)).map(|b| b.bytes).sum())); }
     }
     if ctx.json { crate::out::json(&out); }
     Ok(())

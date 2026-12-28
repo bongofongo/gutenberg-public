@@ -96,6 +96,15 @@ impl Filters {
     }
 }
 
+#[derive(Args, Clone, Default, Debug)]
+pub struct GetArgs {
+    #[command(flatten)]
+    pub sel: Select,
+    /// Say what would be downloaded or removed, and change nothing
+    #[arg(long)]
+    pub dry_run: bool,
+}
+
 /// Which books: collection names and/or a filter.
 #[derive(Args, Clone, Default, Debug)]
 pub struct Select {
@@ -261,9 +270,11 @@ enum Cmd {
         book: Vec<String>,
     },
     /// Download books into books/ (adds to what you have)
-    Get(Select),
+    Get(GetArgs),
     /// Remove books from books/ again
-    Drop(Select),
+    ///
+    /// A book that another selection you have kept still needs stays; the command says which.
+    Drop(GetArgs),
     /// What you have chosen so far
     Status,
     /// Remove all books (indexes and collections stay)
@@ -362,8 +373,8 @@ fn run(cli: Cli) -> Result<()> {
         Cmd::Show(sel) => browse::show(&ctx, &sel),
         Cmd::Search { words, filters, limit } => browse::search_cmd(&ctx, &words, &filters, limit),
         Cmd::Info { book } => browse::info(&ctx, &book),
-        Cmd::Get(sel) => checkout::get(&ctx, &sel, false),
-        Cmd::Drop(sel) => checkout::get(&ctx, &sel, true),
+        Cmd::Get(a) => checkout::get(&ctx, &a.sel, false, a.dry_run),
+        Cmd::Drop(a) => checkout::get(&ctx, &a.sel, true, a.dry_run),
         Cmd::Status => checkout::status(&ctx),
         Cmd::None => checkout::none(&ctx),
         Cmd::All => checkout::all(&ctx),

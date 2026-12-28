@@ -270,7 +270,7 @@ fn handle(app: &App, rq: Request) -> Reply {
     let answer: Result<Reply> = (|| {
         Ok(match path.as_str() {
             "/" => reply(PAGE, "text/html; charset=utf-8", 200),
-            "/api/home" => { let mut v = app.home(); v["local"] = json!(local); ok_json(&v) }
+            "/api/home" => { let mut v = app.home(); v["local"] = json!(local); v["partial"] = json!(app.lib.is_sparse()); ok_json(&v) }
             "/api/set" => ok_json(&app.set(&q)?),
             "/api/search" => ok_json(&app.find(&q)?),
             "/thumb" | "/img" => {

@@ -132,11 +132,14 @@ library get [OPTIONS] [NAME]...
 | `--until YEAR` | First published in YEAR or earlier |
 | `--id N[,N...]` | Project Gutenberg ebook numbers |
 | `--worldwide` | Only books in the public domain under life-plus-70 terms as well as in the USA (every catalogued creator died by 1955) |
+| `--dry-run` | Say what would be downloaded or removed, and change nothing |
 
 
 ## `library drop`
 
 Remove books from books/ again
+
+A book that another selection you have kept still needs stays; the command says which.
 
 ```
 library drop [OPTIONS] [NAME]...
@@ -154,6 +157,7 @@ library drop [OPTIONS] [NAME]...
 | `--until YEAR` | First published in YEAR or earlier |
 | `--id N[,N...]` | Project Gutenberg ebook numbers |
 | `--worldwide` | Only books in the public domain under life-plus-70 terms as well as in the USA (every catalogued creator died by 1955) |
+| `--dry-run` | Say what would be downloaded or removed, and change nothing |
 
 
 ## `library status`

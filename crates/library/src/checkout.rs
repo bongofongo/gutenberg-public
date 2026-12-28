@@ -4,6 +4,7 @@ use crate::{say, Ctx, Select};
 use anyhow::{bail, Result};
 use library_core::lists::{Collections, Resolver, Selector};
 use library_core::{mb, pyjson, Library};
+use std::collections::HashSet;
 
 fn state_path(lib: &Library) -> Result<std::path::PathBuf> { Ok(lib.git_dir()?.join("info").join("library-selection.json")) }
 pub fn load_state(lib: &Library) -> Result<Vec<Selector>> {
@@ -16,7 +17,10 @@ fn save_state(lib: &Library, sel: &[Selector]) -> Result<()> {
     Ok(())
 }
 
-pub fn get(ctx: &Ctx, sel: &Select, remove: bool) -> Result<()> {
+/// The names of the selections, for a sentence.
+fn named(sel: &[&Selector]) -> String { sel.iter().map(|s| s.describe()).collect::<Vec<_>>().join(", ") }
+
+pub fn get(ctx: &Ctx, sel: &Select, remove: bool, dry_run: bool) -> Result<()> {
     let (books, cols) = (ctx.lib.books()?, Collections::load(&ctx.lib)?);
     let r = Resolver::new(&books);
     let selectors = sel.selectors(&cols, true)?;
@@ -27,17 +31,40 @@ pub fn get(ctx: &Ctx, sel: &Select, remove: bool) -> Result<()> {
         return Ok(());
     }
     let mut state = load_state(&ctx.lib)?;
-    for s in selectors {
-        if remove {
-            match state.iter().position(|x| *x == s) { Some(i) => { state.remove(i); } None => say!("({} was not selected)", s.describe()) }
-        } else if !state.contains(&s) {
-            state.push(s);
-        }
-    }
     // a collection that has since been renamed or removed must not make the whole selection unusable
     state.retain(|s| match s { Selector::Name(n) => { let ok = cols.get(n).is_some(); if !ok { eprintln!("(dropping {n}: there is no such collection any more)"); } ok } _ => true });
+    let before: HashSet<u32> = r.resolve(&state, &cols)?.iter().map(|b| b.id).collect();
+    for s in &selectors {
+        if remove {
+            match state.iter().position(|x| x == s) { Some(i) => { state.remove(i); } None => say!("({} was not selected)", s.describe()) }
+        } else if !state.contains(s) {
+            state.push(s.clone());
+        }
+    }
     let chosen = r.resolve(&state, &cols)?;
-    say!("{}; you now have {} selected ({}). Updating books/ ...", if remove { "Removed" } else { "Added" }, plural(chosen.len(), "book"), mb(chosen.iter().map(|b| b.bytes).sum()));
+    let after: HashSet<u32> = chosen.iter().map(|b| b.id).collect();
+    let asked = r.resolve(&selectors, &cols)?;
+    let size = |keep: &dyn Fn(u32) -> bool| mb(asked.iter().filter(|b| keep(b.id)).map(|b| b.bytes).sum());
+    let will = |now: &'static str, then: &'static str| if dry_run { then } else { now };
+    if remove {
+        // what the dropped selections held, and what of it something else still wants
+        let gone = asked.iter().filter(|b| before.contains(&b.id) && !after.contains(&b.id)).count();
+        let kept: Vec<_> = asked.iter().filter(|b| after.contains(&b.id)).collect();
+        say!("{}: {}, {} {} ({}).", named(&selectors.iter().collect::<Vec<_>>()), plural(asked.len(), "book"), gone, will("removed", "would be removed"), size(&|id| before.contains(&id) && !after.contains(&id)));
+        if !kept.is_empty() {
+            let holders: Vec<&Selector> = state.iter().filter(|s| r.one(s, &cols).is_ok_and(|bs| bs.iter().any(|b| kept.iter().any(|k| k.id == b.id)))).collect();
+            say!("{} {} because {} still {}: {}.", plural(kept.len(), "book"), will("stay", "would stay"), if holders.len() == 1 { "another selection" } else { "other selections" },
+                 if holders.len() == 1 { "holds them" } else { "hold them" }, named(&holders));
+        }
+    } else {
+        let new = asked.iter().filter(|b| !before.contains(&b.id)).count();
+        say!("{}: {}, {} already here, {} new ({} to download).", named(&selectors.iter().collect::<Vec<_>>()), plural(asked.len(), "book"), asked.len() - new, new, size(&|id| !before.contains(&id)));
+    }
+    if dry_run {
+        say!("Nothing changed. You would have {} selected ({}).", plural(chosen.len(), "book"), mb(chosen.iter().map(|b| b.bytes).sum()));
+        return Ok(());
+    }
+    say!("You now have {} selected ({}). Updating books/ ...", plural(chosen.len(), "book"), mb(chosen.iter().map(|b| b.bytes).sum()));
     ctx.lib.apply_sparse(&chosen.iter().map(|b| b.path.as_str()).collect::<Vec<_>>())?;
     save_state(&ctx.lib, &state)?;
     say!("Done. The books are under books/.");
