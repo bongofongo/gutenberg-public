@@ -269,7 +269,7 @@ fn workflow(source: &str, kinds: &[&str]) -> Result<String> {
 fn front(ed: &Edition, collections: usize, kinds: &[&str]) -> cat::readme::Front {
     cat::readme::Front {
         title: ed.title.clone(),
-        about: format!("{} A generated mirror of a larger source library: no direct edits here.", ed.about.trim()),
+        about: if ed.about.contains("generated mirror") { ed.about.trim().to_string() } else { format!("{} A generated mirror of a larger source library: no direct edits here.", ed.about.trim()) },
         repository: if ed.repository.is_empty() { "OWNER/NAME".into() } else { ed.repository.clone() },
         collections,
         rights: if ed.worldwide_only {
