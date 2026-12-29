@@ -20,7 +20,7 @@ jq -r '.books[] | select(.tier == 1 and .form == "novel") | [.id, .author, .titl
              "year": 1843, "form": "stories", "tier": 1, "path": "books/D/…", "sha256": "…"}]}]
 ```
 
-**3. Select, then fetch.** A selection is collection names, filters, or both.
+**3. Select, then fetch.** A selection is collection names, filters, or both: filters then keep only the matching books of those collections.
 
 ```bash
 ./library get --tradition American --form poetry --until 1900
@@ -38,7 +38,7 @@ jq -r '.books[] | select(.tier == 1 and .form == "novel") | [.id, .author, .titl
 ./library export essentials --to ./corpus --flat
 ```
 
-Run it again later and only changes are copied; `--prune` also removes what left the selection.
+Run it again later and only changes are copied; `--prune` also removes what left the selection. `--except NAME[,NAME...]` leaves out the books of other collections.
 
 **5. Check integrity.** Files are byte-identical to Project Gutenberg's; the catalog records each `sha256`.
 

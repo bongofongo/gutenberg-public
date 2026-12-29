@@ -32,7 +32,7 @@ pub fn get(ctx: &Ctx, sel: &Select, remove: bool, dry_run: bool) -> Result<()> {
     }
     let mut state = load_state(&ctx.lib)?;
     // a collection that has since been renamed or removed must not make the whole selection unusable
-    state.retain(|s| match s { Selector::Name(n) => { let ok = cols.get(n).is_some(); if !ok { eprintln!("(dropping {n}: there is no such collection any more)"); } ok } _ => true });
+    state.retain(|s| match s.collection() { Some(n) => { let ok = cols.get(n).is_some(); if !ok { eprintln!("(dropping {n}: there is no such collection any more)"); } ok } None => true });
     let before: HashSet<u32> = r.resolve(&state, &cols)?.iter().map(|b| b.id).collect();
     for s in &selectors {
         if remove {
@@ -79,7 +79,7 @@ pub fn status(ctx: &Ctx) -> Result<()> {
     let state = load_state(&ctx.lib)?;
     let (books, cols) = (ctx.lib.books()?, Collections::load(&ctx.lib)?);
     let r = Resolver::new(&books);
-    let state: Vec<Selector> = state.into_iter().filter(|s| !matches!(s, Selector::Name(n) if cols.get(n).is_none())).collect();
+    let state: Vec<Selector> = state.into_iter().filter(|s| s.collection().is_none_or(|n| cols.get(n).is_some())).collect();
     let chosen = r.resolve(&state, &cols)?;
     if ctx.json {
         crate::out::json(&serde_json::json!({"full": false, "selection": state, "books": chosen.len(), "bytes": chosen.iter().map(|b| b.bytes).sum::<u64>(),

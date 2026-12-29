@@ -170,16 +170,49 @@ impl Filter {
     }
 }
 
-/// One thing a person asked for: a collection by slug, or a filter.
+/// One thing a person asked for: a collection by slug, the books of one that match a filter, a filter,
+/// or any of these without the books of some other collections.
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(untagged)]
 pub enum Selector {
     Name(String),
+    /// What is left out belongs to this one selection, so a folder can be given `a --except b` and,
+    /// later, `b` itself. This and `Within` come before `Filter`, which reads any object, ignoring
+    /// keys it does not know.
+    Except { take: Box<Selector>, except: Vec<String> },
+    Within { collection: String, #[serde(flatten)] filter: Filter },
     Filter(Filter),
 }
 impl Selector {
+    /// Collections by slug and a filter, as given together: the books of any of the collections that
+    /// also match the filter; without collections, every book that matches.
+    pub fn combine(slugs: Vec<String>, filter: Filter) -> Vec<Selector> {
+        if filter.is_empty() { return slugs.into_iter().map(Selector::Name).collect(); }
+        if slugs.is_empty() { return vec![Selector::Filter(filter)]; }
+        slugs.into_iter().map(|collection| Selector::Within { collection, filter: filter.clone() }).collect()
+    }
+    /// The same selections, each without the books of these collections (by slug).
+    pub fn without(sel: Vec<Selector>, mut except: Vec<String>) -> Vec<Selector> {
+        if except.is_empty() { return sel; }
+        except.sort();
+        except.dedup();
+        sel.into_iter().map(|s| Selector::Except { take: Box::new(s), except: except.clone() }).collect()
+    }
+    /// The collection this takes books from, if any.
+    pub fn collection(&self) -> Option<&str> {
+        match self {
+            Selector::Name(s) | Selector::Within { collection: s, .. } => Some(s),
+            Selector::Except { take, .. } => take.collection(),
+            Selector::Filter(_) => None,
+        }
+    }
     pub fn describe(&self) -> String {
-        match self { Selector::Name(s) => s.clone(), Selector::Filter(f) => f.describe() }
+        match self {
+            Selector::Name(s) => s.clone(),
+            Selector::Within { collection, filter } => format!("{collection} {}", filter.describe()),
+            Selector::Except { take, except } => format!("{} --except {}", take.describe(), except.join(",")),
+            Selector::Filter(f) => f.describe(),
+        }
     }
 }
 
@@ -216,10 +249,22 @@ impl<'a> Resolver<'a> {
     pub fn filter(&self, f: &Filter) -> Vec<&'a Book> { self.books.iter().filter(|b| f.matches(b)).collect() }
 
     pub fn one(&self, s: &Selector, cols: &Collections) -> Result<Vec<&'a Book>> {
+        let named = |n: &str| cols.get(n).map(|c| self.collection(c)).with_context(|| format!("there is no collection called {n}"));
         match s {
-            Selector::Name(n) => Ok(self.collection(cols.get(n).with_context(|| format!("there is no collection called {n}"))?)),
+            Selector::Name(n) => named(n),
+            Selector::Within { collection, filter } => Ok(named(collection)?.into_iter().filter(|b| filter.matches(b)).collect()),
+            Selector::Except { take, except } => {
+                let mut out = HashSet::new();
+                for n in except { out.extend(named(n)?.iter().map(|b| b.id)); }
+                Ok(self.one(take, cols)?.into_iter().filter(|b| !out.contains(&b.id)).collect())
+            }
             Selector::Filter(f) => Ok(self.filter(f)),
         }
+    }
+    /// How many books `Except` keeps out of a selection: those nothing else in it asks for.
+    pub fn left_out(&self, sel: &[Selector], cols: &Collections) -> Result<usize> {
+        let whole: Vec<Selector> = sel.iter().map(|s| match s { Selector::Except { take, .. } => (**take).clone(), s => s.clone() }).collect();
+        Ok(self.resolve(&whole, cols)?.len() - self.resolve(sel, cols)?.len())
     }
     /// Ordered and without duplicates.
     pub fn resolve(&self, sel: &[Selector], cols: &Collections) -> Result<Vec<&'a Book>> {
@@ -230,5 +275,94 @@ impl<'a> Resolver<'a> {
             }
         }
         Ok(out)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn book(id: u32, author: &str, tier: u8, volume: Option<u32>) -> Book {
+        serde_json::from_value(serde_json::json!({
+            "id": id, "title": if volume.is_some() { "Set".to_string() } else { format!("Book {id}") }, "author": author, "author_sort": author, "author_dates": null,
+            "year": 1800 + id, "form": "novel", "tradition": "British", "period": "", "tier": tier, "volume": volume, "note": "", "language": "en",
+            "path": format!("books/X/{author}/{id}.epub"), "bytes": 1, "sha256": "", "illustrated_build": false, "epub_version": 3, "source_url": "",
+            "gutenberg_page": "", "gutenberg_title": "", "public_domain_life_plus_70": id != 2, "fetched": null})).unwrap()
+    }
+    fn shelf() -> (Vec<Book>, Collections) {
+        let books = vec![book(1, "Ann", 1, None), book(2, "Ann", 2, None), book(3, "Bob", 1, None), book(4, "Bob", 3, None), book(5, "Cy", 1, Some(1)), book(6, "Cy", 2, Some(2))];
+        let mut cols = Collections::default();
+        for (slug, ids) in [("ann", vec![2, 1]), ("bob", vec![3, 4]), ("both", vec![1, 3]), ("set", vec![5])] {
+            cols.insert(Collection { slug: slug.into(), group: "G".into(), title: slug.into(), description: String::new(), books: ids.into_iter().map(|id| Item { id, note: String::new(), single: false }).collect() });
+        }
+        (books, cols)
+    }
+    fn tier(n: u8) -> Filter { Filter { tier: Some(n.to_string()), ..Default::default() } }
+    fn ids(slugs: &[&str], f: Filter) -> Vec<u32> {
+        let (books, cols) = shelf();
+        let sel = Selector::combine(slugs.iter().map(|s| s.to_string()).collect(), f);
+        Resolver::new(&books).resolve(&sel, &cols).unwrap().iter().map(|b| b.id).collect()
+    }
+
+    #[test]
+    fn a_filter_narrows_the_collections_named() {
+        assert_eq!(ids(&["ann"], Filter::default()), [2, 1]);
+        assert_eq!(ids(&["ann"], tier(1)), [1]);
+        assert_eq!(ids(&["ann", "bob"], Filter::default()), [2, 1, 3, 4]);
+        assert_eq!(ids(&["ann", "bob"], tier(1)), [1, 3]);
+        assert_eq!(ids(&["ann", "both"], tier(1)), [1, 3]);   // in both, once
+        assert_eq!(ids(&["ann"], Filter { worldwide: true, ..Default::default() }), [1]);
+        assert_eq!(ids(&["ann"], Filter { author: Some("bob".into()), ..Default::default() }), [0u32; 0]);
+        assert_eq!(ids(&["bob"], Filter { until: Some("1803".into()), ..tier(3) }), [3]);
+        assert_eq!(ids(&[], tier(1)), [1, 3, 5]);   // no names: the whole library
+        assert_eq!(ids(&["set"], Filter::default()), [5, 6]);
+        assert_eq!(ids(&["set"], tier(1)), [5]);    // a volume that does not match stays out
+    }
+
+    #[test]
+    fn except_leaves_out_other_collections() {
+        let (books, cols) = shelf();
+        let r = Resolver::new(&books);
+        let sel = |names: &[&str], f: Filter, except: &[&str]| {
+            let own = |v: &[&str]| v.iter().map(|s| s.to_string()).collect::<Vec<_>>();
+            Selector::without(Selector::combine(own(names), f), own(except))
+        };
+        let got = |s: &[Selector]| (r.resolve(s, &cols).unwrap().iter().map(|b| b.id).collect::<Vec<_>>(), r.left_out(s, &cols).unwrap());
+        assert_eq!(got(&sel(&["ann"], Filter::default(), &["both"])), (vec![2], 1));
+        assert_eq!(got(&sel(&["ann", "bob"], Filter::default(), &["both"])), (vec![2, 4], 2));
+        assert_eq!(got(&sel(&["ann"], Filter::default(), &["bob"])), (vec![2, 1], 0));   // nothing in common
+        assert_eq!(got(&sel(&["ann"], tier(1), &["both"])), (vec![], 1));
+        assert_eq!(got(&sel(&[], tier(1), &["ann", "set"])), (vec![3], 2));
+        assert_eq!(got(&sel(&[], tier(2), &["set"])), (vec![1, 2, 3], 2));   // the whole set stays out
+        // only the selection it was given with loses the books
+        let mut both = sel(&["ann"], Filter::default(), &["both"]);
+        both.push(Selector::Name("both".into()));
+        assert_eq!(got(&both), (vec![2, 1, 3], 0));
+
+        let saved = sel(&["ann"], tier(1), &["set", "bob", "set"]);
+        let text = serde_json::to_string(&saved).unwrap();
+        assert_eq!(text, r#"[{"take":{"collection":"ann","tier":"1"},"except":["bob","set"]}]"#);
+        assert_eq!(serde_json::from_str::<Vec<Selector>>(&text).unwrap(), saved);
+        assert_eq!(saved[0].describe(), "ann --tier 1 --except bob,set");
+        assert_eq!(saved[0].collection(), Some("ann"));
+        assert!(r.resolve(&sel(&["ann"], Filter::default(), &["gone"]), &cols).unwrap_err().to_string().contains("gone"));
+    }
+
+    #[test]
+    fn selections_survive_being_saved() {
+        let sel = vec![Selector::Name("ann".into()), Selector::Within { collection: "bob".into(), filter: tier(1) }, Selector::Filter(Filter { worldwide: true, ..tier(2) })];
+        let text = serde_json::to_string(&sel).unwrap();
+        assert_eq!(text, r#"["ann",{"collection":"bob","tier":"1"},{"tier":"2","worldwide":true}]"#);
+        assert_eq!(serde_json::from_str::<Vec<Selector>>(&text).unwrap(), sel);
+        assert_eq!(sel[1].describe(), "bob --tier 1");
+        // saved before names and filters were combined: still two selections
+        assert_eq!(serde_json::from_str::<Vec<Selector>>(r#"["ann",{"tier":"1"}]"#).unwrap(), [Selector::Name("ann".into()), Selector::Filter(tier(1))]);
+    }
+
+    #[test]
+    fn a_missing_collection_is_an_error() {
+        let (books, cols) = shelf();
+        let gone = Selector::Within { collection: "gone".into(), filter: tier(1) };
+        assert!(Resolver::new(&books).one(&gone, &cols).unwrap_err().to_string().contains("gone"));
     }
 }

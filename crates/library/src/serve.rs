@@ -77,27 +77,27 @@ struct Chosen {
     command: String,
 }
 fn selection(q: &Query, cols: &Collections) -> Result<Chosen> {
-    let mut selectors = Vec::new();
+    let mut slugs = Vec::new();
     let mut parts = Vec::new();
     for n in q.all("c") {
         let slug = cols.find(n)?.slug.clone();
         parts.push(format!("c={}", escape_url(&slug)));
-        selectors.push(Selector::Name(slug));
+        slugs.push(slug);
     }
     let f = Filter { author: q.get("author").map(String::from), title: q.get("title").map(String::from), tier: q.get("tier").map(String::from), form: q.get("form").map(String::from),
                      tradition: q.get("tradition").map(String::from), from: q.get("from").map(String::from), until: q.get("until").map(String::from), id: q.get("id").map(String::from),
                      worldwide: q.get("worldwide").is_some() };
     f.check()?;
+    if slugs.is_empty() && f.is_empty() { bail!("nothing selected"); }
+    let mut command = slugs.clone();
     if !f.is_empty() {
+        command.push(f.describe());
         for (k, v) in [("author", &f.author), ("title", &f.title), ("tier", &f.tier), ("form", &f.form), ("tradition", &f.tradition), ("from", &f.from), ("until", &f.until), ("id", &f.id)] {
             if let Some(v) = v { parts.push(format!("{k}={}", escape_url(v))); }
         }
         if f.worldwide { parts.push("worldwide=1".into()); }
-        selectors.push(Selector::Filter(f));
     }
-    if selectors.is_empty() { bail!("nothing selected"); }
-    let command = selectors.iter().map(|s| s.describe()).collect::<Vec<_>>().join(" ");
-    Ok(Chosen { selectors, query: parts.join("&"), command })
+    Ok(Chosen { selectors: Selector::combine(slugs, f), query: parts.join("&"), command: command.join(" ") })
 }
 
 impl<'a> App<'a> {
@@ -193,8 +193,9 @@ impl<'a> App<'a> {
         let picks = Picks::load(self.lib)?;
         let name = match chosen.selectors.as_slice() {
             [Selector::Name(n)] => n.clone(),
-            [Selector::Name(n), ..] => format!("{n}-and-more"),
-            _ => "books".to_string(),
+            [Selector::Within { collection, .. }] => format!("{collection}-selection"),
+            [s, ..] => s.collection().map(|n| format!("{n}-and-more")).unwrap_or("books".into()),
+            [] => "books".to_string(),
         } + &style.map(|s| format!("-{s}")).unwrap_or_default();
         self.source.lock().unwrap().prepare(&bs)?;
         if let Some(s) = style {

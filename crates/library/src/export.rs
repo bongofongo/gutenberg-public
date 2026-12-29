@@ -58,6 +58,8 @@ pub struct Summary {
     pub written: usize,
     pub unchanged: usize,
     pub removed: usize,
+    /// Books `--except` kept out.
+    pub left_out: usize,
     pub failed: usize,
     pub dressed: usize,
     pub tidied: usize,
@@ -104,7 +106,7 @@ pub fn run(lib: &Library, selection: &[Selector], o: &Options) -> Result<Summary
     let planned = plan(&bs, &covers, &picks, o.covers);
     let store = CoverStore::new(lib);
     let mut source = BookSource::new(lib);
-    let mut sum = Summary::default();
+    let mut sum = Summary { left_out: r.left_out(selection, &cols)?, ..Default::default() };
     let as_zip = dest.extension().is_some_and(|e| e.eq_ignore_ascii_case("zip"));
 
     let old = if as_zip { None } else { Manifest::load(&dest) };
@@ -211,6 +213,7 @@ pub fn report(sum: &Summary, dest: &Path, covers: Option<Style>, dry: bool) {
     if sum.unchanged > 0 { line.push_str(&format!("; {} already there", sum.unchanged)); }
     if sum.removed > 0 { line.push_str(&format!("; {} {}", sum.removed, if dry { "would be removed" } else { "removed" })); }
     say!("{line}");
+    if sum.left_out > 0 { say!("Left out {} that {} in the collections given with --except.", plural(sum.left_out, "book"), if sum.left_out == 1 { "is" } else { "are" }); }
     if let Some(s) = covers {
         if sum.dressed > 0 { say!("{} of them {} a different cover ({s}); those copies no longer match the catalog checksums.", sum.dressed, if dry { "would get" } else { "were given" }); }
     }
@@ -223,7 +226,8 @@ pub fn report(sum: &Summary, dest: &Path, covers: Option<Style>, dry: bool) {
 
 pub fn export_cmd(ctx: &Ctx, a: &crate::ExportArgs) -> Result<()> {
     let cols = Collections::load(&ctx.lib)?;
-    let selection = a.sel.selectors(&cols, true)?;
+    let except = a.except.iter().map(|n| Ok(cols.find(n)?.slug.clone())).collect::<Result<Vec<_>>>()?;
+    let selection = Selector::without(a.sel.selectors(&cols, true)?, except);
     let o = Options { to: a.to.clone(), flat: a.flat, covers: a.covers, tidy: a.tidy, prune: a.prune, dry_run: a.dry_run };
     let covers = a.covers.or_else(|| Manifest::load(&expand(&a.to)).and_then(|m| m.covers).and_then(|c| c.parse().ok()));
     let sum = run(&ctx.lib, &selection, &o)?;

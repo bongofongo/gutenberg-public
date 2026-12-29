@@ -105,7 +105,7 @@ pub struct GetArgs {
     pub dry_run: bool,
 }
 
-/// Which books: collection names and/or a filter.
+/// Which books: collection names and/or a filter. Several names add up; a filter narrows them.
 #[derive(Args, Clone, Default, Debug)]
 pub struct Select {
     /// Collections, by name or any unambiguous part of one
@@ -116,10 +116,8 @@ pub struct Select {
 }
 impl Select {
     pub fn selectors(&self, cols: &Collections, need: bool) -> Result<Vec<Selector>> {
-        let mut sel = Vec::new();
-        for n in &self.names { sel.push(Selector::Name(cols.find(n)?.slug.clone())); }
-        let f = self.filters.filter()?;
-        if !f.is_empty() { sel.push(Selector::Filter(f)); }
+        let slugs = self.names.iter().map(|n| Ok(cols.find(n)?.slug.clone())).collect::<Result<Vec<_>>>()?;
+        let sel = Selector::combine(slugs, self.filters.filter()?);
         if need && sel.is_empty() { bail!("Say what you want: a collection name or a filter. Try: library list"); }
         Ok(sel)
     }
@@ -133,6 +131,11 @@ else an early edition), picked (only covers you picked by hand).";
 pub struct ExportArgs {
     #[command(flatten)]
     pub sel: Select,
+    /// Leave out books that are in these collections or lists of yours
+    ///
+    /// The folder remembers this for `library sync`. Books already in the folder stay unless --prune is given.
+    #[arg(long, value_name = "NAME[,NAME...]", value_delimiter = ',')]
+    pub except: Vec<String>,
     /// Folder to copy into, or a file ending in .zip to write one zip
     #[arg(long, value_name = "FOLDER|FILE.zip")]
     pub to: PathBuf,
@@ -330,6 +333,8 @@ enum Cmd {
     /// Make a small clone of the library (no books yet) and remember it, so `library` works from any folder
     Setup {
         /// The repository: owner/name on GitHub, or a git URL
+        // its own id: the global --repo already has the id "repo"
+        #[arg(id = "source", value_name = "REPO")]
         repo: String,
         /// Where to put it (default: a folder named after the repository)
         dir: Option<PathBuf>,
@@ -425,4 +430,51 @@ This page is generated from the program itself (`library reference`), so it matc
 The maintainer's tool has its own page: [LIBRARIAN.md](LIBRARIAN.md).
 
 `NAME` is a collection such as `dickens-essentials`; any unambiguous part of the name works. \
-Filters can be combined with names and with each other; all conditions must hold.";
+Several names together take the books of all of them. Filters narrow that: of the books named, or of the \
+whole library when none are, only those that meet every condition are taken.";
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Reading an argument whose id is used twice with different types panics only when that command
+    /// is run, so run the parser over every command with everything it takes.
+    #[test]
+    fn every_command_parses() {
+        const FILTERS: &str = "--author a --title t --tier 1 --form novel --tradition Irish --from 1800 --until 1900 --id 1,2 --worldwide";
+        const SERVE: &str = "--port 9000 --lan --no-open --covers designed --tidy";
+        let commands = [
+            "list word --slugs".to_string(), format!("show a b {FILTERS}"), format!("search w {FILTERS} --limit 3"), "info 1400".into(),
+            format!("get a {FILTERS} --dry-run"), format!("drop a {FILTERS} --dry-run"), "status".into(), "none".into(), "all".into(),
+            format!("export a {FILTERS} --except b,c --except d --to d --flat --covers best --tidy --prune --dry-run"), "sync d e --dry-run".into(), format!("paths a {FILTERS}"),
+            "download a b --covers original --to d --unzip --merge --from z".into(), format!("covers a {FILTERS} --covers designed"),
+            format!("covers browse a {FILTERS} {SERVE}"), "covers pick 1 k".into(), "covers unpick 1".into(), format!("serve a {FILTERS} {SERVE}"),
+            "my list".into(), format!("my add l a {FILTERS} --list-title x"), format!("my remove l a {FILTERS}"), "my delete l".into(),
+            format!("verify a {FILTERS}"), "setup owner/name dir --full".into(), "completions zsh".into(), "reference".into(),
+        ];
+        let mut leaves = Vec::new();
+        fn walk(c: &clap::Command, path: String, out: &mut Vec<String>) {
+            for s in c.get_subcommands() {
+                let p = format!("{path}{}", s.get_name());
+                if s.get_name() != "my" { out.push(p.clone()); }
+                walk(s, p + " ", out);
+            }
+        }
+        walk(&Cli::command(), String::new(), &mut leaves);
+        for l in &leaves { assert!(commands.iter().any(|c| c == l || c.starts_with(&format!("{l} "))), "no example for `library {l}`"); }
+        for c in &commands {
+            for global in ["", "--repo here --json "] {
+                let line = format!("library {global}{c}");
+                if let Err(e) = Cli::try_parse_from(normalise(line.split(' ').map(String::from))) { panic!("{line}: {e}"); }
+            }
+        }
+    }
+
+    #[test]
+    fn setup_keeps_its_repository_apart_from_the_global_repo() {
+        let cli = Cli::try_parse_from(["library", "--repo", "here", "setup", "owner/name", "there"]).unwrap();
+        assert_eq!(cli.repo, Some(PathBuf::from("here")));
+        let Cmd::Setup { repo, dir, full } = cli.cmd else { panic!("not setup") };
+        assert_eq!((repo.as_str(), dir, full), ("owner/name", Some(PathBuf::from("there")), false));
+    }
+}

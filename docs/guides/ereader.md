@@ -35,11 +35,23 @@ Copied 52 books (25 MB) to /Volumes/KOBOeReader
 
 `--flat` writes `Author - Title.epub` into one folder. `--covers best` gives each book the best cover there is; `--tidy` writes the catalog's title, author, year of first publication and series into each copy, so the reader shelves an author under one name and groups the volumes of a set. Leave both out to keep the files exactly as Project Gutenberg made them.
 
-**4. Add more, any time.** Name several things at once: collections, authors, filters. The folder keeps the covers and tidying it was first filled with.
+**4. Add more, any time.** Name one collection or several, or use a filter such as an author. The folder keeps the covers and tidying it was first filled with.
 
 ```bash
-./library export dickens-essentials --author "Austen, Jane" --to /Volumes/KOBOeReader --flat --covers best
+./library export dickens-essentials melville-essentials --to /Volumes/KOBOeReader --flat
 ```
+
+```bash
+./library export --author "Austen, Jane" --to /Volumes/KOBOeReader --flat
+```
+
+To skip books you already have from another collection, name it with `--except`; for several, put commas between them:
+
+```bash
+./library export essentials --except short-classics,dickens-essentials --to /Volumes/KOBOeReader --flat
+```
+
+The folder remembers what to leave out. Books already in it stay; `--prune` removes everything this command does not select.
 
 **5. Keep it current.** After the library updates (`git pull`) or you change a cover:
 

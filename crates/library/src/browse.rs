@@ -45,21 +45,21 @@ pub fn show(ctx: &Ctx, sel: &Select) -> Result<()> {
     let mut out = Vec::new();
     for s in &selectors {
         let bs = r.one(s, &cols)?;
-        let col = match s { library_core::lists::Selector::Name(n) => cols.get(n), _ => None };
+        let col = s.collection().and_then(|n| cols.get(n));
         if ctx.json {
             out.push(json!({"selection": s.describe(), "title": col.map(|c| &c.title), "description": col.map(|c| &c.description),
                             "books": bs.iter().map(|b| { let mut v = serde_json::to_value(b).unwrap(); v["collection_note"] = json!(col.and_then(|c| c.note(b.id))); v["downloaded"] = json!(ctx.lib.path(&b.path).exists()); v }).collect::<Vec<_>>()}));
             continue;
         }
         match col {
-            Some(c) => say!("{} — {}\n{}\n", bold(&c.slug), c.title, c.description),
+            Some(c) => say!("{} — {}\n{}\n", bold(&s.describe()), c.title, c.description),
             None => say!("Books matching {}\n", s.describe()),
         }
         // in a partial clone, mark what is already downloaded
         let partial = ctx.lib.is_sparse();
         let here = |b: &Book| partial && ctx.lib.path(&b.path).exists();
         for b in &bs {
-            say!("{} {} — {} ({}){}", if here(b) { "✓" } else { " " }, b.author, b.full_title(), b.year, dim(&format!("  #{}", b.id)));
+            say!("{} {} — {} ({}){}", if here(b) { "✓" } else { " " }, b.author, b.full_title(), b.when(), dim(&format!("  #{}", b.id)));
             if let Some(n) = col.and_then(|c| c.note(b.id)) { say!("      {n}"); }
         }
         let have: Vec<_> = bs.iter().filter(|b| here(b)).collect();
@@ -109,7 +109,7 @@ pub fn search_cmd(ctx: &Ctx, words: &[String], filters: &Filters, limit: usize) 
         return Ok(());
     }
     for b in found.iter().take(limit) {
-        say!("{:>6}  {} — {} ({})  {}", b.id, b.author, b.full_title(), b.year, dim(&format!("{}, tier {}, {}", b.form, b.tier, mb(b.bytes))));
+        say!("{:>6}  {} — {} ({})  {}", b.id, b.author, b.full_title(), b.when(), dim(&format!("{}, tier {}, {}", b.form, b.tier, mb(b.bytes))));
     }
     match found.len() {
         0 => say!("Nothing found. Fewer or shorter words may help."),
@@ -136,7 +136,7 @@ pub fn find_book<'a>(books: &'a [Book], cols: &Collections, what: &[String]) -> 
             let exact: Vec<&&Book> = found.iter().filter(|b| b.title.to_lowercase() == what.join(" ").to_lowercase()).collect();
             if exact.len() == 1 { return Ok(exact[0]); }
             bail!("\"{}\" matches {} books, for example:\n{}\nUse the number.", what.join(" "), found.len(),
-                  found.iter().take(8).map(|b| format!("  {:>6}  {} — {} ({})", b.id, b.author, b.full_title(), b.year)).collect::<Vec<_>>().join("\n") + if top.id == 0 { "" } else { "" })
+                  found.iter().take(8).map(|b| format!("  {:>6}  {} — {} ({})", b.id, b.author, b.full_title(), b.when())).collect::<Vec<_>>().join("\n") + if top.id == 0 { "" } else { "" })
         }
     }
 }
@@ -162,7 +162,7 @@ pub fn info(ctx: &Ctx, what: &[String]) -> Result<()> {
     }
     say!("{}", bold(&format!("{} — {}", b.author, b.full_title())));
     say!("  Project Gutenberg #{}   {}", b.id, b.gutenberg_page);
-    say!("  {} · {} · first published {} · {}", b.form, b.tradition, b.year, b.period);
+    say!("  {} · {} · first published {} · {}", b.form, b.tradition, b.when(), b.period);
     say!("  author {} · tier {} ({})", b.author_dates.as_deref().unwrap_or("dates unknown"), b.tier, ["", "core canon", "important", "completeness"][b.tier.min(3) as usize]);
     if !b.note.is_empty() { say!("  {}", b.note); }
     say!("  {} · EPUB {} · {} · sha256 {}", mb(b.bytes), b.epub_version, if b.illustrated_build { "with illustrations" } else { "text only" }, &b.sha256[..16]);

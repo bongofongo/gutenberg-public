@@ -29,7 +29,7 @@ A small clone: indexes and tools but no books until `get`. First run of `./libra
 | `./library serve` | the library in a browser: covers by click · zips · OPDS for reading apps |
 | `./library download NAME --covers original` | one ready-made zip from the releases |
 
-`NAME`: a collection by any unambiguous part of its name (`dickens`) or a filter: `--author Austen` · `--tier 1` · `--form poetry` · `--from 1850 --until 1900` · `--worldwide`. Several at once too.
+`NAME`: a collection by any unambiguous part of its name (`dickens`) or a filter: `--author Austen` · `--tier 1` · `--form poetry` · `--from 1850 --until 1900` · `--worldwide`. Several names add up; filters narrow them.
 
 **Commands and flags: [docs/COMMANDS.md](docs/COMMANDS.md).**
 

@@ -2,7 +2,7 @@
 
 Every command and flag of `library`, the program for readers. This page is generated from the program itself (`library reference`), so it matches what it accepts. The maintainer's tool has its own page: [LIBRARIAN.md](LIBRARIAN.md).
 
-`NAME` is a collection such as `dickens-essentials`; any unambiguous part of the name works. Filters can be combined with names and with each other; all conditions must hold.
+`NAME` is a collection such as `dickens-essentials`; any unambiguous part of the name works. Several names together take the books of all of them. Filters narrow that: of the books named, or of the whole library when none are, only those that meet every condition are taken.
 
 | Command | What it does |
 |---|---|
@@ -207,6 +207,7 @@ library export [OPTIONS] --to <FOLDER|FILE.zip> [NAME]...
 | `--until YEAR` | First published in YEAR or earlier |
 | `--id N[,N...]` | Project Gutenberg ebook numbers |
 | `--worldwide` | Only books in the public domain under life-plus-70 terms as well as in the USA (every catalogued creator died by 1955) |
+| `--except NAME[,NAME...]` | Leave out books that are in these collections or lists of yours  The folder remembers this for `library sync`. Books already in the folder stay unless --prune is given. |
 | `--to FOLDER|FILE.zip` | Folder to copy into, or a file ending in .zip to write one zip |
 | `--flat` | "Author - Title.epub" in one folder instead of a folder per author |
 | `--covers SET` | Put covers on the copies; SET is best (default), designed, original or picked |
