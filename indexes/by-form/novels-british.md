@@ -1,6 +1,6 @@
 # Novels — British
 
-1450 books. ★ marks the core canon (tier 1). Years are first publication.
+1428 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Abbott, Edwin A.**
 
@@ -69,7 +69,6 @@
 - [Northanger Abbey](../../books/A/Austen%2C%20Jane/Northanger%20Abbey.epub) (1817) ★
 - [Persuasion](../../books/A/Austen%2C%20Jane/Persuasion.epub) (1817) ★
 - [Lady Susan](../../books/A/Austen%2C%20Jane/Lady%20Susan.epub) (1871) — written c. 1794
-- [Sanditon](../../books/A/Austen%2C%20Jane/Sanditon.epub) (1925) — unfinished last novel, ed. R. W. Chapman, printed as Fragment of a Novel
 
 **Barclay, Florence L.**
 
@@ -93,7 +92,6 @@
 
 - [Better Dead](../../books/B/Barrie%2C%20J.%20M/Better%20Dead.epub) (1887)
 - [When a Man's Single](../../books/B/Barrie%2C%20J.%20M/When%20a%20Man%27s%20Single.epub) (1888)
-- [The Little Minister](../../books/B/Barrie%2C%20J.%20M/The%20Little%20Minister.epub) (1891)
 - [Sentimental Tommy](../../books/B/Barrie%2C%20J.%20M/Sentimental%20Tommy.epub) (1896)
 - [Tommy and Grizel](../../books/B/Barrie%2C%20J.%20M/Tommy%20and%20Grizel.epub) (1900)
 - [The Little White Bird](../../books/B/Barrie%2C%20J.%20M/The%20Little%20White%20Bird.epub) (1902)
@@ -241,7 +239,6 @@
 - [Springhaven](../../books/B/Blackmore%2C%20R.%20D/Springhaven.epub) (1887)
 - [Kit and Kitty](../../books/B/Blackmore%2C%20R.%20D/Kit%20and%20Kitty.epub) (1890)
 - [Perlycross](../../books/B/Blackmore%2C%20R.%20D/Perlycross.epub) (1894)
-- [Dariel](../../books/B/Blackmore%2C%20R.%20D/Dariel.epub) (1897)
 
 **Blackwood, Algernon**
 
@@ -335,10 +332,6 @@
 - [The Path of the King](../../books/B/Buchan%2C%20John/The%20Path%20of%20the%20King.epub) (1921)
 - [Huntingtower](../../books/B/Buchan%2C%20John/Huntingtower.epub) (1922)
 - [Midwinter](../../books/B/Buchan%2C%20John/Midwinter.epub) (1923)
-
-**Buchanan, Robert**
-
-- [The Martyrdom of Madeline](../../books/B/Buchanan%2C%20Robert/The%20Martyrdom%20of%20Madeline.epub) (1882) — Satirises the Aesthetes
 
 **Bulwer-Lytton, Edward**
 
@@ -671,10 +664,6 @@
 - [Trilby](../../books/D/du%20Maurier%2C%20George/Trilby.epub) (1894) ★ — Illustrated by the author
 - [The Martian](../../books/D/du%20Maurier%2C%20George/The%20Martian.epub) (1897) — Illustrated by the author
 
-**Eddison, E. R.**
-
-- [The Worm Ouroboros](../../books/E/Eddison%2C%20E.%20R/The%20Worm%20Ouroboros.epub) (1922) ★ — illustrated by Keith Henderson
-
 **Edwards, Amelia B.**
 
 - [In the Days of My Youth](../../books/E/Edwards%2C%20Amelia%20B/In%20the%20Days%20of%20My%20Youth.epub) (1873)
@@ -734,8 +723,6 @@
 
 **Firbank, Ronald**
 
-- [Caprice](../../books/F/Firbank%2C%20Ronald/Caprice.epub) (1917)
-- [The Flower Beneath the Foot](../../books/F/Firbank%2C%20Ronald/The%20Flower%20Beneath%20the%20Foot.epub) (1923)
 - [Sorrow in Sunlight](../../books/F/Firbank%2C%20Ronald/Sorrow%20in%20Sunlight.epub) (1924) — US title: Prancing Nigger
 
 **Flecker, James Elroy**
@@ -1042,7 +1029,6 @@
 
 **Housman, Clemence**
 
-- [The Were-Wolf](../../books/H/Housman%2C%20Clemence/The%20Were-Wolf.epub) (1896) — illustrated by Laurence Housman
 - [The Unknown Sea](../../books/H/Housman%2C%20Clemence/The%20Unknown%20Sea.epub) (1898)
 
 **Howard, Edward**
@@ -1093,9 +1079,6 @@
 **Jacobs, W. W.**
 
 - [A Master of Craft](../../books/J/Jacobs%2C%20W.%20W/A%20Master%20of%20Craft.epub) (1900)
-- [At Sunwich Port](../../books/J/Jacobs%2C%20W.%20W/At%20Sunwich%20Port.epub) (1902)
-- [Dialstone Lane](../../books/J/Jacobs%2C%20W.%20W/Dialstone%20Lane.epub) (1904)
-- [Salthaven](../../books/J/Jacobs%2C%20W.%20W/Salthaven.epub) (1908)
 
 **James, G. P. R.**
 
@@ -1371,7 +1354,6 @@
 - [Percival Keene](../../books/M/Marryat%2C%20Frederick/Percival%20Keene.epub) (1842)
 - [The Travels and Adventures of Monsieur Violet](../../books/M/Marryat%2C%20Frederick/The%20Travels%20and%20Adventures%20of%20Monsieur%20Violet.epub) (1843)
 - [The Privateer's-Man](../../books/M/Marryat%2C%20Frederick/The%20Privateer%27s-Man.epub) (1846)
-- [Valerie](../../books/M/Marryat%2C%20Frederick/Valerie.epub) (1849)
 
 **Marsh, Richard**
 
@@ -1427,7 +1409,6 @@
 
 **Merrick, Leonard**
 
-- [The Man Who Was Good](../../books/M/Merrick%2C%20Leonard/The%20Man%20Who%20Was%20Good.epub) (1892)
 - [Cynthia](../../books/M/Merrick%2C%20Leonard/Cynthia.epub) (1896)
 - [Conrad in Quest of His Youth](../../books/M/Merrick%2C%20Leonard/Conrad%20in%20Quest%20of%20His%20Youth.epub) (1903)
 - [The Quaint Companions](../../books/M/Merrick%2C%20Leonard/The%20Quaint%20Companions.epub) (1903) — introduction by H. G. Wells
@@ -1545,7 +1526,6 @@
 
 - [The Scarlet Pimpernel](../../books/O/Orczy%2C%20Baroness/The%20Scarlet%20Pimpernel.epub) (1905) ★
 - [I Will Repay](../../books/O/Orczy%2C%20Baroness/I%20Will%20Repay.epub) (1906)
-- [Beau Brocade](../../books/O/Orczy%2C%20Baroness/Beau%20Brocade.epub) (1907)
 - [The Elusive Pimpernel](../../books/O/Orczy%2C%20Baroness/The%20Elusive%20Pimpernel.epub) (1908)
 - [El Dorado](../../books/O/Orczy%2C%20Baroness/El%20Dorado.epub) (1913)
 - [The Laughing Cavalier](../../books/O/Orczy%2C%20Baroness/The%20Laughing%20Cavalier.epub) (1914)
@@ -1656,7 +1636,6 @@
 - [It Is Never Too Late to Mend](../../books/R/Reade%2C%20Charles/It%20Is%20Never%20Too%20Late%20to%20Mend.epub) (1856)
 - [White Lies](../../books/R/Reade%2C%20Charles/White%20Lies.epub) (1857)
 - [Love Me Little, Love Me Long](../../books/R/Reade%2C%20Charles/Love%20Me%20Little%2C%20Love%20Me%20Long.epub) (1859)
-- [The Cloister and the Hearth](../../books/R/Reade%2C%20Charles/The%20Cloister%20and%20the%20Hearth.epub) (1861) ★ — illustrated by Evelyn Paul
 - [Hard Cash](../../books/R/Reade%2C%20Charles/Hard%20Cash.epub) (1863)
 - [Griffith Gaunt](../../books/R/Reade%2C%20Charles/Griffith%20Gaunt.epub) (1866) — volumes 1-3 in one
 - [Foul Play](../../books/R/Reade%2C%20Charles/Foul%20Play.epub) (1868) — with Dion Boucicault
@@ -1906,7 +1885,6 @@
 
 **Stevenson, Robert Louis**
 
-- [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) ★ — Illustrated by Milo Winter; unabridged
 - [Prince Otto](../../books/S/Stevenson%2C%20Robert%20Louis/Prince%20Otto.epub) (1885)
 - [Kidnapped](../../books/S/Stevenson%2C%20Robert%20Louis/Kidnapped.epub) (1886) ★ — Illustrated by N. C. Wyeth
 - [The Strange Case of Dr. Jekyll and Mr. Hyde](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Strange%20Case%20of%20Dr.%20Jekyll%20and%20Mr.%20Hyde.epub) (1886) ★
@@ -2022,10 +2000,6 @@
 - [The Widow Barnaby, vol. 2](../../books/T/Trollope%2C%20Frances/The%20Widow%20Barnaby%20-%20Vol%202.epub) (1839)
 - [The Widow Barnaby, vol. 3](../../books/T/Trollope%2C%20Frances/The%20Widow%20Barnaby%20-%20Vol%203.epub) (1839)
 
-**Trotter, Catharine**
-
-- [Olinda's Adventures](../../books/T/Trotter%2C%20Catharine/Olinda%27s%20Adventures.epub) (1693)
-
 **Vachell, Horace Annesley**
 
 - [The Hill](../../books/V/Vachell%2C%20Horace%20Annesley/The%20Hill.epub) (1905)
@@ -2038,10 +2012,7 @@
 - [The Adventures of Elizabeth in Rügen](../../books/V/von%20Arnim%2C%20Elizabeth/The%20Adventures%20of%20Elizabeth%20in%20Rugen.epub) (1904)
 - [The Princess Priscilla's Fortnight](../../books/V/von%20Arnim%2C%20Elizabeth/The%20Princess%20Priscilla%27s%20Fortnight.epub) (1905)
 - [Fräulein Schmidt and Mr. Anstruther](../../books/V/von%20Arnim%2C%20Elizabeth/Fraulein%20Schmidt%20and%20Mr.%20Anstruther.epub) (1907)
-- [The Caravaners](../../books/V/von%20Arnim%2C%20Elizabeth/The%20Caravaners.epub) (1909) — illustrated
-- [The Pastor's Wife](../../books/V/von%20Arnim%2C%20Elizabeth/The%20Pastor%27s%20Wife.epub) (1914) — illustrated
 - [Christine](../../books/V/von%20Arnim%2C%20Elizabeth/Christine.epub) (1917)
-- [Christopher and Columbus](../../books/V/von%20Arnim%2C%20Elizabeth/Christopher%20and%20Columbus.epub) (1919) — illustrated
 - [In the Mountains](../../books/V/von%20Arnim%2C%20Elizabeth/In%20the%20Mountains.epub) (1920)
 - [Vera](../../books/V/von%20Arnim%2C%20Elizabeth/Vera.epub) (1921) ★
 - [The Enchanted April](../../books/V/von%20Arnim%2C%20Elizabeth/The%20Enchanted%20April.epub) (1922) ★
@@ -2128,7 +2099,6 @@
 - [When the Sleeper Wakes](../../books/W/Wells%2C%20H.%20G/When%20the%20Sleeper%20Wakes.epub) (1899) — original text
 - [Love and Mr. Lewisham](../../books/W/Wells%2C%20H.%20G/Love%20and%20Mr.%20Lewisham.epub) (1900)
 - [The First Men in the Moon](../../books/W/Wells%2C%20H.%20G/The%20First%20Men%20in%20the%20Moon.epub) (1901) ★ — illustrated
-- [The Sea Lady](../../books/W/Wells%2C%20H.%20G/The%20Sea%20Lady.epub) (1902) — illustrated
 - [The Food of the Gods](../../books/W/Wells%2C%20H.%20G/The%20Food%20of%20the%20Gods.epub) (1904)
 - [Kipps](../../books/W/Wells%2C%20H.%20G/Kipps.epub) (1905) ★
 - [In the Days of the Comet](../../books/W/Wells%2C%20H.%20G/In%20the%20Days%20of%20the%20Comet.epub) (1906)
@@ -2169,7 +2139,6 @@
 **Whyte-Melville, G. J.**
 
 - [Kate Coventry](../../books/W/Whyte-Melville%2C%20G.%20J/Kate%20Coventry.epub) (1856)
-- [The Interpreter](../../books/W/Whyte-Melville%2C%20G.%20J/The%20Interpreter.epub) (1858)
 - [Market Harborough, and Inside the Bar](../../books/W/Whyte-Melville%2C%20G.%20J/Market%20Harborough%2C%20and%20Inside%20the%20Bar.epub) (1861)
 - [The Gladiators](../../books/W/Whyte-Melville%2C%20G.%20J/The%20Gladiators.epub) (1863)
 - [Katerfelto](../../books/W/Whyte-Melville%2C%20G.%20J/Katerfelto.epub) (1875)

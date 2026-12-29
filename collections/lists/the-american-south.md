@@ -1,8 +1,8 @@
 # The American South
 
-Writing about the South by Black and white authors, from slavery times to Faulkner. (7 of the 28 titles on the full list are not in this edition.)
+Writing about the South by Black and white authors, from slavery times to Faulkner. (9 of the 28 titles on the full list are not in this edition.)
 
-21 books, 11 MB. Fetch just these with `./library get the-american-south`.
+19 books, 8 MB. Fetch just these with `./library get the-american-south`.
 
 - Frederick Douglass — [Narrative of the Life of Frederick Douglass](../../books/D/Douglass%2C%20Frederick/Narrative%20of%20the%20Life%20of%20Frederick%20Douglass.epub) (1845) — Slavery on Maryland's Eastern Shore and in Baltimore, by the man who escaped it; about a hundred pages.
 - Harriet Jacobs — [Incidents in the Life of a Slave Girl](../../books/J/Jacobs%2C%20Harriet/Incidents%20in%20the%20Life%20of%20a%20Slave%20Girl.epub) (1861) — A mother hides for seven years in a crawl space to escape her enslaver; a slave narrative told from a woman's side.
@@ -21,7 +21,5 @@ Writing about the South by Black and white authors, from slavery times to Faulkn
 - Alice Dunbar-Nelson — [The Goodness of St. Rocque and Other Stories](../../books/D/Dunbar-Nelson%2C%20Alice/The%20Goodness%20of%20St.%20Rocque%20and%20Other%20Stories.epub) (1899) — Short sketches of Creole New Orleans by a Black writer born in the city.
 - Charles W. Chesnutt — [The Marrow of Tradition](../../books/C/Chesnutt%2C%20Charles%20W/The%20Marrow%20of%20Tradition.epub) (1901) — A novel of the 1898 white-supremacist coup in Wilmington, North Carolina, told through two linked families.
 - Booker T. Washington — [Up from Slavery](../../books/W/Washington%2C%20Booker%20T/Up%20from%20Slavery.epub) (1901) — From slavery to the head of Tuskegee; best read against Du Bois's reply in The Souls of Black Folk.
-- Mary Boykin Chesnut — [A Diary from Dixie](../../books/C/Chesnut%2C%20Mary%20Boykin/A%20Diary%20from%20Dixie.epub) (1905) — A Confederate insider's diary: gossip, dread and collapse seen from Richmond and South Carolina drawing rooms.
 - Ellen Glasgow — [Virginia](../../books/G/Glasgow%2C%20Ellen/Virginia.epub) (1913) — A Virginia lady does everything she was brought up to do, and it ruins her.
 - Ellen Glasgow — [Barren Ground](../../books/G/Glasgow%2C%20Ellen/Barren%20Ground.epub) (1925) — An abandoned Virginia woman makes herself a hard, successful farmer.
-- DuBose Heyward — [Porgy](../../books/H/Heyward%2C%20DuBose/Porgy.epub) (1925) — A disabled Black beggar in Charleston and the woman he shelters; by a white author, and the source of the opera.

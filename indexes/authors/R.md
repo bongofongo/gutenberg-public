@@ -2,6 +2,10 @@
 
 ★ marks the core canon (tier 1). Years are first publication.
 
+## Racine, Jean (1639–1699)
+
+- [Phaedra](../../books/R/Racine%2C%20Jean/Phaedra.epub) (1677) ★
+
 ## Radcliffe, Ann (1764–1823)
 
 - [A Sicilian Romance](../../books/R/Radcliffe%2C%20Ann/A%20Sicilian%20Romance.epub) (1790)
@@ -14,7 +18,6 @@
 
 ## Raleigh, Walter (-1618)
 
-- [The Last Fight of the Revenge](../../books/R/Raleigh%2C%20Walter/The%20Last%20Fight%20of%20the%20Revenge.epub) (1591) — illustrated by Frank Brangwyn
 - [The Discovery of Guiana](../../books/R/Raleigh%2C%20Walter/The%20Discovery%20of%20Guiana.epub) (1596)
 
 ## Raleigh, Walter (critic) (1861–1922)
@@ -43,7 +46,6 @@
 - [It Is Never Too Late to Mend](../../books/R/Reade%2C%20Charles/It%20Is%20Never%20Too%20Late%20to%20Mend.epub) (1856)
 - [White Lies](../../books/R/Reade%2C%20Charles/White%20Lies.epub) (1857)
 - [Love Me Little, Love Me Long](../../books/R/Reade%2C%20Charles/Love%20Me%20Little%2C%20Love%20Me%20Long.epub) (1859)
-- [The Cloister and the Hearth](../../books/R/Reade%2C%20Charles/The%20Cloister%20and%20the%20Hearth.epub) (1861) ★ — illustrated by Evelyn Paul
 - [Hard Cash](../../books/R/Reade%2C%20Charles/Hard%20Cash.epub) (1863)
 - [Griffith Gaunt](../../books/R/Reade%2C%20Charles/Griffith%20Gaunt.epub) (1866) — volumes 1-3 in one
 - [Foul Play](../../books/R/Reade%2C%20Charles/Foul%20Play.epub) (1868) — with Dion Boucicault
@@ -84,11 +86,15 @@
 ## Reid, Mayne (1818–1883)
 
 - [The Rifle Rangers](../../books/R/Reid%2C%20Mayne/The%20Rifle%20Rangers.epub) (1850)
-- [The Scalp Hunters](../../books/R/Reid%2C%20Mayne/The%20Scalp%20Hunters.epub) (1851)
 - [The Boy Hunters](../../books/R/Reid%2C%20Mayne/The%20Boy%20Hunters.epub) (1853)
 - [The Quadroon](../../books/R/Reid%2C%20Mayne/The%20Quadroon.epub) (1856) — basis of Boucicault's The Octoroon
 - [Osceola the Seminole](../../books/R/Reid%2C%20Mayne/Osceola%20the%20Seminole.epub) (1858)
 - [The Headless Horseman](../../books/R/Reid%2C%20Mayne/The%20Headless%20Horseman.epub) (1865)
+
+## Rémusat, Madame de (1780–1824)
+
+- [Memoirs of the Empress Josephine, vol. 1](../../books/R/Remusat%2C%20Madame%20de/Memoirs%20of%20the%20Empress%20Josephine%20-%20Vol%201.epub) (1880)
+- [Memoirs of the Empress Josephine, vol. 2](../../books/R/Remusat%2C%20Madame%20de/Memoirs%20of%20the%20Empress%20Josephine%20-%20Vol%202.epub) (1880)
 
 ## Repplier, Agnes (1855–1950)
 
@@ -96,6 +102,17 @@
 - [Essays in Idleness](../../books/R/Repplier%2C%20Agnes/Essays%20in%20Idleness.epub) (1893)
 - [In Our Convent Days](../../books/R/Repplier%2C%20Agnes/In%20Our%20Convent%20Days.epub) (1905)
 - [Americans and Others](../../books/R/Repplier%2C%20Agnes/Americans%20and%20Others.epub) (1912)
+
+## Reuter, Fritz (1810–1874)
+
+- [In the Year '13](../../books/R/Reuter%2C%20Fritz/In%20the%20Year%20%2713.epub) (1859) — Written in Low German.
+
+## Reymont, Władysław (1867–1925)
+
+- [The Peasants, vol. 1](../../books/R/Reymont%2C%20Wladyslaw/The%20Peasants%20-%20Vol%201.epub) (1904) ★
+- [The Peasants, vol. 2](../../books/R/Reymont%2C%20Wladyslaw/The%20Peasants%20-%20Vol%202.epub) (1904) ★
+- [The Peasants, vol. 3](../../books/R/Reymont%2C%20Wladyslaw/The%20Peasants%20-%20Vol%203.epub) (1904) ★
+- [The Peasants, vol. 4](../../books/R/Reymont%2C%20Wladyslaw/The%20Peasants%20-%20Vol%204.epub) (1904) ★
 
 ## Reynolds, G. W. M. (1814–1879)
 
@@ -156,7 +173,10 @@
 - [Clarissa, vol. 7](../../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Vol%207.epub) (1748) ★
 - [Clarissa, vol. 8](../../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Vol%208.epub) (1748) ★
 - [Clarissa, vol. 9](../../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Vol%209.epub) (1748) ★
-- [Clarissa: Preface, Hints of Prefaces, and Postscript](../../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Preface%2C%20Hints%20of%20Prefaces%2C%20and%20Postscript.epub) (1751)
+
+## Richthofen, Manfred von (1892–1918)
+
+- [The Red Battle Flyer](../../books/R/Richthofen%2C%20Manfred%20von/The%20Red%20Battle%20Flyer.epub) (1917)
 
 ## Riddell, Charlotte (1832–1906)
 
@@ -190,7 +210,6 @@
 
 - [Neghborly Poems and Dialect Sketches](../../books/R/Riley%2C%20James%20Whitcomb/Neghborly%20Poems%20and%20Dialect%20Sketches.epub) (1883) — includes The Old Swimmin'-Hole
 - [Riley Farm-Rhymes](../../books/R/Riley%2C%20James%20Whitcomb/Riley%20Farm-Rhymes.epub) (1883)
-- [Little Orphant Annie and Billy Miller's Circus-Show](../../books/R/Riley%2C%20James%20Whitcomb/Little%20Orphant%20Annie%20and%20Billy%20Miller%27s%20Circus-Show.epub) (1885) — illustrated by Ethel Franklin Betts
 - [Afterwhiles](../../books/R/Riley%2C%20James%20Whitcomb/Afterwhiles.epub) (1887)
 - [Pipes o' Pan at Zekesbury](../../books/R/Riley%2C%20James%20Whitcomb/Pipes%20o%27%20Pan%20at%20Zekesbury.epub) (1888)
 - [Riley Child-Rhymes](../../books/R/Riley%2C%20James%20Whitcomb/Riley%20Child-Rhymes.epub) (1890) ★
@@ -206,6 +225,13 @@
 ## Rivers, W. H. R. (1864–1922)
 
 - [Kinship and Social Organisation](../../books/R/Rivers%2C%20W.%20H.%20R/Kinship%20and%20Social%20Organisation.epub) (1914)
+
+## Rizal, José (1861–1896)
+
+- [The Social Cancer (Noli Me Tangere)](../../books/R/Rizal%2C%20Jose/The%20Social%20Cancer%20%28Noli%20Me%20Tangere%29.epub) (1887) ★
+- [The Indolence of the Filipino](../../books/R/Rizal%2C%20Jose/The%20Indolence%20of%20the%20Filipino.epub) (1890)
+- [The Philippines a Century Hence](../../books/R/Rizal%2C%20Jose/The%20Philippines%20a%20Century%20Hence.epub) (1890)
+- [The Reign of Greed (El Filibusterismo)](../../books/R/Rizal%2C%20Jose/The%20Reign%20of%20Greed%20%28El%20Filibusterismo%29.epub) (1891) ★
 
 ## Robert, Henry M. (1837–1923)
 
@@ -225,14 +251,12 @@
 - [The Watchers of the Trails](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20Watchers%20of%20the%20Trails.epub) (1904) — illustrated by Charles Livingston Bull
 - [Red Fox](../../books/R/Roberts%2C%20Charles%20G.%20D/Red%20Fox.epub) (1905) — illustrated by Charles Livingston Bull
 - [The Haunters of the Silences](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20Haunters%20of%20the%20Silences.epub) (1907) — illustrated by Charles Livingston Bull
-- [The House in the Water](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20House%20in%20the%20Water.epub) (1908)
 - [Kings in Exile](../../books/R/Roberts%2C%20Charles%20G.%20D/Kings%20in%20Exile.epub) (1910)
 - [In the Morning of Time](../../books/R/Roberts%2C%20Charles%20G.%20D/In%20the%20Morning%20of%20Time.epub) (1919)
 - [New Poems](../../books/R/Roberts%2C%20Charles%20G.%20D/New%20Poems.epub) (1919)
 
 ## Roberts, Elizabeth Madox (1881–1941)
 
-- [In the Great Steep's Garden](../../books/R/Roberts%2C%20Elizabeth%20Madox/In%20the%20Great%20Steep%27s%20Garden.epub) (1915)
 - [Under the Tree](../../books/R/Roberts%2C%20Elizabeth%20Madox/Under%20the%20Tree.epub) (1922)
 - [My Heart and My Flesh](../../books/R/Roberts%2C%20Elizabeth%20Madox/My%20Heart%20and%20My%20Flesh.epub) (1927)
 
@@ -289,6 +313,10 @@
 
 - [Works of the Earl of Rochester](../../books/R/Rochester%2C%20John%20Wilmot%2C%20Earl%20of/Works%20of%20the%20Earl%20of%20Rochester.epub) (1680) — satires, songs and occasional poems
 
+## Rodin, Auguste (1840–1917)
+
+- [Art](../../books/R/Rodin%2C%20Auguste/Art.epub) (1911) — Conversations recorded by Paul Gsell.
+
 ## Roe, E. P. (1838–1888)
 
 - [Barriers Burned Away](../../books/R/Roe%2C%20E.%20P/Barriers%20Burned%20Away.epub) (1872)
@@ -300,10 +328,6 @@
 ## Rogers, Samuel (1763–1855)
 
 - [Poems](../../books/R/Rogers%2C%20Samuel/Poems.epub) (1834) — includes The Pleasures of Memory
-
-## Rogers, Will (1879–1935)
-
-- [The Illiterate Digest](../../books/R/Rogers%2C%20Will/The%20Illiterate%20Digest.epub) (1924)
 
 ## Rogers, Woodes (-1732)
 
@@ -318,6 +342,16 @@
 - [Chronicles of the House of Borgia](../../books/R/Rolfe%2C%20Frederick/Chronicles%20of%20the%20House%20of%20Borgia.epub) (1901)
 - [Hadrian the Seventh](../../books/R/Rolfe%2C%20Frederick/Hadrian%20the%20Seventh.epub) (1904) ★ — by "Baron Corvo"
 
+## Rolland, Romain (1866–1944)
+
+- [The Fourteenth of July, and Danton](../../books/R/Rolland%2C%20Romain/The%20Fourteenth%20of%20July%2C%20and%20Danton.epub) (1900)
+- [Jean-Christophe, vol. 1](../../books/R/Rolland%2C%20Romain/Jean-Christophe%20-%20Vol%201.epub) (1904) ★ — Three volumes: Dawn to Revolt; Jean-Christophe in Paris; Journey's End.
+- [Jean-Christophe, vol. 2](../../books/R/Rolland%2C%20Romain/Jean-Christophe%20-%20Vol%202.epub) (1904) ★ — Three volumes: Dawn to Revolt; Jean-Christophe in Paris; Journey's End.
+- [Jean-Christophe, vol. 3](../../books/R/Rolland%2C%20Romain/Jean-Christophe%20-%20Vol%203.epub) (1904) ★ — Three volumes: Dawn to Revolt; Jean-Christophe in Paris; Journey's End.
+- [Handel](../../books/R/Rolland%2C%20Romain/Handel.epub) (1910)
+- [Tolstoy](../../books/R/Rolland%2C%20Romain/Tolstoy.epub) (1911)
+- [Pierre and Luce](../../books/R/Rolland%2C%20Romain/Pierre%20and%20Luce.epub) (1920)
+
 ## Rolle, Richard (-1349)
 
 - [The Form of Perfect Living and Other Prose Treatises](../../books/R/Rolle%2C%20Richard/The%20Form%20of%20Perfect%20Living%20and%20Other%20Prose%20Treatises.epub) (1340) — modernised by Geraldine Hodgson
@@ -327,6 +361,10 @@
 - [Sea Spray: Verses and Translations](../../books/R/Rolleston%2C%20T.%20W/Sea%20Spray%20-%20Verses%20and%20Translations.epub) (1909)
 - [The High Deeds of Finn](../../books/R/Rolleston%2C%20T.%20W/The%20High%20Deeds%20of%20Finn.epub) (1910)
 - [Myths and Legends of the Celtic Race](../../books/R/Rolleston%2C%20T.%20W/Myths%20and%20Legends%20of%20the%20Celtic%20Race.epub) (1911) ★
+
+## Rølvaag, O. E. (1876–1931)
+
+- [Giants in the Earth](../../books/R/Rolvaag%2C%20O.%20E/Giants%20in%20the%20Earth.epub) (1924) — Written in Norwegian in America.
 
 ## Roosevelt, Theodore (1858–1919)
 
@@ -384,9 +422,17 @@
 - [Life of John Keats](../../books/R/Rossetti%2C%20William%20Michael/Life%20of%20John%20Keats.epub) (1887)
 - [Præraphaelite Diaries and Letters](../../books/R/Rossetti%2C%20William%20Michael/Praeraphaelite%20Diaries%20and%20Letters.epub) (1900)
 
+## Rostand, Edmond (1868–1918)
+
+- [The Romancers](../../books/R/Rostand%2C%20Edmond/The%20Romancers.epub) (1894)
+- [L'Aiglon](../../books/R/Rostand%2C%20Edmond/L%27Aiglon.epub) (1900)
+
+## Rousseau, Jean-Jacques (1712–1778)
+
+- [Julie; or, The New Heloise (Eloisa)](../../books/R/Rousseau%2C%20Jean-Jacques/Julie%3B%20or%2C%20The%20New%20Heloise%20%28Eloisa%29.epub) (1761) — The eighteenth-century translation.
+
 ## Rowe, Nicholas (1674–1718)
 
-- [Some Account of the Life of Mr. William Shakespear](../../books/R/Rowe%2C%20Nicholas/Some%20Account%20of%20the%20Life%20of%20Mr.%20William%20Shakespear.epub) (1709) — the first biography of Shakespeare
 - [Jane Shore](../../books/R/Rowe%2C%20Nicholas/Jane%20Shore.epub) (1714)
 
 ## Rowlandson, Mary (-1711)
@@ -404,6 +450,10 @@
 ## Rudd, Steele (1868–1935)
 
 - [On Our Selection](../../books/R/Rudd%2C%20Steele/On%20Our%20Selection.epub) (1899) ★
+
+## Rumi
+
+- [The Mesnevi](../../books/R/Rumi/The%20Mesnevi.epub) (1270) ★ — Book 1 only, with Aflaki's anecdotes.
 
 ## Ruskin, John (1819–1900)
 
@@ -485,6 +535,13 @@
 ## Rutherford, Samuel (-1661)
 
 - [Letters](../../books/R/Rutherford%2C%20Samuel/Letters.epub) (1664)
+
+## Rydberg, Viktor (1828–1895)
+
+- [The Magic of the Middle Ages](../../books/R/Rydberg%2C%20Viktor/The%20Magic%20of%20the%20Middle%20Ages.epub) (1865)
+- [Teutonic Mythology, vol. 1](../../books/R/Rydberg%2C%20Viktor/Teutonic%20Mythology%20-%20Vol%201.epub) (1886)
+- [Teutonic Mythology, vol. 2](../../books/R/Rydberg%2C%20Viktor/Teutonic%20Mythology%20-%20Vol%202.epub) (1886)
+- [Teutonic Mythology, vol. 3](../../books/R/Rydberg%2C%20Viktor/Teutonic%20Mythology%20-%20Vol%203.epub) (1886)
 
 ## Rymer, James Malcolm (-1884)
 

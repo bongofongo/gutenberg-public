@@ -1,8 +1,8 @@
 # Travel and exploration
 
-Journeys told by the people who made them, from medieval fables to the South Pole. (3 of the 34 titles on the full list are not in this edition.)
+Journeys told by the people who made them, from medieval fables to the South Pole. (4 of the 34 titles on the full list are not in this edition.)
 
-33 books, 33 MB. Fetch just these with `./library get travel-and-exploration`.
+32 books, 30 MB. Fetch just these with `./library get travel-and-exploration`.
 
 - Lady Mary Wortley Montagu — [Turkish Embassy Letters](../../books/M/Montagu%2C%20Mary%20Wortley%2C%20Lady/Turkish%20Embassy%20Letters.epub) (1763) — An ambassador's wife describes Ottoman women, baths and inoculation from the inside.
 - Laurence Sterne — [A Sentimental Journey](../../books/S/Sterne%2C%20Laurence/A%20Sentimental%20Journey.epub) (1768) — Sterne's parson travels through France chiefly to be moved by the people he meets. A short comic novel.
@@ -36,4 +36,3 @@ Journeys told by the people who made them, from medieval fables to the South Pol
 - Robert Falcon Scott — [Scott's Last Expedition: The Journals](../../books/S/Scott%2C%20Robert%20Falcon/Scott%27s%20Last%20Expedition%20-%20The%20Journals.epub) (1913) — Scott's diary from the South Pole expedition, down to the last entry.
 - Norman Douglas — [Old Calabria](../../books/D/Douglas%2C%20Norman/Old%20Calabria.epub) (1915) — Digressive walks through the far south of Italy, with a flying monk and dragons.
 - Ernest Shackleton — [South](../../books/S/Shackleton%2C%20Ernest/South.epub) (1919) — The Endurance is crushed in the ice, and Shackleton gets every man of that party home.
-- D. H. Lawrence — [Sea and Sardinia](../../books/L/Lawrence%2C%20D.%20H/Sea%20and%20Sardinia.epub) (1921) — A quick, cross, observant trip across Sardinia in January.

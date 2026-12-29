@@ -17,6 +17,10 @@
 
 - [The Hope of the Katzekopfs](../../books/P/Paget%2C%20Francis%20Edward/The%20Hope%20of%20the%20Katzekopfs.epub) (1844) — early English literary fairy tale
 
+## Pailleron, Édouard (1834–1899)
+
+- [The Art of Being Bored](../../books/P/Pailleron%2C%20Edouard/The%20Art%20of%20Being%20Bored.epub) (1881)
+
 ## Pain, Barry (1864–1928)
 
 - [In a Canadian Canoe](../../books/P/Pain%2C%20Barry/In%20a%20Canadian%20Canoe.epub) (1891)
@@ -26,8 +30,6 @@
 
 ## Paine, Albert Bigelow (1861–1937)
 
-- [The Hollow Tree and Deep Woods Book](../../books/P/Paine%2C%20Albert%20Bigelow/The%20Hollow%20Tree%20and%20Deep%20Woods%20Book.epub) (1901) — illustrated by J. M. Condé
-- [The Hollow Tree Snowed-In Book](../../books/P/Paine%2C%20Albert%20Bigelow/The%20Hollow%20Tree%20Snowed-In%20Book.epub) (1910) — illustrated by J. M. Condé
 - [Mark Twain: A Biography](../../books/P/Paine%2C%20Albert%20Bigelow/Mark%20Twain%20-%20A%20Biography.epub) (1912) — complete
 
 ## Paine, Thomas (1737–1809)
@@ -38,6 +40,14 @@
 - [Rights of Man](../../books/P/Paine%2C%20Thomas/Rights%20of%20Man.epub) (1791) ★ — Conway edition of the Writings, vol. 2
 - [The Age of Reason](../../books/P/Paine%2C%20Thomas/The%20Age%20of%20Reason.epub) (1794) ★ — Conway edition of the Writings, vol. 4
 - [Miscellaneous Writings, 1791-1804](../../books/P/Paine%2C%20Thomas/Miscellaneous%20Writings%2C%201791-1804.epub) (1895) — Conway edition of the Writings, vol. 3; includes Agrarian Justice
+
+## Palacio Valdés, Armando (1853–1938)
+
+- [The Marquis of Peñalta (Marta y María)](../../books/P/Palacio%20Valdes%2C%20Armando/The%20Marquis%20of%20Penalta%20%28Marta%20y%20Maria%29.epub) (1883)
+- [Maximina](../../books/P/Palacio%20Valdes%2C%20Armando/Maximina.epub) (1887)
+- [Froth](../../books/P/Palacio%20Valdes%2C%20Armando/Froth.epub) (1890)
+- [The Grandee](../../books/P/Palacio%20Valdes%2C%20Armando/The%20Grandee.epub) (1893)
+- [The Joy of Captain Ribot](../../books/P/Palacio%20Valdes%2C%20Armando/The%20Joy%20of%20Captain%20Ribot.epub) (1899)
 
 ## Paley, William (1743–1805)
 
@@ -54,6 +64,12 @@
 ## Pankhurst, Emmeline (1858–1928)
 
 - [My Own Story](../../books/P/Pankhurst%2C%20Emmeline/My%20Own%20Story.epub) (1914) ★
+
+## Pardo Bazán, Emilia (1852–1921)
+
+- [A Wedding Trip](../../books/P/Pardo%20Bazan%2C%20Emilia/A%20Wedding%20Trip.epub) (1881)
+- [The Swan of Vilamorta](../../books/P/Pardo%20Bazan%2C%20Emilia/The%20Swan%20of%20Vilamorta.epub) (1885)
+- [Morriña (Homesickness)](../../books/P/Pardo%20Bazan%2C%20Emilia/Morrina%20%28Homesickness%29.epub) (1889)
 
 ## Park, Mungo (1771–1806)
 
@@ -78,10 +94,6 @@
 
 - [Australian Legendary Tales](../../books/P/Parker%2C%20K.%20Langloh/Australian%20Legendary%20Tales.epub) (1896) — Aboriginal legends retold in English
 - [The Euahlayi Tribe](../../books/P/Parker%2C%20K.%20Langloh/The%20Euahlayi%20Tribe.epub) (1905)
-
-## Parker, Louis N. (1852–1944)
-
-- [Pomander Walk](../../books/P/Parker%2C%20Louis%20N/Pomander%20Walk.epub) (1910)
 
 ## Parker, Theodore (1810–1860)
 
@@ -112,6 +124,11 @@
 ## Parrington, Vernon Louis (1871–1929)
 
 - [Main Currents in American Thought](../../books/P/Parrington%2C%20Vernon%20Louis/Main%20Currents%20in%20American%20Thought.epub) (1927) — all three volumes in one; third volume 1930
+
+## Pascal, Blaise (1623–1662)
+
+- [The Provincial Letters](../../books/P/Pascal%2C%20Blaise/The%20Provincial%20Letters.epub) (1657)
+- [Pensées (Paul)](../../books/P/Pascal%2C%20Blaise/Pensees%20%28Paul%29.epub) (1670) ★ — Follows Molinier's text.
 
 ## Pater, Walter (1839–1894)
 
@@ -178,11 +195,9 @@
 ## Pearl Poet
 
 - [Pearl](../../books/P/Pearl%20Poet/Pearl.epub) (1390) ★ — modern verse translation by Sophie Jewett
-- [Sir Gawain and the Green Knight](../../books/P/Pearl%20Poet/Sir%20Gawain%20and%20the%20Green%20Knight.epub) (1390) ★ — modern prose translation by Jessie L. Weston
 
 ## Pearse, Padraic (1879–1916)
 
-- [Collected Works: Plays, Stories, Poems](../../books/P/Pearse%2C%20Padraic/Collected%20Works%20-%20Plays%2C%20Stories%2C%20Poems.epub) (1917) ★ — partly translated from Pearse's Irish by Joseph Campbell
 - [Collected Works: Political Writings and Speeches](../../books/P/Pearse%2C%20Padraic/Collected%20Works%20-%20Political%20Writings%20and%20Speeches.epub) (1922)
 
 ## Peck, George W. (1840–1916)
@@ -192,6 +207,10 @@
 ## Peirce, Charles S. (1839–1914)
 
 - [Chance, Love, and Logic](../../books/P/Peirce%2C%20Charles%20S/Chance%2C%20Love%2C%20and%20Logic.epub) (1923) ★ — includes The Fixation of Belief and How to Make Our Ideas Clear
+
+## Pellico, Silvio (1789–1854)
+
+- [My Ten Years' Imprisonment](../../books/P/Pellico%2C%20Silvio/My%20Ten%20Years%27%20Imprisonment.epub) (1832)
 
 ## Pemberton, Max (1863–1950)
 
@@ -208,6 +227,28 @@
 ## Pepys, Samuel (1633–1703)
 
 - [The Diary of Samuel Pepys](../../books/P/Pepys%2C%20Samuel/The%20Diary%20of%20Samuel%20Pepys.epub) (1669) ★ — complete, ed. Wheatley; written 1660-69
+
+## Peretz, I. L. (1851–1915)
+
+- [Stories and Pictures](../../books/P/Peretz%2C%20I.%20L/Stories%20and%20Pictures.epub) (1890)
+
+## Pérez Galdós, Benito (1843–1920)
+
+- [Saragossa](../../books/P/Perez%20Galdos%2C%20Benito/Saragossa.epub) (1874)
+- [Doña Perfecta](../../books/P/Perez%20Galdos%2C%20Benito/Dona%20Perfecta.epub) (1876) ★
+- [Leon Roch, vol. 1](../../books/P/Perez%20Galdos%2C%20Benito/Leon%20Roch%20-%20Vol%201.epub) (1878)
+- [Leon Roch, vol. 2](../../books/P/Perez%20Galdos%2C%20Benito/Leon%20Roch%20-%20Vol%202.epub) (1878)
+- [Marianela](../../books/P/Perez%20Galdos%2C%20Benito/Marianela.epub) (1878) ★
+
+## Petrarch
+
+- [Petrarch's Secret (Secretum)](../../books/P/Petrarch/Petrarch%27s%20Secret%20%28Secretum%29.epub) (1353)
+- [Fifteen Sonnets of Petrarch](../../books/P/Petrarch/Fifteen%20Sonnets%20of%20Petrarch.epub) (1374) — Selection; parallel Italian and English.
+
+## Petronius (20–66)
+
+- [The Satyricon (Burnaby)](../../books/P/Petronius/The%20Satyricon%20%28Burnaby%29.epub) (60) — The 1694 translation.
+- [The Satyricon (Firebaugh)](../../books/P/Petronius/The%20Satyricon%20%28Firebaugh%29.epub) (60) ★ — Includes the later forged supplements, marked as such.
 
 ## Petty, William (1623–1687)
 
@@ -259,6 +300,10 @@
 - [Veiled Women](../../books/P/Pickthall%2C%20Marmaduke/Veiled%20Women.epub) (1913)
 - [Oriental Encounters](../../books/P/Pickthall%2C%20Marmaduke/Oriental%20Encounters.epub) (1918)
 
+## Pindar (-522--446)
+
+- [The Extant Odes of Pindar](../../books/P/Pindar/The%20Extant%20Odes%20of%20Pindar.epub) (470 BC) — Prose translation.
+
 ## Pinero, Arthur Wing (1855–1934)
 
 - [The Squire](../../books/P/Pinero%2C%20Arthur%20Wing/The%20Squire.epub) (1881)
@@ -286,6 +331,58 @@
 
 - [Native Life in South Africa](../../books/P/Plaatje%2C%20Sol/Native%20Life%20in%20South%20Africa.epub) (1916) ★
 
+## Plato (-428--348)
+
+- [Apology](../../books/P/Plato/Apology.epub) (399 BC) ★
+- [Crito](../../books/P/Plato/Crito.epub) (399 BC) ★
+- [Euthyphro](../../books/P/Plato/Euthyphro.epub) (399 BC) ★
+- [Charmides](../../books/P/Plato/Charmides.epub) (390 BC)
+- [Ion](../../books/P/Plato/Ion.epub) (390 BC)
+- [Laches](../../books/P/Plato/Laches.epub) (390 BC)
+- [Lysis](../../books/P/Plato/Lysis.epub) (390 BC)
+- [Protagoras](../../books/P/Plato/Protagoras.epub) (390 BC) ★
+- [Cratylus](../../books/P/Plato/Cratylus.epub) (388 BC)
+- [Menexenus](../../books/P/Plato/Menexenus.epub) (386 BC)
+- [Meno](../../books/P/Plato/Meno.epub) (385 BC) ★
+- [Euthydemus](../../books/P/Plato/Euthydemus.epub) (384 BC)
+- [Gorgias](../../books/P/Plato/Gorgias.epub) (380 BC) ★
+- [Phaedo](../../books/P/Plato/Phaedo.epub) (380 BC) ★
+- [Symposium](../../books/P/Plato/Symposium.epub) (380 BC) ★
+- [The Republic](../../books/P/Plato/The%20Republic.epub) (375 BC) ★
+- [Parmenides](../../books/P/Plato/Parmenides.epub) (370 BC)
+- [Phaedrus](../../books/P/Plato/Phaedrus.epub) (370 BC) ★
+- [Theaetetus](../../books/P/Plato/Theaetetus.epub) (369 BC)
+- [Critias](../../books/P/Plato/Critias.epub) (360 BC)
+- [Sophist](../../books/P/Plato/Sophist.epub) (360 BC)
+- [Statesman](../../books/P/Plato/Statesman.epub) (360 BC)
+- [Timaeus](../../books/P/Plato/Timaeus.epub) (360 BC) ★
+- [Philebus](../../books/P/Plato/Philebus.epub) (355 BC)
+- [Laws](../../books/P/Plato/Laws.epub) (348 BC)
+
+## Plautus (-254--184)
+
+- [The Captivi and the Mostellaria (Riley)](../../books/P/Plautus/The%20Captivi%20and%20the%20Mostellaria%20%28Riley%29.epub) (200 BC) — Literal prose.
+
+## Plekhanov, Georgi (1856–1918)
+
+- [Anarchism and Socialism](../../books/P/Plekhanov%2C%20Georgi/Anarchism%20and%20Socialism.epub) (1894)
+
+## Pliny the Elder
+
+- [The Natural History, vol. 1](../../books/P/Pliny%20the%20Elder/The%20Natural%20History%20-%20Vol%201.epub) (77)
+- [The Natural History, vol. 2](../../books/P/Pliny%20the%20Elder/The%20Natural%20History%20-%20Vol%202.epub) (77)
+- [The Natural History, vol. 3](../../books/P/Pliny%20the%20Elder/The%20Natural%20History%20-%20Vol%203.epub) (77)
+- [The Natural History, vol. 4](../../books/P/Pliny%20the%20Elder/The%20Natural%20History%20-%20Vol%204.epub) (77)
+- [The Natural History, vol. 5](../../books/P/Pliny%20the%20Elder/The%20Natural%20History%20-%20Vol%205.epub) (77)
+- [The Natural History, vol. 6](../../books/P/Pliny%20the%20Elder/The%20Natural%20History%20-%20Vol%206.epub) (77)
+
+## Plotinus (204–270)
+
+- [Complete Works, vol. 1](../../books/P/Plotinus/Complete%20Works%20-%20Vol%201.epub) (270) — The Enneads in chronological order.
+- [Complete Works, vol. 2](../../books/P/Plotinus/Complete%20Works%20-%20Vol%202.epub) (270)
+- [Complete Works, vol. 3](../../books/P/Plotinus/Complete%20Works%20-%20Vol%203.epub) (270)
+- [Complete Works, vol. 4](../../books/P/Plotinus/Complete%20Works%20-%20Vol%204.epub) (270)
+
 ## Plunkett, Horace (1854–1932)
 
 - [Ireland in the New Century](../../books/P/Plunkett%2C%20Horace/Ireland%20in%20the%20New%20Century.epub) (1904)
@@ -293,6 +390,15 @@
 ## Plunkitt, George Washington (1842–1924)
 
 - [Plunkitt of Tammany Hall](../../books/P/Plunkitt%2C%20George%20Washington/Plunkitt%20of%20Tammany%20Hall.epub) (1905) — recorded by William L. Riordon
+
+## Plutarch (46–119)
+
+- [Plutarch's Lives (Stewart and Long), vol. 1](../../books/P/Plutarch/Plutarch%27s%20Lives%20%28Stewart%20and%20Long%29%20-%20Vol%201.epub) (100)
+- [Plutarch's Lives (Stewart and Long), vol. 2](../../books/P/Plutarch/Plutarch%27s%20Lives%20%28Stewart%20and%20Long%29%20-%20Vol%202.epub) (100)
+- [Plutarch's Lives (Stewart and Long), vol. 3](../../books/P/Plutarch/Plutarch%27s%20Lives%20%28Stewart%20and%20Long%29%20-%20Vol%203.epub) (100)
+- [Plutarch's Lives (Stewart and Long), vol. 4](../../books/P/Plutarch/Plutarch%27s%20Lives%20%28Stewart%20and%20Long%29%20-%20Vol%204.epub) (100)
+- [Plutarch's Morals (Shilleto)](../../books/P/Plutarch/Plutarch%27s%20Morals%20%28Shilleto%29.epub) (100) — The ethical essays.
+- [The Roman Questions (Holland)](../../books/P/Plutarch/The%20Roman%20Questions%20%28Holland%29.epub) (100) — The 1603 translation, edited by F. B. Jevons.
 
 ## Poe, Edgar Allan (1809–1849)
 
@@ -302,6 +408,10 @@
 - [The Works of Edgar Allan Poe](../../books/P/Poe%2C%20Edgar%20Allan/The%20Works%20of%20Edgar%20Allan%20Poe.epub) (1845) ★ — the Raven Edition, all five volumes in one ebook: tales, Pym, essays, poems
 - [Eureka](../../books/P/Poe%2C%20Edgar%20Allan/Eureka.epub) (1848)
 - [The Bells, and Other Poems](../../books/P/Poe%2C%20Edgar%20Allan/The%20Bells%2C%20and%20Other%20Poems.epub) (1849) — illustrated by Edmund Dulac
+
+## Poincaré, Henri (1854–1912)
+
+- [The Foundations of Science](../../books/P/Poincare%2C%20Henri/The%20Foundations%20of%20Science.epub) (1902) — Science and Hypothesis, The Value of Science, Science and Method.
 
 ## Pokagon, Simon (1830–1899)
 
@@ -385,7 +495,6 @@
 
 ## Praed, Winthrop Mackworth (1802–1839)
 
-- [Poems](../../books/P/Praed%2C%20Winthrop%20Mackworth/Poems.epub) (1864) — selected by Frederick Cooper
 - [Essays](../../books/P/Praed%2C%20Winthrop%20Mackworth/Essays.epub) (1887)
 
 ## Prescott, William H. (1796–1859)
@@ -414,14 +523,40 @@
 
 - [The History of Mary Prince](../../books/P/Prince%2C%20Mary/The%20History%20of%20Mary%20Prince.epub) (1831) — first published life of a Black woman in Britain; born in Bermuda
 
+## Proclus (412–485)
+
+- [The Theology of Plato, vol. 1](../../books/P/Proclus/The%20Theology%20of%20Plato%20-%20Vol%201.epub) (470)
+- [The Theology of Plato, vol. 2](../../books/P/Proclus/The%20Theology%20of%20Plato%20-%20Vol%202.epub) (470)
+
 ## Procter, Adelaide Anne (1825–1864)
 
 - [Legends and Lyrics, vol. 1](../../books/P/Procter%2C%20Adelaide%20Anne/Legends%20and%20Lyrics%20-%20Vol%201.epub) (1858) — introduction by Charles Dickens
 - [Legends and Lyrics, vol. 2](../../books/P/Procter%2C%20Adelaide%20Anne/Legends%20and%20Lyrics%20-%20Vol%202.epub) (1861)
 
+## Proust, Marcel (1871–1922)
+
+- [Swann's Way](../../books/P/Proust%2C%20Marcel/Swann%27s%20Way.epub) (1913) ★ — In Search of Lost Time 1.
+- [Within a Budding Grove](../../books/P/Proust%2C%20Marcel/Within%20a%20Budding%20Grove.epub) (1919) ★ — In Search of Lost Time 2.
+- [The Guermantes Way](../../books/P/Proust%2C%20Marcel/The%20Guermantes%20Way.epub) (1920) ★ — In Search of Lost Time 3.
+
+## Prus, Bolesław (1847–1912)
+
+- [The Pharaoh and the Priest](../../books/P/Prus%2C%20Boleslaw/The%20Pharaoh%20and%20the%20Priest.epub) (1895) — Pharaoh.
+
+## Pu Songling
+
+- [Strange Stories from a Chinese Studio](../../books/P/Pu%20Songling/Strange%20Stories%20from%20a%20Chinese%20Studio.epub) (1740) ★
+- [Strange Stories from the Lodge of Leisures](../../books/P/Pu%20Songling/Strange%20Stories%20from%20the%20Lodge%20of%20Leisures.epub) (1740) — A different selection.
+
 ## Purdon, K. F. (1852–1920)
 
 - [The Folk of Furry Farm](../../books/P/Purdon%2C%20K.%20F/The%20Folk%20of%20Furry%20Farm.epub) (1914)
+
+## Pushkin, Alexander (1799–1837)
+
+- [Poems](../../books/P/Pushkin%2C%20Alexander/Poems.epub) (1830)
+- [Boris Godunov](../../books/P/Pushkin%2C%20Alexander/Boris%20Godunov.epub) (1831)
+- [The Queen of Spades and Other Stories (Edwards)](../../books/P/Pushkin%2C%20Alexander/The%20Queen%20of%20Spades%20and%20Other%20Stories%20%28Edwards%29.epub) (1834)
 
 ## Puttenham, George (1529–1590)
 

@@ -6,6 +6,10 @@
 
 - [The Golden Threshold](../../books/N/Naidu%2C%20Sarojini/The%20Golden%20Threshold.epub) (1905) ★
 
+## Nansen, Fridtjof (1861–1930)
+
+- [Eskimo Life](../../books/N/Nansen%2C%20Fridtjof/Eskimo%20Life.epub) (1891)
+
 ## Napier, William (1785–1860)
 
 - [History of the War in the Peninsula, vol. 1](../../books/N/Napier%2C%20William/History%20of%20the%20War%20in%20the%20Peninsula%20-%20Vol%201.epub) (1828)
@@ -16,10 +20,18 @@
 - [History of the War in the Peninsula, vol. 6](../../books/N/Napier%2C%20William/History%20of%20the%20War%20in%20the%20Peninsula%20-%20Vol%206.epub) (1828)
 - [English Battles and Sieges in the Peninsula](../../books/N/Napier%2C%20William/English%20Battles%20and%20Sieges%20in%20the%20Peninsula.epub) (1852) — Napier's own selection from his History of the Peninsular War
 
+## Napoleon (1769–1821)
+
+- [Napoleon's Maxims of War](../../books/N/Napoleon/Napoleon%27s%20Maxims%20of%20War.epub) (1827)
+
 ## Nashe, Thomas
 
 - [The Choise of Valentines](../../books/N/Nashe%2C%20Thomas/The%20Choise%20of%20Valentines.epub) (1593) — bawdy verse
 - [The Unfortunate Traveller](../../books/N/Nashe%2C%20Thomas/The%20Unfortunate%20Traveller.epub) (1594) — with an essay by Edmund Gosse
+
+## Natsume Soseki
+
+- [Kusamakura (Unhuman Tour)](../../books/N/Natsume%20Soseki/Kusamakura%20%28Unhuman%20Tour%29.epub) (1906)
 
 ## Naunton, Robert (1563–1635)
 
@@ -53,9 +65,7 @@
 - [Harding's Luck](../../books/N/Nesbit%2C%20E/Harding%27s%20Luck.epub) (1909) — illustrated by H. R. Millar
 - [The Magic City](../../books/N/Nesbit%2C%20E/The%20Magic%20City.epub) (1910) — illustrated by H. R. Millar
 - [The Wonderful Garden](../../books/N/Nesbit%2C%20E/The%20Wonderful%20Garden.epub) (1911) — illustrated by H. R. Millar
-- [The Magic World](../../books/N/Nesbit%2C%20E/The%20Magic%20World.epub) (1912) — illustrated by H. R. Millar
 - [Wet Magic](../../books/N/Nesbit%2C%20E/Wet%20Magic.epub) (1913) — illustrated by H. R. Millar
-- [Wings and the Child](../../books/N/Nesbit%2C%20E/Wings%20and%20the%20Child.epub) (1913)
 - [The Incredible Honeymoon](../../books/N/Nesbit%2C%20E/The%20Incredible%20Honeymoon.epub) (1916)
 - [Many Voices](../../books/N/Nesbit%2C%20E/Many%20Voices.epub) (1922)
 
@@ -103,6 +113,11 @@
 
 - [The House of a Thousand Candles](../../books/N/Nicholson%2C%20Meredith/The%20House%20of%20a%20Thousand%20Candles.epub) (1905)
 
+## Nietzsche, Friedrich (1844–1900)
+
+- [Thus Spake Zarathustra](../../books/N/Nietzsche%2C%20Friedrich/Thus%20Spake%20Zarathustra.epub) (1883) ★
+- [Beyond Good and Evil](../../books/N/Nietzsche%2C%20Friedrich/Beyond%20Good%20and%20Evil.epub) (1886) ★
+
 ## Nightingale, Florence (1820–1910)
 
 - [Notes on Nursing](../../books/N/Nightingale%2C%20Florence/Notes%20on%20Nursing.epub) (1859) ★
@@ -134,10 +149,9 @@
 - [Vandover and the Brute](../../books/N/Norris%2C%20Frank/Vandover%20and%20the%20Brute.epub) (1914)
 - [The Surrender of Santiago](../../books/N/Norris%2C%20Frank/The%20Surrender%20of%20Santiago.epub) (1917)
 
-## Nowlan, Philip Francis (1888–1940)
+## Novalis (1772–1801)
 
-- [Armageddon 2419 A.D.](../../books/N/Nowlan%2C%20Philip%20Francis/Armageddon%202419%20A.D.epub) (1928) — first Buck Rogers story
-- [The Airlords of Han](../../books/N/Nowlan%2C%20Philip%20Francis/The%20Airlords%20of%20Han.epub) (1929) — Buck Rogers sequel
+- [Henry of Ofterdingen](../../books/N/Novalis/Henry%20of%20Ofterdingen.epub) (1802) ★
 
 ## Nye, Bill (1850–1896)
 

@@ -1,8 +1,8 @@
 # Drama essentials
 
-Plays that still work on the page and the stage, from the medieval Everyman to 1930, with twelve by Shakespeare. In chronological order. (5 of the 42 titles on the full list are not in this edition.)
+Plays that still work on the page and the stage, from the medieval Everyman to 1930, with twelve by Shakespeare. In chronological order. (6 of the 42 titles on the full list are not in this edition.)
 
-37 books, 22 MB. Fetch just these with `./library get drama-essentials`.
+36 books, 21 MB. Fetch just these with `./library get drama-essentials`.
 
 - Christopher Marlowe — [Doctor Faustus (1604 Text)](../../books/M/Marlowe%2C%20Christopher/Doctor%20Faustus%20%281604%20Text%29.epub) (1592) — A scholar sells his soul for twenty-four years of power; the shorter 1604 text.
 - William Shakespeare — [A Midsummer Night's Dream](../../books/S/Shakespeare%2C%20William/A%20Midsummer%20Night%27s%20Dream.epub) (1595) — Lovers and amateur actors get lost in a wood full of fairies.
@@ -20,7 +20,6 @@ Plays that still work on the page and the stage, from the medieval Everyman to 1
 - Ben Jonson — [Volpone](../../books/J/Jonson%2C%20Ben/Volpone.epub) (1606) — A rich man fakes his deathbed to swindle greedy heirs.
 - Ben Jonson — [The Alchemist](../../books/J/Jonson%2C%20Ben/The%20Alchemist.epub) (1610) — Three swindlers run a fake alchemy business in an empty London house.
 - William Shakespeare — [The Tempest](../../books/S/Shakespeare%2C%20William/The%20Tempest.epub) (1611) — A magician on an island gets his enemies in his power.
-- William Wycherley — [The Plays of William Wycherley](../../books/W/Wycherley%2C%20William/The%20Plays%20of%20William%20Wycherley.epub) (1675) — Restoration comedies; read The Country Wife, in which a rake pretends to be impotent.
 - Aphra Behn — [The Works of Aphra Behn, vol. 1](../../books/B/Behn%2C%20Aphra/The%20Works%20of%20Aphra%20Behn%20-%20Vol%201.epub) (1677) — Read The Rover, a carnival comedy of exiled cavaliers in Naples; volume 1 of the Works.
 - William Congreve — [The Way of the World](../../books/C/Congreve%2C%20William/The%20Way%20of%20the%20World.epub) (1700) — Two lovers negotiate a marriage contract among schemers; the dialogue is quick, so read slowly.
 - George Farquhar — [The Beaux' Stratagem](../../books/F/Farquhar%2C%20George/The%20Beaux%27%20Stratagem.epub) (1707) — Two broke gentlemen go fortune-hunting in a country town.

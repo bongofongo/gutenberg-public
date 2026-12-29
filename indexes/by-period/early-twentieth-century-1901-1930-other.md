@@ -1,6 +1,6 @@
 # Early Twentieth Century (1901–1930) — Other Anglophone (Canada, Australia, NZ, India, Africa, Caribbean)
 
-173 books. ★ marks the core canon (tier 1). Years are first publication.
+162 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Becke, Louis**
 
@@ -75,8 +75,6 @@
 - [Japan: An Attempt at Interpretation](../../books/H/Hearn%2C%20Lafcadio/Japan%20-%20An%20Attempt%20at%20Interpretation.epub) (1904)
 - [Kwaidan](../../books/H/Hearn%2C%20Lafcadio/Kwaidan.epub) (1904) ★
 - [The Romance of the Milky Way, and Other Studies and Stories](../../books/H/Hearn%2C%20Lafcadio/The%20Romance%20of%20the%20Milky%20Way%2C%20and%20Other%20Studies%20and%20Stories.epub) (1905)
-- [Letters from the Raven](../../books/H/Hearn%2C%20Lafcadio/Letters%20from%20the%20Raven.epub) (1907)
-- [Leaves from the Diary of an Impressionist](../../books/H/Hearn%2C%20Lafcadio/Leaves%20from%20the%20Diary%20of%20an%20Impressionist.epub) (1911)
 - [Books and Habits](../../books/H/Hearn%2C%20Lafcadio/Books%20and%20Habits.epub) (1921) — Tokyo lectures
 - [Pre-Raphaelite and Other Poets](../../books/H/Hearn%2C%20Lafcadio/Pre-Raphaelite%20and%20Other%20Poets.epub) (1922) — Tokyo lectures
 
@@ -98,7 +96,6 @@
 - [The Watchers of the Trails](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20Watchers%20of%20the%20Trails.epub) (1904) — illustrated by Charles Livingston Bull
 - [Red Fox](../../books/R/Roberts%2C%20Charles%20G.%20D/Red%20Fox.epub) (1905) — illustrated by Charles Livingston Bull
 - [The Haunters of the Silences](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20Haunters%20of%20the%20Silences.epub) (1907) — illustrated by Charles Livingston Bull
-- [The House in the Water](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20House%20in%20the%20Water.epub) (1908)
 - [Kings in Exile](../../books/R/Roberts%2C%20Charles%20G.%20D/Kings%20in%20Exile.epub) (1910)
 - [In the Morning of Time](../../books/R/Roberts%2C%20Charles%20G.%20D/In%20the%20Morning%20of%20Time.epub) (1919)
 - [New Poems](../../books/R/Roberts%2C%20Charles%20G.%20D/New%20Poems.epub) (1919)
@@ -130,10 +127,6 @@
 **Duncan, Norman**
 
 - [Doctor Luke of the Labrador](../../books/D/Duncan%2C%20Norman/Doctor%20Luke%20of%20the%20Labrador.epub) (1904)
-
-**Drummond, William Henry**
-
-- [The Voyageur, and Other Poems](../../books/D/Drummond%2C%20William%20Henry/The%20Voyageur%2C%20and%20Other%20Poems.epub) (1905)
 
 **Naidu, Sarojini**
 
@@ -240,7 +233,6 @@
 - [Bliss, and Other Stories](../../books/M/Mansfield%2C%20Katherine/Bliss%2C%20and%20Other%20Stories.epub) (1920) ★ — includes Prelude and Je ne parle pas français
 - [The Garden Party, and Other Stories](../../books/M/Mansfield%2C%20Katherine/The%20Garden%20Party%2C%20and%20Other%20Stories.epub) (1922) ★
 - [Poems](../../books/M/Mansfield%2C%20Katherine/Poems.epub) (1923)
-- [The Doves' Nest, and Other Stories](../../books/M/Mansfield%2C%20Katherine/The%20Doves%27%20Nest%2C%20and%20Other%20Stories.epub) (1923)
 
 **Schreiner, Olive**
 
@@ -258,13 +250,11 @@
 - [Sadhana](../../books/T/Tagore%2C%20Rabindranath/Sadhana.epub) (1913) ★ — lectures written in English
 - [The Gardener](../../books/T/Tagore%2C%20Rabindranath/The%20Gardener.epub) (1913) ★ — author's own English version
 - [The King of the Dark Chamber](../../books/T/Tagore%2C%20Rabindranath/The%20King%20of%20the%20Dark%20Chamber.epub) (1914) — authorized English version
-- [The Post Office](../../books/T/Tagore%2C%20Rabindranath/The%20Post%20Office.epub) (1914) ★ — English version by Devabrata Mukerjea; preface by W. B. Yeats
 - [Fruit-Gathering](../../books/T/Tagore%2C%20Rabindranath/Fruit-Gathering.epub) (1916) — author's own English version
 - [Stray Birds](../../books/T/Tagore%2C%20Rabindranath/Stray%20Birds.epub) (1916) ★ — author's own English version
 - [The Home and the World](../../books/T/Tagore%2C%20Rabindranath/The%20Home%20and%20the%20World.epub) (1916) ★ — English version by Surendranath Tagore, revised by the author
 - [The Hungry Stones, and Other Stories](../../books/T/Tagore%2C%20Rabindranath/The%20Hungry%20Stones%2C%20and%20Other%20Stories.epub) (1916) ★ — English versions by various hands, with the author's help
 - [The Spirit of Japan](../../books/T/Tagore%2C%20Rabindranath/The%20Spirit%20of%20Japan.epub) (1916) — lecture in English
-- [My Reminiscences](../../books/T/Tagore%2C%20Rabindranath/My%20Reminiscences.epub) (1917) — English version by Surendranath Tagore
 - [Nationalism](../../books/T/Tagore%2C%20Rabindranath/Nationalism.epub) (1917) — lectures written in English
 - [The Cycle of Spring](../../books/T/Tagore%2C%20Rabindranath/The%20Cycle%20of%20Spring.epub) (1917) — authorized English version
 - [Mashi, and Other Stories](../../books/T/Tagore%2C%20Rabindranath/Mashi%2C%20and%20Other%20Stories.epub) (1918) — English versions by various hands
@@ -293,7 +283,6 @@
 
 - [The Songs of a Sentimental Bloke](../../books/D/Dennis%2C%20C.%20J/The%20Songs%20of%20a%20Sentimental%20Bloke.epub) (1915) ★
 - [The Glugs of Gosh](../../books/D/Dennis%2C%20C.%20J/The%20Glugs%20of%20Gosh.epub) (1917)
-- [Digger Smith](../../books/D/Dennis%2C%20C.%20J/Digger%20Smith.epub) (1918)
 - [A Book for Kids](../../books/D/Dennis%2C%20C.%20J/A%20Book%20for%20Kids.epub) (1921)
 
 **McArthur, Peter**
@@ -308,8 +297,6 @@
 **Stringer, Arthur**
 
 - [The Prairie Wife](../../books/S/Stringer%2C%20Arthur/The%20Prairie%20Wife.epub) (1915)
-- [The Prairie Mother](../../books/S/Stringer%2C%20Arthur/The%20Prairie%20Mother.epub) (1920)
-- [The Prairie Child](../../books/S/Stringer%2C%20Arthur/The%20Prairie%20Child.epub) (1922)
 
 **Jacobs, Joseph**
 
@@ -331,7 +318,6 @@
 
 - [Sandhya: Songs of Twilight](../../books/M/Mukerji%2C%20Dhan%20Gopal/Sandhya%20-%20Songs%20of%20Twilight.epub) (1917)
 - [Kari the Elephant](../../books/M/Mukerji%2C%20Dhan%20Gopal/Kari%20the%20Elephant.epub) (1922)
-- [Gay-Neck: The Story of a Pigeon](../../books/M/Mukerji%2C%20Dhan%20Gopal/Gay-Neck%20-%20The%20Story%20of%20a%20Pigeon.epub) (1927) — Newbery Medal; illustrated by Boris Artzybasheff
 
 **Packard, Frank L.**
 

@@ -37,6 +37,10 @@
 
 - [An Epic of Women, and Other Poems](../../books/O/O%27Shaughnessy%2C%20Arthur/An%20Epic%20of%20Women%2C%20and%20Other%20Poems.epub) (1870)
 
+## Oehlenschläger, Adam (1779–1850)
+
+- [The Gods of the North](../../books/O/Oehlenschlager%2C%20Adam/The%20Gods%20of%20the%20North.epub) (1819)
+
 ## Okakura Kakuzō
 
 - [The Book of Tea](../../books/O/Okakura%20Kakuzo/The%20Book%20of%20Tea.epub) (1906) ★ — written in English
@@ -113,10 +117,8 @@
 
 ## Orczy, Baroness (1865–1947)
 
-- [The Case of Miss Elliott](../../books/O/Orczy%2C%20Baroness/The%20Case%20of%20Miss%20Elliott.epub) (1905) — Old Man in the Corner stories
 - [The Scarlet Pimpernel](../../books/O/Orczy%2C%20Baroness/The%20Scarlet%20Pimpernel.epub) (1905) ★
 - [I Will Repay](../../books/O/Orczy%2C%20Baroness/I%20Will%20Repay.epub) (1906)
-- [Beau Brocade](../../books/O/Orczy%2C%20Baroness/Beau%20Brocade.epub) (1907)
 - [The Elusive Pimpernel](../../books/O/Orczy%2C%20Baroness/The%20Elusive%20Pimpernel.epub) (1908)
 - [The Old Man in the Corner](../../books/O/Orczy%2C%20Baroness/The%20Old%20Man%20in%20the%20Corner.epub) (1909) ★
 - [Lady Molly of Scotland Yard](../../books/O/Orczy%2C%20Baroness/Lady%20Molly%20of%20Scotland%20Yard.epub) (1910)
@@ -128,14 +130,26 @@
 - [Pimpernel and Rosemary](../../books/O/Orczy%2C%20Baroness/Pimpernel%20and%20Rosemary.epub) (1924)
 - [Unravelled Knots](../../books/O/Orczy%2C%20Baroness/Unravelled%20Knots.epub) (1925) — Old Man in the Corner stories
 
+## Origen (184–253)
+
+- [The Writings of Origen, vol. 2](../../books/O/Origen/The%20Writings%20of%20Origen%20-%20Vol%202.epub) (240)
+
 ## Orr, Alexandra (1828–1903)
 
 - [A Handbook to the Works of Robert Browning](../../books/O/Orr%2C%20Alexandra/A%20Handbook%20to%20the%20Works%20of%20Robert%20Browning.epub) (1885)
 - [Life and Letters of Robert Browning](../../books/O/Orr%2C%20Alexandra/Life%20and%20Letters%20of%20Robert%20Browning.epub) (1891)
 
+## Orzeszkowa, Eliza (1842–1910)
+
+- [The Argonauts](../../books/O/Orzeszkowa%2C%20Eliza/The%20Argonauts.epub) (1900)
+
 ## Osborne, Dorothy (1627–1695)
 
 - [Love Letters to Sir William Temple](../../books/O/Osborne%2C%20Dorothy/Love%20Letters%20to%20Sir%20William%20Temple.epub) (1654) — written 1652-54
+
+## Ostrovsky, Alexander (1823–1886)
+
+- [The Storm](../../books/O/Ostrovsky%2C%20Alexander/The%20Storm.epub) (1859)
 
 ## Otway, Thomas (1652–1685)
 
@@ -163,9 +177,13 @@
 - [Critical Studies](../../books/O/Ouida/Critical%20Studies.epub) (1900)
 - [The Waters of Edera](../../books/O/Ouida/The%20Waters%20of%20Edera.epub) (1900)
 
-## Owen, Wilfred (1893–1918)
+## Ovid (-43-17)
 
-- [Poems](../../books/O/Owen%2C%20Wilfred/Poems.epub) (1920) ★ — introduction by Siegfried Sassoon
+- [The Amores](../../books/O/Ovid/The%20Amores.epub) (16 BC) — Literal prose.
+- [Ars Amatoria; or, The Art of Love](../../books/O/Ovid/Ars%20Amatoria%3B%20or%2C%20The%20Art%20of%20Love.epub) (2) ★ — Literal prose.
+- [Remedia Amoris; or, The Remedy of Love](../../books/O/Ovid/Remedia%20Amoris%3B%20or%2C%20The%20Remedy%20of%20Love.epub) (2) — Literal prose.
+- [The Metamorphoses, vol. 1](../../books/O/Ovid/The%20Metamorphoses%20-%20Vol%201.epub) (8) ★ — Literal prose. Books 1-7.
+- [The Metamorphoses, vol. 2](../../books/O/Ovid/The%20Metamorphoses%20-%20Vol%202.epub) (8) ★ — Books 8-15.
 
 ## Oxenham, John (1852–1941)
 

@@ -20,7 +20,7 @@ drop table if exists books;
 create table books(id integer primary key, title text, authors text, author_years text, others text,
   language text, type text, issued text, downloads integer, subjects text, bookshelves text, locc text,
   rights text, epub3_bytes integer, epub_images_bytes integer, epub_noimages_bytes integer, html_bytes integer, txt_bytes integer,
-  epub3_url text, epub_images_url text, epub_noimages_url text);
+  epub3_url text, epub_images_url text, epub_noimages_url text, other_years text);
 ";
 
 /// One ebook as the index stores it.
@@ -34,6 +34,8 @@ pub struct Record {
     pub author_years: String,
     /// Other contributors as `role:Name`, joined by ` | `.
     pub others: String,
+    /// `birth-death` for each of the other contributors, in the same order, joined by ` | `.
+    pub other_years: String,
     pub language: String,
     pub kind: String,
     pub issued: String,
@@ -96,10 +98,11 @@ pub fn parse_rdf(xml: &str) -> Result<Option<Record>> {
         authors.push(text(child(agent, PG, "name")));
         years.push(format!("{}-{}", text(child(agent, PG, "birthdate")), text(child(agent, PG, "deathdate"))));
     }
-    let mut others = Vec::new();
+    let (mut others, mut other_years) = (Vec::new(), Vec::new());
     for c in ebook.children().filter(|c| c.is_element() && c.tag_name().namespace() == Some(MARCREL)) {
         if let Some(agent) = child(c, PG, "agent") {
             others.push(format!("{}:{}", c.tag_name().name(), text(child(agent, PG, "name"))));
+            other_years.push(format!("{}-{}", text(child(agent, PG, "birthdate")), text(child(agent, PG, "deathdate"))));
         }
     }
     let languages: Vec<String> = children(ebook, DC, "language").flat_map(values).map(|v| text(Some(v))).collect();
@@ -148,6 +151,7 @@ pub fn parse_rdf(xml: &str) -> Result<Option<Record>> {
         authors: authors.join(" | "),
         author_years: years.join(" | "),
         others: others.join(" | "),
+        other_years: other_years.join(" | "),
         language: languages.join(","),
         kind,
         issued: text(child(ebook, DC, "issued")),
@@ -195,10 +199,10 @@ pub fn build(src: &Path, dst: &Path, out: &mut dyn Write) -> Result<usize> {
         entry.read_to_end(&mut data)?;
         let Ok(xml) = std::str::from_utf8(&data) else { continue };
         let Some(r) = parse_rdf(xml)? else { continue };
-        tx.prepare_cached("insert or replace into books values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)")?.execute(params![
+        tx.prepare_cached("insert or replace into books values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)")?.execute(params![
             r.id, r.title, r.authors, r.author_years, r.others, r.language, r.kind, r.issued, r.downloads, r.subjects,
             r.bookshelves, r.locc, r.rights, r.epub3_bytes, r.epub_images_bytes, r.epub_noimages_bytes, r.html_bytes,
-            r.txt_bytes, r.epub3_url, r.epub_images_url, r.epub_noimages_url
+            r.txt_bytes, r.epub3_url, r.epub_images_url, r.epub_noimages_url, r.other_years
         ])?;
         n += 1;
         if n % 10_000 == 0 {
@@ -220,6 +224,11 @@ pub struct Credits {
     pub authors: Option<String>,
     pub author_years: Option<String>,
     pub issued: Option<String>,
+    /// Translators, editors, illustrators and so on, as `role:Name` joined by ` | `.
+    pub others: Option<String>,
+    pub other_years: Option<String>,
+    pub language: Option<String>,
+    pub rights: Option<String>,
 }
 
 /// Indexed sizes of the three EPUB builds of one ebook; 0 when a build is not listed.
@@ -236,7 +245,7 @@ pub struct Index {
 }
 
 /// Columns of a search result, in the order [`result_line`] reads them.
-const COLUMNS: &str = "id,title,authors,author_years,others,language,type,issued,downloads,epub3_bytes,epub_noimages_bytes";
+const COLUMNS: &str = "id,title,authors,author_years,others,language,type,issued,downloads,epub3_bytes,epub_noimages_bytes,other_years";
 
 /// What a search looks at.
 #[derive(Debug, Clone, PartialEq)]
@@ -257,8 +266,8 @@ impl Index {
     }
 
     pub fn credits(&self, id: i64) -> Result<Option<Credits>> {
-        let q = "select title, authors, author_years, issued from books where id=?";
-        Ok(self.db.query_row(q, [id], |r| Ok(Credits { title: r.get(0)?, authors: r.get(1)?, author_years: r.get(2)?, issued: r.get(3)? })).optional()?)
+        let q = "select title, authors, author_years, issued, others, other_years, language, rights from books where id=?";
+        Ok(self.db.query_row(q, [id], |r| Ok(Credits { title: r.get(0)?, authors: r.get(1)?, author_years: r.get(2)?, issued: r.get(3)?, others: r.get(4)?, other_years: r.get(5)?, language: r.get(6)?, rights: r.get(7)? })).optional()?)
     }
 
     pub fn epub_sizes(&self, id: i64) -> Result<EpubSizes> {
@@ -393,13 +402,16 @@ impl Index {
                 continue;
             };
             let or_none = |s: &Option<String>| s.clone().unwrap_or_else(|| "None".to_string());
-            if language.as_deref() != Some("en") || kind.as_deref() != Some("Text") {
+            let wanted = e.get("language").and_then(Value::as_str).unwrap_or("en");
+            if language.as_deref() != Some(wanted) || kind.as_deref() != Some("Text") {
                 problem(format!("pg {shown} is {}/{}", or_none(&language), or_none(&kind)))?;
             }
             if epub3 == 0 && noimages == 0 && images == 0 {
                 problem(format!("pg {shown} has no EPUB"))?;
             }
-            if !rights.as_deref().unwrap_or("").contains("Public domain in the USA") {
+            // a file Project Gutenberg distributes by permission is taken only when the entry says so
+            let permitted = e.get("copyrighted").and_then(Value::as_bool) == Some(true) && rights.as_deref().unwrap_or("").starts_with("Copyrighted");
+            if !permitted && !rights.as_deref().unwrap_or("").contains("Public domain in the USA") {
                 problem(format!("pg {shown} rights: {}", or_none(&rights)))?;
             }
             total_img += if epub3 != 0 { epub3 } else { noimages };
@@ -421,7 +433,7 @@ impl Index {
 pub const FORMS: [&str; 11] =
     ["novel", "stories", "poetry", "drama", "essays", "nonfiction", "life-writing", "children", "anthology", "collected-works", "scripture"];
 /// The national traditions a selection may use.
-pub const TRADITIONS: [&str; 4] = ["British", "American", "Irish", "Other"];
+pub const TRADITIONS: [&str; 5] = ["British", "American", "Irish", "Other", "World"];
 
 /// `1.4M`, `340K`, or `-` for a size that is missing or zero.
 fn size(n: Option<i64>) -> String {
@@ -449,7 +461,12 @@ fn result_line(r: &rusqlite::Row) -> rusqlite::Result<String> {
         credit = "[no author]".to_string();
     }
     let extra = if language == "en" && kind == "Text" { String::new() } else { format!(" [{language}/{kind}]") };
-    let others = if others.is_empty() { String::new() } else { format!(" | {others}") };
+    // contributors with their dates: `trl:Butler, Samuel (1835-1902)`
+    let other_years = text(11)?.unwrap_or_default();
+    let spans: Vec<&str> = other_years.split(" | ").collect();
+    let others = if others.is_empty() { String::new() } else {
+        format!(" | {}", others.split(" | ").enumerate().map(|(k, o)| match spans.get(k) { Some(y) if y.trim_matches('-') != "" => format!("{o} ({y})"), _ => o.to_string() }).collect::<Vec<_>>().join(" | "))
+    };
     Ok(format!(
         "{id} | dl {downloads} | img {} | noimg {} | {} | {} | {credit}{others}{extra}",
         size(r.get(9)?),

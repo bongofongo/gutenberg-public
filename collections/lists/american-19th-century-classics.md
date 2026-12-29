@@ -1,8 +1,8 @@
 # American classics of the nineteenth century
 
-The books from 1800 to 1900 that a reader today is most likely to know of and enjoy: mainly fiction, with the essential poetry, essays and life stories.
+The books from 1800 to 1900 that a reader today is most likely to know of and enjoy: mainly fiction, with the essential poetry, essays and life stories. (2 of the 34 titles on the full list are not in this edition.)
 
-35 books, 25 MB. Fetch just these with `./library get american-19th-century-classics`.
+33 books, 19 MB. Fetch just these with `./library get american-19th-century-classics`.
 
 - Washington Irving — [The Sketch-Book of Geoffrey Crayon, Gent.](../../books/I/Irving%2C%20Washington/The%20Sketch-Book%20of%20Geoffrey%20Crayon%2C%20Gent.epub) (1819) — Contains 'Rip Van Winkle' and 'The Legend of Sleepy Hollow', among essays on English life.
 - James Fenimore Cooper — [The Last of the Mohicans](../../books/C/Cooper%2C%20James%20Fenimore/The%20Last%20of%20the%20Mohicans.epub) (1826) — Hawkeye and his Mohican friends in a wilderness chase during the French and Indian War.
@@ -11,14 +11,12 @@ The books from 1800 to 1900 that a reader today is most likely to know of and en
 - Edgar Allan Poe — [The Works of Edgar Allan Poe](../../books/P/Poe%2C%20Edgar%20Allan/The%20Works%20of%20Edgar%20Allan%20Poe.epub) (1845) — All the tales and poems in one volume. Start with 'The Fall of the House of Usher' and 'The Cask of Amontillado'.
 - Frederick Douglass — [Narrative of the Life of Frederick Douglass](../../books/D/Douglass%2C%20Frederick/Narrative%20of%20the%20Life%20of%20Frederick%20Douglass.epub) (1845) — His life in slavery, how he taught himself to read, and his escape; about a hundred pages.
 - Nathaniel Hawthorne — [Mosses from an Old Manse](../../books/H/Hawthorne%2C%20Nathaniel/Mosses%20from%20an%20Old%20Manse.epub) (1846) — Includes three of Hawthorne's darkest tales: 'Young Goodman Brown', 'The Birth-Mark' and 'Rappaccini's Daughter'.
-- Nathaniel Hawthorne — [The Scarlet Letter](../../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) — A woman is branded for adultery in Puritan Boston while the father stays silent.
 - Herman Melville — [Moby-Dick](../../books/M/Melville%2C%20Herman/Moby-Dick.epub) (1851) — A whaling voyage under a captain bent on revenge; also a comedy, an encyclopaedia and a prose poem.
 - Harriet Beecher Stowe — [Uncle Tom's Cabin](../../books/S/Stowe%2C%20Harriet%20Beecher/Uncle%20Tom%27s%20Cabin.epub) (1852) — The novel that turned many Northerners against slavery: melodramatic, and still hard to put down.
 - Henry David Thoreau — [Walden, and On the Duty of Civil Disobedience](../../books/T/Thoreau%2C%20Henry%20David/Walden%2C%20and%20On%20the%20Duty%20of%20Civil%20Disobedience.epub) (1854) — Two years in a cabin by a pond, thinking about how to live; this edition adds 'Civil Disobedience'.
 - Walt Whitman — [Leaves of Grass](../../books/W/Whitman%2C%20Walt/Leaves%20of%20Grass.epub) (1855) — Whitman's life's work in its final form. Begin with 'Song of Myself' and 'Out of the Cradle'.
 - Herman Melville — [The Piazza Tales](../../books/M/Melville%2C%20Herman/The%20Piazza%20Tales.epub) (1856) — Holds 'Bartleby, the Scrivener' and 'Benito Cereno', Melville's two best-known long stories.
 - Harriet Jacobs — [Incidents in the Life of a Slave Girl](../../books/J/Jacobs%2C%20Harriet/Incidents%20in%20the%20Life%20of%20a%20Slave%20Girl.epub) (1861) — A mother hides for seven years in a crawl space to escape her enslaver; a slave narrative told from a woman's side.
-- Abraham Lincoln — [Speeches and Letters](../../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) — A one-volume selection that includes the Gettysburg Address, the Second Inaugural and many letters.
 - Louisa May Alcott — [Little Women](../../books/A/Alcott%2C%20Louisa%20May/Little%20Women.epub) (1868) — Four sisters grow up in wartime Massachusetts; both parts complete, illustrated.
 - Mark Twain — [The Adventures of Tom Sawyer](../../books/T/Twain%2C%20Mark/The%20Adventures%20of%20Tom%20Sawyer.epub) (1876) — A boy's summer of pirates, graveyards and caves in a Mississippi River town.
 - Henry James — [Daisy Miller](../../books/J/James%2C%20Henry/Daisy%20Miller.epub) (1878) — A free-mannered American girl scandalises expatriate society in Rome; the easiest way into James.

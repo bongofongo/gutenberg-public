@@ -1,6 +1,6 @@
 # Anthologies
 
-16 books. ★ marks the core canon (tier 1). Years are first publication.
+17 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Child, Lydia Maria**
 
@@ -10,6 +10,10 @@
 
 - [Elizabethan Sonnet-Cycles: Delia and Diana](../../books/C/Crow%2C%20Martha%20Foote/Elizabethan%20Sonnet-Cycles%20-%20Delia%20and%20Diana.epub) (1592) — Samuel Daniel and Henry Constable
 - [Elizabethan Sonnet-Cycles: Phillis and Licia](../../books/C/Crow%2C%20Martha%20Foote/Elizabethan%20Sonnet-Cycles%20-%20Phillis%20and%20Licia.epub) (1593) — Thomas Lodge and Giles Fletcher
+
+**Goldberg, Isaac**
+
+- [Brazilian Tales](../../books/G/Goldberg%2C%20Isaac/Brazilian%20Tales.epub) (1921) — Machado de Assis, Medeiros e Albuquerque, Coelho Netto, Carmen Dolores.
 
 **Halliwell, James Orchard**
 

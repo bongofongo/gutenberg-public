@@ -1,13 +1,12 @@
 # Canada, Australia, New Zealand, India, South Africa and the Caribbean
 
-English-language writing from beyond Britain, Ireland and the United States: bush stories, frontier memoirs, nationalist politics and some very good novels. (4 of the 34 titles on the full list are not in this edition.)
+English-language writing from beyond Britain, Ireland and the United States: bush stories, frontier memoirs, nationalist politics and some very good novels. (5 of the 34 titles on the full list are not in this edition.)
 
-30 books, 10 MB. Fetch just these with `./library get wider-anglophone`.
+29 books, 9 MB. Fetch just these with `./library get wider-anglophone`.
 
 - Watkin Tench — [A Narrative of the Expedition to Botany Bay](../../books/T/Tench%2C%20Watkin/A%20Narrative%20of%20the%20Expedition%20to%20Botany%20Bay.epub) (1789) — A young marine officer's clear, curious account of the voyage out and the first months of the Sydney colony.
 - Mary Prince — [The History of Mary Prince](../../books/P/Prince%2C%20Mary/The%20History%20of%20Mary%20Prince.epub) (1831) — A woman enslaved in Bermuda and Antigua tells her life; short and direct.
 - Susanna Moodie — [Roughing It in the Bush](../../books/M/Moodie%2C%20Susanna/Roughing%20It%20in%20the%20Bush.epub) (1852) — An English gentlewoman describes, with humour and despair, pioneering in the Ontario bush.
-- Mary Seacole — [Wonderful Adventures of Mrs. Seacole in Many Lands](../../books/S/Seacole%2C%20Mary/Wonderful%20Adventures%20of%20Mrs.%20Seacole%20in%20Many%20Lands.epub) (1857) — A Jamaican healer sets up her own hotel for soldiers in the Crimean War.
 - Marcus Clarke — [For the Term of His Natural Life](../../books/C/Clarke%2C%20Marcus/For%20the%20Term%20of%20His%20Natural%20Life.epub) (1874) — A wrongly convicted man endures the worst of the Tasmanian prisons.
 - Toru Dutt — [Ancient Ballads and Legends of Hindustan](../../books/D/Dutt%2C%20Toru/Ancient%20Ballads%20and%20Legends%20of%20Hindustan.epub) (1882) — Indian legends in English verse by a Bengali poet who died at twenty-one.
 - Rolf Boldrewood — [Robbery Under Arms](../../books/B/Boldrewood%2C%20Rolf/Robbery%20Under%20Arms.epub) (1882) — An outlaw awaiting the gallows tells his story in the slang of the bush.

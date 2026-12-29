@@ -1,8 +1,8 @@
 # The American Renaissance
 
-Emerson, Thoreau, Hawthorne, Melville, Poe, Whitman, Dickinson and the writers around them, about 1830 to 1865. (1 of the 27 titles on the full list are not in this edition.)
+Emerson, Thoreau, Hawthorne, Melville, Poe, Whitman, Dickinson and the writers around them, about 1830 to 1865. (3 of the 27 titles on the full list are not in this edition.)
 
-26 books, 26 MB. Fetch just these with `./library get american-renaissance`.
+24 books, 21 MB. Fetch just these with `./library get american-renaissance`.
 
 - Nathaniel Hawthorne — [Twice-Told Tales](../../books/H/Hawthorne%2C%20Nathaniel/Twice-Told%20Tales.epub) (1837) — Early stories of Puritan guilt and secrets, including 'The Minister's Black Veil' and 'Wakefield'.
 - Richard Henry Dana Jr. — [Two Years Before the Mast](../../books/D/Dana%2C%20Richard%20Henry%2C%20Jr/Two%20Years%20Before%20the%20Mast.epub) (1840) — A Harvard student ships as a common sailor to Mexican California; a clear, unromantic account of life before the mast.
@@ -14,7 +14,6 @@ Emerson, Thoreau, Hawthorne, Melville, Poe, Whitman, Dickinson and the writers a
 - Nathaniel Hawthorne — [Mosses from an Old Manse](../../books/H/Hawthorne%2C%20Nathaniel/Mosses%20from%20an%20Old%20Manse.epub) (1846) — Includes three of Hawthorne's darkest tales: 'Young Goodman Brown', 'The Birth-Mark' and 'Rappaccini's Daughter'.
 - Herman Melville — [Typee](../../books/M/Melville%2C%20Herman/Typee.epub) (1846) — Melville's first book, loosely based on his stay with Marquesas islanders after he jumped ship.
 - Ralph Waldo Emerson — [Nature, Addresses, and Lectures](../../books/E/Emerson%2C%20Ralph%20Waldo/Nature%2C%20Addresses%2C%20and%20Lectures.epub) (1849) — Holds 'Nature', 'The American Scholar' and the Divinity School Address, where Transcendentalism starts.
-- Nathaniel Hawthorne — [The Scarlet Letter](../../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) — A woman is branded for adultery in Puritan Boston while the father stays silent.
 - Nathaniel Hawthorne — [The House of the Seven Gables](../../books/H/Hawthorne%2C%20Nathaniel/The%20House%20of%20the%20Seven%20Gables.epub) (1851) — A cursed Salem family in a decaying mansion; lighter and more domestic than The Scarlet Letter.
 - Herman Melville — [Moby-Dick](../../books/M/Melville%2C%20Herman/Moby-Dick.epub) (1851) — A whaling voyage under a captain bent on revenge; also a comedy, an encyclopaedia and a prose poem.
 - Nathaniel Hawthorne — [The Blithedale Romance](../../books/H/Hawthorne%2C%20Nathaniel/The%20Blithedale%20Romance.epub) (1852) — Hawthorne's sceptical novel about a utopian farm, drawn from his own months at Brook Farm.
@@ -28,5 +27,4 @@ Emerson, Thoreau, Hawthorne, Melville, Poe, Whitman, Dickinson and the writers a
 - Harriet Jacobs — [Incidents in the Life of a Slave Girl](../../books/J/Jacobs%2C%20Harriet/Incidents%20in%20the%20Life%20of%20a%20Slave%20Girl.epub) (1861) — A mother hides for seven years in a crawl space to escape her enslaver; a slave narrative told from a woman's side.
 - Rebecca Harding Davis — [Life in the Iron-Mills](../../books/D/Davis%2C%20Rebecca%20Harding/Life%20in%20the%20Iron-Mills.epub) (1861) — A short, grim story of a mill worker with a gift for sculpture; American realism before it had a name.
 - Henry David Thoreau — [Excursions, and Poems](../../books/T/Thoreau%2C%20Henry%20David/Excursions%2C%20and%20Poems.epub) (1863) — Late nature essays, including 'Walking', 'Autumnal Tints' and 'Wild Apples', with his poems.
-- Abraham Lincoln — [Speeches and Letters](../../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) — A one-volume selection that includes the Gettysburg Address, the Second Inaugural and many letters.
 - Emily Dickinson — [Poems: Three Series, Complete](../../books/D/Dickinson%2C%20Emily/Poems%20-%20Three%20Series%2C%20Complete.epub) (1890) — Written mostly in the 1860s but unpublished until the 1890s, when editors tidied the text. Read a few at a time.

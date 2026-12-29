@@ -2,22 +2,124 @@
 
 The core canon (tier 1) in chronological order: the books everyone means by "the classics".
 
+## Antiquity (before 500)
+
+- Homer — [The Iliad (Butler)](../books/H/Homer/The%20Iliad%20%28Butler%29.epub) (750 BC) ★ — Prose translation.
+- Homer — [The Iliad (Pope)](../books/H/Homer/The%20Iliad%20%28Pope%29.epub) (750 BC) ★ — Verse translation; notes by T. A. Buckley.
+- Homer — [The Odyssey (Butler)](../books/H/Homer/The%20Odyssey%20%28Butler%29.epub) (725 BC) ★ — Prose translation.
+- Homer — [The Odyssey (Pope)](../books/H/Homer/The%20Odyssey%20%28Pope%29.epub) (725 BC) ★ — Verse translation.
+- Aeschylus — [Four Plays of Aeschylus (Morshead)](../books/A/Aeschylus/Four%20Plays%20of%20Aeschylus%20%28Morshead%29.epub) (470 BC) ★ — The Suppliant Maidens, The Persians, The Seven Against Thebes, Prometheus Bound.
+- Aeschylus — [The House of Atreus (Morshead)](../books/A/Aeschylus/The%20House%20of%20Atreus%20%28Morshead%29.epub) (458 BC) ★ — The Oresteia: Agamemnon, The Libation-Bearers, The Furies.
+- Confucius — [The Analects](../books/C/Confucius/The%20Analects.epub) (450 BC) ★
+- Sophocles — [The Seven Plays in English Verse (Campbell)](../books/S/Sophocles/The%20Seven%20Plays%20in%20English%20Verse%20%28Campbell%29.epub) (440 BC) ★ — All seven surviving plays.
+- Herodotus — [The History of Herodotus, vol. 1](../books/H/Herodotus/The%20History%20of%20Herodotus%20-%20Vol%201.epub) (430 BC) ★ — Books 1-4.
+- Herodotus — [The History of Herodotus, vol. 2](../books/H/Herodotus/The%20History%20of%20Herodotus%20-%20Vol%202.epub) (430 BC) ★ — Books 5-9.
+- Sophocles — [Oedipus the King; Oedipus at Colonus; Antigone (Storr)](../books/S/Sophocles/Oedipus%20the%20King%3B%20Oedipus%20at%20Colonus%3B%20Antigone%20%28Storr%29.epub) (429 BC) ★ — The three Theban plays.
+- Thucydides — [The History of the Peloponnesian War](../books/T/Thucydides/The%20History%20of%20the%20Peloponnesian%20War.epub) (400 BC) ★
+- Plato — [Apology](../books/P/Plato/Apology.epub) (399 BC) ★
+- Plato — [Crito](../books/P/Plato/Crito.epub) (399 BC) ★
+- Plato — [Euthyphro](../books/P/Plato/Euthyphro.epub) (399 BC) ★
+- Plato — [Protagoras](../books/P/Plato/Protagoras.epub) (390 BC) ★
+- Plato — [Meno](../books/P/Plato/Meno.epub) (385 BC) ★
+- Plato — [Gorgias](../books/P/Plato/Gorgias.epub) (380 BC) ★
+- Plato — [Phaedo](../books/P/Plato/Phaedo.epub) (380 BC) ★
+- Plato — [Symposium](../books/P/Plato/Symposium.epub) (380 BC) ★
+- Plato — [The Republic](../books/P/Plato/The%20Republic.epub) (375 BC) ★
+- Plato — [Phaedrus](../books/P/Plato/Phaedrus.epub) (370 BC) ★
+- Xenophon — [Anabasis](../books/X/Xenophon/Anabasis.epub) (370 BC) ★
+- Xenophon — [The Memorabilia](../books/X/Xenophon/The%20Memorabilia.epub) (370 BC) ★
+- Plato — [Timaeus](../books/P/Plato/Timaeus.epub) (360 BC) ★
+- Aristotle — [Poetics (Butcher)](../books/A/Aristotle/Poetics%20%28Butcher%29.epub) (335 BC) ★
+- Aristotle — [Politics](../books/A/Aristotle/Politics.epub) (330 BC) ★
+- Catullus — [The Carmina of Catullus (Burton and Smithers)](../books/C/Catullus/The%20Carmina%20of%20Catullus%20%28Burton%20and%20Smithers%29.epub) (55 BC) ★ — Burton's verse with Smithers's prose.
+- Lucretius — [On the Nature of Things](../books/L/Lucretius/On%20the%20Nature%20of%20Things.epub) (55 BC) ★ — Verse translation.
+- Cicero — [Tusculan Disputations; On the Nature of the Gods; On the Commonwealth](../books/C/Cicero/Tusculan%20Disputations%3B%20On%20the%20Nature%20of%20the%20Gods%3B%20On%20the%20Commonwealth.epub) (45 BC) ★
+- Cicero — [De Officiis](../books/C/Cicero/De%20Officiis.epub) (44 BC) ★ — Parallel Latin and English.
+- Cicero — [Treatises on Friendship and Old Age](../books/C/Cicero/Treatises%20on%20Friendship%20and%20Old%20Age.epub) (44 BC) ★
+- Virgil — [The Georgics](../books/V/Virgil/The%20Georgics.epub) (29 BC) ★ — Verse translation.
+- Horace — [The Odes and Carmen Saeculare (Conington)](../books/H/Horace/The%20Odes%20and%20Carmen%20Saeculare%20%28Conington%29.epub) (23 BC) ★ — Verse translation.
+- Virgil — [The Aeneid (Dryden)](../books/V/Virgil/The%20Aeneid%20%28Dryden%29.epub) (19 BC) ★ — Verse translation, 1697.
+- Virgil — [The Aeneid (Mackail)](../books/V/Virgil/The%20Aeneid%20%28Mackail%29.epub) (19 BC) ★ — Prose translation.
+- Livy — [The History of Rome, vol. 1](../books/L/Livy/The%20History%20of%20Rome%20-%20Vol%201.epub) (10 BC) ★ — Books 1-8.
+- Livy — [The History of Rome, vol. 2](../books/L/Livy/The%20History%20of%20Rome%20-%20Vol%202.epub) (10 BC) ★ — Books 9-26.
+- Livy — [The History of Rome, vol. 3](../books/L/Livy/The%20History%20of%20Rome%20-%20Vol%203.epub) (10 BC) ★ — Books 27-36.
+- Ovid — [Ars Amatoria; or, The Art of Love](../books/O/Ovid/Ars%20Amatoria%3B%20or%2C%20The%20Art%20of%20Love.epub) (2) ★ — Literal prose.
+- Ovid — [The Metamorphoses, vol. 1](../books/O/Ovid/The%20Metamorphoses%20-%20Vol%201.epub) (8) ★ — Literal prose. Books 1-7.
+- Ovid — [The Metamorphoses, vol. 2](../books/O/Ovid/The%20Metamorphoses%20-%20Vol%202.epub) (8) ★ — Books 8-15.
+- Seneca — [Minor Dialogues, Together with the Dialogue on Clemency](../books/S/Seneca/Minor%20Dialogues%2C%20Together%20with%20the%20Dialogue%20on%20Clemency.epub) (50) ★
+- Petronius — [The Satyricon (Firebaugh)](../books/P/Petronius/The%20Satyricon%20%28Firebaugh%29.epub) (60) ★ — Includes the later forged supplements, marked as such.
+- Epictetus — [A Selection from the Discourses, with the Encheiridion (Long)](../books/E/Epictetus/A%20Selection%20from%20the%20Discourses%2C%20with%20the%20Encheiridion%20%28Long%29.epub) (108) ★
+- Epictetus — [The Enchiridion (Higginson)](../books/E/Epictetus/The%20Enchiridion%20%28Higginson%29.epub) (125) ★
+- Lucian — [The Works of Lucian of Samosata, vol. 1](../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%201.epub) (170) ★
+- Lucian — [The Works of Lucian of Samosata, vol. 2](../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%202.epub) (170) ★
+- Lucian — [The Works of Lucian of Samosata, vol. 3](../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%203.epub) (170) ★
+- Lucian — [The Works of Lucian of Samosata, vol. 4](../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%204.epub) (170) ★
+- Marcus Aurelius — [Meditations (Long)](../books/M/Marcus%20Aurelius/Meditations%20%28Long%29.epub) (175) ★
+- Saint Augustine — [The Confessions](../books/A/Augustine%2C%20Saint/The%20Confessions.epub) (400) ★
+
 ## Medieval (before 1500)
 
+- Boethius — [The Consolation of Philosophy (James)](../books/B/Boethius/The%20Consolation%20of%20Philosophy%20%28James%29.epub) (524) ★
+- Peter Abelard — [Letters of Abelard and Heloise](../books/A/Abelard%2C%20Peter/Letters%20of%20Abelard%20and%20Heloise.epub) (1135) ★ — The free 1713 version made from a French paraphrase.
+- Maimonides — [The Guide for the Perplexed](../books/M/Maimonides/The%20Guide%20for%20the%20Perplexed.epub) (1190) ★
+- Wolfram von Eschenbach — [Parzival, vol. 1](../books/W/Wolfram%20von%20Eschenbach/Parzival%20-%20Vol%201.epub) (1210) ★ — Verse translation.
+- Wolfram von Eschenbach — [Parzival, vol. 2](../books/W/Wolfram%20von%20Eschenbach/Parzival%20-%20Vol%202.epub) (1210) ★ — Verse translation.
+- Snorri Sturluson — [The Prose Edda](../books/S/Snorri%20Sturluson/The%20Prose%20Edda.epub) (1220) ★
+- Rumi — [The Mesnevi](../books/R/Rumi/The%20Mesnevi.epub) (1270) ★ — Book 1 only, with Aflaki's anecdotes.
+- Dante Alighieri — [The New Life (La Vita Nuova)](../books/D/Dante%20Alighieri/The%20New%20Life%20%28La%20Vita%20Nuova%29.epub) (1294) ★
+- Dante Alighieri — [The Divine Comedy (Cary)](../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Cary%29.epub) (1320) ★ — Blank-verse translation, 1814.
+- Dante Alighieri — [The Divine Comedy (Longfellow)](../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Longfellow%29.epub) (1320) ★ — Blank-verse translation.
+- Dante Alighieri — [The Divine Comedy (Norton), vol. 1](../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Norton%29%20-%20Vol%201.epub) (1320) ★ — Prose translation. Hell.
+- Dante Alighieri — [The Divine Comedy (Norton), vol. 2](../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Norton%29%20-%20Vol%202.epub) (1320) ★ — Prose translation. Purgatory.
+- Dante Alighieri — [The Divine Comedy (Norton), vol. 3](../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Norton%29%20-%20Vol%203.epub) (1320) ★ — Prose translation. Paradise.
+- Giovanni Boccaccio — [The Decameron (Florio), vol. 1](../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Florio%29%20-%20Vol%201.epub) (1353) ★ — The first English translation, 1620. Days 1-5.
+- Giovanni Boccaccio — [The Decameron (Florio), vol. 2](../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Florio%29%20-%20Vol%202.epub) (1353) ★ — The first English translation, 1620. Days 6-10.
+- Giovanni Boccaccio — [The Decameron (Payne)](../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Payne%29.epub) (1353) ★
+- Giovanni Boccaccio — [The Decameron (Rigg), vol. 1](../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Rigg%29%20-%20Vol%201.epub) (1353) ★
+- Giovanni Boccaccio — [The Decameron (Rigg), vol. 2](../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Rigg%29%20-%20Vol%202.epub) (1353) ★
 - Geoffrey Chaucer — [Troilus and Criseyde](../books/C/Chaucer%2C%20Geoffrey/Troilus%20and%20Criseyde.epub) (1385) ★ — Middle English text
 - Pearl Poet — [Pearl](../books/P/Pearl%20Poet/Pearl.epub) (1390) ★ — modern verse translation by Sophie Jewett
-- Pearl Poet — [Sir Gawain and the Green Knight](../books/P/Pearl%20Poet/Sir%20Gawain%20and%20the%20Green%20Knight.epub) (1390) ★ — modern prose translation by Jessie L. Weston
 - Geoffrey Chaucer — [Chaucer's Complete Works (Skeat), vol. 4](../books/C/Chaucer%2C%20Geoffrey/Chaucer%27s%20Complete%20Works%20%28Skeat%29%20-%20Vol%204.epub) (1400) ★ — The Canterbury Tales, complete Middle English text; PG language tag is enm
-- Geoffrey Chaucer — [Complete Poetical Works in Modern English](../books/C/Chaucer%2C%20Geoffrey/Complete%20Poetical%20Works%20in%20Modern%20English.epub) (1400) ★ — The Modern Reader's Chaucer, prose translation by Tatlock and MacKaye (1912); illustrated by Warwick Goble
 - Geoffrey Chaucer — [The Canterbury Tales and Other Poems](../books/C/Chaucer%2C%20Geoffrey/The%20Canterbury%20Tales%20and%20Other%20Poems.epub) (1400) ★ — Purves edition: lightly modernised spelling with glosses; verse tales complete, but the two prose tales and Troilus are abridged; see Skeat volume 4 for the full text
+- Thomas à Kempis — [The Imitation of Christ](../books/T/Thomas%20a%20Kempis/The%20Imitation%20of%20Christ.epub) (1420) ★
 - Thomas Malory — [Le Morte d'Arthur, vol. 1](../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%201.epub) (1485) ★ — complete Caxton text in modernised spelling
 - Thomas Malory — [Le Morte d'Arthur, vol. 2](../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%202.epub) (1485) ★ — complete Caxton text in modernised spelling
+- Christopher Columbus — [Select Letters of Christopher Columbus](../books/C/Columbus%2C%20Christopher/Select%20Letters%20of%20Christopher%20Columbus.epub) (1493) ★ — The letters on his four voyages, with other original documents.
 
 ## Renaissance (1500–1659)
 
+- Kabir — [Songs of Kabir](../books/K/Kabir/Songs%20of%20Kabir.epub) (1500) ★
+- Erasmus — [The Praise of Folly](../books/E/Erasmus/The%20Praise%20of%20Folly.epub) (1511) ★ — The 1668 translation.
 - Thomas More — [Utopia](../books/M/More%2C%20Thomas/Utopia.epub) (1516) ★ — Burnet's English translation from the Latin (the Robinson translation is not on PG)
+- Leonardo da Vinci — [The Notebooks of Leonardo da Vinci](../books/L/Leonardo%20da%20Vinci/The%20Notebooks%20of%20Leonardo%20da%20Vinci.epub) (1519) ★
+- Baldassare Castiglione — [The Book of the Courtier](../books/C/Castiglione%2C%20Baldassare/The%20Book%20of%20the%20Courtier.epub) (1528) ★
+- Niccolò Machiavelli — [Discourses on the First Decade of Titus Livius](../books/M/Machiavelli%2C%20Niccolo/Discourses%20on%20the%20First%20Decade%20of%20Titus%20Livius.epub) (1531) ★
+- Ludovico Ariosto — [Orlando Furioso](../books/A/Ariosto%2C%20Ludovico/Orlando%20Furioso.epub) (1532) ★
+- Niccolò Machiavelli — [The Prince](../books/M/Machiavelli%2C%20Niccolo/The%20Prince.epub) (1532) ★
+- Marguerite de Navarre — [The Heptameron, vol. 1](../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%201.epub) (1558) ★
+- Marguerite de Navarre — [The Heptameron, vol. 2](../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%202.epub) (1558) ★
+- Marguerite de Navarre — [The Heptameron, vol. 3](../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%203.epub) (1558) ★
+- Marguerite de Navarre — [The Heptameron, vol. 4](../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%204.epub) (1558) ★
+- Marguerite de Navarre — [The Heptameron, vol. 5](../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%205.epub) (1558) ★
+- Benvenuto Cellini — [The Autobiography of Benvenuto Cellini](../books/C/Cellini%2C%20Benvenuto/The%20Autobiography%20of%20Benvenuto%20Cellini.epub) (1563) ★
 - John Foxe — [Foxe's Book of Martyrs](../books/F/Foxe%2C%20John/Foxe%27s%20Book%20of%20Martyrs.epub) (1563) ★ — the popular nineteenth-century abridgement with later additions; PG has no complete Acts and Monuments
+- Teresa of Ávila — [The Life of St. Teresa of Jesus](../books/T/Teresa%20of%20Avila/The%20Life%20of%20St.%20Teresa%20of%20Jesus.epub) (1565) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 1](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2001.epub) (1568) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 2](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2002.epub) (1568) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 3](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2003.epub) (1568) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 4](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2004.epub) (1568) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 5](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2005.epub) (1568) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 6](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2006.epub) (1568) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 7](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2007.epub) (1568) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 8](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2008.epub) (1568) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 9](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2009.epub) (1568) ★
+- Giorgio Vasari — [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 10](../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2010.epub) (1568) ★
+- Luís de Camões — [The Lusiads (Burton), vol. 1](../books/C/Camoes%2C%20Luis%20de/The%20Lusiads%20%28Burton%29%20-%20Vol%201.epub) (1572) ★
+- Luís de Camões — [The Lusiads (Burton), vol. 2](../books/C/Camoes%2C%20Luis%20de/The%20Lusiads%20%28Burton%29%20-%20Vol%202.epub) (1572) ★
+- Luís de Camões — [The Lusiads (Mickle)](../books/C/Camoes%2C%20Luis%20de/The%20Lusiads%20%28Mickle%29.epub) (1572) ★ — The free heroic-couplet version of 1776.
 - Edmund Spenser — [The Shepheardes Calender](../books/S/Spenser%2C%20Edmund/The%20Shepheardes%20Calender.epub) (1579) ★ — illustrated by Walter Crane
+- Michel de Montaigne — [Essays](../books/M/Montaigne%2C%20Michel%20de/Essays.epub) (1580) ★
+- Torquato Tasso — [Jerusalem Delivered](../books/T/Tasso%2C%20Torquato/Jerusalem%20Delivered.epub) (1581) ★ — The Elizabethan verse translation, 1600.
 - Thomas Kyd — [The Spanish Tragedy](../books/K/Kyd%2C%20Thomas/The%20Spanish%20Tragedy.epub) (1587) ★ — modernised spelling
 - Christopher Marlowe — [Tamburlaine the Great, Part 1](../books/M/Marlowe%2C%20Christopher/Tamburlaine%20the%20Great%2C%20Part%201.epub) (1587) ★
 - Christopher Marlowe — [Tamburlaine the Great, Part 2](../books/M/Marlowe%2C%20Christopher/Tamburlaine%20the%20Great%2C%20Part%202.epub) (1588) ★
@@ -50,6 +152,8 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - William Shakespeare — [Measure for Measure](../books/S/Shakespeare%2C%20William/Measure%20for%20Measure.epub) (1604) ★
 - William Shakespeare — [Othello](../books/S/Shakespeare%2C%20William/Othello.epub) (1604) ★
 - Francis Bacon — [The Advancement of Learning](../books/B/Bacon%2C%20Francis/The%20Advancement%20of%20Learning.epub) (1605) ★
+- Miguel de Cervantes — [Don Quixote (Ormsby)](../books/C/Cervantes%2C%20Miguel%20de/Don%20Quixote%20%28Ormsby%29.epub) (1605) ★ — Illustrated by Gustave Doré; a 46 MB file with images.
+- Miguel de Cervantes — [Don Quixote (Smollett)](../books/C/Cervantes%2C%20Miguel%20de/Don%20Quixote%20%28Smollett%29.epub) (1605) ★ — The 1755 translation.
 - Ben Jonson — [Volpone](../books/J/Jonson%2C%20Ben/Volpone.epub) (1606) ★
 - William Shakespeare — [Antony and Cleopatra](../books/S/Shakespeare%2C%20William/Antony%20and%20Cleopatra.epub) (1606) ★
 - William Shakespeare — [King Lear](../books/S/Shakespeare%2C%20William/King%20Lear.epub) (1606) ★
@@ -58,40 +162,52 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Ben Jonson — [Epicoene, or The Silent Woman](../books/J/Jonson%2C%20Ben/Epicoene%2C%20or%20The%20Silent%20Woman.epub) (1609) ★
 - William Shakespeare — [Sonnets](../books/S/Shakespeare%2C%20William/Sonnets.epub) (1609) ★
 - John Fletcher — [The Maid's Tragedy](../books/F/Fletcher%2C%20John/The%20Maid%27s%20Tragedy.epub) (1610) ★ — with Francis Beaumont
+- Galileo Galilei — [The Sidereal Messenger](../books/G/Galilei%2C%20Galileo/The%20Sidereal%20Messenger.epub) (1610) ★
 - Ben Jonson — [The Alchemist](../books/J/Jonson%2C%20Ben/The%20Alchemist.epub) (1610) ★
 - William Shakespeare — [The Winter's Tale](../books/S/Shakespeare%2C%20William/The%20Winter%27s%20Tale.epub) (1610) ★
 - William Shakespeare — [The Tempest](../books/S/Shakespeare%2C%20William/The%20Tempest.epub) (1611) ★
+- Miguel de Cervantes — [The Exemplary Novels](../books/C/Cervantes%2C%20Miguel%20de/The%20Exemplary%20Novels.epub) (1613) ★
 - Ben Jonson — [Bartholomew Fair](../books/J/Jonson%2C%20Ben/Bartholomew%20Fair.epub) (1614) ★
 - Robert Burton — [The Anatomy of Melancholy](../books/B/Burton%2C%20Robert/The%20Anatomy%20of%20Melancholy.epub) (1621) ★
 - William Shakespeare — [Complete Works](../books/S/Shakespeare%2C%20William/Complete%20Works.epub) (1623) ★ — one-volume modern-spelling plays and poems
 - John Donne — [Devotions upon Emergent Occasions](../books/D/Donne%2C%20John/Devotions%20upon%20Emergent%20Occasions.epub) (1624) ★ — with Death's Duel and Walton's Life of Donne
 - Francis Bacon — [Essays](../books/B/Bacon%2C%20Francis/Essays.epub) (1625) ★
 - Francis Bacon — [New Atlantis](../books/B/Bacon%2C%20Francis/New%20Atlantis.epub) (1627) ★
-- John Donne — [Poems, vol. 1](../books/D/Donne%2C%20John/Poems%20-%20Vol%201.epub) (1633) ★ — edited by H. J. C. Grierson, original spelling; the text
+- Pedro Calderón de la Barca — [Life Is a Dream](../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/Life%20Is%20a%20Dream.epub) (1635) ★
+- René Descartes — [Discourse on Method](../books/D/Descartes%2C%20Rene/Discourse%20on%20Method.epub) (1637) ★
+- René Descartes — [Meditations on First Philosophy](../books/D/Descartes%2C%20Rene/Meditations%20on%20First%20Philosophy.epub) (1641) ★ — The 1680 English translation, with Hobbes's objections. Written in Latin.
 - Ben Jonson — [Timber, or Discoveries, and Some Poems](../books/J/Jonson%2C%20Ben/Timber%2C%20or%20Discoveries%2C%20and%20Some%20Poems.epub) (1641) ★
 - Thomas Browne — [Religio Medici, Hydriotaphia, and the Letter to a Friend](../books/B/Browne%2C%20Thomas/Religio%20Medici%2C%20Hydriotaphia%2C%20and%20the%20Letter%20to%20a%20Friend.epub) (1643) ★
 - John Milton — [Areopagitica](../books/M/Milton%2C%20John/Areopagitica.epub) (1644) ★
-- John Milton — [Minor Poems](../books/M/Milton%2C%20John/Minor%20Poems.epub) (1645) ★ — annotated and modernised, edited by Samuel Thurber: L'Allegro, Il Penseroso, Comus, Lycidas and others
 - John Fletcher — [Beaumont and Fletcher's Works, vol. 6](../books/F/Fletcher%2C%20John/Beaumont%20and%20Fletcher%27s%20Works%20-%20Vol%2006.epub) (1647) ★ — The Knight of the Burning Pestle, Bonduca, The Queen of Corinth, Love's Pilgrimage, The Double Marriage
 - Robert Herrick — [Hesperides and Noble Numbers](../books/H/Herrick%2C%20Robert/Hesperides%20and%20Noble%20Numbers.epub) (1648) ★ — complete; edited by Alfred Pollard, preface by Swinburne
+- Pedro Calderón de la Barca — [Eight Dramas of Calderón](../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/Eight%20Dramas%20of%20Calderon.epub) (1650) ★ — FitzGerald's free versions, including The Mayor of Zalamea and Such Stuff as Dreams Are Made Of.
 - William Bradford — [Of Plymouth Plantation](../books/B/Bradford%2C%20William/Of%20Plymouth%20Plantation.epub) (1651) ★ — original-spelling text from the manuscript
 - Thomas Hobbes — [Leviathan](../books/H/Hobbes%2C%20Thomas/Leviathan.epub) (1651) ★
 - Nicholas Culpeper — [The Complete Herbal](../books/C/Culpeper%2C%20Nicholas/The%20Complete%20Herbal.epub) (1653) ★ — illustrated edition
 - Izaak Walton — [The Compleat Angler](../books/W/Walton%2C%20Izaak/The%20Compleat%20Angler.epub) (1653) ★
+- Joost van den Vondel — [Lucifer](../books/V/Vondel%2C%20Joost%20van%20den/Lucifer.epub) (1654) ★
 
 ## Restoration & Eighteenth Century (1660–1789)
 
-- Samuel Butler (1612–1680) — [Hudibras](../books/B/Butler%2C%20Samuel%20%281612-1680%29/Hudibras.epub) (1663) ★ — all three parts, 1663-78
+- Molière — [Tartuffe](../books/M/Moliere/Tartuffe.epub) (1664) ★
 - Robert Hooke — [Micrographia](../books/H/Hooke%2C%20Robert/Micrographia.epub) (1665) ★ — with Hooke's plates
+- François de La Rochefoucauld — [Maxims](../books/L/La%20Rochefoucauld%2C%20Francois%20de/Maxims.epub) (1665) ★
 - John Bunyan — [Grace Abounding to the Chief of Sinners](../books/B/Bunyan%2C%20John/Grace%20Abounding%20to%20the%20Chief%20of%20Sinners.epub) (1666) ★ — illustrated by Harold Copping
 - John Milton — [Paradise Lost](../books/M/Milton%2C%20John/Paradise%20Lost.epub) (1667) ★ — twelve-book text of 1674
 - Samuel Pepys — [The Diary of Samuel Pepys](../books/P/Pepys%2C%20Samuel/The%20Diary%20of%20Samuel%20Pepys.epub) (1669) ★ — complete, ed. Wheatley; written 1660-69
+- Blaise Pascal — [Pensées (Paul)](../books/P/Pascal%2C%20Blaise/Pensees%20%28Paul%29.epub) (1670) ★ — Follows Molinier's text.
+- Baruch Spinoza — [Theologico-Political Treatise, vol. 1](../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%201.epub) (1670) ★
+- Baruch Spinoza — [Theologico-Political Treatise, vol. 2](../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%202.epub) (1670) ★
+- Baruch Spinoza — [Theologico-Political Treatise, vol. 3](../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%203.epub) (1670) ★
+- Baruch Spinoza — [Theologico-Political Treatise, vol. 4](../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%204.epub) (1670) ★
 - John Milton — [Paradise Regained](../books/M/Milton%2C%20John/Paradise%20Regained.epub) (1671) ★
 - John Milton — [Samson Agonistes, Comus, Lycidas, and Autobiographical Prose](../books/M/Milton%2C%20John/Samson%20Agonistes%2C%20Comus%2C%20Lycidas%2C%20and%20Autobiographical%20Prose.epub) (1671) ★ — Hiram Corson's annotated Introduction to Milton: extracts from the prose works and letters, with the three poems complete
 - John Milton — [Complete Poetical Works](../books/M/Milton%2C%20John/Complete%20Poetical%20Works.epub) (1674) ★ — edited by H. C. Beeching, original spelling, includes Samson Agonistes; image EPUB is 63 MB, no-images version 0.5 MB
-- William Wycherley — [The Plays of William Wycherley](../books/W/Wycherley%2C%20William/The%20Plays%20of%20William%20Wycherley.epub) (1675) ★ — Mermaid edition; Love in a Wood, The Gentleman Dancing-Master, The Country Wife, The Plain Dealer
 - Aphra Behn — [The Works of Aphra Behn, vol. 1](../books/B/Behn%2C%20Aphra/The%20Works%20of%20Aphra%20Behn%20-%20Vol%201.epub) (1677) ★ — includes The Rover, parts I and II
 - John Dryden — [All for Love](../books/D/Dryden%2C%20John/All%20for%20Love.epub) (1677) ★
+- Jean Racine — [Phaedra](../books/R/Racine%2C%20Jean/Phaedra.epub) (1677) ★
+- Baruch Spinoza — [Ethics](../books/S/Spinoza%2C%20Baruch/Ethics.epub) (1677) ★
 - John Bunyan — [The Pilgrim's Progress](../books/B/Bunyan%2C%20John/The%20Pilgrim%27s%20Progress.epub) (1678) ★ — both parts
 - Aphra Behn — [The Works of Aphra Behn, vol. 2](../books/B/Behn%2C%20Aphra/The%20Works%20of%20Aphra%20Behn%20-%20Vol%202.epub) (1682) ★ — includes Abdelazer, The Young King, The City Heiress, The Feigned Courtezans
 - Thomas Otway — [The Best Plays of Thomas Otway](../books/O/Otway%2C%20Thomas/The%20Best%20Plays%20of%20Thomas%20Otway.epub) (1682) ★ — Mermaid edition; Don Carlos, The Orphan, The Soldier's Fortune, Venice Preserved
@@ -129,6 +245,9 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Jonathan Swift — [The Journal to Stella](../books/S/Swift%2C%20Jonathan/The%20Journal%20to%20Stella.epub) (1713) ★ — written 1710-13
 - Bernard Mandeville — [The Fable of the Bees](../books/M/Mandeville%2C%20Bernard/The%20Fable%20of%20the%20Bees.epub) (1714) ★
 - Alexander Pope — [The Rape of the Lock, and Other Poems](../books/P/Pope%2C%20Alexander/The%20Rape%20of%20the%20Lock%2C%20and%20Other%20Poems.epub) (1714) ★ — ed. T. M. Parrott
+- Alain-René Lesage — [Gil Blas, vol. 1](../books/L/Lesage%2C%20Alain-Rene/Gil%20Blas%20-%20Vol%201.epub) (1715) ★
+- Alain-René Lesage — [Gil Blas, vol. 2](../books/L/Lesage%2C%20Alain-Rene/Gil%20Blas%20-%20Vol%202.epub) (1715) ★
+- Alain-René Lesage — [Gil Blas, vol. 3](../books/L/Lesage%2C%20Alain-Rene/Gil%20Blas%20-%20Vol%203.epub) (1715) ★
 - Alexander Pope — [Poetical Works, vol. 1](../books/P/Pope%2C%20Alexander/Poetical%20Works%20-%20Vol%201.epub) (1717) ★ — complete original poems, Gilfillan edition
 - Daniel Defoe — [Robinson Crusoe](../books/D/Defoe%2C%20Daniel/Robinson%20Crusoe.epub) (1719) ★
 - Daniel Defoe — [A Journal of the Plague Year](../books/D/Defoe%2C%20Daniel/A%20Journal%20of%20the%20Plague%20Year.epub) (1722) ★
@@ -141,6 +260,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Jonathan Swift — [A Modest Proposal](../books/S/Swift%2C%20Jonathan/A%20Modest%20Proposal.epub) (1729) ★
 - Alexander Pope — [An Essay on Man, Moral Essays and Satires](../books/P/Pope%2C%20Alexander/An%20Essay%20on%20Man%2C%20Moral%20Essays%20and%20Satires.epub) (1734) ★
 - David Hume — [A Treatise of Human Nature](../books/H/Hume%2C%20David/A%20Treatise%20of%20Human%20Nature.epub) (1739) ★
+- Pu Songling — [Strange Stories from a Chinese Studio](../books/P/Pu%20Songling/Strange%20Stories%20from%20a%20Chinese%20Studio.epub) (1740) ★
 - Samuel Richardson — [Pamela](../books/R/Richardson%2C%20Samuel/Pamela.epub) (1740) ★
 - Jonathan Edwards — [Selected Sermons](../books/E/Edwards%2C%20Jonathan/Selected%20Sermons.epub) (1741) ★ — includes Sinners in the Hands of an Angry God
 - David Hume — [Essays](../books/H/Hume%2C%20David/Essays.epub) (1741) ★ — selection of the Essays Moral and Political
@@ -149,8 +269,6 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Edward Young — [Night Thoughts](../books/Y/Young%2C%20Edward/Night%20Thoughts.epub) (1742) ★
 - Henry Fielding — [Jonathan Wild](../books/F/Fielding%2C%20Henry/Jonathan%20Wild.epub) (1743) ★
 - Alexander Pope — [Poetical Works, vol. 2](../books/P/Pope%2C%20Alexander/Poetical%20Works%20-%20Vol%202.epub) (1743) ★ — complete original poems, Gilfillan edition; includes The Dunciad
-- Jonathan Swift — [The Poems of Jonathan Swift, vol. 1](../books/S/Swift%2C%20Jonathan/The%20Poems%20of%20Jonathan%20Swift%20-%20Vol%201.epub) (1745) ★
-- Jonathan Swift — [The Poems of Jonathan Swift, vol. 2](../books/S/Swift%2C%20Jonathan/The%20Poems%20of%20Jonathan%20Swift%20-%20Vol%202.epub) (1745) ★
 - William Collins — [Poetical Works](../books/C/Collins%2C%20William/Poetical%20Works.epub) (1746) ★
 - David Hume — [An Enquiry Concerning Human Understanding](../books/H/Hume%2C%20David/An%20Enquiry%20Concerning%20Human%20Understanding.epub) (1748) ★
 - Samuel Richardson — [Clarissa, vol. 1](../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Vol%201.epub) (1748) ★
@@ -176,6 +294,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Samuel Johnson — [Preface to a Dictionary of the English Language](../books/J/Johnson%2C%20Samuel/Preface%20to%20a%20Dictionary%20of%20the%20English%20Language.epub) (1755) ★
 - Edmund Burke — [The Works of Edmund Burke, vol. 1](../books/B/Burke%2C%20Edmund/The%20Works%20of%20Edmund%20Burke%20-%20Vol%2001.epub) (1757) ★ — includes A Vindication of Natural Society, On the Sublime and Beautiful, Thoughts on the Present Discontents
 - Samuel Johnson — [The Adventurer and The Idler](../books/J/Johnson%2C%20Samuel/The%20Adventurer%20and%20The%20Idler.epub) (1758) ★ — Works (Oxford 1825), vol. 4
+- Emanuel Swedenborg — [Heaven and Its Wonders and Hell](../books/S/Swedenborg%2C%20Emanuel/Heaven%20and%20Its%20Wonders%20and%20Hell.epub) (1758) ★
 - Samuel Johnson — [Rasselas](../books/J/Johnson%2C%20Samuel/Rasselas.epub) (1759) ★
 - Adam Smith — [The Theory of Moral Sentiments](../books/S/Smith%2C%20Adam/The%20Theory%20of%20Moral%20Sentiments.epub) (1759) ★
 - Laurence Sterne — [Tristram Shandy](../books/S/Sterne%2C%20Laurence/Tristram%20Shandy.epub) (1759) ★ — Everyman text in the original nine books, with black and marbled pages; introduction by Saintsbury
@@ -183,6 +302,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Horace Walpole — [The Castle of Otranto](../books/W/Walpole%2C%20Horace/The%20Castle%20of%20Otranto.epub) (1764) ★
 - Samuel Johnson — [Preface to Shakespeare](../books/J/Johnson%2C%20Samuel/Preface%20to%20Shakespeare.epub) (1765) ★
 - Oliver Goldsmith — [The Vicar of Wakefield](../books/G/Goldsmith%2C%20Oliver/The%20Vicar%20of%20Wakefield.epub) (1766) ★
+- Gotthold Ephraim Lessing — [Laocoon](../books/L/Lessing%2C%20Gotthold%20Ephraim/Laocoon.epub) (1766) ★
 - Laurence Sterne — [A Sentimental Journey](../books/S/Sterne%2C%20Laurence/A%20Sentimental%20Journey.epub) (1768) ★
 - Joshua Reynolds — [Discourses on Art](../books/R/Reynolds%2C%20Joshua/Discourses%20on%20Art.epub) (1769) ★ — all fifteen discourses, 1769-90
 - Oliver Goldsmith — [Complete Poetical Works](../books/G/Goldsmith%2C%20Oliver/Complete%20Poetical%20Works.epub) (1770) ★ — Oxford edition, ed. Austin Dobson; includes The Deserted Village
@@ -190,14 +310,13 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Henry Mackenzie — [The Man of Feeling](../books/M/Mackenzie%2C%20Henry/The%20Man%20of%20Feeling.epub) (1771) ★
 - Tobias Smollett — [Humphry Clinker](../books/S/Smollett%2C%20Tobias/Humphry%20Clinker.epub) (1771) ★
 - Oliver Goldsmith — [She Stoops to Conquer](../books/G/Goldsmith%2C%20Oliver/She%20Stoops%20to%20Conquer.epub) (1773) ★
-- James Macpherson — [The Poems of Ossian](../books/M/Macpherson%2C%20James/The%20Poems%20of%20Ossian.epub) (1773) ★
 - Phillis Wheatley — [Poems on Various Subjects, Religious and Moral](../books/W/Wheatley%2C%20Phillis/Poems%20on%20Various%20Subjects%2C%20Religious%20and%20Moral.epub) (1773) ★
 - Philip Stanhope, Earl of Chesterfield — [Letters to His Son](../books/C/Chesterfield%2C%20Philip%20Stanhope%2C%20Earl%20of/Letters%20to%20His%20Son.epub) (1774) ★ — complete
+- Johann Wolfgang von Goethe — [The Sorrows of Young Werther](../books/G/Goethe%2C%20Johann%20Wolfgang%20von/The%20Sorrows%20of%20Young%20Werther.epub) (1774) ★
 - John Woolman — [The Journal of John Woolman](../books/W/Woolman%2C%20John/The%20Journal%20of%20John%20Woolman.epub) (1774) ★ — with other writings
 - Edmund Burke — [The Works of Edmund Burke, vol. 2](../books/B/Burke%2C%20Edmund/The%20Works%20of%20Edmund%20Burke%20-%20Vol%2002.epub) (1775) ★ — includes the speeches on American Taxation and Conciliation
 - Samuel Johnson — [A Journey to the Western Islands of Scotland](../books/J/Johnson%2C%20Samuel/A%20Journey%20to%20the%20Western%20Islands%20of%20Scotland.epub) (1775) ★
 - Richard Brinsley Sheridan — [The Rivals](../books/S/Sheridan%2C%20Richard%20Brinsley/The%20Rivals.epub) (1775) ★
-- Edward Gibbon — [The History of the Decline and Fall of the Roman Empire](../books/G/Gibbon%2C%20Edward/The%20History%20of%20the%20Decline%20and%20Fall%20of%20the%20Roman%20Empire.epub) (1776) ★ — all six volumes in one ebook, with Milman's notes
 - Thomas Jefferson — [The Declaration of Independence](../books/J/Jefferson%2C%20Thomas/The%20Declaration%20of%20Independence.epub) (1776) ★
 - Thomas Paine — [Common Sense](../books/P/Paine%2C%20Thomas/Common%20Sense.epub) (1776) ★
 - Thomas Paine — [The American Crisis](../books/P/Paine%2C%20Thomas/The%20American%20Crisis.epub) (1776) ★ — Conway edition of the Writings, vol. 1
@@ -207,19 +326,26 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Frances Burney — [Evelina](../books/B/Burney%2C%20Frances/Evelina.epub) (1778) ★
 - David Hume — [Dialogues Concerning Natural Religion](../books/H/Hume%2C%20David/Dialogues%20Concerning%20Natural%20Religion.epub) (1779) ★
 - Samuel Johnson — [Lives of the Poets, vol. 1](../books/J/Johnson%2C%20Samuel/Lives%20of%20the%20Poets%20-%20Vol%201.epub) (1779) ★ — Works (Oxford 1825), vol. 7
+- Gotthold Ephraim Lessing — [Nathan the Wise (Taylor)](../books/L/Lessing%2C%20Gotthold%20Ephraim/Nathan%20the%20Wise%20%28Taylor%29.epub) (1779) ★
 - Richard Brinsley Sheridan — [A Trip to Scarborough and The Critic](../books/S/Sheridan%2C%20Richard%20Brinsley/A%20Trip%20to%20Scarborough%20and%20The%20Critic.epub) (1779) ★
 - Samuel Johnson — [Lives of the Poets, vol. 2](../books/J/Johnson%2C%20Samuel/Lives%20of%20the%20Poets%20-%20Vol%202.epub) (1781) ★ — Works (Oxford 1825), vol. 8
+- Immanuel Kant — [The Critique of Pure Reason](../books/K/Kant%2C%20Immanuel/The%20Critique%20of%20Pure%20Reason.epub) (1781) ★
 - Frances Burney — [Cecilia, vol. 1](../books/B/Burney%2C%20Frances/Cecilia%20-%20Vol%201.epub) (1782) ★
 - Frances Burney — [Cecilia, vol. 2](../books/B/Burney%2C%20Frances/Cecilia%20-%20Vol%202.epub) (1782) ★
 - Frances Burney — [Cecilia, vol. 3](../books/B/Burney%2C%20Frances/Cecilia%20-%20Vol%203.epub) (1782) ★
 - J. Hector St. John de Crèvecoeur — [Letters from an American Farmer](../books/C/Crevecoeur%2C%20J.%20Hector%20St.%20John%20de/Letters%20from%20an%20American%20Farmer.epub) (1782) ★
+- Choderlos de Laclos — [Les Liaisons dangereuses, vol. 1](../books/L/Laclos%2C%20Choderlos%20de/Les%20Liaisons%20dangereuses%20-%20Vol%201.epub) (1782) ★
+- Choderlos de Laclos — [Les Liaisons dangereuses, vol. 2](../books/L/Laclos%2C%20Choderlos%20de/Les%20Liaisons%20dangereuses%20-%20Vol%202.epub) (1782) ★
 - William Blake — [Poems](../books/B/Blake%2C%20William/Poems.epub) (1783) ★ — ed. Alice Meynell; adds Poetical Sketches and later poems such as Auguries of Innocence
 - James Boswell — [The Journal of a Tour to the Hebrides](../books/B/Boswell%2C%20James/The%20Journal%20of%20a%20Tour%20to%20the%20Hebrides.epub) (1785) ★ — plain reading text; annotated text is vol. 5 of the Life
 - William Cowper — [The Task, and Other Poems](../books/C/Cowper%2C%20William/The%20Task%2C%20and%20Other%20Poems.epub) (1785) ★
+- Immanuel Kant — [Fundamental Principles of the Metaphysic of Morals](../books/K/Kant%2C%20Immanuel/Fundamental%20Principles%20of%20the%20Metaphysic%20of%20Morals.epub) (1785) ★
 - Rudolf Erich Raspe — [The Surprising Adventures of Baron Munchausen](../books/R/Raspe%2C%20Rudolf%20Erich/The%20Surprising%20Adventures%20of%20Baron%20Munchausen.epub) (1785) ★ — German-born author; first written and published in English
 - William Beckford — [Vathek](../books/B/Beckford%2C%20William/Vathek.epub) (1786) ★ — Henley's translation from Beckford's French, with notes
 - Robert Burns — [Poems and Songs](../books/B/Burns%2C%20Robert/Poems%20and%20Songs.epub) (1786) ★ — complete
+- Friedrich Schiller — [Don Carlos](../books/S/Schiller%2C%20Friedrich/Don%20Carlos.epub) (1787) ★
 - Alexander Hamilton — [The Federalist Papers](../books/H/Hamilton%2C%20Alexander/The%20Federalist%20Papers.epub) (1788) ★ — with James Madison and John Jay
+- Immanuel Kant — [The Critique of Practical Reason](../books/K/Kant%2C%20Immanuel/The%20Critique%20of%20Practical%20Reason.epub) (1788) ★
 - Olaudah Equiano — [The Interesting Narrative of the Life of Olaudah Equiano](../books/E/Equiano%2C%20Olaudah/The%20Interesting%20Narrative%20of%20the%20Life%20of%20Olaudah%20Equiano.epub) (1789) ★
 - Watkin Tench — [A Narrative of the Expedition to Botany Bay](../books/T/Tench%2C%20Watkin/A%20Narrative%20of%20the%20Expedition%20to%20Botany%20Bay.epub) (1789) ★
 - Gilbert White — [The Natural History of Selborne](../books/W/White%2C%20Gilbert/The%20Natural%20History%20of%20Selborne.epub) (1789) ★
@@ -228,13 +354,16 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 
 - William Blake — [The Marriage of Heaven and Hell](../books/B/Blake%2C%20William/The%20Marriage%20of%20Heaven%20and%20Hell.epub) (1790) ★
 - Edmund Burke — [The Works of Edmund Burke, vol. 3](../books/B/Burke%2C%20Edmund/The%20Works%20of%20Edmund%20Burke%20-%20Vol%2003.epub) (1790) ★ — includes Reflections on the Revolution in France
+- Johann Wolfgang von Goethe — [Poems](../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Poems.epub) (1790) ★
+- Immanuel Kant — [The Critique of Judgement](../books/K/Kant%2C%20Immanuel/The%20Critique%20of%20Judgement.epub) (1790) ★
 - James Boswell — [The Life of Samuel Johnson, vol. 1](../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%201.epub) (1791) ★ — unabridged, ed. G. B. Hill
 - James Boswell — [The Life of Samuel Johnson, vol. 2](../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%202.epub) (1791) ★ — unabridged, ed. G. B. Hill
 - James Boswell — [The Life of Samuel Johnson, vol. 3](../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%203.epub) (1791) ★ — unabridged, ed. G. B. Hill
 - James Boswell — [The Life of Samuel Johnson, vol. 4](../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%204.epub) (1791) ★ — unabridged, ed. G. B. Hill
 - James Boswell — [The Life of Samuel Johnson, vol. 5](../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%205.epub) (1791) ★ — Hill's annotated Tour to the Hebrides and Johnson's Journey into North Wales
 - James Boswell — [The Life of Samuel Johnson, vol. 6](../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%206.epub) (1791) ★ — addenda and index
-- Benjamin Franklin — [The Autobiography of Benjamin Franklin](../books/F/Franklin%2C%20Benjamin/The%20Autobiography%20of%20Benjamin%20Franklin.epub) (1791) ★ — ed. F. W. Pine; illustrated by E. Boyd Smith
+- Cao Xueqin — [Hung Lou Meng, or The Dream of the Red Chamber, vol. 1](../books/C/Cao%20Xueqin/Hung%20Lou%20Meng%2C%20or%20The%20Dream%20of%20the%20Red%20Chamber%20-%20Vol%201.epub) (1791) ★ — Chapters 1-56; all that Joly translated.
+- Cao Xueqin — [Hung Lou Meng, or The Dream of the Red Chamber, vol. 2](../books/C/Cao%20Xueqin/Hung%20Lou%20Meng%2C%20or%20The%20Dream%20of%20the%20Red%20Chamber%20-%20Vol%202.epub) (1791) ★ — Chapters 1-56; all that Joly translated.
 - Thomas Paine — [Rights of Man](../books/P/Paine%2C%20Thomas/Rights%20of%20Man.epub) (1791) ★ — Conway edition of the Writings, vol. 2
 - Ann Radcliffe — [The Romance of the Forest](../books/R/Radcliffe%2C%20Ann/The%20Romance%20of%20the%20Forest.epub) (1791) ★
 - Mary Wollstonecraft — [A Vindication of the Rights of Woman](../books/W/Wollstonecraft%2C%20Mary/A%20Vindication%20of%20the%20Rights%20of%20Woman.epub) (1792) ★
@@ -245,6 +374,8 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Ann Radcliffe — [The Mysteries of Udolpho](../books/R/Radcliffe%2C%20Ann/The%20Mysteries%20of%20Udolpho.epub) (1794) ★
 - Frances Burney — [Camilla](../books/B/Burney%2C%20Frances/Camilla.epub) (1796) ★
 - Edward Gibbon — [Memoirs of My Life and Writings](../books/G/Gibbon%2C%20Edward/Memoirs%20of%20My%20Life%20and%20Writings.epub) (1796) ★
+- Johann Wolfgang von Goethe — [Wilhelm Meister's Apprenticeship and Travels, vol. 1](../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Wilhelm%20Meister%27s%20Apprenticeship%20and%20Travels%20-%20Vol%201.epub) (1796) ★
+- Johann Wolfgang von Goethe — [Wilhelm Meister's Apprenticeship and Travels, vol. 2](../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Wilhelm%20Meister%27s%20Apprenticeship%20and%20Travels%20-%20Vol%202.epub) (1796) ★
 - Matthew Gregory Lewis — [The Monk](../books/L/Lewis%2C%20Matthew%20Gregory/The%20Monk.epub) (1796) ★
 - Mary Wollstonecraft — [Letters Written in Sweden, Norway, and Denmark](../books/W/Wollstonecraft%2C%20Mary/Letters%20Written%20in%20Sweden%2C%20Norway%2C%20and%20Denmark.epub) (1796) ★
 - Ann Radcliffe — [The Italian, vol. 1](../books/R/Radcliffe%2C%20Ann/The%20Italian%20-%20Vol%201.epub) (1797) ★ — vol. 3 of 3 not yet on PG
@@ -254,24 +385,36 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Horace Walpole — [Letters, vol. 3](../books/W/Walpole%2C%20Horace/Letters%20-%20Vol%203.epub) (1797) ★ — written 1735-97
 - Horace Walpole — [Letters, vol. 4](../books/W/Walpole%2C%20Horace/Letters%20-%20Vol%204.epub) (1797) ★ — written 1735-97
 - Charles Brockden Brown — [Wieland](../books/B/Brown%2C%20Charles%20Brockden/Wieland.epub) (1798) ★
+- Giacomo Casanova — [The Memoirs of Jacques Casanova de Seingalt](../books/C/Casanova%2C%20Giacomo/The%20Memoirs%20of%20Jacques%20Casanova%20de%20Seingalt.epub) (1798) ★ — Complete; written in French.
 - Samuel Taylor Coleridge — [The Rime of the Ancient Mariner](../books/C/Coleridge%2C%20Samuel%20Taylor/The%20Rime%20of%20the%20Ancient%20Mariner.epub) (1798) ★
 - Thomas Robert Malthus — [An Essay on the Principle of Population](../books/M/Malthus%2C%20Thomas%20Robert/An%20Essay%20on%20the%20Principle%20of%20Population.epub) (1798) ★ — 1798 first-edition text
 - Mary Wollstonecraft — [Maria; or, The Wrongs of Woman](../books/W/Wollstonecraft%2C%20Mary/Maria%3B%20or%2C%20The%20Wrongs%20of%20Woman.epub) (1798) ★
 - William Wordsworth — [Lyrical Ballads (1798)](../books/W/Wordsworth%2C%20William/Lyrical%20Ballads%20%281798%29.epub) (1798) ★ — with Samuel Taylor Coleridge; first edition
 - Mungo Park — [Travels in the Interior Districts of Africa](../books/P/Park%2C%20Mungo/Travels%20in%20the%20Interior%20Districts%20of%20Africa.epub) (1799) ★ — the original edition with plates and maps
+- Friedrich Schiller — [The Death of Wallenstein](../books/S/Schiller%2C%20Friedrich/The%20Death%20of%20Wallenstein.epub) (1799) ★
+- Friedrich Schiller — [The Piccolomini](../books/S/Schiller%2C%20Friedrich/The%20Piccolomini.epub) (1799) ★
 - William Cowper — [Works: Life, Letters, and Poems](../books/C/Cowper%2C%20William/Works%20-%20Life%2C%20Letters%2C%20and%20Poems.epub) (1800) ★ — complete letters and poems in one ebook
 - Maria Edgeworth — [Castle Rackrent](../books/E/Edgeworth%2C%20Maria/Castle%20Rackrent.epub) (1800) ★
+- Friedrich Schiller — [Mary Stuart](../books/S/Schiller%2C%20Friedrich/Mary%20Stuart.epub) (1800) ★
 - Maria Edgeworth — [Belinda](../books/E/Edgeworth%2C%20Maria/Belinda.epub) (1801) ★ — Tales and Novels, vol. 3
+- Friedrich Schiller — [The Maid of Orleans](../books/S/Schiller%2C%20Friedrich/The%20Maid%20of%20Orleans.epub) (1801) ★
+- Novalis — [Henry of Ofterdingen](../books/N/Novalis/Henry%20of%20Ofterdingen.epub) (1802) ★
+- Friedrich Schiller — [Wilhelm Tell](../books/S/Schiller%2C%20Friedrich/Wilhelm%20Tell.epub) (1804) ★
 - Meriwether Lewis — [The Journals of Lewis and Clark](../books/L/Lewis%2C%20Meriwether/The%20Journals%20of%20Lewis%20and%20Clark.epub) (1806) ★ — with William Clark
 - Charles Lamb — [Tales from Shakespeare](../books/L/Lamb%2C%20Charles/Tales%20from%20Shakespeare.epub) (1807) ★ — with Mary Lamb; illustrated by Arthur Rackham
+- Johann Wolfgang von Goethe — [Faust, Part One](../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Faust%2C%20Part%20One.epub) (1808) ★ — Part One only; verse translation in the original metres.
 - Walter Scott — [Marmion](../books/S/Scott%2C%20Walter/Marmion.epub) (1808) ★ — ed. Thomas Bayne, with notes
 - Washington Irving — [A History of New York (Knickerbocker's History)](../books/I/Irving%2C%20Washington/A%20History%20of%20New%20York%20%28Knickerbocker%27s%20History%29.epub) (1809) ★ — as Diedrich Knickerbocker
 - Walter Scott — [The Lady of the Lake](../books/S/Scott%2C%20Walter/The%20Lady%20of%20the%20Lake.epub) (1810) ★
 - Jane Austen — [Sense and Sensibility](../books/A/Austen%2C%20Jane/Sense%20and%20Sensibility.epub) (1811) ★ — illustrated by Hugh Thomson
+- Johann Wolfgang von Goethe — [Autobiography: Truth and Poetry from My Own Life](../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Autobiography%20-%20Truth%20and%20Poetry%20from%20My%20Own%20Life.epub) (1811) ★
 - Lord Byron — [Childe Harold's Pilgrimage](../books/B/Byron%2C%20Lord/Childe%20Harold%27s%20Pilgrimage.epub) (1812) ★
 - Maria Edgeworth — [The Absentee](../books/E/Edgeworth%2C%20Maria/The%20Absentee.epub) (1812) ★
+- Jacob and Wilhelm Grimm — [Household Tales (Hunt)](../books/G/Grimm%2C%20Jacob%20and%20Wilhelm/Household%20Tales%20%28Hunt%29.epub) (1812) ★ — The complete collection.
+- Johann David Wyss — [The Swiss Family Robinson](../books/W/Wyss%2C%20Johann%20David/The%20Swiss%20Family%20Robinson.epub) (1812) ★ — The Kingston version.
 - Jane Austen — [Pride and Prejudice](../books/A/Austen%2C%20Jane/Pride%20and%20Prejudice.epub) (1813) ★ — illustrated by Hugh Thomson
 - Jane Austen — [Mansfield Park](../books/A/Austen%2C%20Jane/Mansfield%20Park.epub) (1814) ★
+- Adelbert von Chamisso — [Peter Schlemihl](../books/C/Chamisso%2C%20Adelbert%20von/Peter%20Schlemihl.epub) (1814) ★
 - Walter Scott — [Waverley](../books/S/Scott%2C%20Walter/Waverley.epub) (1814) ★ — ed. Andrew Lang, illustrated
 - Jane Austen — [Emma](../books/A/Austen%2C%20Jane/Emma.epub) (1815) ★
 - Walter Scott — [Old Mortality](../books/S/Scott%2C%20Walter/Old%20Mortality.epub) (1816) ★ — illustrated
@@ -279,6 +422,10 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Jane Austen — [Persuasion](../books/A/Austen%2C%20Jane/Persuasion.epub) (1817) ★
 - Samuel Taylor Coleridge — [Biographia Literaria](../books/C/Coleridge%2C%20Samuel%20Taylor/Biographia%20Literaria.epub) (1817) ★
 - William Hazlitt — [Characters of Shakespeare's Plays](../books/H/Hazlitt%2C%20William/Characters%20of%20Shakespeare%27s%20Plays.epub) (1817) ★
+- Georg Wilhelm Friedrich Hegel — [Philosophy of Mind](../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Philosophy%20of%20Mind.epub) (1817) ★
+- Georg Wilhelm Friedrich Hegel — [The Logic of Hegel (Encyclopaedia Logic)](../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Logic%20of%20Hegel%20%28Encyclopaedia%20Logic%29.epub) (1817) ★
+- E. T. A. Hoffmann — [Weird Tales, vol. 1](../books/H/Hoffmann%2C%20E.%20T.%20A/Weird%20Tales%20-%20Vol%201.epub) (1817) ★
+- E. T. A. Hoffmann — [Weird Tales, vol. 2](../books/H/Hoffmann%2C%20E.%20T.%20A/Weird%20Tales%20-%20Vol%202.epub) (1817) ★
 - John Keats — [Poems (1817)](../books/K/Keats%2C%20John/Poems%20%281817%29.epub) (1817) ★
 - Walter Scott — [Rob Roy](../books/S/Scott%2C%20Walter/Rob%20Roy.epub) (1817) ★ — illustrated
 - John Keats — [Endymion](../books/K/Keats%2C%20John/Endymion.epub) (1818) ★
@@ -286,9 +433,10 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Walter Scott — [The Heart of Mid-Lothian](../books/S/Scott%2C%20Walter/The%20Heart%20of%20Mid-Lothian.epub) (1818) ★ — illustrated
 - Mary Shelley — [Frankenstein (1818 text)](../books/S/Shelley%2C%20Mary/Frankenstein%20%281818%20text%29.epub) (1818) ★ — original 1818 text
 - Lord Byron — [Don Juan](../books/B/Byron%2C%20Lord/Don%20Juan.epub) (1819) ★
+- E. T. A. Hoffmann — [The Serapion Brethren, vol. 1](../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Serapion%20Brethren%20-%20Vol%201.epub) (1819) ★
+- E. T. A. Hoffmann — [The Serapion Brethren, vol. 2](../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Serapion%20Brethren%20-%20Vol%202.epub) (1819) ★
 - Washington Irving — [The Sketch-Book of Geoffrey Crayon, Gent.](../books/I/Irving%2C%20Washington/The%20Sketch-Book%20of%20Geoffrey%20Crayon%2C%20Gent.epub) (1819) ★ — contains Rip Van Winkle and The Legend of Sleepy Hollow; images build is ~100 MB, prefer the no-images EPUB
 - Walter Scott — [The Bride of Lammermoor](../books/S/Scott%2C%20Walter/The%20Bride%20of%20Lammermoor.epub) (1819) ★
-- John Keats — [Lamia, Isabella, The Eve of St. Agnes, and Other Poems](../books/K/Keats%2C%20John/Lamia%2C%20Isabella%2C%20The%20Eve%20of%20St.%20Agnes%2C%20and%20Other%20Poems.epub) (1820) ★ — the 1820 volume, with the odes and Hyperion; annotated by M. Robertson
 - Charles Maturin — [Melmoth the Wanderer, vol. 1](../books/M/Maturin%2C%20Charles/Melmoth%20the%20Wanderer%20-%20Vol%201.epub) (1820) ★
 - Charles Maturin — [Melmoth the Wanderer, vol. 2](../books/M/Maturin%2C%20Charles/Melmoth%20the%20Wanderer%20-%20Vol%202.epub) (1820) ★
 - Charles Maturin — [Melmoth the Wanderer, vol. 3](../books/M/Maturin%2C%20Charles/Melmoth%20the%20Wanderer%20-%20Vol%203.epub) (1820) ★
@@ -309,29 +457,34 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - James Fenimore Cooper — [The Last of the Mohicans](../books/C/Cooper%2C%20James%20Fenimore/The%20Last%20of%20the%20Mohicans.epub) (1826) ★ — Leatherstocking Tales 2 in story order
 - James Fenimore Cooper — [The Prairie](../books/C/Cooper%2C%20James%20Fenimore/The%20Prairie.epub) (1827) ★ — Leatherstocking Tales 5 in story order
 - Thomas De Quincey — [On Murder Considered as One of the Fine Arts, and Other Essays](../books/D/De%20Quincey%2C%20Thomas/On%20Murder%20Considered%20as%20One%20of%20the%20Fine%20Arts%2C%20and%20Other%20Essays.epub) (1827) ★ — PG title Miscellaneous Essays; also On the Knocking at the Gate in Macbeth and The English Mail-Coach
+- Heinrich Heine — [Poems, Complete (Bowring)](../books/H/Heine%2C%20Heinrich/Poems%2C%20Complete%20%28Bowring%29.epub) (1827) ★
 - Edward Bulwer-Lytton — [Pelham](../books/B/Bulwer-Lytton%2C%20Edward/Pelham.epub) (1828) ★
 - Edward Bulwer-Lytton — [Paul Clifford](../books/B/Bulwer-Lytton%2C%20Edward/Paul%20Clifford.epub) (1830) ★ — opens "It was a dark and stormy night"
-- William Carleton — [Traits and Stories of the Irish Peasantry, vol. 1](../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%201.epub) (1830) ★ — Ned M'Keown and the fireside stories
-- William Carleton — [Traits and Stories of the Irish Peasantry, vol. 2](../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%202.epub) (1830) ★ — The Station; The Party Fight and Funeral; The Lough Derg Pilgrim
-- William Carleton — [Traits and Stories of the Irish Peasantry, vol. 3](../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%203.epub) (1830) ★ — The Hedge School; The Midnight Mass; The Donagh
-- William Carleton — [Traits and Stories of the Irish Peasantry, vol. 4](../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%204.epub) (1830) ★ — Phil Purcel, the Pig-Driver; The Geography of an Irish Oath; The Lianhan Shee
-- William Carleton — [Traits and Stories of the Irish Peasantry, vol. 5](../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%205.epub) (1830) ★ — Going to Maynooth
-- William Carleton — [Traits and Stories of the Irish Peasantry, vol. 6](../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%206.epub) (1830) ★ — The Poor Scholar and other stories
-- William Carleton — [Traits and Stories of the Irish Peasantry, vol. 7](../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%207.epub) (1830) ★ — Phelim O'Toole's Courtship and other stories
 - William Cobbett — [Rural Rides](../books/C/Cobbett%2C%20William/Rural%20Rides.epub) (1830) ★
 - Charles Lyell — [Principles of Geology](../books/L/Lyell%2C%20Charles/Principles%20of%20Geology.epub) (1830) ★
+- Stendhal — [The Red and the Black](../books/S/Stendhal/The%20Red%20and%20the%20Black.epub) (1830) ★
+- Honoré de Balzac — [The Magic Skin](../books/B/Balzac%2C%20Honore%20de/The%20Magic%20Skin.epub) (1831) ★ — La Peau de chagrin (The Wild Ass's Skin).
+- Victor Hugo — [Notre-Dame de Paris](../books/H/Hugo%2C%20Victor/Notre-Dame%20de%20Paris.epub) (1831) ★ — The Hunchback of Notre-Dame.
 - Mary Shelley — [Frankenstein (1831 text)](../books/S/Shelley%2C%20Mary/Frankenstein%20%281831%20text%29.epub) (1831) ★ — revised 1831 text, with the author's introduction
 - Washington Irving — [The Alhambra](../books/I/Irving%2C%20Washington/The%20Alhambra.epub) (1832) ★ — illustrated by Joseph Pennell
 - John Richardson — [Wacousta](../books/R/Richardson%2C%20John/Wacousta.epub) (1832) ★ — complete, all three volumes
 - Frances Trollope — [Domestic Manners of the Americans](../books/T/Trollope%2C%20Frances/Domestic%20Manners%20of%20the%20Americans.epub) (1832) ★
+- Honoré de Balzac — [Eugénie Grandet](../books/B/Balzac%2C%20Honore%20de/Eugenie%20Grandet.epub) (1833) ★
 - Edward Bulwer-Lytton — [The Last Days of Pompeii](../books/B/Bulwer-Lytton%2C%20Edward/The%20Last%20Days%20of%20Pompeii.epub) (1834) ★
 - Frederick Marryat — [Peter Simple](../books/M/Marryat%2C%20Frederick/Peter%20Simple.epub) (1834) ★
+- Adam Mickiewicz — [Pan Tadeusz](../books/M/Mickiewicz%2C%20Adam/Pan%20Tadeusz.epub) (1834) ★ — Prose translation.
+- Honoré de Balzac — [Father Goriot](../books/B/Balzac%2C%20Honore%20de/Father%20Goriot.epub) (1835) ★
+- Giacomo Leopardi — [The Poems of Leopardi](../books/L/Leopardi%2C%20Giacomo/The%20Poems%20of%20Leopardi.epub) (1835) ★
+- Alexis de Tocqueville — [Democracy in America, vol. 1](../books/T/Tocqueville%2C%20Alexis%20de/Democracy%20in%20America%20-%20Vol%201.epub) (1835) ★
+- Alexis de Tocqueville — [Democracy in America, vol. 2](../books/T/Tocqueville%2C%20Alexis%20de/Democracy%20in%20America%20-%20Vol%202.epub) (1835) ★
 - Thomas Carlyle — [Sartor Resartus](../books/C/Carlyle%2C%20Thomas/Sartor%20Resartus.epub) (1836) ★
+- Nikolai Gogol — [The Inspector-General](../books/G/Gogol%2C%20Nikolai/The%20Inspector-General.epub) (1836) ★
 - Thomas Chandler Haliburton — [The Clockmaker](../books/H/Haliburton%2C%20Thomas%20Chandler/The%20Clockmaker.epub) (1836) ★ — first series of Sam Slick, from the 1836 Halifax text
 - Frederick Marryat — [Mr. Midshipman Easy](../books/M/Marryat%2C%20Frederick/Mr.%20Midshipman%20Easy.epub) (1836) ★
 
 ## Victorian Era & Later Nineteenth Century (1837–1900)
 
+- Honoré de Balzac — [Lost Illusions](../books/B/Balzac%2C%20Honore%20de/Lost%20Illusions.epub) (1837) ★ — Parts one and three (Two Poets; Eve and David). Part two is A Distinguished Provincial at Paris.
 - Thomas Carlyle — [The French Revolution](../books/C/Carlyle%2C%20Thomas/The%20French%20Revolution.epub) (1837) ★
 - Charles Dickens — [The Pickwick Papers](../books/D/Dickens%2C%20Charles/The%20Pickwick%20Papers.epub) (1837) ★ — original illustrations by Seymour and Phiz
 - Nathaniel Hawthorne — [Twice-Told Tales](../books/H/Hawthorne%2C%20Nathaniel/Twice-Told%20Tales.epub) (1837) ★
@@ -340,10 +493,13 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Charles Dickens — [Oliver Twist](../books/D/Dickens%2C%20Charles/Oliver%20Twist.epub) (1838) ★ — original illustrations by George Cruikshank
 - Edgar Allan Poe — [The Narrative of Arthur Gordon Pym of Nantucket](../books/P/Poe%2C%20Edgar%20Allan/The%20Narrative%20of%20Arthur%20Gordon%20Pym%20of%20Nantucket.epub) (1838) ★ — also in The Works
 - R. S. Surtees — [Jorrocks' Jaunts and Jollities](../books/S/Surtees%2C%20R.%20S/Jorrocks%27%20Jaunts%20and%20Jollities.epub) (1838) ★
+- Honoré de Balzac — [A Distinguished Provincial at Paris](../books/B/Balzac%2C%20Honore%20de/A%20Distinguished%20Provincial%20at%20Paris.epub) (1839) ★ — The middle part of Lost Illusions.
 - Charles Darwin — [The Voyage of the Beagle](../books/D/Darwin%2C%20Charles/The%20Voyage%20of%20the%20Beagle.epub) (1839) ★
 - Charles Dickens — [Nicholas Nickleby](../books/D/Dickens%2C%20Charles/Nicholas%20Nickleby.epub) (1839) ★ — original illustrations by Phiz (Hablot K. Browne)
 - Harriet Martineau — [Deerbrook](../books/M/Martineau%2C%20Harriet/Deerbrook.epub) (1839) ★
-- Percy Bysshe Shelley — [Complete Poetical Works](../books/S/Shelley%2C%20Percy%20Bysshe/Complete%20Poetical%20Works.epub) (1839) ★ — Hutchinson edition, with Mary Shelley's notes; single ebook
+- Stendhal — [The Charterhouse of Parma (Loyd)](../books/S/Stendhal/The%20Charterhouse%20of%20Parma%20%28Loyd%29.epub) (1839) ★
+- Stendhal — [The Charterhouse of Parma (Scott Moncrieff), vol. 1](../books/S/Stendhal/The%20Charterhouse%20of%20Parma%20%28Scott%20Moncrieff%29%20-%20Vol%201.epub) (1839) ★
+- Stendhal — [The Charterhouse of Parma (Scott Moncrieff), vol. 2](../books/S/Stendhal/The%20Charterhouse%20of%20Parma%20%28Scott%20Moncrieff%29%20-%20Vol%202.epub) (1839) ★
 - Philip Meadows Taylor — [Confessions of a Thug](../books/T/Taylor%2C%20Philip%20Meadows/Confessions%20of%20a%20Thug.epub) (1839) ★
 - James Fenimore Cooper — [The Pathfinder](../books/C/Cooper%2C%20James%20Fenimore/The%20Pathfinder.epub) (1840) ★ — Leatherstocking Tales 3 in story order
 - Richard Henry Dana Jr. — [Two Years Before the Mast](../books/D/Dana%2C%20Richard%20Henry%2C%20Jr/Two%20Years%20Before%20the%20Mast.epub) (1840) ★
@@ -381,7 +537,9 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Robert Browning — [Letters of Robert Browning and Elizabeth Barrett Barrett, vol. 2](../books/B/Browning%2C%20Robert/Letters%20of%20Robert%20Browning%20and%20Elizabeth%20Barrett%20Barrett%20-%20Vol%202.epub) (1845) ★
 - Benjamin Disraeli — [Sybil, or The Two Nations](../books/D/Disraeli%2C%20Benjamin/Sybil%2C%20or%20The%20Two%20Nations.epub) (1845) ★ — Young England trilogy 2
 - Frederick Douglass — [Narrative of the Life of Frederick Douglass](../books/D/Douglass%2C%20Frederick/Narrative%20of%20the%20Life%20of%20Frederick%20Douglass.epub) (1845) ★
+- Friedrich Engels — [The Condition of the Working-Class in England in 1844](../books/E/Engels%2C%20Friedrich/The%20Condition%20of%20the%20Working-Class%20in%20England%20in%201844.epub) (1845) ★
 - Margaret Fuller — [Woman in the Nineteenth Century](../books/F/Fuller%2C%20Margaret/Woman%20in%20the%20Nineteenth%20Century.epub) (1845) ★
+- Prosper Mérimée — [Carmen](../books/M/Merimee%2C%20Prosper/Carmen.epub) (1845) ★
 - Edgar Allan Poe — [Complete Poetical Works](../books/P/Poe%2C%20Edgar%20Allan/Complete%20Poetical%20Works.epub) (1845) ★ — ed. John H. Ingram; includes Politian and the essays on poetry
 - Edgar Allan Poe — [The Works of Edgar Allan Poe](../books/P/Poe%2C%20Edgar%20Allan/The%20Works%20of%20Edgar%20Allan%20Poe.epub) (1845) ★ — the Raven Edition, all five volumes in one ebook: tales, Pym, essays, poems
 - Charlotte Brontë — [Poems by Currer, Ellis, and Acton Bell](../books/B/Bronte%2C%20Charlotte/Poems%20by%20Currer%2C%20Ellis%2C%20and%20Acton%20Bell.epub) (1846) ★ — by Charlotte, Emily and Anne Brontë
@@ -389,10 +547,10 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Edward Lear — [A Book of Nonsense](../books/L/Lear%2C%20Edward/A%20Book%20of%20Nonsense.epub) (1846) ★ — illustrated by the author
 - Herman Melville — [Typee](../books/M/Melville%2C%20Herman/Typee.epub) (1846) ★
 - John Ruskin — [Modern Painters, vol. 2](../books/R/Ruskin%2C%20John/Modern%20Painters%20-%20Vol%202.epub) (1846) ★
+- Honoré de Balzac — [Cousin Pons](../books/B/Balzac%2C%20Honore%20de/Cousin%20Pons.epub) (1847) ★
 - Anne Brontë — [Agnes Grey](../books/B/Bronte%2C%20Anne/Agnes%20Grey.epub) (1847) ★
 - Charlotte Brontë — [Jane Eyre](../books/B/Bronte%2C%20Charlotte/Jane%20Eyre.epub) (1847) ★ — illustrated by F. H. Townsend
 - Emily Brontë — [Wuthering Heights](../books/B/Bronte%2C%20Emily/Wuthering%20Heights.epub) (1847) ★
-- William Carleton — [The Black Prophet](../books/C/Carleton%2C%20William/The%20Black%20Prophet.epub) (1847) ★
 - Ralph Waldo Emerson — [Poems](../books/E/Emerson%2C%20Ralph%20Waldo/Poems.epub) (1847) ★ — Household Edition
 - Henry Wadsworth Longfellow — [Evangeline](../books/L/Longfellow%2C%20Henry%20Wadsworth/Evangeline.epub) (1847) ★
 - Frederick Marryat — [The Children of the New Forest](../books/M/Marryat%2C%20Frederick/The%20Children%20of%20the%20New%20Forest.epub) (1847) ★
@@ -400,6 +558,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Alfred Tennyson — [The Princess](../books/T/Tennyson%2C%20Alfred/The%20Princess.epub) (1847) ★
 - Anne Brontë — [The Tenant of Wildfell Hall](../books/B/Bronte%2C%20Anne/The%20Tenant%20of%20Wildfell%20Hall.epub) (1848) ★
 - Charles Dickens — [Dombey and Son](../books/D/Dickens%2C%20Charles/Dombey%20and%20Son.epub) (1848) ★ — original illustrations by Phiz (Hablot K. Browne)
+- Fyodor Dostoevsky — [White Nights and Other Stories](../books/D/Dostoevsky%2C%20Fyodor/White%20Nights%20and%20Other%20Stories.epub) (1848) ★ — Also contains Notes from Underground.
 - Elizabeth Gaskell — [Mary Barton](../books/G/Gaskell%2C%20Elizabeth/Mary%20Barton.epub) (1848) ★
 - Thomas Babington Macaulay — [The History of England, vol. 1](../books/M/Macaulay%2C%20Thomas%20Babington/The%20History%20of%20England%20-%20Vol%201.epub) (1848) ★
 - Thomas Babington Macaulay — [The History of England, vol. 2](../books/M/Macaulay%2C%20Thomas%20Babington/The%20History%20of%20England%20-%20Vol%202.epub) (1848) ★
@@ -407,6 +566,12 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - William Makepeace Thackeray — [Vanity Fair](../books/T/Thackeray%2C%20William%20Makepeace/Vanity%20Fair.epub) (1848) ★
 - William Harrison Ainsworth — [The Lancashire Witches](../books/A/Ainsworth%2C%20William%20Harrison/The%20Lancashire%20Witches.epub) (1849) ★ — illustrated by John Gilbert
 - Charlotte Brontë — [Shirley](../books/B/Bronte%2C%20Charlotte/Shirley.epub) (1849) ★
+- François-René de Chateaubriand — [Memoirs from Beyond the Grave, vol. 1](../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%201.epub) (1849) ★
+- François-René de Chateaubriand — [Memoirs from Beyond the Grave, vol. 2](../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%202.epub) (1849) ★
+- François-René de Chateaubriand — [Memoirs from Beyond the Grave, vol. 3](../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%203.epub) (1849) ★
+- François-René de Chateaubriand — [Memoirs from Beyond the Grave, vol. 4](../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%204.epub) (1849) ★
+- François-René de Chateaubriand — [Memoirs from Beyond the Grave, vol. 5](../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%205.epub) (1849) ★
+- François-René de Chateaubriand — [Memoirs from Beyond the Grave, vol. 6](../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%206.epub) (1849) ★
 - Ralph Waldo Emerson — [Nature, Addresses, and Lectures](../books/E/Emerson%2C%20Ralph%20Waldo/Nature%2C%20Addresses%2C%20and%20Lectures.epub) (1849) ★ — includes Nature (1836), The American Scholar, the Divinity School Address, The Transcendentalist
 - Francis Parkman — [The Oregon Trail](../books/P/Parkman%2C%20Francis/The%20Oregon%20Trail.epub) (1849) ★
 - John Ruskin — [The Seven Lamps of Architecture](../books/R/Ruskin%2C%20John/The%20Seven%20Lamps%20of%20Architecture.epub) (1849) ★
@@ -422,7 +587,6 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Elizabeth Barrett Browning — [Sonnets from the Portuguese](../books/B/Browning%2C%20Elizabeth%20Barrett/Sonnets%20from%20the%20Portuguese.epub) (1850) ★
 - Charles Dickens — [David Copperfield](../books/D/Dickens%2C%20Charles/David%20Copperfield.epub) (1850) ★ — original illustrations by Phiz (Hablot K. Browne); proofread from the 1850 first edition
 - Ralph Waldo Emerson — [Representative Men](../books/E/Emerson%2C%20Ralph%20Waldo/Representative%20Men.epub) (1850) ★
-- Nathaniel Hawthorne — [The Scarlet Letter](../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) ★ — illustrated
 - Charles Kingsley — [Alton Locke](../books/K/Kingsley%2C%20Charles/Alton%20Locke.epub) (1850) ★
 - Alfred Tennyson — [In Memoriam](../books/T/Tennyson%2C%20Alfred/In%20Memoriam.epub) (1850) ★
 - William Makepeace Thackeray — [The History of Pendennis](../books/T/Thackeray%2C%20William%20Makepeace/The%20History%20of%20Pendennis.epub) (1850) ★
@@ -435,13 +599,20 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Herman Melville — [Moby-Dick](../books/M/Melville%2C%20Herman/Moby-Dick.epub) (1851) ★
 - John Ruskin — [The King of the Golden River](../books/R/Ruskin%2C%20John/The%20King%20of%20the%20Golden%20River.epub) (1851) ★ — illustrated by Richard Doyle
 - John Ruskin — [The Stones of Venice, vol. 1](../books/R/Ruskin%2C%20John/The%20Stones%20of%20Venice%20-%20Vol%201.epub) (1851) ★
+- Arthur Schopenhauer — [Essays: Counsels and Maxims](../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20Counsels%20and%20Maxims.epub) (1851) ★
+- Arthur Schopenhauer — [Essays: Studies in Pessimism](../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20Studies%20in%20Pessimism.epub) (1851) ★
+- Arthur Schopenhauer — [Essays: The Wisdom of Life](../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20The%20Wisdom%20of%20Life.epub) (1851) ★
 - Nathaniel Hawthorne — [The Blithedale Romance](../books/H/Hawthorne%2C%20Nathaniel/The%20Blithedale%20Romance.epub) (1852) ★
 - Nathaniel Hawthorne — [The Snow-Image, and Other Twice-Told Tales](../books/H/Hawthorne%2C%20Nathaniel/The%20Snow-Image%2C%20and%20Other%20Twice-Told%20Tales.epub) (1852) ★
+- Karl Marx — [The Eighteenth Brumaire of Louis Bonaparte](../books/M/Marx%2C%20Karl/The%20Eighteenth%20Brumaire%20of%20Louis%20Bonaparte.epub) (1852) ★
 - Susanna Moodie — [Roughing It in the Bush](../books/M/Moodie%2C%20Susanna/Roughing%20It%20in%20the%20Bush.epub) (1852) ★
 - John Henry Newman — [The Idea of a University](../books/N/Newman%2C%20John%20Henry/The%20Idea%20of%20a%20University.epub) (1852) ★
 - Peter Mark Roget — [Roget's Thesaurus](../books/R/Roget%2C%20Peter%20Mark/Roget%27s%20Thesaurus.epub) (1852) ★ — 1911 edition with hyperlinked word index
 - Harriet Beecher Stowe — [Uncle Tom's Cabin](../books/S/Stowe%2C%20Harriet%20Beecher/Uncle%20Tom%27s%20Cabin.epub) (1852) ★
 - William Makepeace Thackeray — [Henry Esmond, with The English Humourists and The Four Georges](../books/T/Thackeray%2C%20William%20Makepeace/Henry%20Esmond%2C%20with%20The%20English%20Humourists%20and%20The%20Four%20Georges.epub) (1852) ★ — Saintsbury's Oxford edition: The History of Henry Esmond plus both lecture series (1853, 1860)
+- Leo Tolstoy — [Childhood](../books/T/Tolstoy%2C%20Leo/Childhood.epub) (1852) ★
+- Ivan Turgenev — [A Sportsman's Sketches, vol. 1](../books/T/Turgenev%2C%20Ivan/A%20Sportsman%27s%20Sketches%20-%20Vol%201.epub) (1852) ★
+- Ivan Turgenev — [A Sportsman's Sketches, vol. 2](../books/T/Turgenev%2C%20Ivan/A%20Sportsman%27s%20Sketches%20-%20Vol%202.epub) (1852) ★
 - Charlotte Brontë — [Villette](../books/B/Bronte%2C%20Charlotte/Villette.epub) (1853) ★
 - William Wells Brown — [Clotel; or, The President's Daughter](../books/B/Brown%2C%20William%20Wells/Clotel%3B%20or%2C%20The%20President%27s%20Daughter.epub) (1853) ★
 - Charles Dickens — [Bleak House](../books/D/Dickens%2C%20Charles/Bleak%20House.epub) (1853) ★ — unillustrated; only PG edition
@@ -454,8 +625,10 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Charlotte M. Yonge — [The Heir of Redclyffe](../books/Y/Yonge%2C%20Charlotte%20M/The%20Heir%20of%20Redclyffe.epub) (1853) ★
 - Charles Dickens — [Hard Times](../books/D/Dickens%2C%20Charles/Hard%20Times.epub) (1854) ★ — illustrated by Marcus Stone, Maurice Greiffenhagen and F. Walker
 - Thomas Jefferson — [The Writings of Thomas Jefferson, vol. 8](../books/J/Jefferson%2C%20Thomas/The%20Writings%20of%20Thomas%20Jefferson%20-%20Vol%208.epub) (1854) ★ — contains Notes on the State of Virginia
+- Theodor Mommsen — [The History of Rome](../books/M/Mommsen%2C%20Theodor/The%20History%20of%20Rome.epub) (1854) ★
 - Coventry Patmore — [The Angel in the House](../books/P/Patmore%2C%20Coventry/The%20Angel%20in%20the%20House.epub) (1854) ★
 - Henry David Thoreau — [Walden, and On the Duty of Civil Disobedience](../books/T/Thoreau%2C%20Henry%20David/Walden%2C%20and%20On%20the%20Duty%20of%20Civil%20Disobedience.epub) (1854) ★
+- Leo Tolstoy — [Boyhood](../books/T/Tolstoy%2C%20Leo/Boyhood.epub) (1854) ★
 - Robert Browning — [Men and Women](../books/B/Browning%2C%20Robert/Men%20and%20Women.epub) (1855) ★
 - Thomas Bulfinch — [Bulfinch's Mythology](../books/B/Bulfinch%2C%20Thomas/Bulfinch%27s%20Mythology.epub) (1855) ★ — The Age of Fable, The Age of Chivalry and Legends of Charlemagne in one volume, illustrated
 - Richard Francis Burton — [Personal Narrative of a Pilgrimage to Al-Madinah and Meccah, vol. 1](../books/B/Burton%2C%20Richard%20Francis/Personal%20Narrative%20of%20a%20Pilgrimage%20to%20Al-Madinah%20and%20Meccah%20-%20Vol%201.epub) (1855) ★
@@ -473,38 +646,45 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Walt Whitman — [Leaves of Grass](../books/W/Whitman%2C%20Walt/Leaves%20of%20Grass.epub) (1855) ★ — final (deathbed) arrangement
 - Elizabeth Barrett Browning — [Aurora Leigh](../books/B/Browning%2C%20Elizabeth%20Barrett/Aurora%20Leigh.epub) (1856) ★
 - Dinah Craik — [John Halifax, Gentleman](../books/C/Craik%2C%20Dinah/John%20Halifax%2C%20Gentleman.epub) (1856) ★
+- Gottfried Keller — [Seldwyla Folks: Three Singular Tales](../books/K/Keller%2C%20Gottfried/Seldwyla%20Folks%20-%20Three%20Singular%20Tales.epub) (1856) ★
 - Charles Kingsley — [The Heroes; or, Greek Fairy Tales](../books/K/Kingsley%2C%20Charles/The%20Heroes%3B%20or%2C%20Greek%20Fairy%20Tales.epub) (1856) ★
 - Herman Melville — [The Piazza Tales](../books/M/Melville%2C%20Herman/The%20Piazza%20Tales.epub) (1856) ★ — includes Bartleby, the Scrivener and Benito Cereno
 - John Lothrop Motley — [The Rise of the Dutch Republic](../books/M/Motley%2C%20John%20Lothrop/The%20Rise%20of%20the%20Dutch%20Republic.epub) (1856) ★ — complete in one ebook
 - John Ruskin — [Modern Painters, vol. 3](../books/R/Ruskin%2C%20John/Modern%20Painters%20-%20Vol%203.epub) (1856) ★
 - John Ruskin — [Modern Painters, vol. 4](../books/R/Ruskin%2C%20John/Modern%20Painters%20-%20Vol%204.epub) (1856) ★
+- Alexis de Tocqueville — [The Old Regime and the Revolution](../books/T/Tocqueville%2C%20Alexis%20de/The%20Old%20Regime%20and%20the%20Revolution.epub) (1856) ★
 - Charlotte M. Yonge — [The Daisy Chain](../books/Y/Yonge%2C%20Charlotte%20M/The%20Daisy%20Chain.epub) (1856) ★
 - R. M. Ballantyne — [The Coral Island](../books/B/Ballantyne%2C%20R.%20M/The%20Coral%20Island.epub) (1857) ★
 - George Borrow — [The Romany Rye](../books/B/Borrow%2C%20George/The%20Romany%20Rye.epub) (1857) ★ — sequel to Lavengro
 - Charles Dickens — [Little Dorrit](../books/D/Dickens%2C%20Charles/Little%20Dorrit.epub) (1857) ★ — original illustrations by Phiz (Hablot K. Browne)
+- Gustave Flaubert — [Madame Bovary](../books/F/Flaubert%2C%20Gustave/Madame%20Bovary.epub) (1857) ★
 - Elizabeth Gaskell — [The Life of Charlotte Brontë, vol. 1](../books/G/Gaskell%2C%20Elizabeth/The%20Life%20of%20Charlotte%20Bronte%20-%20Vol%201.epub) (1857) ★
 - Elizabeth Gaskell — [The Life of Charlotte Brontë, vol. 2](../books/G/Gaskell%2C%20Elizabeth/The%20Life%20of%20Charlotte%20Bronte%20-%20Vol%202.epub) (1857) ★
 - Thomas Hughes — [Tom Brown's School Days](../books/H/Hughes%2C%20Thomas/Tom%20Brown%27s%20School%20Days.epub) (1857) ★
 - David Livingstone — [Missionary Travels and Researches in South Africa](../books/L/Livingstone%2C%20David/Missionary%20Travels%20and%20Researches%20in%20South%20Africa.epub) (1857) ★
 - Herman Melville — [The Confidence-Man](../books/M/Melville%2C%20Herman/The%20Confidence-Man.epub) (1857) ★
-- Mary Seacole — [Wonderful Adventures of Mrs. Seacole in Many Lands](../books/S/Seacole%2C%20Mary/Wonderful%20Adventures%20of%20Mrs.%20Seacole%20in%20Many%20Lands.epub) (1857) ★
+- Leo Tolstoy — [Youth](../books/T/Tolstoy%2C%20Leo/Youth.epub) (1857) ★
 - Anthony Trollope — [Barchester Towers](../books/T/Trollope%2C%20Anthony/Barchester%20Towers.epub) (1857) ★ — Chronicles of Barsetshire 2
 - George Eliot — [Scenes of Clerical Life](../books/E/Eliot%2C%20George/Scenes%20of%20Clerical%20Life.epub) (1858) ★
 - Oliver Wendell Holmes Sr. — [The Autocrat of the Breakfast-Table](../books/H/Holmes%2C%20Oliver%20Wendell%2C%20Sr/The%20Autocrat%20of%20the%20Breakfast-Table.epub) (1858) ★
 - George MacDonald — [Phantastes](../books/M/MacDonald%2C%20George/Phantastes.epub) (1858) ★
 - William Morris — [The Defence of Guenevere, and Other Poems](../books/M/Morris%2C%20William/The%20Defence%20of%20Guenevere%2C%20and%20Other%20Poems.epub) (1858) ★
 - Anthony Trollope — [Doctor Thorne](../books/T/Trollope%2C%20Anthony/Doctor%20Thorne.epub) (1858) ★ — Chronicles of Barsetshire 3
+- Bjørnstjerne Bjørnson — [Arne; Early Tales and Sketches](../books/B/Bjornson%2C%20Bjornstjerne/Arne%3B%20Early%20Tales%20and%20Sketches.epub) (1859) ★
 - Edward Bulwer-Lytton — [The Haunted and the Haunters](../books/B/Bulwer-Lytton%2C%20Edward/The%20Haunted%20and%20the%20Haunters.epub) (1859) ★
 - Charles Darwin — [On the Origin of Species](../books/D/Darwin%2C%20Charles/On%20the%20Origin%20of%20Species.epub) (1859) ★ — first edition
 - Charles Dickens — [A Tale of Two Cities](../books/D/Dickens%2C%20Charles/A%20Tale%20of%20Two%20Cities.epub) (1859) ★ — original illustrations by Phiz (Hablot K. Browne)
 - George Eliot — [Adam Bede](../books/E/Eliot%2C%20George/Adam%20Bede.epub) (1859) ★
 - Edward FitzGerald — [Rubáiyát of Omar Khayyám](../books/F/FitzGerald%2C%20Edward/Rubaiyat%20of%20Omar%20Khayyam.epub) (1859) ★ — gives the first, second and fifth editions; illustrated by Edmund Dulac
+- Ivan Goncharov — [Oblomov](../books/G/Goncharov%2C%20Ivan/Oblomov.epub) (1859) ★ — Abridged by the translator.
 - George Meredith — [The Ordeal of Richard Feverel](../books/M/Meredith%2C%20George/The%20Ordeal%20of%20Richard%20Feverel.epub) (1859) ★
 - John Stuart Mill — [On Liberty](../books/M/Mill%2C%20John%20Stuart/On%20Liberty.epub) (1859) ★
 - Florence Nightingale — [Notes on Nursing](../books/N/Nightingale%2C%20Florence/Notes%20on%20Nursing.epub) (1859) ★
 - Samuel Smiles — [Self-Help](../books/S/Smiles%2C%20Samuel/Self-Help.epub) (1859) ★
 - Alfred Tennyson — [Idylls of the King](../books/T/Tennyson%2C%20Alfred/Idylls%20of%20the%20King.epub) (1859) ★
+- Ivan Turgenev — [A House of Gentlefolk](../books/T/Turgenev%2C%20Ivan/A%20House%20of%20Gentlefolk.epub) (1859) ★ — Also known as Home of the Gentry.
 - Harriet E. Wilson — [Our Nig](../books/W/Wilson%2C%20Harriet%20E/Our%20Nig.epub) (1859) ★
+- Bjørnstjerne Bjørnson — [A Happy Boy](../books/B/Bjornson%2C%20Bjornstjerne/A%20Happy%20Boy.epub) (1860) ★
 - Dion Boucicault — [The Colleen Bawn](../books/B/Boucicault%2C%20Dion/The%20Colleen%20Bawn.epub) (1860) ★ — based on Gerald Griffin's The Collegians
 - Wilkie Collins — [The Woman in White](../books/C/Collins%2C%20Wilkie/The%20Woman%20in%20White.epub) (1860) ★
 - George Eliot — [The Mill on the Floss](../books/E/Eliot%2C%20George/The%20Mill%20on%20the%20Floss.epub) (1860) ★
@@ -521,19 +701,20 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Harriet Jacobs — [Incidents in the Life of a Slave Girl](../books/J/Jacobs%2C%20Harriet/Incidents%20in%20the%20Life%20of%20a%20Slave%20Girl.epub) (1861) ★
 - Thomas Babington Macaulay — [The History of England, vol. 5](../books/M/Macaulay%2C%20Thomas%20Babington/The%20History%20of%20England%20-%20Vol%205.epub) (1861) ★
 - John Stuart Mill — [Considerations on Representative Government](../books/M/Mill%2C%20John%20Stuart/Considerations%20on%20Representative%20Government.epub) (1861) ★
-- Charles Reade — [The Cloister and the Hearth](../books/R/Reade%2C%20Charles/The%20Cloister%20and%20the%20Hearth.epub) (1861) ★ — illustrated by Evelyn Paul
 - Anthony Trollope — [Framley Parsonage](../books/T/Trollope%2C%20Anthony/Framley%20Parsonage.epub) (1861) ★ — Chronicles of Barsetshire 4
 - Mrs Henry Wood — [East Lynne](../books/W/Wood%2C%20Mrs%20Henry/East%20Lynne.epub) (1861) ★
 - George Borrow — [Wild Wales](../books/B/Borrow%2C%20George/Wild%20Wales.epub) (1862) ★
 - Mary Elizabeth Braddon — [Lady Audley's Secret](../books/B/Braddon%2C%20Mary%20Elizabeth/Lady%20Audley%27s%20Secret.epub) (1862) ★
 - Arthur Hugh Clough — [Poems](../books/C/Clough%2C%20Arthur%20Hugh/Poems.epub) (1862) ★ — includes The Bothie, Amours de Voyage and Dipsychus
 - Wilkie Collins — [No Name](../books/C/Collins%2C%20Wilkie/No%20Name.epub) (1862) ★
+- Victor Hugo — [Les Misérables](../books/H/Hugo%2C%20Victor/Les%20Miserables.epub) (1862) ★
 - Henry Mayhew — [London Labour and the London Poor, vol. 4](../books/M/Mayhew%2C%20Henry/London%20Labour%20and%20the%20London%20Poor%20-%20Vol%204.epub) (1862) ★
 - George Meredith — [Poems, vol. 1](../books/M/Meredith%2C%20George/Poems%20-%20Vol%201.epub) (1862) ★ — Meredith's collected poems; contains Modern Love
 - George Meredith — [Poems, vol. 2](../books/M/Meredith%2C%20George/Poems%20-%20Vol%202.epub) (1862) ★
 - George Meredith — [Poems, vol. 3](../books/M/Meredith%2C%20George/Poems%20-%20Vol%203.epub) (1862) ★
 - Christina Rossetti — [Goblin Market, The Prince's Progress, and Other Poems](../books/R/Rossetti%2C%20Christina/Goblin%20Market%2C%20The%20Prince%27s%20Progress%2C%20and%20Other%20Poems.epub) (1862) ★
 - Anthony Trollope — [Orley Farm](../books/T/Trollope%2C%20Anthony/Orley%20Farm.epub) (1862) ★ — illustrated by J. E. Millais
+- Ivan Turgenev — [Fathers and Sons](../books/T/Turgenev%2C%20Ivan/Fathers%20and%20Sons.epub) (1862) ★ — Garnett's "Fathers and Children".
 - Henry Walter Bates — [The Naturalist on the River Amazons](../books/B/Bates%2C%20Henry%20Walter/The%20Naturalist%20on%20the%20River%20Amazons.epub) (1863) ★
 - George Eliot — [Romola](../books/E/Eliot%2C%20George/Romola.epub) (1863) ★
 - Edward Everett Hale — [The Man Without a Country and Other Tales](../books/H/Hale%2C%20Edward%20Everett/The%20Man%20Without%20a%20Country%20and%20Other%20Tales.epub) (1863) ★
@@ -543,21 +724,23 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Frederick Edward Maning — [Old New Zealand](../books/M/Maning%2C%20Frederick%20Edward/Old%20New%20Zealand.epub) (1863) ★ — with the History of the War in the North
 - John Stuart Mill — [Utilitarianism](../books/M/Mill%2C%20John%20Stuart/Utilitarianism.epub) (1863) ★
 - Henry David Thoreau — [Excursions, and Poems](../books/T/Thoreau%2C%20Henry%20David/Excursions%2C%20and%20Poems.epub) (1863) ★ — includes Walking, Wild Apples, Autumnal Tints
+- Leo Tolstoy — [The Cossacks](../books/T/Tolstoy%2C%20Leo/The%20Cossacks.epub) (1863) ★
+- Fyodor Dostoevsky — [Notes from Underground](../books/D/Dostoevsky%2C%20Fyodor/Notes%20from%20Underground.epub) (1864) ★
 - Elizabeth Gaskell — [Cousin Phillis](../books/G/Gaskell%2C%20Elizabeth/Cousin%20Phillis.epub) (1864) ★
 - Joseph Sheridan Le Fanu — [Uncle Silas](../books/L/Le%20Fanu%2C%20Joseph%20Sheridan/Uncle%20Silas.epub) (1864) ★
 - John Henry Newman — [Apologia Pro Vita Sua](../books/N/Newman%2C%20John%20Henry/Apologia%20Pro%20Vita%20Sua.epub) (1864) ★
 - Anthony Trollope — [The Small House at Allington](../books/T/Trollope%2C%20Anthony/The%20Small%20House%20at%20Allington.epub) (1864) ★ — Chronicles of Barsetshire 5
+- Jules Verne — [A Journey into the Interior of the Earth](../books/V/Verne%2C%20Jules/A%20Journey%20into%20the%20Interior%20of%20the%20Earth.epub) (1864) ★ — Journey to the Centre of the Earth, in the faithful translation.
 - Matthew Arnold — [Essays in Criticism, First and Second Series](../books/A/Arnold%2C%20Matthew/Essays%20in%20Criticism%2C%20First%20and%20Second%20Series.epub) (1865) ★
 - Lewis Carroll — [Alice's Adventures in Wonderland](../books/C/Carroll%2C%20Lewis/Alice%27s%20Adventures%20in%20Wonderland.epub) (1865) ★ — illustrated by Arthur Rackham; PG has no English text with Tenniel's plates
 - Charles Dickens — [Our Mutual Friend](../books/D/Dickens%2C%20Charles/Our%20Mutual%20Friend.epub) (1865) ★ — original illustrations by Marcus Stone
-- Mary Mapes Dodge — [Hans Brinker, or The Silver Skates](../books/D/Dodge%2C%20Mary%20Mapes/Hans%20Brinker%2C%20or%20The%20Silver%20Skates.epub) (1865) ★ — illustrated edition
-- Abraham Lincoln — [Speeches and Letters](../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) ★ — one-volume selection, 1832-1865, ed. Merwin Roe
 - John Henry Newman — [The Dream of Gerontius](../books/N/Newman%2C%20John%20Henry/The%20Dream%20of%20Gerontius.epub) (1865) ★
 - John Ruskin — [Sesame and Lilies](../books/R/Ruskin%2C%20John/Sesame%20and%20Lilies.epub) (1865) ★
 - Algernon Charles Swinburne — [Atalanta in Calydon](../books/S/Swinburne%2C%20Algernon%20Charles/Atalanta%20in%20Calydon.epub) (1865) ★
 - Anthony Trollope — [Can You Forgive Her?](../books/T/Trollope%2C%20Anthony/Can%20You%20Forgive%20Her.epub) (1865) ★ — Palliser novels 1; illustrated by Phiz and E. Taylor
 - Sabine Baring-Gould — [Curious Myths of the Middle Ages](../books/B/Baring-Gould%2C%20Sabine/Curious%20Myths%20of%20the%20Middle%20Ages.epub) (1866) ★
 - Wilkie Collins — [Armadale](../books/C/Collins%2C%20Wilkie/Armadale.epub) (1866) ★
+- Fyodor Dostoevsky — [Crime and Punishment](../books/D/Dostoevsky%2C%20Fyodor/Crime%20and%20Punishment.epub) (1866) ★
 - Elizabeth Gaskell — [Wives and Daughters](../books/G/Gaskell%2C%20Elizabeth/Wives%20and%20Daughters.epub) (1866) ★
 - Margaret Oliphant — [Miss Marjoribanks](../books/O/Oliphant%2C%20Margaret/Miss%20Marjoribanks.epub) (1866) ★ — Chronicles of Carlingford 5
 - John Ruskin — [The Crown of Wild Olive](../books/R/Ruskin%2C%20John/The%20Crown%20of%20Wild%20Olive.epub) (1866) ★ — also contains Munera Pulveris, Pre-Raphaelitism, Aratra Pentelici, The Ethics of the Dust, Fiction Fair and Foul, The Elements of Drawing
@@ -566,14 +749,22 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Walter Bagehot — [The English Constitution](../books/B/Bagehot%2C%20Walter/The%20English%20Constitution.epub) (1867) ★
 - Ouida — [Under Two Flags](../books/O/Ouida/Under%20Two%20Flags.epub) (1867) ★
 - Anthony Trollope — [The Last Chronicle of Barset](../books/T/Trollope%2C%20Anthony/The%20Last%20Chronicle%20of%20Barset.epub) (1867) ★ — Chronicles of Barsetshire 6
+- Émile Zola — [Thérèse Raquin](../books/Z/Zola%2C%20Emile/Therese%20Raquin.epub) (1867) ★
 - Louisa May Alcott — [Little Women](../books/A/Alcott%2C%20Louisa%20May/Little%20Women.epub) (1868) ★ — both parts complete; illustrated by Frank T. Merrill
 - Horatio Alger — [Ragged Dick](../books/A/Alger%2C%20Horatio/Ragged%20Dick.epub) (1868) ★
 - Wilkie Collins — [The Moonstone](../books/C/Collins%2C%20Wilkie/The%20Moonstone.epub) (1868) ★
+- Alexander Herzen — [My Past and Thoughts, vol. 1](../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%201.epub) (1868) ★
+- Alexander Herzen — [My Past and Thoughts, vol. 2](../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%202.epub) (1868) ★
+- Alexander Herzen — [My Past and Thoughts, vol. 3](../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%203.epub) (1868) ★
+- Alexander Herzen — [My Past and Thoughts, vol. 4](../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%204.epub) (1868) ★
+- Alexander Herzen — [My Past and Thoughts, vol. 5](../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%205.epub) (1868) ★
+- Alexander Herzen — [My Past and Thoughts, vol. 6](../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%206.epub) (1868) ★
 - Elizabeth Stuart Phelps — [The Gates Ajar](../books/P/Phelps%2C%20Elizabeth%20Stuart/The%20Gates%20Ajar.epub) (1868) ★
 - Matthew Arnold — [Culture and Anarchy](../books/A/Arnold%2C%20Matthew/Culture%20and%20Anarchy.epub) (1869) ★
 - R. D. Blackmore — [Lorna Doone](../books/B/Blackmore%2C%20R.%20D/Lorna%20Doone.epub) (1869) ★ — illustrated
 - W. S. Gilbert — [The Bab Ballads](../books/G/Gilbert%2C%20W.%20S/The%20Bab%20Ballads.epub) (1869) ★ — with Songs of a Savoyard; illustrated by Gilbert
 - John Stuart Mill — [The Subjection of Women](../books/M/Mill%2C%20John%20Stuart/The%20Subjection%20of%20Women.epub) (1869) ★
+- Leo Tolstoy — [War and Peace](../books/T/Tolstoy%2C%20Leo/War%20and%20Peace.epub) (1869) ★
 - Anthony Trollope — [He Knew He Was Right](../books/T/Trollope%2C%20Anthony/He%20Knew%20He%20Was%20Right.epub) (1869) ★ — illustrated by Marcus Stone
 - Anthony Trollope — [Phineas Finn](../books/T/Trollope%2C%20Anthony/Phineas%20Finn.epub) (1869) ★ — Palliser novels 2
 - Mark Twain — [The Innocents Abroad](../books/T/Twain%2C%20Mark/The%20Innocents%20Abroad.epub) (1869) ★ — illustrated first-edition transcription
@@ -586,10 +777,10 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - T. H. Huxley — [Lay Sermons, Addresses and Reviews](../books/H/Huxley%2C%20T.%20H/Lay%20Sermons%2C%20Addresses%20and%20Reviews.epub) (1870) ★ — includes On the Physical Basis of Life and On a Piece of Chalk
 - Dante Gabriel Rossetti — [The House of Life](../books/R/Rossetti%2C%20Dante%20Gabriel/The%20House%20of%20Life.epub) (1870) ★
 - Louisa May Alcott — [Little Men](../books/A/Alcott%2C%20Louisa%20May/Little%20Men.epub) (1871) ★ — illustrated by Reginald B. Birch
+- Gustavo Adolfo Bécquer — [Romantic Legends of Spain](../books/B/Becquer%2C%20Gustavo%20Adolfo/Romantic%20Legends%20of%20Spain.epub) (1871) ★
 - Edward Bulwer-Lytton — [The Coming Race](../books/B/Bulwer-Lytton%2C%20Edward/The%20Coming%20Race.epub) (1871) ★
 - Lewis Carroll — [Through the Looking-Glass](../books/C/Carroll%2C%20Lewis/Through%20the%20Looking-Glass.epub) (1871) ★ — unillustrated
 - Charles Darwin — [The Descent of Man](../books/D/Darwin%2C%20Charles/The%20Descent%20of%20Man.epub) (1871) ★
-- Edward Eggleston — [The Hoosier Schoolmaster](../books/E/Eggleston%2C%20Edward/The%20Hoosier%20Schoolmaster.epub) (1871) ★ — illustrated
 - George Eliot — [Middlemarch](../books/E/Eliot%2C%20George/Middlemarch.epub) (1871) ★
 - W. S. Gilbert — [The Complete Plays of Gilbert and Sullivan](../books/G/Gilbert%2C%20W.%20S/The%20Complete%20Plays%20of%20Gilbert%20and%20Sullivan.epub) (1871) ★ — the Savoy opera libretti; music by Arthur Sullivan
 - Edward Lear — [Nonsense Songs, Stories, Botany, and Alphabets](../books/L/Lear%2C%20Edward/Nonsense%20Songs%2C%20Stories%2C%20Botany%2C%20and%20Alphabets.epub) (1871) ★ — illustrated by the author; includes The Owl and the Pussy-Cat
@@ -599,6 +790,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Susan Coolidge — [What Katy Did](../books/C/Coolidge%2C%20Susan/What%20Katy%20Did.epub) (1872) ★
 - Charles Darwin — [The Expression of the Emotions in Man and Animals](../books/D/Darwin%2C%20Charles/The%20Expression%20of%20the%20Emotions%20in%20Man%20and%20Animals.epub) (1872) ★
 - Charles Darwin — [The Origin of Species (Sixth Edition)](../books/D/Darwin%2C%20Charles/The%20Origin%20of%20Species%20%28Sixth%20Edition%29.epub) (1872) ★ — Darwin's final revised text
+- Fyodor Dostoevsky — [The Possessed](../books/D/Dostoevsky%2C%20Fyodor/The%20Possessed.epub) (1872) ★ — Also known as Demons or The Devils.
 - John Forster — [The Life of Charles Dickens](../books/F/Forster%2C%20John/The%20Life%20of%20Charles%20Dickens.epub) (1872) ★ — all three volumes
 - Joseph Sheridan Le Fanu — [Carmilla](../books/L/Le%20Fanu%2C%20Joseph%20Sheridan/Carmilla.epub) (1872) ★
 - Joseph Sheridan Le Fanu — [In a Glass Darkly, vol. 1](../books/L/Le%20Fanu%2C%20Joseph%20Sheridan/In%20a%20Glass%20Darkly%20-%20Vol%201.epub) (1872) ★ — Green Tea, The Familiar, Mr Justice Harbottle, The Room in the Dragon Volant, Carmilla
@@ -607,20 +799,25 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - George MacDonald — [The Princess and the Goblin](../books/M/MacDonald%2C%20George/The%20Princess%20and%20the%20Goblin.epub) (1872) ★ — illustrated by Jessie Willcox Smith
 - Ouida — [A Dog of Flanders, The Nürnberg Stove, and Other Stories](../books/O/Ouida/A%20Dog%20of%20Flanders%2C%20The%20Nurnberg%20Stove%2C%20and%20Other%20Stories.epub) (1872) ★ — illustrated by Maria L. Kirk
 - Henry M. Stanley — [How I Found Livingstone](../books/S/Stanley%2C%20Henry%20M/How%20I%20Found%20Livingstone.epub) (1872) ★
+- Ivan Turgenev — [The Torrents of Spring](../books/T/Turgenev%2C%20Ivan/The%20Torrents%20of%20Spring.epub) (1872) ★ — With First Love and Mumu.
 - Mark Twain — [Roughing It](../books/T/Twain%2C%20Mark/Roughing%20It.epub) (1872) ★ — illustrated
 - John Stuart Mill — [Autobiography](../books/M/Mill%2C%20John%20Stuart/Autobiography.epub) (1873) ★
 - Walter Pater — [The Renaissance](../books/P/Pater%2C%20Walter/The%20Renaissance.epub) (1873) ★
 - Anthony Trollope — [The Eustace Diamonds](../books/T/Trollope%2C%20Anthony/The%20Eustace%20Diamonds.epub) (1873) ★ — Palliser novels 3
+- Jules Verne — [Around the World in Eighty Days](../books/V/Verne%2C%20Jules/Around%20the%20World%20in%20Eighty%20Days.epub) (1873) ★
 - Marcus Clarke — [For the Term of His Natural Life](../books/C/Clarke%2C%20Marcus/For%20the%20Term%20of%20His%20Natural%20Life.epub) (1874) ★
 - Thomas Hardy — [Far from the Madding Crowd](../books/H/Hardy%2C%20Thomas/Far%20from%20the%20Madding%20Crowd.epub) (1874) ★
 - James Thomson (B.V.) — [The City of Dreadful Night](../books/T/Thomson%2C%20James%20%28B.V.%29/The%20City%20of%20Dreadful%20Night.epub) (1874) ★
 - Anthony Trollope — [Phineas Redux](../books/T/Trollope%2C%20Anthony/Phineas%20Redux.epub) (1874) ★ — Palliser novels 4; illustrated
+- Jules Verne — [The Mysterious Island](../books/V/Verne%2C%20Jules/The%20Mysterious%20Island.epub) (1874) ★
 - John Wesley Powell — [Canyons of the Colorado](../books/P/Powell%2C%20John%20Wesley/Canyons%20of%20the%20Colorado.epub) (1875) ★ — illustrated
 - Anthony Trollope — [The Way We Live Now](../books/T/Trollope%2C%20Anthony/The%20Way%20We%20Live%20Now.epub) (1875) ★ — illustrated
 - Constance Fenimore Woolson — [Castle Nowhere](../books/W/Woolson%2C%20Constance%20Fenimore/Castle%20Nowhere.epub) (1875) ★
 - John Adams — [Familiar Letters of John Adams and His Wife Abigail Adams](../books/A/Adams%2C%20John/Familiar%20Letters%20of%20John%20Adams%20and%20His%20Wife%20Abigail%20Adams.epub) (1876) ★ — with Abigail Adams
 - Lewis Carroll — [The Hunting of the Snark](../books/C/Carroll%2C%20Lewis/The%20Hunting%20of%20the%20Snark.epub) (1876) ★ — illustrated by Henry Holiday
 - George Eliot — [Daniel Deronda](../books/E/Eliot%2C%20George/Daniel%20Deronda.epub) (1876) ★
+- Jens Peter Jacobsen — [Marie Grubbe](../books/J/Jacobsen%2C%20Jens%20Peter/Marie%20Grubbe.epub) (1876) ★
+- Benito Pérez Galdós — [Doña Perfecta](../books/P/Perez%20Galdos%2C%20Benito/Dona%20Perfecta.epub) (1876) ★
 - Christina Rossetti — [Poems](../books/R/Rossetti%2C%20Christina/Poems.epub) (1876) ★ — enlarged author's edition; also includes A Pageant and Other Poems
 - Anthony Trollope — [The Prime Minister](../books/T/Trollope%2C%20Anthony/The%20Prime%20Minister.epub) (1876) ★ — Palliser novels 5
 - Mark Twain — [The Adventures of Tom Sawyer](../books/T/Twain%2C%20Mark/The%20Adventures%20of%20Tom%20Sawyer.epub) (1876) ★ — illustrated by True Williams
@@ -631,20 +828,26 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - George Meredith — [An Essay on Comedy and the Uses of the Comic Spirit](../books/M/Meredith%2C%20George/An%20Essay%20on%20Comedy%20and%20the%20Uses%20of%20the%20Comic%20Spirit.epub) (1877) ★
 - Mrs. Molesworth — [The Cuckoo Clock](../books/M/Molesworth%2C%20Mrs/The%20Cuckoo%20Clock.epub) (1877) ★ — illustrated by Walter Crane
 - Anna Sewell — [Black Beauty](../books/S/Sewell%2C%20Anna/Black%20Beauty.epub) (1877) ★
+- Leo Tolstoy — [Anna Karenina](../books/T/Tolstoy%2C%20Leo/Anna%20Karenina.epub) (1877) ★
 - William Cullen Bryant — [Poetical Works](../books/B/Bryant%2C%20William%20Cullen/Poetical%20Works.epub) (1878) ★ — Household Edition; includes Thanatopsis
 - Anna Katharine Green — [The Leavenworth Case](../books/G/Green%2C%20Anna%20Katharine/The%20Leavenworth%20Case.epub) (1878) ★
 - Thomas Hardy — [The Return of the Native](../books/H/Hardy%2C%20Thomas/The%20Return%20of%20the%20Native.epub) (1878) ★
 - Henry James — [Daisy Miller](../books/J/James%2C%20Henry/Daisy%20Miller.epub) (1878) ★ — first American book text, 1879
 - Henry James — [The Europeans](../books/J/James%2C%20Henry/The%20Europeans.epub) (1878) ★
+- Benito Pérez Galdós — [Marianela](../books/P/Perez%20Galdos%2C%20Benito/Marianela.epub) (1878) ★
+- Eça de Queirós — [Dragon's Teeth (Cousin Bazilio)](../books/Q/Queiros%2C%20Eca%20de/Dragon%27s%20Teeth%20%28Cousin%20Bazilio%29.epub) (1878) ★ — Somewhat abridged by the translator.
 - Algernon Charles Swinburne — [Poems and Ballads, Second Series](../books/S/Swinburne%2C%20Algernon%20Charles/Poems%20and%20Ballads%2C%20Second%20Series.epub) (1878) ★
 - Isabella Bird — [A Lady's Life in the Rocky Mountains](../books/B/Bird%2C%20Isabella/A%20Lady%27s%20Life%20in%20the%20Rocky%20Mountains.epub) (1879) ★
 - George Washington Cable — [Old Creole Days](../books/C/Cable%2C%20George%20Washington/Old%20Creole%20Days.epub) (1879) ★
 - Henry George — [Progress and Poverty](../books/G/George%2C%20Henry/Progress%20and%20Poverty.epub) (1879) ★
+- Henrik Ibsen — [A Doll's House](../books/I/Ibsen%2C%20Henrik/A%20Doll%27s%20House.epub) (1879) ★
 - George Meredith — [The Egoist](../books/M/Meredith%2C%20George/The%20Egoist.epub) (1879) ★
 - Robert Louis Stevenson — [Travels with a Donkey in the Cévennes](../books/S/Stevenson%2C%20Robert%20Louis/Travels%20with%20a%20Donkey%20in%20the%20Cevennes.epub) (1879) ★
 - Henry Adams — [Democracy](../books/A/Adams%2C%20Henry/Democracy.epub) (1880) ★
 - George Washington Cable — [The Grandissimes](../books/C/Cable%2C%20George%20Washington/The%20Grandissimes.epub) (1880) ★
+- Fyodor Dostoevsky — [The Brothers Karamazov](../books/D/Dostoevsky%2C%20Fyodor/The%20Brothers%20Karamazov.epub) (1880) ★
 - Joel Chandler Harris — [Uncle Remus: His Songs and His Sayings](../books/H/Harris%2C%20Joel%20Chandler/Uncle%20Remus%20-%20His%20Songs%20and%20His%20Sayings.epub) (1880) ★
+- Jens Peter Jacobsen — [Niels Lyhne](../books/J/Jacobsen%2C%20Jens%20Peter/Niels%20Lyhne.epub) (1880) ★
 - Henry James — [Washington Square](../books/J/James%2C%20Henry/Washington%20Square.epub) (1880) ★
 - Margaret Oliphant — [A Beleaguered City](../books/O/Oliphant%2C%20Margaret/A%20Beleaguered%20City.epub) (1880) ★
 - Anthony Trollope — [The Duke's Children](../books/T/Trollope%2C%20Anthony/The%20Duke%27s%20Children.epub) (1880) ★ — Palliser novels 6
@@ -653,6 +856,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Constance Fenimore Woolson — [Anne](../books/W/Woolson%2C%20Constance%20Fenimore/Anne.epub) (1880) ★ — illustrated by C. S. Reinhart
 - Constance Fenimore Woolson — [Rodman the Keeper](../books/W/Woolson%2C%20Constance%20Fenimore/Rodman%20the%20Keeper.epub) (1880) ★
 - Oliver Wendell Holmes Jr. — [The Common Law](../books/H/Holmes%2C%20Oliver%20Wendell%2C%20Jr/The%20Common%20Law.epub) (1881) ★
+- Henrik Ibsen — [Ghosts](../books/I/Ibsen%2C%20Henrik/Ghosts.epub) (1881) ★
 - Helen Hunt Jackson — [A Century of Dishonor](../books/J/Jackson%2C%20Helen%20Hunt/A%20Century%20of%20Dishonor.epub) (1881) ★
 - Henry James — [The Portrait of a Lady, vol. 1](../books/J/James%2C%20Henry/The%20Portrait%20of%20a%20Lady%20-%20Vol%201.epub) (1881) ★ — New York Edition text
 - Henry James — [The Portrait of a Lady, vol. 2](../books/J/James%2C%20Henry/The%20Portrait%20of%20a%20Lady%20-%20Vol%202.epub) (1881) ★ — New York Edition text
@@ -667,6 +871,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Rolf Boldrewood — [Robbery Under Arms](../books/B/Boldrewood%2C%20Rolf/Robbery%20Under%20Arms.epub) (1882) ★
 - Toru Dutt — [Ancient Ballads and Legends of Hindustan](../books/D/Dutt%2C%20Toru/Ancient%20Ballads%20and%20Legends%20of%20Hindustan.epub) (1882) ★ — introduction by Edmund Gosse
 - William Dean Howells — [A Modern Instance](../books/H/Howells%2C%20William%20Dean/A%20Modern%20Instance.epub) (1882) ★
+- Henrik Ibsen — [An Enemy of the People](../books/I/Ibsen%2C%20Henrik/An%20Enemy%20of%20the%20People.epub) (1882) ★
 - Richard Jefferies — [Bevis: The Story of a Boy](../books/J/Jefferies%2C%20Richard/Bevis%20-%20The%20Story%20of%20a%20Boy.epub) (1882) ★
 - William Morris — [Hopes and Fears for Art](../books/M/Morris%2C%20William/Hopes%20and%20Fears%20for%20Art.epub) (1882) ★
 - Robert Louis Stevenson — [New Arabian Nights](../books/S/Stevenson%2C%20Robert%20Louis/New%20Arabian%20Nights.epub) (1882) ★
@@ -675,20 +880,23 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - E. W. Howe — [The Story of a Country Town](../books/H/Howe%2C%20E.%20W/The%20Story%20of%20a%20Country%20Town.epub) (1883) ★
 - Richard Jefferies — [The Story of My Heart](../books/J/Jefferies%2C%20Richard/The%20Story%20of%20My%20Heart.epub) (1883) ★
 - George MacDonald — [The Princess and Curdie](../books/M/MacDonald%2C%20George/The%20Princess%20and%20Curdie.epub) (1883) ★
+- Friedrich Nietzsche — [Thus Spake Zarathustra](../books/N/Nietzsche%2C%20Friedrich/Thus%20Spake%20Zarathustra.epub) (1883) ★
 - Margaret Oliphant — [Hester, vol. 1](../books/O/Oliphant%2C%20Margaret/Hester%20-%20Vol%201.epub) (1883) ★
 - Margaret Oliphant — [Hester, vol. 2](../books/O/Oliphant%2C%20Margaret/Hester%20-%20Vol%202.epub) (1883) ★
 - Margaret Oliphant — [Hester, vol. 3](../books/O/Oliphant%2C%20Margaret/Hester%20-%20Vol%203.epub) (1883) ★
 - Howard Pyle — [The Merry Adventures of Robin Hood](../books/P/Pyle%2C%20Howard/The%20Merry%20Adventures%20of%20Robin%20Hood.epub) (1883) ★ — illustrated by the author
 - Olive Schreiner — [The Story of an African Farm](../books/S/Schreiner%2C%20Olive/The%20Story%20of%20an%20African%20Farm.epub) (1883) ★
-- Robert Louis Stevenson — [Treasure Island](../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) ★ — Illustrated by Milo Winter; unabridged
 - Anthony Trollope — [An Autobiography](../books/T/Trollope%2C%20Anthony/An%20Autobiography.epub) (1883) ★
 - Mark Twain — [Life on the Mississippi](../books/T/Twain%2C%20Mark/Life%20on%20the%20Mississippi.epub) (1883) ★ — illustrated
+- Émile Zola — [The Ladies' Paradise](../books/Z/Zola%2C%20Emile/The%20Ladies%27%20Paradise.epub) (1883) ★ — Rougon-Macquart 11.
 - Edwin A. Abbott — [Flatland](../books/A/Abbott%2C%20Edwin%20A/Flatland.epub) (1884) ★ — revised second edition with the author's illustrations
 - Isabella Valancy Crawford — [Old Spookses' Pass, Malcolm's Katie, and Other Poems](../books/C/Crawford%2C%20Isabella%20Valancy/Old%20Spookses%27%20Pass%2C%20Malcolm%27s%20Katie%2C%20and%20Other%20Poems.epub) (1884) ★
+- Henrik Ibsen — [The Wild Duck](../books/I/Ibsen%2C%20Henrik/The%20Wild%20Duck.epub) (1884) ★
 - Helen Hunt Jackson — [Ramona](../books/J/Jackson%2C%20Helen%20Hunt/Ramona.epub) (1884) ★
 - Sarah Orne Jewett — [A Country Doctor and Selected Stories and Sketches](../books/J/Jewett%2C%20Sarah%20Orne/A%20Country%20Doctor%20and%20Selected%20Stories%20and%20Sketches.epub) (1884) ★
 - Sidney Lanier — [Poems](../books/L/Lanier%2C%20Sidney/Poems.epub) (1884) ★
 - Mary Noailles Murfree — [In the Tennessee Mountains](../books/M/Murfree%2C%20Mary%20Noailles/In%20the%20Tennessee%20Mountains.epub) (1884) ★ — as Charles Egbert Craddock
+- Henryk Sienkiewicz — [With Fire and Sword](../books/S/Sienkiewicz%2C%20Henryk/With%20Fire%20and%20Sword.epub) (1884) ★
 - Mark Twain — [Adventures of Huckleberry Finn](../books/T/Twain%2C%20Mark/Adventures%20of%20Huckleberry%20Finn.epub) (1884) ★ — illustrated by E. W. Kemble
 - Ulysses S. Grant — [Personal Memoirs of U. S. Grant](../books/G/Grant%2C%20Ulysses%20S/Personal%20Memoirs%20of%20U.%20S.%20Grant.epub) (1885) ★ — complete; illustrated
 - H. Rider Haggard — [King Solomon's Mines](../books/H/Haggard%2C%20H.%20Rider/King%20Solomon%27s%20Mines.epub) (1885) ★
@@ -700,16 +908,27 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Arthur Wing Pinero — [The Magistrate](../books/P/Pinero%2C%20Arthur%20Wing/The%20Magistrate.epub) (1885) ★
 - Mark Rutherford — [Mark Rutherford's Deliverance](../books/R/Rutherford%2C%20Mark/Mark%20Rutherford%27s%20Deliverance.epub) (1885) ★
 - Robert Louis Stevenson — [A Child's Garden of Verses](../books/S/Stevenson%2C%20Robert%20Louis/A%20Child%27s%20Garden%20of%20Verses.epub) (1885) ★
+- Leo Tolstoy — [What Men Live By and Other Tales](../books/T/Tolstoy%2C%20Leo/What%20Men%20Live%20By%20and%20Other%20Tales.epub) (1885) ★ — With How Much Land Does a Man Need?
+- Émile Zola — [Germinal](../books/Z/Zola%2C%20Emile/Germinal.epub) (1885) ★ — Rougon-Macquart 13.
 - Frances Hodgson Burnett — [Little Lord Fauntleroy](../books/B/Burnett%2C%20Frances%20Hodgson/Little%20Lord%20Fauntleroy.epub) (1886) ★
+- Edmondo De Amicis — [Cuore (Heart): An Italian Schoolboy's Journal](../books/D/De%20Amicis%2C%20Edmondo/Cuore%20%28Heart%29%20-%20An%20Italian%20Schoolboy%27s%20Journal.epub) (1886) ★
 - Thomas Hardy — [The Mayor of Casterbridge](../books/H/Hardy%2C%20Thomas/The%20Mayor%20of%20Casterbridge.epub) (1886) ★
 - William Dean Howells — [Indian Summer](../books/H/Howells%2C%20William%20Dean/Indian%20Summer.epub) (1886) ★
+- Henrik Ibsen — [Rosmersholm](../books/I/Ibsen%2C%20Henrik/Rosmersholm.epub) (1886) ★
 - Henry James — [The Bostonians, vol. 1](../books/J/James%2C%20Henry/The%20Bostonians%20-%20Vol%201.epub) (1886) ★
 - Henry James — [The Bostonians, vol. 2](../books/J/James%2C%20Henry/The%20Bostonians%20-%20Vol%202.epub) (1886) ★
 - Henry James — [The Princess Casamassima](../books/J/James%2C%20Henry/The%20Princess%20Casamassima.epub) (1886) ★
 - Jerome K. Jerome — [Idle Thoughts of an Idle Fellow](../books/J/Jerome%2C%20Jerome%20K/Idle%20Thoughts%20of%20an%20Idle%20Fellow.epub) (1886) ★
 - Henry Kendall — [The Poems of Henry Kendall](../books/K/Kendall%2C%20Henry/The%20Poems%20of%20Henry%20Kendall.epub) (1886) ★ — collected edition with a biographical note by Bertram Stevens
+- Pierre Loti — [An Iceland Fisherman](../books/L/Loti%2C%20Pierre/An%20Iceland%20Fisherman.epub) (1886) ★
+- Friedrich Nietzsche — [Beyond Good and Evil](../books/N/Nietzsche%2C%20Friedrich/Beyond%20Good%20and%20Evil.epub) (1886) ★
+- Henryk Sienkiewicz — [The Deluge, vol. 1](../books/S/Sienkiewicz%2C%20Henryk/The%20Deluge%20-%20Vol%201.epub) (1886) ★
+- Henryk Sienkiewicz — [The Deluge, vol. 2](../books/S/Sienkiewicz%2C%20Henryk/The%20Deluge%20-%20Vol%202.epub) (1886) ★
 - Robert Louis Stevenson — [Kidnapped](../books/S/Stevenson%2C%20Robert%20Louis/Kidnapped.epub) (1886) ★ — Illustrated by N. C. Wyeth
 - Robert Louis Stevenson — [The Strange Case of Dr. Jekyll and Mr. Hyde](../books/S/Stevenson%2C%20Robert%20Louis/The%20Strange%20Case%20of%20Dr.%20Jekyll%20and%20Mr.%20Hyde.epub) (1886) ★
+- August Strindberg — [The Son of a Servant](../books/S/Strindberg%2C%20August/The%20Son%20of%20a%20Servant.epub) (1886) ★
+- Leo Tolstoy — [The Death of Ivan Ilyitch and Other Stories](../books/T/Tolstoy%2C%20Leo/The%20Death%20of%20Ivan%20Ilyitch%20and%20Other%20Stories.epub) (1886) ★ — With Family Happiness, Polikushka, Two Hussars, The Snowstorm, Three Deaths.
+- Leo Tolstoy — [The Power of Darkness](../books/T/Tolstoy%2C%20Leo/The%20Power%20of%20Darkness.epub) (1886) ★
 - Constance Fenimore Woolson — [East Angels](../books/W/Woolson%2C%20Constance%20Fenimore/East%20Angels.epub) (1886) ★
 - Charles Darwin — [Autobiography](../books/D/Darwin%2C%20Charles/Autobiography.epub) (1887) ★
 - Arthur Conan Doyle — [A Study in Scarlet](../books/D/Doyle%2C%20Arthur%20Conan/A%20Study%20in%20Scarlet.epub) (1887) ★
@@ -717,12 +936,15 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - H. Rider Haggard — [She](../books/H/Haggard%2C%20H.%20Rider/She.epub) (1887) ★
 - Thomas Hardy — [The Woodlanders](../books/H/Hardy%2C%20Thomas/The%20Woodlanders.epub) (1887) ★
 - Walter Pater — [Imaginary Portraits](../books/P/Pater%2C%20Walter/Imaginary%20Portraits.epub) (1887) ★
+- José Rizal — [The Social Cancer (Noli Me Tangere)](../books/R/Rizal%2C%20Jose/The%20Social%20Cancer%20%28Noli%20Me%20Tangere%29.epub) (1887) ★
 - Robert Louis Stevenson — [The Merry Men, and Other Tales](../books/S/Stevenson%2C%20Robert%20Louis/The%20Merry%20Men%2C%20and%20Other%20Tales.epub) (1887) ★ — Includes Markheim, Thrawn Janet and Olalla
 - Lady Wilde — [Ancient Legends, Mystic Charms, and Superstitions of Ireland](../books/W/Wilde%2C%20Lady/Ancient%20Legends%2C%20Mystic%20Charms%2C%20and%20Superstitions%20of%20Ireland.epub) (1887) ★
 - Oscar Wilde — [The Canterville Ghost](../books/W/Wilde%2C%20Oscar/The%20Canterville%20Ghost.epub) (1887) ★ — Illustrated by Wallace Goldsmith
 - Edward Bellamy — [Looking Backward: 2000-1887](../books/B/Bellamy%2C%20Edward/Looking%20Backward%20-%202000-1887.epub) (1888) ★
+- Anton Chekhov — [The Party and Other Stories](../books/C/Chekhov%2C%20Anton/The%20Party%20and%20Other%20Stories.epub) (1888) ★
 - James De Mille — [A Strange Manuscript Found in a Copper Cylinder](../books/D/De%20Mille%2C%20James/A%20Strange%20Manuscript%20Found%20in%20a%20Copper%20Cylinder.epub) (1888) ★
 - Thomas Hardy — [Wessex Tales](../books/H/Hardy%2C%20Thomas/Wessex%20Tales.epub) (1888) ★
+- Henrik Ibsen — [The Lady from the Sea](../books/I/Ibsen%2C%20Henrik/The%20Lady%20from%20the%20Sea.epub) (1888) ★
 - Henry James — [Partial Portraits](../books/J/James%2C%20Henry/Partial%20Portraits.epub) (1888) ★ — includes The Art of Fiction
 - Henry James — [The Aspern Papers](../books/J/James%2C%20Henry/The%20Aspern%20Papers.epub) (1888) ★
 - Henry James — [The Lesson of the Master](../books/J/James%2C%20Henry/The%20Lesson%20of%20the%20Master.epub) (1888) ★
@@ -733,18 +955,23 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Archibald Lampman — [Among the Millet, and Other Poems](../books/L/Lampman%2C%20Archibald/Among%20the%20Millet%2C%20and%20Other%20Poems.epub) (1888) ★
 - Emma Lazarus — [Poems, vol. 1](../books/L/Lazarus%2C%20Emma/Poems%20-%20Vol%201.epub) (1888) ★ — includes The New Colossus
 - Amy Levy — [Reuben Sachs](../books/L/Levy%2C%20Amy/Reuben%20Sachs.epub) (1888) ★
+- Guy de Maupassant — [Pierre and Jean](../books/M/Maupassant%2C%20Guy%20de/Pierre%20and%20Jean.epub) (1888) ★
 - George Moore — [Confessions of a Young Man](../books/M/Moore%2C%20George/Confessions%20of%20a%20Young%20Man.epub) (1888) ★ — 1904 edition edited and annotated by Moore
 - William Morris — [A Dream of John Ball](../books/M/Morris%2C%20William/A%20Dream%20of%20John%20Ball.epub) (1888) ★ — With A King's Lesson
+- Henryk Sienkiewicz — [Pan Michael](../books/S/Sienkiewicz%2C%20Henryk/Pan%20Michael.epub) (1888) ★
+- August Strindberg — [Plays, Second Series](../books/S/Strindberg%2C%20August/Plays%2C%20Second%20Series.epub) (1888) ★ — There Are Crimes and Crimes, Miss Julia, The Stronger, Creditors, Pariah.
 - Mrs. Humphry Ward — [Robert Elsmere](../books/W/Ward%2C%20Mrs.%20Humphry/Robert%20Elsmere.epub) (1888) ★
 - Oscar Wilde — [The Happy Prince, and Other Tales](../books/W/Wilde%2C%20Oscar/The%20Happy%20Prince%2C%20and%20Other%20Tales.epub) (1888) ★
 - Henry Adams — [History of the United States of America (1801-1817), vol. 1](../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%201.epub) (1889) ★ — first administration of Jefferson
 - Henry Adams — [History of the United States of America (1801-1817), vol. 2](../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%202.epub) (1889) ★ — first administration of Jefferson
+- Louis Couperus — [Eline Vere](../books/C/Couperus%2C%20Louis/Eline%20Vere.epub) (1889) ★
 - George Gissing — [The Nether World](../books/G/Gissing%2C%20George/The%20Nether%20World.epub) (1889) ★
 - Jerome K. Jerome — [Three Men in a Boat](../books/J/Jerome%2C%20Jerome%20K/Three%20Men%20in%20a%20Boat.epub) (1889) ★ — Illustrated by A. Frederics
 - Andrew Lang — [The Blue Fairy Book](../books/L/Lang%2C%20Andrew/The%20Blue%20Fairy%20Book.epub) (1889) ★ — retold and translated tales
 - Walter Pater — [Appreciations](../books/P/Pater%2C%20Walter/Appreciations.epub) (1889) ★ — Includes the Essay on Style
 - Robert Louis Stevenson — [The Master of Ballantrae](../books/S/Stevenson%2C%20Robert%20Louis/The%20Master%20of%20Ballantrae.epub) (1889) ★
 - J. J. Thomas — [Froudacity](../books/T/Thomas%2C%20J.%20J/Froudacity.epub) (1889) ★
+- Leo Tolstoy — [The Kreutzer Sonata and Other Stories](../books/T/Tolstoy%2C%20Leo/The%20Kreutzer%20Sonata%20and%20Other%20Stories.epub) (1889) ★
 - Mark Twain — [A Connecticut Yankee in King Arthur's Court](../books/T/Twain%2C%20Mark/A%20Connecticut%20Yankee%20in%20King%20Arthur%27s%20Court.epub) (1889) ★ — illustrated by Dan Beard
 - Henry Adams — [History of the United States of America (1801-1817), vol. 3](../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%203.epub) (1890) ★ — second administration of Jefferson
 - Henry Adams — [History of the United States of America (1801-1817), vol. 4](../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%204.epub) (1890) ★ — second administration of Jefferson
@@ -753,7 +980,9 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Matthew Arnold — [Poetical Works](../books/A/Arnold%2C%20Matthew/Poetical%20Works.epub) (1890) ★ — first complete edition
 - Emily Dickinson — [Poems: Three Series, Complete](../books/D/Dickinson%2C%20Emily/Poems%20-%20Three%20Series%2C%20Complete.epub) (1890) ★ — the 1890, 1891 and 1896 collections
 - Arthur Conan Doyle — [The Sign of the Four](../books/D/Doyle%2C%20Arthur%20Conan/The%20Sign%20of%20the%20Four.epub) (1890) ★
+- Knut Hamsun — [Hunger](../books/H/Hamsun%2C%20Knut/Hunger.epub) (1890) ★
 - William Dean Howells — [A Hazard of New Fortunes](../books/H/Howells%2C%20William%20Dean/A%20Hazard%20of%20New%20Fortunes.epub) (1890) ★
+- Henrik Ibsen — [Hedda Gabler](../books/I/Ibsen%2C%20Henrik/Hedda%20Gabler.epub) (1890) ★
 - William James — [The Principles of Psychology, vol. 1](../books/J/James%2C%20William/The%20Principles%20of%20Psychology%20-%20Vol%201.epub) (1890) ★
 - William James — [The Principles of Psychology, vol. 2](../books/J/James%2C%20William/The%20Principles%20of%20Psychology%20-%20Vol%202.epub) (1890) ★
 - Vernon Lee — [Hauntings](../books/L/Lee%2C%20Vernon/Hauntings.epub) (1890) ★
@@ -765,6 +994,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Henry Adams — [History of the United States of America (1801-1817), vol. 8](../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%208.epub) (1891) ★ — second administration of Madison
 - Henry Adams — [History of the United States of America (1801-1817), vol. 9](../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%209.epub) (1891) ★ — second administration of Madison
 - Ambrose Bierce — [In the Midst of Life: Tales of Soldiers and Civilians](../books/B/Bierce%2C%20Ambrose/In%20the%20Midst%20of%20Life%20-%20Tales%20of%20Soldiers%20and%20Civilians.epub) (1891) ★ — Collected Works vol. 2; includes An Occurrence at Owl Creek Bridge
+- Anton Chekhov — [The Duel and Other Stories](../books/C/Chekhov%2C%20Anton/The%20Duel%20and%20Other%20Stories.epub) (1891) ★
 - Hamlin Garland — [Main-Travelled Roads](../books/G/Garland%2C%20Hamlin/Main-Travelled%20Roads.epub) (1891) ★
 - George Gissing — [New Grub Street](../books/G/Gissing%2C%20George/New%20Grub%20Street.epub) (1891) ★
 - Thomas Hardy — [Tess of the d'Urbervilles](../books/H/Hardy%2C%20Thomas/Tess%20of%20the%20d%27Urbervilles.epub) (1891) ★
@@ -772,22 +1002,27 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Henry James — [The Pupil](../books/J/James%2C%20Henry/The%20Pupil.epub) (1891) ★
 - John Keats — [Letters to His Family and Friends](../books/K/Keats%2C%20John/Letters%20to%20His%20Family%20and%20Friends.epub) (1891) ★ — ed. Sidney Colvin
 - Rudyard Kipling — [Life's Handicap](../books/K/Kipling%2C%20Rudyard/Life%27s%20Handicap.epub) (1891) ★
+- José Rizal — [The Reign of Greed (El Filibusterismo)](../books/R/Rizal%2C%20Jose/The%20Reign%20of%20Greed%20%28El%20Filibusterismo%29.epub) (1891) ★
 - Oscar Wilde — [A House of Pomegranates](../books/W/Wilde%2C%20Oscar/A%20House%20of%20Pomegranates.epub) (1891) ★
 - Oscar Wilde — [Intentions](../books/W/Wilde%2C%20Oscar/Intentions.epub) (1891) ★ — Includes The Decay of Lying and The Critic as Artist
 - Oscar Wilde — [Lord Arthur Savile's Crime, and Other Stories](../books/W/Wilde%2C%20Oscar/Lord%20Arthur%20Savile%27s%20Crime%2C%20and%20Other%20Stories.epub) (1891) ★ — Includes The Portrait of Mr. W. H.
 - Oscar Wilde — [The Picture of Dorian Gray](../books/W/Wilde%2C%20Oscar/The%20Picture%20of%20Dorian%20Gray.epub) (1891) ★ — The standard 20-chapter book text of 1891
 - Oscar Wilde — [The Soul of Man under Socialism](../books/W/Wilde%2C%20Oscar/The%20Soul%20of%20Man%20under%20Socialism.epub) (1891) ★
+- Anton Chekhov — [The Wife and Other Stories](../books/C/Chekhov%2C%20Anton/The%20Wife%20and%20Other%20Stories.epub) (1892) ★
 - Arthur Conan Doyle — [The Adventures of Sherlock Holmes](../books/D/Doyle%2C%20Arthur%20Conan/The%20Adventures%20of%20Sherlock%20Holmes.epub) (1892) ★ — illustrated Harper edition
 - Charlotte Perkins Gilman — [The Yellow Wallpaper](../books/G/Gilman%2C%20Charlotte%20Perkins/The%20Yellow%20Wallpaper.epub) (1892) ★
 - George Gissing — [Born in Exile](../books/G/Gissing%2C%20George/Born%20in%20Exile.epub) (1892) ★
 - George and Weedon Grossmith — [The Diary of a Nobody](../books/G/Grossmith%2C%20George%20and%20Weedon/The%20Diary%20of%20a%20Nobody.epub) (1892) ★ — illustrated by Weedon Grossmith
 - Frances E. W. Harper — [Iola Leroy](../books/H/Harper%2C%20Frances%20E.%20W/Iola%20Leroy.epub) (1892) ★
+- Henrik Ibsen — [The Master Builder](../books/I/Ibsen%2C%20Henrik/The%20Master%20Builder.epub) (1892) ★
 - Rudyard Kipling — [Barrack-Room Ballads](../books/K/Kipling%2C%20Rudyard/Barrack-Room%20Ballads.epub) (1892) ★ — Both series, 1892 and 1896
 - Emily Lawless — [Grania: The Story of an Island](../books/L/Lawless%2C%20Emily/Grania%20-%20The%20Story%20of%20an%20Island.epub) (1892) ★
+- Maurice Maeterlinck — [Pélléas and Mélisande; Alladine and Palomides; Home](../books/M/Maeterlinck%2C%20Maurice/Pelleas%20and%20Melisande%3B%20Alladine%20and%20Palomides%3B%20Home.epub) (1892) ★
 - Ida B. Wells — [Southern Horrors](../books/W/Wells%2C%20Ida%20B/Southern%20Horrors.epub) (1892) ★
 - Walt Whitman — [Complete Prose Works](../books/W/Whitman%2C%20Walt/Complete%20Prose%20Works.epub) (1892) ★ — Specimen Days, Democratic Vistas, November Boughs, Good-Bye My Fancy
 - Oscar Wilde — [Lady Windermere's Fan](../books/W/Wilde%2C%20Oscar/Lady%20Windermere%27s%20Fan.epub) (1892) ★
 - Israel Zangwill — [Children of the Ghetto](../books/Z/Zangwill%2C%20Israel/Children%20of%20the%20Ghetto.epub) (1892) ★
+- Émile Zola — [The Downfall (La Débâcle)](../books/Z/Zola%2C%20Emile/The%20Downfall%20%28La%20Debacle%29.epub) (1892) ★ — Rougon-Macquart 19.
 - Ambrose Bierce — [Can Such Things Be?](../books/B/Bierce%2C%20Ambrose/Can%20Such%20Things%20Be.epub) (1893) ★
 - Bliss Carman — [Low Tide on Grand Pré](../books/C/Carman%2C%20Bliss/Low%20Tide%20on%20Grand%20Pre.epub) (1893) ★
 - Stephen Crane — [Maggie: A Girl of the Streets](../books/C/Crane%2C%20Stephen/Maggie%20-%20A%20Girl%20of%20the%20Streets.epub) (1893) ★
@@ -801,7 +1036,6 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Henry Wadsworth Longfellow — [The Complete Poetical Works](../books/L/Longfellow%2C%20Henry%20Wadsworth/The%20Complete%20Poetical%20Works.epub) (1893) ★
 - Arthur Wing Pinero — [The Second Mrs. Tanqueray](../books/P/Pinero%2C%20Arthur%20Wing/The%20Second%20Mrs.%20Tanqueray.epub) (1893) ★
 - Robert Louis Stevenson — [Island Nights' Entertainments](../books/S/Stevenson%2C%20Robert%20Louis/Island%20Nights%27%20Entertainments.epub) (1893) ★ — Includes The Beach of Falesá
-- Francis Thompson — [The Hound of Heaven](../books/T/Thompson%2C%20Francis/The%20Hound%20of%20Heaven.epub) (1893) ★ — illustrated by Stella Langdale
 - Edith Wharton — [Xingu and Other Early Stories](../books/W/Wharton%2C%20Edith/Xingu%20and%20Other%20Early%20Stories.epub) (1893) ★ — PG title: The Early Short Fiction of Edith Wharton, Part 2; also Afterward, The Fulness of Life, The Verdict, The Reckoning
 - Oscar Wilde — [A Woman of No Importance](../books/W/Wilde%2C%20Oscar/A%20Woman%20of%20No%20Importance.epub) (1893) ★
 - Oscar Wilde — [Salomé](../books/W/Wilde%2C%20Oscar/Salome.epub) (1893) ★ — English version by Alfred Douglas, illustrated by Aubrey Beardsley
@@ -809,6 +1043,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Kate Chopin — [Bayou Folk](../books/C/Chopin%2C%20Kate/Bayou%20Folk.epub) (1894) ★
 - George du Maurier — [Trilby](../books/D/du%20Maurier%2C%20George/Trilby.epub) (1894) ★ — Illustrated by the author
 - Mary E. Wilkins Freeman — [Pembroke](../books/F/Freeman%2C%20Mary%20E.%20Wilkins/Pembroke.epub) (1894) ★
+- Knut Hamsun — [Pan](../books/H/Hamsun%2C%20Knut/Pan.epub) (1894) ★
 - Lafcadio Hearn — [Glimpses of Unfamiliar Japan, vol. 1](../books/H/Hearn%2C%20Lafcadio/Glimpses%20of%20Unfamiliar%20Japan%20-%20Vol%201.epub) (1894) ★ — First Series
 - Lafcadio Hearn — [Glimpses of Unfamiliar Japan, vol. 2](../books/H/Hearn%2C%20Lafcadio/Glimpses%20of%20Unfamiliar%20Japan%20-%20Vol%202.epub) (1894) ★ — Second Series
 - Anthony Hope — [The Prisoner of Zenda](../books/H/Hope%2C%20Anthony/The%20Prisoner%20of%20Zenda.epub) (1894) ★
@@ -821,6 +1056,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Bernard Shaw — [Arms and the Man](../books/S/Shaw%2C%20Bernard/Arms%20and%20the%20Man.epub) (1894) ★
 - Bernard Shaw — [Candida](../books/S/Shaw%2C%20Bernard/Candida.epub) (1894) ★
 - Somerville and Ross — [The Real Charlotte](../books/S/Somerville%20and%20Ross/The%20Real%20Charlotte.epub) (1894) ★ — E. Œ. Somerville and Martin Ross
+- Leo Tolstoy — [The Kingdom of God Is Within You](../books/T/Tolstoy%2C%20Leo/The%20Kingdom%20of%20God%20Is%20Within%20You.epub) (1894) ★
 - Mark Twain — [Pudd'nhead Wilson](../books/T/Twain%2C%20Mark/Pudd%27nhead%20Wilson.epub) (1894) ★
 - Israel Zangwill — [The King of Schnorrers](../books/Z/Zangwill%2C%20Israel/The%20King%20of%20Schnorrers.epub) (1894) ★
 - Grant Allen — [The Woman Who Did](../books/A/Allen%2C%20Grant/The%20Woman%20Who%20Did.epub) (1895) ★
@@ -829,13 +1065,13 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Marie Corelli — [The Sorrows of Satan](../books/C/Corelli%2C%20Marie/The%20Sorrows%20of%20Satan.epub) (1895) ★
 - Stephen Crane — [The Black Riders and Other Lines](../books/C/Crane%2C%20Stephen/The%20Black%20Riders%20and%20Other%20Lines.epub) (1895) ★
 - Stephen Crane — [The Red Badge of Courage](../books/C/Crane%2C%20Stephen/The%20Red%20Badge%20of%20Courage.epub) (1895) ★
-- Kenneth Grahame — [The Golden Age](../books/G/Grahame%2C%20Kenneth/The%20Golden%20Age.epub) (1895) ★ — illustrated by Maxfield Parrish
 - Thomas Hardy — [Jude the Obscure](../books/H/Hardy%2C%20Thomas/Jude%20the%20Obscure.epub) (1895) ★
 - Henry James — [The Altar of the Dead](../books/J/James%2C%20Henry/The%20Altar%20of%20the%20Dead.epub) (1895) ★
 - Rudyard Kipling — [The Second Jungle Book](../books/K/Kipling%2C%20Rudyard/The%20Second%20Jungle%20Book.epub) (1895) ★ — Illustrated by John Lockwood Kipling
 - George MacDonald — [Lilith](../books/M/MacDonald%2C%20George/Lilith.epub) (1895) ★
 - Arthur Machen — [The Three Impostors](../books/M/Machen%2C%20Arthur/The%20Three%20Impostors.epub) (1895) ★
 - Banjo Paterson — [The Man from Snowy River](../books/P/Paterson%2C%20Banjo/The%20Man%20from%20Snowy%20River.epub) (1895) ★
+- Leo Tolstoy — [Master and Man](../books/T/Tolstoy%2C%20Leo/Master%20and%20Man.epub) (1895) ★
 - Mark Twain — [Fenimore Cooper's Literary Offences](../books/T/Twain%2C%20Mark/Fenimore%20Cooper%27s%20Literary%20Offences.epub) (1895) ★
 - H. G. Wells — [The Time Machine](../books/W/Wells%2C%20H.%20G/The%20Time%20Machine.epub) (1895) ★
 - Ida B. Wells — [The Red Record](../books/W/Wells%2C%20Ida%20B/The%20Red%20Record.epub) (1895) ★
@@ -847,6 +1083,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Harold Frederic — [The Damnation of Theron Ware](../books/F/Frederic%2C%20Harold/The%20Damnation%20of%20Theron%20Ware.epub) (1896) ★
 - Lafcadio Hearn — [Kokoro](../books/H/Hearn%2C%20Lafcadio/Kokoro.epub) (1896) ★
 - A. E. Housman — [A Shropshire Lad](../books/H/Housman%2C%20A.%20E/A%20Shropshire%20Lad.epub) (1896) ★
+- Henrik Ibsen — [John Gabriel Borkman](../books/I/Ibsen%2C%20Henrik/John%20Gabriel%20Borkman.epub) (1896) ★
 - Henry James — [Embarrassments](../books/J/James%2C%20Henry/Embarrassments.epub) (1896) ★ — includes The Figure in the Carpet
 - Sarah Orne Jewett — [The Country of the Pointed Firs](../books/J/Jewett%2C%20Sarah%20Orne/The%20Country%20of%20the%20Pointed%20Firs.epub) (1896) ★
 - Henry Lawson — [In the Days When the World Was Wide](../books/L/Lawson%2C%20Henry/In%20the%20Days%20When%20the%20World%20Was%20Wide.epub) (1896) ★
@@ -855,6 +1092,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Arthur Morrison — [A Child of the Jago](../books/M/Morrison%2C%20Arthur/A%20Child%20of%20the%20Jago.epub) (1896) ★
 - Gilbert Parker — [The Seats of the Mighty](../books/P/Parker%2C%20Gilbert/The%20Seats%20of%20the%20Mighty.epub) (1896) ★
 - George Santayana — [The Sense of Beauty](../books/S/Santayana%2C%20George/The%20Sense%20of%20Beauty.epub) (1896) ★
+- Henryk Sienkiewicz — [Quo Vadis](../books/S/Sienkiewicz%2C%20Henryk/Quo%20Vadis.epub) (1896) ★
 - Flora Annie Steel — [On the Face of the Waters](../books/S/Steel%2C%20Flora%20Annie/On%20the%20Face%20of%20the%20Waters.epub) (1896) ★
 - Robert Louis Stevenson — [Weir of Hermiston](../books/S/Stevenson%2C%20Robert%20Louis/Weir%20of%20Hermiston.epub) (1896) ★ — Unfinished
 - H. G. Wells — [The Island of Doctor Moreau](../books/W/Wells%2C%20H.%20G/The%20Island%20of%20Doctor%20Moreau.epub) (1896) ★
@@ -871,6 +1109,8 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Edwin Arlington Robinson — [The Children of the Night](../books/R/Robinson%2C%20Edwin%20Arlington/The%20Children%20of%20the%20Night.epub) (1897) ★ — includes "Richard Cory" and "Luke Havergal"
 - Bernard Shaw — [The Devil's Disciple](../books/S/Shaw%2C%20Bernard/The%20Devil%27s%20Disciple.epub) (1897) ★
 - Bram Stoker — [Dracula](../books/S/Stoker%2C%20Bram/Dracula.epub) (1897) ★
+- August Strindberg — [The Inferno](../books/S/Strindberg%2C%20August/The%20Inferno.epub) (1897) ★
+- Leo Tolstoy — [What Is Art?](../books/T/Tolstoy%2C%20Leo/What%20Is%20Art.epub) (1897) ★
 - Mark Twain — [Following the Equator](../books/T/Twain%2C%20Mark/Following%20the%20Equator.epub) (1897) ★ — illustrated
 - H. G. Wells — [The Invisible Man](../books/W/Wells%2C%20H.%20G/The%20Invisible%20Man.epub) (1897) ★
 - Dorothy Wordsworth — [Journals, vol. 1](../books/W/Wordsworth%2C%20Dorothy/Journals%20-%20Vol%201.epub) (1897) ★ — Knight edition; includes the Alfoxden and Grasmere journals
@@ -886,7 +1126,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Finley Peter Dunne — [Mr. Dooley in Peace and in War](../books/D/Dunne%2C%20Finley%20Peter/Mr.%20Dooley%20in%20Peace%20and%20in%20War.epub) (1898) ★
 - J. Meade Falkner — [Moonfleet](../books/F/Falkner%2C%20J.%20Meade/Moonfleet.epub) (1898) ★
 - Charlotte Perkins Gilman — [Women and Economics](../books/G/Gilman%2C%20Charlotte%20Perkins/Women%20and%20Economics.epub) (1898) ★
-- Kenneth Grahame — [Dream Days](../books/G/Grahame%2C%20Kenneth/Dream%20Days.epub) (1898) ★ — illustrated by Maxfield Parrish; includes The Reluctant Dragon
+- Knut Hamsun — [Victoria](../books/H/Hamsun%2C%20Knut/Victoria.epub) (1898) ★
 - Henry James — [In the Cage](../books/J/James%2C%20Henry/In%20the%20Cage.epub) (1898) ★
 - Henry James — [The Turn of the Screw](../books/J/James%2C%20Henry/The%20Turn%20of%20the%20Screw.epub) (1898) ★
 - Arthur Wing Pinero — [Trelawny of the "Wells"](../books/P/Pinero%2C%20Arthur%20Wing/Trelawny%20of%20the%20Wells.epub) (1898) ★
@@ -898,28 +1138,34 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Elizabeth von Arnim — [Elizabeth and Her German Garden](../books/V/von%20Arnim%2C%20Elizabeth/Elizabeth%20and%20Her%20German%20Garden.epub) (1898) ★
 - H. G. Wells — [The War of the Worlds](../books/W/Wells%2C%20H.%20G/The%20War%20of%20the%20Worlds.epub) (1898) ★
 - Oscar Wilde — [The Ballad of Reading Gaol](../books/W/Wilde%2C%20Oscar/The%20Ballad%20of%20Reading%20Gaol.epub) (1898) ★
-- George Ade — [Fables in Slang](../books/A/Ade%2C%20George/Fables%20in%20Slang.epub) (1899) ★ — illustrated
+- Anton Chekhov — [The Darling and Other Stories](../books/C/Chekhov%2C%20Anton/The%20Darling%20and%20Other%20Stories.epub) (1899) ★
+- Anton Chekhov — [The Lady with the Dog and Other Stories](../books/C/Chekhov%2C%20Anton/The%20Lady%20with%20the%20Dog%20and%20Other%20Stories.epub) (1899) ★
 - Charles W. Chesnutt — [The Conjure Woman](../books/C/Chesnutt%2C%20Charles%20W/The%20Conjure%20Woman.epub) (1899) ★
 - Charles W. Chesnutt — [The Wife of His Youth and Other Stories of the Color Line](../books/C/Chesnutt%2C%20Charles%20W/The%20Wife%20of%20His%20Youth%20and%20Other%20Stories%20of%20the%20Color%20Line.epub) (1899) ★ — with selected essays
 - Kate Chopin — [The Awakening and Selected Short Stories](../books/C/Chopin%2C%20Kate/The%20Awakening%20and%20Selected%20Short%20Stories.epub) (1899) ★
 - Joseph Conrad — [Heart of Darkness](../books/C/Conrad%2C%20Joseph/Heart%20of%20Darkness.epub) (1899) ★
 - Stephen Crane — [The Monster and Other Stories](../books/C/Crane%2C%20Stephen/The%20Monster%20and%20Other%20Stories.epub) (1899) ★ — includes The Blue Hotel
 - Stephen Crane — [War Is Kind](../books/C/Crane%2C%20Stephen/War%20Is%20Kind.epub) (1899) ★ — illustrated by Will Bradley
+- Sigmund Freud — [The Interpretation of Dreams](../books/F/Freud%2C%20Sigmund/The%20Interpretation%20of%20Dreams.epub) (1899) ★
 - Sutton E. Griggs — [Imperium in Imperio](../books/G/Griggs%2C%20Sutton%20E/Imperium%20in%20Imperio.epub) (1899) ★
 - E. W. Hornung — [The Amateur Cracksman](../books/H/Hornung%2C%20E.%20W/The%20Amateur%20Cracksman.epub) (1899) ★ — first Raffles collection
 - Douglas Hyde — [A Literary History of Ireland](../books/H/Hyde%2C%20Douglas/A%20Literary%20History%20of%20Ireland.epub) (1899) ★
+- Henrik Ibsen — [When We Dead Awaken](../books/I/Ibsen%2C%20Henrik/When%20We%20Dead%20Awaken.epub) (1899) ★
 - Henry James — [The Awkward Age](../books/J/James%2C%20Henry/The%20Awkward%20Age.epub) (1899) ★
+- Peter Kropotkin — [Memoirs of a Revolutionist](../books/K/Kropotkin%2C%20Peter/Memoirs%20of%20a%20Revolutionist.epub) (1899) ★ — Written in English.
 - E. Nesbit — [The Story of the Treasure Seekers](../books/N/Nesbit%2C%20E/The%20Story%20of%20the%20Treasure%20Seekers.epub) (1899) ★
 - Frank Norris — [McTeague](../books/N/Norris%2C%20Frank/McTeague.epub) (1899) ★
 - Theodore Roosevelt — [The Rough Riders](../books/R/Roosevelt%2C%20Theodore/The%20Rough%20Riders.epub) (1899) ★
 - Steele Rudd — [On Our Selection](../books/R/Rudd%2C%20Steele/On%20Our%20Selection.epub) (1899) ★
 - Somerville and Ross — [Some Experiences of an Irish R.M.](../books/S/Somerville%20and%20Ross/Some%20Experiences%20of%20an%20Irish%20R.M.epub) (1899) ★ — E. Œ. Somerville and Martin Ross
 - Arthur Symons — [The Symbolist Movement in Literature](../books/S/Symons%2C%20Arthur/The%20Symbolist%20Movement%20in%20Literature.epub) (1899) ★ — the book that introduced Eliot to Laforgue
+- Leo Tolstoy — [Resurrection](../books/T/Tolstoy%2C%20Leo/Resurrection.epub) (1899) ★
 - Thorstein Veblen — [The Theory of the Leisure Class](../books/V/Veblen%2C%20Thorstein/The%20Theory%20of%20the%20Leisure%20Class.epub) (1899) ★
 - W. B. Yeats — [The Wind Among the Reeds](../books/Y/Yeats%2C%20W.%20B/The%20Wind%20Among%20the%20Reeds.epub) (1899) ★
 - L. Frank Baum — [The Wonderful Wizard of Oz](../books/B/Baum%2C%20L.%20Frank/The%20Wonderful%20Wizard%20of%20Oz.epub) (1900) ★ — illustrated by W. W. Denslow
 - Charles W. Chesnutt — [The House Behind the Cedars](../books/C/Chesnutt%2C%20Charles%20W/The%20House%20Behind%20the%20Cedars.epub) (1900) ★
 - Joseph Conrad — [Lord Jim](../books/C/Conrad%2C%20Joseph/Lord%20Jim.epub) (1900) ★
+- Louis Couperus — [The Hidden Force](../books/C/Couperus%2C%20Louis/The%20Hidden%20Force.epub) (1900) ★
 - Theodore Dreiser — [Sister Carrie](../books/D/Dreiser%2C%20Theodore/Sister%20Carrie.epub) (1900) ★
 - William Dean Howells — [Literary Friends and Acquaintance](../books/H/Howells%2C%20William%20Dean/Literary%20Friends%20and%20Acquaintance.epub) (1900) ★ — includes My Mark Twain
 - Jerome K. Jerome — [Three Men on the Bummel](../books/J/Jerome%2C%20Jerome%20K/Three%20Men%20on%20the%20Bummel.epub) (1900) ★
@@ -934,30 +1180,37 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - George Douglas Brown — [The House with the Green Shutters](../books/B/Brown%2C%20George%20Douglas/The%20House%20with%20the%20Green%20Shutters.epub) (1901) ★
 - Charles W. Chesnutt — [The Marrow of Tradition](../books/C/Chesnutt%2C%20Charles%20W/The%20Marrow%20of%20Tradition.epub) (1901) ★
 - Ralph Connor — [The Man from Glengarry](../books/C/Connor%2C%20Ralph/The%20Man%20from%20Glengarry.epub) (1901) ★
+- Louis Couperus — [Small Souls](../books/C/Couperus%2C%20Louis/Small%20Souls.epub) (1901) ★
 - Miles Franklin — [My Brilliant Career](../books/F/Franklin%2C%20Miles/My%20Brilliant%20Career.epub) (1901) ★
+- Sigmund Freud — [Psychopathology of Everyday Life](../books/F/Freud%2C%20Sigmund/Psychopathology%20of%20Everyday%20Life.epub) (1901) ★
 - Thomas Hardy — [Poems of the Past and the Present](../books/H/Hardy%2C%20Thomas/Poems%20of%20the%20Past%20and%20the%20Present.epub) (1901) ★
 - Rudyard Kipling — [Kim](../books/K/Kipling%2C%20Rudyard/Kim.epub) (1901) ★ — Illustrated edition
+- Selma Lagerlöf — [Jerusalem](../books/L/Lagerlof%2C%20Selma/Jerusalem.epub) (1901) ★
 - Henry Lawson — [Joe Wilson and His Mates](../books/L/Lawson%2C%20Henry/Joe%20Wilson%20and%20His%20Mates.epub) (1901) ★
+- Maurice Maeterlinck — [The Life of the Bee](../books/M/Maeterlinck%2C%20Maurice/The%20Life%20of%20the%20Bee.epub) (1901) ★
 - E. Nesbit — [The Wouldbegoods](../books/N/Nesbit%2C%20E/The%20Wouldbegoods.epub) (1901) ★ — illustrated by Reginald Birch
 - Frank Norris — [The Octopus](../books/N/Norris%2C%20Frank/The%20Octopus.epub) (1901) ★
 - M. P. Shiel — [The Purple Cloud](../books/S/Shiel%2C%20M.%20P/The%20Purple%20Cloud.epub) (1901) ★
+- August Strindberg — [Plays, First Series](../books/S/Strindberg%2C%20August/Plays%2C%20First%20Series.epub) (1901) ★ — The Dream Play, The Link, The Dance of Death.
 - Booker T. Washington — [Up from Slavery](../books/W/Washington%2C%20Booker%20T/Up%20from%20Slavery.epub) (1901) ★
 - H. G. Wells — [The First Men in the Moon](../books/W/Wells%2C%20H.%20G/The%20First%20Men%20in%20the%20Moon.epub) (1901) ★ — illustrated
 - J. M. Barrie — [The Admirable Crichton](../books/B/Barrie%2C%20J.%20M/The%20Admirable%20Crichton.epub) (1902) ★
 - Barbara Baynton — [Bush Studies](../books/B/Baynton%2C%20Barbara/Bush%20Studies.epub) (1902) ★
 - Hilaire Belloc — [The Path to Rome](../books/B/Belloc%2C%20Hilaire/The%20Path%20to%20Rome.epub) (1902) ★ — with Belloc's own drawings
 - Arnold Bennett — [Anna of the Five Towns](../books/B/Bennett%2C%20Arnold/Anna%20of%20the%20Five%20Towns.epub) (1902) ★
+- Anton Chekhov — [The Bishop and Other Stories](../books/C/Chekhov%2C%20Anton/The%20Bishop%20and%20Other%20Stories.epub) (1902) ★
 - Ralph Connor — [Glengarry School Days](../books/C/Connor%2C%20Ralph/Glengarry%20School%20Days.epub) (1902) ★
 - Joseph Conrad — [Typhoon](../books/C/Conrad%2C%20Joseph/Typhoon.epub) (1902) ★ — title story only, with the author's note to the volume; the other tales are separate
 - Joseph Conrad — [Youth](../books/C/Conrad%2C%20Joseph/Youth.epub) (1902) ★
+- Benedetto Croce — [Aesthetic as Science of Expression and General Linguistic](../books/C/Croce%2C%20Benedetto/Aesthetic%20as%20Science%20of%20Expression%20and%20General%20Linguistic.epub) (1902) ★
 - Arthur Conan Doyle — [The Hound of the Baskervilles](../books/D/Doyle%2C%20Arthur%20Conan/The%20Hound%20of%20the%20Baskervilles.epub) (1902) ★
 - Paul Laurence Dunbar — [The Sport of the Gods](../books/D/Dunbar%2C%20Paul%20Laurence/The%20Sport%20of%20the%20Gods.epub) (1902) ★
 - Charles Eastman — [Indian Boyhood](../books/E/Eastman%2C%20Charles/Indian%20Boyhood.epub) (1902) ★
-- W. W. Jacobs — [The Lady of the Barge](../books/J/Jacobs%2C%20W.%20W/The%20Lady%20of%20the%20Barge.epub) (1902) ★ — includes The Monkey's Paw
 - Henry James — [The Wings of the Dove, vol. 1](../books/J/James%2C%20Henry/The%20Wings%20of%20the%20Dove%20-%20Vol%201.epub) (1902) ★
 - Henry James — [The Wings of the Dove, vol. 2](../books/J/James%2C%20Henry/The%20Wings%20of%20the%20Dove%20-%20Vol%202.epub) (1902) ★
 - William James — [The Varieties of Religious Experience](../books/J/James%2C%20William/The%20Varieties%20of%20Religious%20Experience.epub) (1902) ★
 - Rudyard Kipling — [Just So Stories](../books/K/Kipling%2C%20Rudyard/Just%20So%20Stories.epub) (1902) ★ — Illustrated by Joseph M. Gleeson
+- Peter Kropotkin — [Mutual Aid: A Factor of Evolution](../books/K/Kropotkin%2C%20Peter/Mutual%20Aid%20-%20A%20Factor%20of%20Evolution.epub) (1902) ★ — Written in English.
 - A. E. W. Mason — [The Four Feathers](../books/M/Mason%2C%20A.%20E.%20W/The%20Four%20Feathers.epub) (1902) ★
 - E. Nesbit — [Five Children and It](../books/N/Nesbit%2C%20E/Five%20Children%20and%20It.epub) (1902) ★ — illustrated by H. R. Millar
 - Banjo Paterson — [Rio Grande's Last Race, and Other Verses](../books/P/Paterson%2C%20Banjo/Rio%20Grande%27s%20Last%20Race%2C%20and%20Other%20Verses.epub) (1902) ★
@@ -990,10 +1243,10 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - J. M. Barrie — [Peter Pan, or The Boy Who Would Not Grow Up](../books/B/Barrie%2C%20J.%20M/Peter%20Pan%2C%20or%20The%20Boy%20Who%20Would%20Not%20Grow%20Up.epub) (1904) ★ — the play, first published 1928
 - Aubrey Beardsley — [Under the Hill, and Other Essays in Prose and Verse](../books/B/Beardsley%2C%20Aubrey/Under%20the%20Hill%2C%20and%20Other%20Essays%20in%20Prose%20and%20Verse.epub) (1904) ★ — Expurgated Savoy text, with Beardsley's drawings
 - A. C. Bradley — [Shakespearean Tragedy](../books/B/Bradley%2C%20A.%20C/Shakespearean%20Tragedy.epub) (1904) ★
+- Anton Chekhov — [Plays, Second Series](../books/C/Chekhov%2C%20Anton/Plays%2C%20Second%20Series.epub) (1904) ★ — The Three Sisters, The Cherry Orchard and the one-act plays.
 - G. K. Chesterton — [The Napoleon of Notting Hill](../books/C/Chesterton%2C%20G.%20K/The%20Napoleon%20of%20Notting%20Hill.epub) (1904) ★ — illustrated by W. Graham Robertson
 - Joseph Conrad — [Nostromo](../books/C/Conrad%2C%20Joseph/Nostromo.epub) (1904) ★
 - Sara Jeannette Duncan — [The Imperialist](../books/D/Duncan%2C%20Sara%20Jeannette/The%20Imperialist.epub) (1904) ★
-- Eugene Field — [Poems of Childhood](../books/F/Field%2C%20Eugene/Poems%20of%20Childhood.epub) (1904) ★ — illustrated by Maxfield Parrish; includes Wynken, Blynken, and Nod
 - Lady Gregory — [Gods and Fighting Men](../books/G/Gregory%2C%20Lady/Gods%20and%20Fighting%20Men.epub) (1904) ★ — preface by W. B. Yeats
 - Lafcadio Hearn — [Kwaidan](../books/H/Hearn%2C%20Lafcadio/Kwaidan.epub) (1904) ★
 - W. H. Hudson — [Green Mansions](../books/H/Hudson%2C%20W.%20H/Green%20Mansions.epub) (1904) ★
@@ -1003,17 +1256,23 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - E. Nesbit — [The Phoenix and the Carpet](../books/N/Nesbit%2C%20E/The%20Phoenix%20and%20the%20Carpet.epub) (1904) ★
 - Beatrix Potter — [The Tale of Benjamin Bunny](../books/P/Potter%2C%20Beatrix/The%20Tale%20of%20Benjamin%20Bunny.epub) (1904) ★
 - Beatrix Potter — [The Tale of Two Bad Mice](../books/P/Potter%2C%20Beatrix/The%20Tale%20of%20Two%20Bad%20Mice.epub) (1904) ★
+- Władysław Reymont — [The Peasants, vol. 1](../books/R/Reymont%2C%20Wladyslaw/The%20Peasants%20-%20Vol%201.epub) (1904) ★
+- Władysław Reymont — [The Peasants, vol. 2](../books/R/Reymont%2C%20Wladyslaw/The%20Peasants%20-%20Vol%202.epub) (1904) ★
+- Władysław Reymont — [The Peasants, vol. 3](../books/R/Reymont%2C%20Wladyslaw/The%20Peasants%20-%20Vol%203.epub) (1904) ★
+- Władysław Reymont — [The Peasants, vol. 4](../books/R/Reymont%2C%20Wladyslaw/The%20Peasants%20-%20Vol%204.epub) (1904) ★
 - Frederick Rolfe — [Hadrian the Seventh](../books/R/Rolfe%2C%20Frederick/Hadrian%20the%20Seventh.epub) (1904) ★ — by "Baron Corvo"
+- Romain Rolland — [Jean-Christophe, vol. 1](../books/R/Rolland%2C%20Romain/Jean-Christophe%20-%20Vol%201.epub) (1904) ★ — Three volumes: Dawn to Revolt; Jean-Christophe in Paris; Journey's End.
+- Romain Rolland — [Jean-Christophe, vol. 2](../books/R/Rolland%2C%20Romain/Jean-Christophe%20-%20Vol%202.epub) (1904) ★ — Three volumes: Dawn to Revolt; Jean-Christophe in Paris; Journey's End.
+- Romain Rolland — [Jean-Christophe, vol. 3](../books/R/Rolland%2C%20Romain/Jean-Christophe%20-%20Vol%203.epub) (1904) ★ — Three volumes: Dawn to Revolt; Jean-Christophe in Paris; Journey's End.
 - Bernard Shaw — [John Bull's Other Island](../books/S/Shaw%2C%20Bernard/John%20Bull%27s%20Other%20Island.epub) (1904) ★
 - Lincoln Steffens — [The Shame of the Cities](../books/S/Steffens%2C%20Lincoln/The%20Shame%20of%20the%20Cities.epub) (1904) ★
 - J. M. Synge — [Riders to the Sea](../books/S/Synge%2C%20J.%20M/Riders%20to%20the%20Sea.epub) (1904) ★
 - Ida Tarbell — [The History of the Standard Oil Company](../books/T/Tarbell%2C%20Ida/The%20History%20of%20the%20Standard%20Oil%20Company.epub) (1904) ★ — both volumes in one ebook
-- Frances Hodgson Burnett — [A Little Princess](../books/B/Burnett%2C%20Frances%20Hodgson/A%20Little%20Princess.epub) (1905) ★ — illustrated by Ethel Franklin Betts
 - Willa Cather — [The Troll Garden and Selected Stories](../books/C/Cather%2C%20Willa/The%20Troll%20Garden%20and%20Selected%20Stories.epub) (1905) ★
-- Mary Boykin Chesnut — [A Diary from Dixie](../books/C/Chesnut%2C%20Mary%20Boykin/A%20Diary%20from%20Dixie.epub) (1905) ★
 - G. K. Chesterton — [Heretics](../books/C/Chesterton%2C%20G.%20K/Heretics.epub) (1905) ★
 - Ernest Dowson — [Poems and Prose](../books/D/Dowson%2C%20Ernest/Poems%20and%20Prose.epub) (1905) ★ — with a memoir by Arthur Symons
 - Arthur Conan Doyle — [The Return of Sherlock Holmes](../books/D/Doyle%2C%20Arthur%20Conan/The%20Return%20of%20Sherlock%20Holmes.epub) (1905) ★
+- Sigmund Freud — [Three Contributions to the Theory of Sex](../books/F/Freud%2C%20Sigmund/Three%20Contributions%20to%20the%20Theory%20of%20Sex.epub) (1905) ★
 - Sarojini Naidu — [The Golden Threshold](../books/N/Naidu%2C%20Sarojini/The%20Golden%20Threshold.epub) (1905) ★
 - Baroness Orczy — [The Scarlet Pimpernel](../books/O/Orczy%2C%20Baroness/The%20Scarlet%20Pimpernel.epub) (1905) ★
 - Beatrix Potter — [The Tale of Mrs. Tiggy-Winkle](../books/P/Potter%2C%20Beatrix/The%20Tale%20of%20Mrs.%20Tiggy-Winkle.epub) (1905) ★
@@ -1024,9 +1283,11 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Oscar Wilde — [De Profundis](../books/W/Wilde%2C%20Oscar/De%20Profundis.epub) (1905) ★ — Robert Ross's text, shorter than the full prison letter
 - J. M. Barrie — [Peter Pan in Kensington Gardens](../books/B/Barrie%2C%20J.%20M/Peter%20Pan%20in%20Kensington%20Gardens.epub) (1906) ★ — illustrated by Arthur Rackham
 - G. K. Chesterton — [Charles Dickens: A Critical Study](../books/C/Chesterton%2C%20G.%20K/Charles%20Dickens%20-%20A%20Critical%20Study.epub) (1906) ★
+- Louis Couperus — [Old People and the Things That Pass](../books/C/Couperus%2C%20Louis/Old%20People%20and%20the%20Things%20That%20Pass.epub) (1906) ★
 - H. W. Fowler — [The King's English](../books/F/Fowler%2C%20H.%20W/The%20King%27s%20English.epub) (1906) ★ — with F. G. Fowler
 - O. Henry — [The Four Million](../books/H/Henry%2C%20O/The%20Four%20Million.epub) (1906) ★ — includes The Gift of the Magi
 - Rudyard Kipling — [Puck of Pook's Hill](../books/K/Kipling%2C%20Rudyard/Puck%20of%20Pook%27s%20Hill.epub) (1906) ★ — Illustrated by H. R. Millar
+- Selma Lagerlöf — [The Wonderful Adventures of Nils](../books/L/Lagerlof%2C%20Selma/The%20Wonderful%20Adventures%20of%20Nils.epub) (1906) ★ — The first part; PG lacks The Further Adventures of Nils.
 - Jack London — [White Fang](../books/L/London%2C%20Jack/White%20Fang.epub) (1906) ★
 - Arthur Machen — [The House of Souls](../books/M/Machen%2C%20Arthur/The%20House%20of%20Souls.epub) (1906) ★ — includes The White People and The Inmost Light
 - E. Nesbit — [The Railway Children](../books/N/Nesbit%2C%20E/The%20Railway%20Children.epub) (1906) ★
@@ -1040,6 +1301,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Henry Adams — [The Education of Henry Adams](../books/A/Adams%2C%20Henry/The%20Education%20of%20Henry%20Adams.epub) (1907) ★
 - Gertrude Bell — [The Desert and the Sown](../books/B/Bell%2C%20Gertrude/The%20Desert%20and%20the%20Sown.epub) (1907) ★ — illustrated
 - Hilaire Belloc — [Cautionary Tales for Children](../books/B/Belloc%2C%20Hilaire/Cautionary%20Tales%20for%20Children.epub) (1907) ★ — illustrated by B. T. B.
+- Henri Bergson — [Creative Evolution](../books/B/Bergson%2C%20Henri/Creative%20Evolution.epub) (1907) ★
 - Algernon Blackwood — [The Willows](../books/B/Blackwood%2C%20Algernon/The%20Willows.epub) (1907) ★
 - Joseph Conrad — [The Secret Agent](../books/C/Conrad%2C%20Joseph/The%20Secret%20Agent.epub) (1907) ★
 - Percy FitzPatrick — [Jock of the Bushveld](../books/F/FitzPatrick%2C%20Percy/Jock%20of%20the%20Bushveld.epub) (1907) ★ — illustrated by Edmund Caldwell
@@ -1055,24 +1317,25 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - E. Nesbit — [The Enchanted Castle](../books/N/Nesbit%2C%20E/The%20Enchanted%20Castle.epub) (1907) ★ — illustrated by H. R. Millar
 - Beatrix Potter — [The Tale of Tom Kitten](../books/P/Potter%2C%20Beatrix/The%20Tale%20of%20Tom%20Kitten.epub) (1907) ★
 - Elizabeth Robins — [Votes for Women](../books/R/Robins%2C%20Elizabeth/Votes%20for%20Women.epub) (1907) ★ — American-born, wrote in London
+- August Strindberg — [Plays, Fourth Series](../books/S/Strindberg%2C%20August/Plays%2C%20Fourth%20Series.epub) (1907) ★ — The Bridal Crown, The Spook Sonata, The First Warning, Gustavus Vasa.
 - J. M. Synge — [The Aran Islands](../books/S/Synge%2C%20J.%20M/The%20Aran%20Islands.epub) (1907) ★
 - J. M. Synge — [The Playboy of the Western World](../books/S/Synge%2C%20J.%20M/The%20Playboy%20of%20the%20Western%20World.epub) (1907) ★
+- Leonid Andreyev — [The Seven Who Were Hanged](../books/A/Andreyev%2C%20Leonid/The%20Seven%20Who%20Were%20Hanged.epub) (1908) ★
 - Arnold Bennett — [How to Live on 24 Hours a Day](../books/B/Bennett%2C%20Arnold/How%20to%20Live%20on%2024%20Hours%20a%20Day.epub) (1908) ★
 - Arnold Bennett — [The Old Wives' Tale](../books/B/Bennett%2C%20Arnold/The%20Old%20Wives%27%20Tale.epub) (1908) ★
 - Algernon Blackwood — [John Silence, Physician Extraordinary](../books/B/Blackwood%2C%20Algernon/John%20Silence%2C%20Physician%20Extraordinary.epub) (1908) ★
 - G. K. Chesterton — [Orthodoxy](../books/C/Chesterton%2C%20G.%20K/Orthodoxy.epub) (1908) ★
 - G. K. Chesterton — [The Man Who Was Thursday](../books/C/Chesterton%2C%20G.%20K/The%20Man%20Who%20Was%20Thursday.epub) (1908) ★
 - W. H. Davies — [The Autobiography of a Super-Tramp](../books/D/Davies%2C%20W.%20H/The%20Autobiography%20of%20a%20Super-Tramp.epub) (1908) ★ — preface by Bernard Shaw
-- Kenneth Grahame — [The Wind in the Willows](../books/G/Grahame%2C%20Kenneth/The%20Wind%20in%20the%20Willows.epub) (1908) ★ — illustrated by Paul Bransom
 - William Hope Hodgson — [The House on the Borderland](../books/H/Hodgson%2C%20William%20Hope/The%20House%20on%20the%20Borderland.epub) (1908) ★
 - Henry James — [The Jolly Corner](../books/J/James%2C%20Henry/The%20Jolly%20Corner.epub) (1908) ★
 - Jack London — [The Iron Heel](../books/L/London%2C%20Jack/The%20Iron%20Heel.epub) (1908) ★
+- Maurice Maeterlinck — [The Blue Bird](../books/M/Maeterlinck%2C%20Maurice/The%20Blue%20Bird.epub) (1908) ★
 - L. M. Montgomery — [Anne of Green Gables](../books/M/Montgomery%2C%20L.%20M/Anne%20of%20Green%20Gables.epub) (1908) ★
 - Beatrix Potter — [The Tale of Jemima Puddle-Duck](../books/P/Potter%2C%20Beatrix/The%20Tale%20of%20Jemima%20Puddle-Duck.epub) (1908) ★
 - Henry Handel Richardson — [Maurice Guest](../books/R/Richardson%2C%20Henry%20Handel/Maurice%20Guest.epub) (1908) ★
 - Israel Zangwill — [The Melting-Pot](../books/Z/Zangwill%2C%20Israel/The%20Melting-Pot.epub) (1908) ★
 - G. K. Chesterton — [Tremendous Trifles](../books/C/Chesterton%2C%20G.%20K/Tremendous%20Trifles.epub) (1909) ★ — includes A Piece of Chalk
-- R. Austin Freeman — [John Thorndyke's Cases](../books/F/Freeman%2C%20R.%20Austin/John%20Thorndyke%27s%20Cases.epub) (1909) ★ — illustrated by H. M. Brock
 - Harley Granville-Barker — [Three Plays: The Marrying of Ann Leete, The Voysey Inheritance, Waste](../books/G/Granville-Barker%2C%20Harley/Three%20Plays%20-%20The%20Marrying%20of%20Ann%20Leete%2C%20The%20Voysey%20Inheritance%2C%20Waste.epub) (1909) ★
 - Lady Gregory — [Seven Short Plays](../books/G/Gregory%2C%20Lady/Seven%20Short%20Plays.epub) (1909) ★ — includes Spreading the News, The Rising of the Moon, The Workhouse Ward
 - Henry James — [Italian Hours](../books/J/James%2C%20Henry/Italian%20Hours.epub) (1909) ★
@@ -1118,7 +1381,6 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Stephen Leacock — [Nonsense Novels](../books/L/Leacock%2C%20Stephen/Nonsense%20Novels.epub) (1911) ★
 - John Muir — [My First Summer in the Sierra](../books/M/Muir%2C%20John/My%20First%20Summer%20in%20the%20Sierra.epub) (1911) ★
 - T. W. Rolleston — [Myths and Legends of the Celtic Race](../books/R/Rolleston%2C%20T.%20W/Myths%20and%20Legends%20of%20the%20Celtic%20Race.epub) (1911) ★
-- Saki — [The Chronicles of Clovis](../books/S/Saki/The%20Chronicles%20of%20Clovis.epub) (1911) ★ — includes Tobermory and Sredni Vashtar
 - Olive Schreiner — [Woman and Labour](../books/S/Schreiner%2C%20Olive/Woman%20and%20Labour.epub) (1911) ★
 - H. G. Wells — [The Country of the Blind, and Other Stories](../books/W/Wells%2C%20H.%20G/The%20Country%20of%20the%20Blind%2C%20and%20Other%20Stories.epub) (1911) ★ — Wells's own selection of 33 stories; includes The Door in the Wall and The Star
 - Edith Wharton — [Ethan Frome](../books/W/Wharton%2C%20Edith/Ethan%20Frome.epub) (1911) ★
@@ -1150,6 +1412,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Charles A. Beard — [An Economic Interpretation of the Constitution of the United States](../books/B/Beard%2C%20Charles%20A/An%20Economic%20Interpretation%20of%20the%20Constitution%20of%20the%20United%20States.epub) (1913) ★
 - Willa Cather — [O Pioneers!](../books/C/Cather%2C%20Willa/O%20Pioneers%21.epub) (1913) ★
 - Paul Laurence Dunbar — [Complete Poems](../books/D/Dunbar%2C%20Paul%20Laurence/Complete%20Poems.epub) (1913) ★ — introduction to Lyrics of Lowly Life by W. D. Howells
+- Sigmund Freud — [Totem and Taboo](../books/F/Freud%2C%20Sigmund/Totem%20and%20Taboo.epub) (1913) ★
 - Lady Gregory — [Our Irish Theatre](../books/G/Gregory%2C%20Lady/Our%20Irish%20Theatre.epub) (1913) ★
 - Henry James — [A Small Boy and Others](../books/J/James%2C%20Henry/A%20Small%20Boy%20and%20Others.epub) (1913) ★
 - D. H. Lawrence — [Sons and Lovers](../books/L/Lawrence%2C%20D.%20H/Sons%20and%20Lovers.epub) (1913) ★
@@ -1157,12 +1420,14 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Marie Belloc Lowndes — [The Lodger](../books/L/Lowndes%2C%20Marie%20Belloc/The%20Lodger.epub) (1913) ★
 - John Muir — [The Story of My Boyhood and Youth](../books/M/Muir%2C%20John/The%20Story%20of%20My%20Boyhood%20and%20Youth.epub) (1913) ★
 - Eleanor H. Porter — [Pollyanna](../books/P/Porter%2C%20Eleanor%20H/Pollyanna.epub) (1913) ★
+- Marcel Proust — [Swann's Way](../books/P/Proust%2C%20Marcel/Swann%27s%20Way.epub) (1913) ★ — In Search of Lost Time 1.
 - Theodore Roosevelt — [Theodore Roosevelt: An Autobiography](../books/R/Roosevelt%2C%20Theodore/Theodore%20Roosevelt%20-%20An%20Autobiography.epub) (1913) ★
 - Robert Falcon Scott — [Scott's Last Expedition: The Journals](../books/S/Scott%2C%20Robert%20Falcon/Scott%27s%20Last%20Expedition%20-%20The%20Journals.epub) (1913) ★ — Volume I, Scott's own journals complete; the scientific Volume II is not on PG
 - Bernard Shaw — [Pygmalion](../books/S/Shaw%2C%20Bernard/Pygmalion.epub) (1913) ★
 - Rabindranath Tagore — [Chitra](../books/T/Tagore%2C%20Rabindranath/Chitra.epub) (1913) ★ — author's own English version
 - Rabindranath Tagore — [Sadhana](../books/T/Tagore%2C%20Rabindranath/Sadhana.epub) (1913) ★ — lectures written in English
 - Rabindranath Tagore — [The Gardener](../books/T/Tagore%2C%20Rabindranath/The%20Gardener.epub) (1913) ★ — author's own English version
+- Miguel de Unamuno — [Tragic Sense of Life](../books/U/Unamuno%2C%20Miguel%20de/Tragic%20Sense%20of%20Life.epub) (1913) ★
 - Edith Wharton — [The Custom of the Country](../books/W/Wharton%2C%20Edith/The%20Custom%20of%20the%20Country.epub) (1913) ★
 - G. K. Chesterton — [The Wisdom of Father Brown](../books/C/Chesterton%2C%20G.%20K/The%20Wisdom%20of%20Father%20Brown.epub) (1914) ★
 - Theodore Dreiser — [The Titan](../books/D/Dreiser%2C%20Theodore/The%20Titan.epub) (1914) ★
@@ -1173,12 +1438,10 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Emmeline Pankhurst — [My Own Story](../books/P/Pankhurst%2C%20Emmeline/My%20Own%20Story.epub) (1914) ★
 - Saki — [Beasts and Super-Beasts](../books/S/Saki/Beasts%20and%20Super-Beasts.epub) (1914) ★ — includes The Open Window
 - Gertrude Stein — [Tender Buttons](../books/S/Stein%2C%20Gertrude/Tender%20Buttons.epub) (1914) ★
-- Rabindranath Tagore — [The Post Office](../books/T/Tagore%2C%20Rabindranath/The%20Post%20Office.epub) (1914) ★ — English version by Devabrata Mukerjea; preface by W. B. Yeats
 - Booth Tarkington — [Penrod](../books/T/Tarkington%2C%20Booth/Penrod.epub) (1914) ★
 - Edward Thomas — [In Pursuit of Spring](../books/T/Thomas%2C%20Edward/In%20Pursuit%20of%20Spring.epub) (1914) ★
 - Robert Tressell — [The Ragged Trousered Philanthropists](../books/T/Tressell%2C%20Robert/The%20Ragged%20Trousered%20Philanthropists.epub) (1914) ★
 - W. B. Yeats — [Responsibilities and Other Poems](../books/Y/Yeats%2C%20W.%20B/Responsibilities%20and%20Other%20Poems.epub) (1914) ★
-- Rupert Brooke — [Collected Poems](../books/B/Brooke%2C%20Rupert/Collected%20Poems.epub) (1915) ★ — introduction by George Edward Woodberry
 - John Buchan — [The Thirty-Nine Steps](../books/B/Buchan%2C%20John/The%20Thirty-Nine%20Steps.epub) (1915) ★
 - Willa Cather — [The Song of the Lark](../books/C/Cather%2C%20Willa/The%20Song%20of%20the%20Lark.epub) (1915) ★
 - Joseph Conrad — [Victory](../books/C/Conrad%2C%20Joseph/Victory.epub) (1915) ★
@@ -1192,6 +1455,7 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Rafael Sabatini — [The Sea-Hawk](../books/S/Sabatini%2C%20Rafael/The%20Sea-Hawk.epub) (1915) ★
 - Virginia Woolf — [The Voyage Out](../books/W/Woolf%2C%20Virginia/The%20Voyage%20Out.epub) (1915) ★
 - W. B. Yeats — [Reveries over Childhood and Youth](../books/Y/Yeats%2C%20W.%20B/Reveries%20over%20Childhood%20and%20Youth.epub) (1915) ★
+- Henri Barbusse — [Under Fire: The Story of a Squad](../books/B/Barbusse%2C%20Henri/Under%20Fire%20-%20The%20Story%20of%20a%20Squad.epub) (1916) ★
 - John Buchan — [Greenmantle](../books/B/Buchan%2C%20John/Greenmantle.epub) (1916) ★
 - John Dewey — [Democracy and Education](../books/D/Dewey%2C%20John/Democracy%20and%20Education.epub) (1916) ★
 - James Joyce — [A Portrait of the Artist as a Young Man](../books/J/Joyce%2C%20James/A%20Portrait%20of%20the%20Artist%20as%20a%20Young%20Man.epub) (1916) ★
@@ -1208,11 +1472,12 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Joseph Conrad — [The Shadow-Line](../books/C/Conrad%2C%20Joseph/The%20Shadow-Line.epub) (1917) ★
 - Norman Douglas — [South Wind](../books/D/Douglas%2C%20Norman/South%20Wind.epub) (1917) ★
 - Arthur Conan Doyle — [His Last Bow](../books/D/Doyle%2C%20Arthur%20Conan/His%20Last%20Bow.epub) (1917) ★
+- Sigmund Freud — [A General Introduction to Psychoanalysis (Hall)](../books/F/Freud%2C%20Sigmund/A%20General%20Introduction%20to%20Psychoanalysis%20%28Hall%29.epub) (1917) ★ — The Introductory Lectures in the first American translation.
 - Hamlin Garland — [A Son of the Middle Border](../books/G/Garland%2C%20Hamlin/A%20Son%20of%20the%20Middle%20Border.epub) (1917) ★
 - Ivor Gurney — [Severn and Somme](../books/G/Gurney%2C%20Ivor/Severn%20and%20Somme.epub) (1917) ★
+- Knut Hamsun — [Growth of the Soil](../books/H/Hamsun%2C%20Knut/Growth%20of%20the%20Soil.epub) (1917) ★
 - Thomas Hardy — [Moments of Vision](../books/H/Hardy%2C%20Thomas/Moments%20of%20Vision.epub) (1917) ★
 - Edna St. Vincent Millay — [Renascence, and Other Poems](../books/M/Millay%2C%20Edna%20St.%20Vincent/Renascence%2C%20and%20Other%20Poems.epub) (1917) ★
-- Padraic Pearse — [Collected Works: Plays, Stories, Poems](../books/P/Pearse%2C%20Padraic/Collected%20Works%20-%20Plays%2C%20Stories%2C%20Poems.epub) (1917) ★ — partly translated from Pearse's Irish by Joseph Campbell
 - Henry Handel Richardson — [Australia Felix](../books/R/Richardson%2C%20Henry%20Handel/Australia%20Felix.epub) (1917) ★ — first volume of The Fortunes of Richard Mahony; the later volumes are not on PG
 - Edward Thomas — [Poems](../books/T/Thomas%2C%20Edward/Poems.epub) (1917) ★
 - D'Arcy Wentworth Thompson — [On Growth and Form](../books/T/Thompson%2C%20D%27Arcy%20Wentworth/On%20Growth%20and%20Form.epub) (1917) ★
@@ -1229,8 +1494,8 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Sherwood Anderson — [Winesburg, Ohio](../books/A/Anderson%2C%20Sherwood/Winesburg%2C%20Ohio.epub) (1919) ★
 - W. N. P. Barbellion — [The Journal of a Disappointed Man](../books/B/Barbellion%2C%20W.%20N.%20P/The%20Journal%20of%20a%20Disappointed%20Man.epub) (1919) ★ — introduction by H. G. Wells
 - John Maynard Keynes — [The Economic Consequences of the Peace](../books/K/Keynes%2C%20John%20Maynard/The%20Economic%20Consequences%20of%20the%20Peace.epub) (1919) ★
-- Francis Ledwidge — [Complete Poems](../books/L/Ledwidge%2C%20Francis/Complete%20Poems.epub) (1919) ★ — introductions by Lord Dunsany
 - John McCrae — [In Flanders Fields, and Other Poems](../books/M/McCrae%2C%20John/In%20Flanders%20Fields%2C%20and%20Other%20Poems.epub) (1919) ★ — with a memoir by Sir Andrew Macphail
+- Marcel Proust — [Within a Budding Grove](../books/P/Proust%2C%20Marcel/Within%20a%20Budding%20Grove.epub) (1919) ★ — In Search of Lost Time 2.
 - John Reed — [Ten Days That Shook the World](../books/R/Reed%2C%20John/Ten%20Days%20That%20Shook%20the%20World.epub) (1919) ★
 - Ernest Shackleton — [South](../books/S/Shackleton%2C%20Ernest/South.epub) (1919) ★ — quoted in The Waste Land notes
 - Bernard Shaw — [Heartbreak House](../books/S/Shaw%2C%20Bernard/Heartbreak%20House.epub) (1919) ★
@@ -1251,15 +1516,13 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Edna St. Vincent Millay — [A Few Figs from Thistles](../books/M/Millay%2C%20Edna%20St.%20Vincent/A%20Few%20Figs%20from%20Thistles.epub) (1920) ★
 - Eugene O'Neill — [Beyond the Horizon](../books/O/O%27Neill%2C%20Eugene/Beyond%20the%20Horizon.epub) (1920) ★
 - E. Phillips Oppenheim — [The Great Impersonation](../books/O/Oppenheim%2C%20E.%20Phillips/The%20Great%20Impersonation.epub) (1920) ★
-- Wilfred Owen — [Poems](../books/O/Owen%2C%20Wilfred/Poems.epub) (1920) ★ — introduction by Siegfried Sassoon
+- Marcel Proust — [The Guermantes Way](../books/P/Proust%2C%20Marcel/The%20Guermantes%20Way.epub) (1920) ★ — In Search of Lost Time 3.
 - George Santayana — [Character and Opinion in the United States](../books/S/Santayana%2C%20George/Character%20and%20Opinion%20in%20the%20United%20States.epub) (1920) ★
 - James Stephens — [Irish Fairy Tales](../books/S/Stephens%2C%20James/Irish%20Fairy%20Tales.epub) (1920) ★ — illustrated by Arthur Rackham
 - Frederick Jackson Turner — [The Frontier in American History](../books/T/Turner%2C%20Frederick%20Jackson/The%20Frontier%20in%20American%20History.epub) (1920) ★ — includes The Significance of the Frontier in American History (1893)
-- H. G. Wells — [The Outline of History](../books/W/Wells%2C%20H.%20G/The%20Outline%20of%20History.epub) (1920) ★
 - Jessie L. Weston — [From Ritual to Romance](../books/W/Weston%2C%20Jessie%20L/From%20Ritual%20to%20Romance.epub) (1920) ★ — key source for The Waste Land
 - Edith Wharton — [The Age of Innocence](../books/W/Wharton%2C%20Edith/The%20Age%20of%20Innocence.epub) (1920) ★
 - Alfred North Whitehead — [The Concept of Nature](../books/W/Whitehead%2C%20Alfred%20North/The%20Concept%20of%20Nature.epub) (1920) ★
-- D. H. Lawrence — [Sea and Sardinia](../books/L/Lawrence%2C%20D.%20H/Sea%20and%20Sardinia.epub) (1921) ★ — illustrated in colour by Jan Juta
 - Edna St. Vincent Millay — [Second April](../books/M/Millay%2C%20Edna%20St.%20Vincent/Second%20April.epub) (1921) ★
 - Eugene O'Neill — [Anna Christie](../books/O/O%27Neill%2C%20Eugene/Anna%20Christie.epub) (1921) ★
 - Howard Pyle — [Howard Pyle's Book of Pirates](../books/P/Pyle%2C%20Howard/Howard%20Pyle%27s%20Book%20of%20Pirates.epub) (1921) ★ — illustrated by the author
@@ -1275,7 +1538,6 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - E. F. Benson — [Miss Mapp](../books/B/Benson%2C%20E.%20F/Miss%20Mapp.epub) (1922) ★ — Mapp and Lucia, 2
 - Willa Cather — [One of Ours](../books/C/Cather%2C%20Willa/One%20of%20Ours.epub) (1922) ★
 - John Dewey — [Human Nature and Conduct](../books/D/Dewey%2C%20John/Human%20Nature%20and%20Conduct.epub) (1922) ★
-- E. R. Eddison — [The Worm Ouroboros](../books/E/Eddison%2C%20E.%20R/The%20Worm%20Ouroboros.epub) (1922) ★ — illustrated by Keith Henderson
 - F. Scott Fitzgerald — [Tales of the Jazz Age](../books/F/Fitzgerald%2C%20F.%20Scott/Tales%20of%20the%20Jazz%20Age.epub) (1922) ★ — includes "The Diamond as Big as the Ritz" and "The Curious Case of Benjamin Button"
 - F. Scott Fitzgerald — [The Beautiful and Damned](../books/F/Fitzgerald%2C%20F.%20Scott/The%20Beautiful%20and%20Damned.epub) (1922) ★
 - James Elroy Flecker — [Hassan](../books/F/Flecker%2C%20James%20Elroy/Hassan.epub) (1922) ★
@@ -1290,7 +1552,6 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Hugh Lofting — [The Voyages of Doctor Dolittle](../books/L/Lofting%2C%20Hugh/The%20Voyages%20of%20Doctor%20Dolittle.epub) (1922) ★ — illustrated by the author
 - Bronislaw Malinowski — [Argonauts of the Western Pacific](../books/M/Malinowski%2C%20Bronislaw/Argonauts%20of%20the%20Western%20Pacific.epub) (1922) ★ — written in English; preface by J. G. Frazer
 - Katherine Mansfield — [The Garden Party, and Other Stories](../books/M/Mansfield%2C%20Katherine/The%20Garden%20Party%2C%20and%20Other%20Stories.epub) (1922) ★
-- Claude McKay — [Harlem Shadows](../books/M/McKay%2C%20Claude/Harlem%20Shadows.epub) (1922) ★
 - C. E. Montague — [Disenchantment](../books/M/Montague%2C%20C.%20E/Disenchantment.epub) (1922) ★
 - Eugene O'Neill — [The Hairy Ape](../books/O/O%27Neill%2C%20Eugene/The%20Hairy%20Ape.epub) (1922) ★
 - Isaac Rosenberg — [Poems](../books/R/Rosenberg%2C%20Isaac/Poems.epub) (1922) ★ — edited by Gordon Bottomley; memoir by Laurence Binyon
@@ -1315,7 +1576,6 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - Ford Madox Ford — [Some Do Not...](../books/F/Ford%2C%20Ford%20Madox/Some%20Do%20Not.epub) (1924) ★ — Parade's End, 1
 - Herman Melville — [Billy Budd, and Other Prose Pieces](../books/M/Melville%2C%20Herman/Billy%20Budd%2C%20and%20Other%20Prose%20Pieces.epub) (1924) ★ — the 1924 first-publication text, ed. Raymond Weaver
 - Mary Webb — [Precious Bane](../books/W/Webb%2C%20Mary/Precious%20Bane.epub) (1924) ★ — introduction by Stanley Baldwin
-- Edith Wharton — [The Old Maid (Old New York)](../books/W/Wharton%2C%20Edith/The%20Old%20Maid%20%28Old%20New%20York%29.epub) (1924) ★ — Old New York: the 'Fifties
 - Virginia Woolf — [Mr. Bennett and Mrs. Brown](../books/W/Woolf%2C%20Virginia/Mr.%20Bennett%20and%20Mrs.%20Brown.epub) (1924) ★
 - Willa Cather — [The Professor's House](../books/C/Cather%2C%20Willa/The%20Professor%27s%20House.epub) (1925) ★
 - G. K. Chesterton — [The Everlasting Man](../books/C/Chesterton%2C%20G.%20K/The%20Everlasting%20Man.epub) (1925) ★
@@ -1325,22 +1585,18 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - F. Scott Fitzgerald — [The Great Gatsby](../books/F/Fitzgerald%2C%20F.%20Scott/The%20Great%20Gatsby.epub) (1925) ★
 - Ford Madox Ford — [No More Parades](../books/F/Ford%2C%20Ford%20Madox/No%20More%20Parades.epub) (1925) ★ — Parade's End, 2 (volumes 3 and 4 are not on PG)
 - Ellen Glasgow — [Barren Ground](../books/G/Glasgow%2C%20Ellen/Barren%20Ground.epub) (1925) ★
-- DuBose Heyward — [Porgy](../books/H/Heyward%2C%20DuBose/Porgy.epub) (1925) ★ — source of Porgy and Bess
 - Sarah Orne Jewett — [The Best Stories of Sarah Orne Jewett, vol. 2](../books/J/Jewett%2C%20Sarah%20Orne/The%20Best%20Stories%20of%20Sarah%20Orne%20Jewett%20-%20Vol%202.epub) (1925) ★ — ed. Willa Cather; includes A White Heron
 - Sinclair Lewis — [Arrowsmith](../books/L/Lewis%2C%20Sinclair/Arrowsmith.epub) (1925) ★
 - Alfred North Whitehead — [Science and the Modern World](../books/W/Whitehead%2C%20Alfred%20North/Science%20and%20the%20Modern%20World.epub) (1925) ★
 - Virginia Woolf — [Mrs. Dalloway](../books/W/Woolf%2C%20Virginia/Mrs.%20Dalloway.epub) (1925) ★
 - Virginia Woolf — [The Common Reader](../books/W/Woolf%2C%20Virginia/The%20Common%20Reader.epub) (1925) ★
-- Hart Crane — [White Buildings](../books/C/Crane%2C%20Hart/White%20Buildings.epub) (1926) ★
 - Rudyard Kipling — [Debits and Credits](../books/K/Kipling%2C%20Rudyard/Debits%20and%20Credits.epub) (1926) ★ — Includes The Wish House and The Gardener
-- T. E. Lawrence — [Seven Pillars of Wisdom](../books/L/Lawrence%2C%20T.%20E/Seven%20Pillars%20of%20Wisdom.epub) (1926) ★ — illustrated; preface by A. W. Lawrence
 - E. F. Benson — [Lucia in London](../books/B/Benson%2C%20E.%20F/Lucia%20in%20London.epub) (1927) ★ — Mapp and Lucia, 3
 - Willa Cather — [Death Comes for the Archbishop](../books/C/Cather%2C%20Willa/Death%20Comes%20for%20the%20Archbishop.epub) (1927) ★
 - G. K. Chesterton — [The Secret of Father Brown](../books/C/Chesterton%2C%20G.%20K/The%20Secret%20of%20Father%20Brown.epub) (1927) ★
 - John Dewey — [The Public and Its Problems](../books/D/Dewey%2C%20John/The%20Public%20and%20Its%20Problems.epub) (1927) ★
 - Arthur Conan Doyle — [The Case-Book of Sherlock Holmes](../books/D/Doyle%2C%20Arthur%20Conan/The%20Case-Book%20of%20Sherlock%20Holmes.epub) (1927) ★
 - Sinclair Lewis — [Elmer Gantry](../books/L/Lewis%2C%20Sinclair/Elmer%20Gantry.epub) (1927) ★
-- H. P. Lovecraft — [The Colour Out of Space](../books/L/Lovecraft%2C%20H.%20P/The%20Colour%20Out%20of%20Space.epub) (1927) ★
 - Arthur Eddington — [The Nature of the Physical World](../books/E/Eddington%2C%20Arthur/The%20Nature%20of%20the%20Physical%20World.epub) (1928) ★
 - Wanda Gág — [Millions of Cats](../books/G/Gag%2C%20Wanda/Millions%20of%20Cats.epub) (1928) ★ — illustrated by the author
 - Radclyffe Hall — [The Well of Loneliness](../books/H/Hall%2C%20Radclyffe/The%20Well%20of%20Loneliness.epub) (1928) ★
@@ -1350,6 +1606,4 @@ The core canon (tier 1) in chronological order: the books everyone means by "the
 - H. P. Lovecraft — [The Dunwich Horror](../books/L/Lovecraft%2C%20H.%20P/The%20Dunwich%20Horror.epub) (1929) ★
 - Olaf Stapledon — [Last and First Men](../books/S/Stapledon%2C%20Olaf/Last%20and%20First%20Men.epub) (1930) ★
 - H. P. Lovecraft — [At the Mountains of Madness](../books/L/Lovecraft%2C%20H.%20P/At%20the%20Mountains%20of%20Madness.epub) (1936) ★
-- H. P. Lovecraft — [The Shadow over Innsmouth](../books/L/Lovecraft%2C%20H.%20P/The%20Shadow%20over%20Innsmouth.epub) (1936) ★
-- H. P. Lovecraft — [The Case of Charles Dexter Ward](../books/L/Lovecraft%2C%20H.%20P/The%20Case%20of%20Charles%20Dexter%20Ward.epub) (1941) ★
 

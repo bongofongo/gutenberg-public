@@ -1,6 +1,6 @@
 # Romantic Era (1790–1836)
 
-546 books. ★ marks the core canon (tier 1). Years are first publication.
+665 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Baillie, Joanna**
 
@@ -34,6 +34,29 @@
 - [The Works of Edmund Burke, vol. 5](../../books/B/Burke%2C%20Edmund/The%20Works%20of%20Edmund%20Burke%20-%20Vol%2005.epub) (1796) — includes A Letter to a Noble Lord and Letters on a Regicide Peace
 - [The Works of Edmund Burke, vol. 6](../../books/B/Burke%2C%20Edmund/The%20Works%20of%20Edmund%20Burke%20-%20Vol%2006.epub) (1797)
 - [The Works of Edmund Burke, vol. 7](../../books/B/Burke%2C%20Edmund/The%20Works%20of%20Edmund%20Burke%20-%20Vol%2007.epub) (1797)
+
+**Condorcet, Marquis de**
+
+- [On the Admission of Women to the Rights of Citizenship](../../books/C/Condorcet%2C%20Marquis%20de/On%20the%20Admission%20of%20Women%20to%20the%20Rights%20of%20Citizenship.epub) (1790)
+
+**Goethe, Johann Wolfgang von**
+
+- [Poems](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Poems.epub) (1790) ★
+- [Wilhelm Meister's Apprenticeship and Travels, vol. 1](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Wilhelm%20Meister%27s%20Apprenticeship%20and%20Travels%20-%20Vol%201.epub) (1796) ★
+- [Wilhelm Meister's Apprenticeship and Travels, vol. 2](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Wilhelm%20Meister%27s%20Apprenticeship%20and%20Travels%20-%20Vol%202.epub) (1796) ★
+- [Hermann and Dorothea](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Hermann%20and%20Dorothea.epub) (1797)
+- [Xenions](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Xenions.epub) (1797) — With Schiller; a selection.
+- [Faust, Part One](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Faust%2C%20Part%20One.epub) (1808) ★ — Part One only; verse translation in the original metres.
+- [Theory of Colours](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Theory%20of%20Colours.epub) (1810)
+- [Autobiography: Truth and Poetry from My Own Life](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Autobiography%20-%20Truth%20and%20Poetry%20from%20My%20Own%20Life.epub) (1811) ★
+- [Letters from Switzerland and Travels in Italy](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Letters%20from%20Switzerland%20and%20Travels%20in%20Italy.epub) (1816) — The Italian Journey.
+- [The Princess and the Tiger (Novelle)](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/The%20Princess%20and%20the%20Tiger%20%28Novelle%29.epub) (1828)
+- [Maxims and Reflections](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Maxims%20and%20Reflections.epub) (1833)
+
+**Kant, Immanuel**
+
+- [The Critique of Judgement](../../books/K/Kant%2C%20Immanuel/The%20Critique%20of%20Judgement.epub) (1790) ★
+- [The Metaphysical Elements of Ethics](../../books/K/Kant%2C%20Immanuel/The%20Metaphysical%20Elements%20of%20Ethics.epub) (1797)
 
 **Radcliffe, Ann**
 
@@ -72,6 +95,11 @@
 - [The Life of Samuel Johnson, vol. 5](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%205.epub) (1791) ★ — Hill's annotated Tour to the Hebrides and Johnson's Journey into North Wales
 - [The Life of Samuel Johnson, vol. 6](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%206.epub) (1791) ★ — addenda and index
 
+**Cao Xueqin**
+
+- [Hung Lou Meng, or The Dream of the Red Chamber, vol. 1](../../books/C/Cao%20Xueqin/Hung%20Lou%20Meng%2C%20or%20The%20Dream%20of%20the%20Red%20Chamber%20-%20Vol%201.epub) (1791) ★ — Chapters 1-56; all that Joly translated.
+- [Hung Lou Meng, or The Dream of the Red Chamber, vol. 2](../../books/C/Cao%20Xueqin/Hung%20Lou%20Meng%2C%20or%20The%20Dream%20of%20the%20Red%20Chamber%20-%20Vol%202.epub) (1791) ★ — Chapters 1-56; all that Joly translated.
+
 **D'Israeli, Isaac**
 
 - [Curiosities of Literature, vol. 1](../../books/D/D%27Israeli%2C%20Isaac/Curiosities%20of%20Literature%20-%20Vol%201.epub) (1791)
@@ -87,19 +115,16 @@
 - [Zoonomia, vol. 2](../../books/D/Darwin%2C%20Erasmus/Zoonomia%20-%20Vol%202.epub) (1796)
 - [The Temple of Nature](../../books/D/Darwin%2C%20Erasmus/The%20Temple%20of%20Nature.epub) (1803)
 
-**Franklin, Benjamin**
-
-- [The Autobiography of Benjamin Franklin](../../books/F/Franklin%2C%20Benjamin/The%20Autobiography%20of%20Benjamin%20Franklin.epub) (1791) ★ — ed. F. W. Pine; illustrated by E. Boyd Smith
-- [Complete Works in Philosophy, Politics, and Morals, vol. 1](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%201.epub) (1806)
-- [Complete Works in Philosophy, Politics, and Morals, vol. 2](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%202.epub) (1806)
-- [Complete Works in Philosophy, Politics, and Morals, vol. 3](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%203.epub) (1806)
-
 **Inchbald, Elizabeth**
 
 - [A Simple Story](../../books/I/Inchbald%2C%20Elizabeth/A%20Simple%20Story.epub) (1791) — introduction by Lytton Strachey
 - [Next Door Neighbours](../../books/I/Inchbald%2C%20Elizabeth/Next%20Door%20Neighbours.epub) (1791)
 - [Nature and Art](../../books/I/Inchbald%2C%20Elizabeth/Nature%20and%20Art.epub) (1796)
 - [Lovers' Vows](../../books/I/Inchbald%2C%20Elizabeth/Lovers%27%20Vows.epub) (1798) — the play rehearsed in Mansfield Park; adapted from Kotzebue
+
+**Klinger, Friedrich Maximilian**
+
+- [Faustus: His Life, Death, and Doom](../../books/K/Klinger%2C%20Friedrich%20Maximilian/Faustus%20-%20His%20Life%2C%20Death%2C%20and%20Doom.epub) (1791)
 
 **O'Keeffe, John**
 
@@ -113,6 +138,16 @@
 **Rowson, Susanna**
 
 - [Charlotte Temple](../../books/R/Rowson%2C%20Susanna/Charlotte%20Temple.epub) (1791)
+
+**Schiller, Friedrich**
+
+- [The History of the Thirty Years' War](../../books/S/Schiller%2C%20Friedrich/The%20History%20of%20the%20Thirty%20Years%27%20War.epub) (1791)
+- [The Death of Wallenstein](../../books/S/Schiller%2C%20Friedrich/The%20Death%20of%20Wallenstein.epub) (1799) ★
+- [The Piccolomini](../../books/S/Schiller%2C%20Friedrich/The%20Piccolomini.epub) (1799) ★
+- [Mary Stuart](../../books/S/Schiller%2C%20Friedrich/Mary%20Stuart.epub) (1800) ★
+- [The Maid of Orleans](../../books/S/Schiller%2C%20Friedrich/The%20Maid%20of%20Orleans.epub) (1801) ★
+- [Turandot](../../books/S/Schiller%2C%20Friedrich/Turandot.epub) (1802)
+- [Wilhelm Tell](../../books/S/Schiller%2C%20Friedrich/Wilhelm%20Tell.epub) (1804) ★
 
 **Aikin, John**
 
@@ -136,6 +171,15 @@
 - [Memoirs of Doctor Burney, vol. 2](../../books/B/Burney%2C%20Frances/Memoirs%20of%20Doctor%20Burney%20-%20Vol%202.epub) (1832)
 - [Memoirs of Doctor Burney, vol. 3](../../books/B/Burney%2C%20Frances/Memoirs%20of%20Doctor%20Burney%20-%20Vol%203.epub) (1832)
 
+**Jean Paul**
+
+- [The Invisible Lodge](../../books/J/Jean%20Paul/The%20Invisible%20Lodge.epub) (1793)
+- [Hesperus, vol. 1](../../books/J/Jean%20Paul/Hesperus%20-%20Vol%201.epub) (1795)
+- [Hesperus, vol. 2](../../books/J/Jean%20Paul/Hesperus%20-%20Vol%202.epub) (1795)
+- [Flower, Fruit, and Thorn Pieces (Siebenkäs)](../../books/J/Jean%20Paul/Flower%2C%20Fruit%2C%20and%20Thorn%20Pieces%20%28Siebenkas%29.epub) (1796)
+- [Titan, vol. 1](../../books/J/Jean%20Paul/Titan%20-%20Vol%201.epub) (1800)
+- [Titan, vol. 2](../../books/J/Jean%20Paul/Titan%20-%20Vol%202.epub) (1800)
+
 **Tench, Watkin**
 
 - [A Complete Account of the Settlement at Port Jackson](../../books/T/Tench%2C%20Watkin/A%20Complete%20Account%20of%20the%20Settlement%20at%20Port%20Jackson.epub) (1793) ★
@@ -154,17 +198,25 @@
 - [Thoughts on Man](../../books/G/Godwin%2C%20William/Thoughts%20on%20Man.epub) (1831)
 - [Lives of the Necromancers](../../books/G/Godwin%2C%20William/Lives%20of%20the%20Necromancers.epub) (1834)
 
+**Maistre, Xavier de**
+
+- [A Journey Round My Room](../../books/M/Maistre%2C%20Xavier%20de/A%20Journey%20Round%20My%20Room.epub) (1794)
+
 **Paley, William**
 
 - [Evidences of Christianity](../../books/P/Paley%2C%20William/Evidences%20of%20Christianity.epub) (1794)
 
+**Zschokke, Heinrich**
+
+- [The Bravo of Venice](../../books/Z/Zschokke%2C%20Heinrich/The%20Bravo%20of%20Venice.epub) (1794) — Freely adapted by M. G. Lewis.
+
+**Chamfort, Nicolas**
+
+- [The Cynic's Breviary: Maxims and Anecdotes](../../books/C/Chamfort%2C%20Nicolas/The%20Cynic%27s%20Breviary%20-%20Maxims%20and%20Anecdotes.epub) (1795) — A selection.
+
 **Fenwick, Eliza**
 
 - [Secresy; or, The Ruin on the Rock](../../books/F/Fenwick%2C%20Eliza/Secresy%3B%20or%2C%20The%20Ruin%20on%20the%20Rock.epub) (1795)
-
-**Hearne, Samuel**
-
-- [A Journey from Prince of Wales's Fort in Hudson's Bay to the Northern Ocean](../../books/H/Hearne%2C%20Samuel/A%20Journey%20from%20Prince%20of%20Wales%27s%20Fort%20in%20Hudson%27s%20Bay%20to%20the%20Northern%20Ocean.epub) (1795)
 
 **Hutton, James**
 
@@ -184,24 +236,6 @@
 
 - [Letters](../../books/B/Burns%2C%20Robert/Letters.epub) (1796)
 
-**Edgeworth, Maria**
-
-- [The Parent's Assistant](../../books/E/Edgeworth%2C%20Maria/The%20Parent%27s%20Assistant.epub) (1796) — stories for children; illustrated by Chris Hammond
-- [Practical Education, vol. 1](../../books/E/Edgeworth%2C%20Maria/Practical%20Education%20-%20Vol%201.epub) (1798) — with Richard Lovell Edgeworth
-- [Practical Education, vol. 2](../../books/E/Edgeworth%2C%20Maria/Practical%20Education%20-%20Vol%202.epub) (1798) — with Richard Lovell Edgeworth
-- [Castle Rackrent](../../books/E/Edgeworth%2C%20Maria/Castle%20Rackrent.epub) (1800) ★
-- [Belinda](../../books/E/Edgeworth%2C%20Maria/Belinda.epub) (1801) ★ — Tales and Novels, vol. 3
-- [Moral Tales](../../books/E/Edgeworth%2C%20Maria/Moral%20Tales.epub) (1801) — Tales and Novels, vol. 1
-- [Popular Tales](../../books/E/Edgeworth%2C%20Maria/Popular%20Tales.epub) (1804) — Tales and Novels, vol. 2
-- [Ennui, Essay on Irish Bulls, and Other Tales](../../books/E/Edgeworth%2C%20Maria/Ennui%2C%20Essay%20on%20Irish%20Bulls%2C%20and%20Other%20Tales.epub) (1809) — Tales and Novels, vol. 4; also Castle Rackrent, The Dun
-- [Manoeuvring, Almeria, and Vivian](../../books/E/Edgeworth%2C%20Maria/Manoeuvring%2C%20Almeria%2C%20and%20Vivian.epub) (1809) — Tales and Novels, vol. 5
-- [Madame de Fleury, Emilie de Coulanges, and The Modern Griselda](../../books/E/Edgeworth%2C%20Maria/Madame%20de%20Fleury%2C%20Emilie%20de%20Coulanges%2C%20and%20The%20Modern%20Griselda.epub) (1812) — Tales and Novels, vol. 6; also The Absentee
-- [The Absentee](../../books/E/Edgeworth%2C%20Maria/The%20Absentee.epub) (1812) ★
-- [Patronage, vol. 1](../../books/E/Edgeworth%2C%20Maria/Patronage%20-%20Vol%201.epub) (1814) — Tales and Novels, vol. 7
-- [Patronage, vol. 2](../../books/E/Edgeworth%2C%20Maria/Patronage%20-%20Vol%202.epub) (1814) — Tales and Novels, vol. 8; conclusion, with Comic Dramas and the novel Leonora
-- [Ormond, and Harrington](../../books/E/Edgeworth%2C%20Maria/Ormond%2C%20and%20Harrington.epub) (1817) — Tales and Novels, vol. 9; also Thoughts on Bores
-- [Helen](../../books/E/Edgeworth%2C%20Maria/Helen.epub) (1834) — Tales and Novels, vol. 10
-
 **Hays, Mary**
 
 - [Memoirs of Emma Courtney](../../books/H/Hays%2C%20Mary/Memoirs%20of%20Emma%20Courtney.epub) (1796)
@@ -215,15 +249,15 @@
 
 - [The Children of the Abbey](../../books/R/Roche%2C%20Regina%20Maria/The%20Children%20of%20the%20Abbey.epub) (1796) — mentioned in Emma
 
-**Stedman, John Gabriel**
-
-- [Narrative of a Five Years' Expedition against the Revolted Negroes of Surinam, vol. 1](../../books/S/Stedman%2C%20John%20Gabriel/Narrative%20of%20a%20Five%20Years%27%20Expedition%20against%20the%20Revolted%20Negroes%20of%20Surinam%20-%20Vol%201.epub) (1796) — plates by William Blake
-- [Narrative of a Five Years' Expedition against the Revolted Negroes of Surinam, vol. 2](../../books/S/Stedman%2C%20John%20Gabriel/Narrative%20of%20a%20Five%20Years%27%20Expedition%20against%20the%20Revolted%20Negroes%20of%20Surinam%20-%20Vol%202.epub) (1796) — plates by William Blake
-
 **Foster, Hannah Webster**
 
 - [The Coquette](../../books/F/Foster%2C%20Hannah%20Webster/The%20Coquette.epub) (1797)
 - [The Boarding School](../../books/F/Foster%2C%20Hannah%20Webster/The%20Boarding%20School.epub) (1798)
+
+**Gozzi, Carlo**
+
+- [The Memoirs of Count Carlo Gozzi, vol. 1](../../books/G/Gozzi%2C%20Carlo/The%20Memoirs%20of%20Count%20Carlo%20Gozzi%20-%20Vol%201.epub) (1797)
+- [The Memoirs of Count Carlo Gozzi, vol. 2](../../books/G/Gozzi%2C%20Carlo/The%20Memoirs%20of%20Count%20Carlo%20Gozzi%20-%20Vol%202.epub) (1797)
 
 **Robison, John**
 
@@ -275,6 +309,10 @@
 - [Jane Talbot](../../books/B/Brown%2C%20Charles%20Brockden/Jane%20Talbot.epub) (1801)
 - [Memoirs of Carwin the Biloquist](../../books/B/Brown%2C%20Charles%20Brockden/Memoirs%20of%20Carwin%20the%20Biloquist.epub) (1805) — unfinished prequel to Wieland
 
+**Casanova, Giacomo**
+
+- [The Memoirs of Jacques Casanova de Seingalt](../../books/C/Casanova%2C%20Giacomo/The%20Memoirs%20of%20Jacques%20Casanova%20de%20Seingalt.epub) (1798) ★ — Complete; written in French.
+
 **Coleridge, Samuel Taylor**
 
 - [The Rime of the Ancient Mariner](../../books/C/Coleridge%2C%20Samuel%20Taylor/The%20Rime%20of%20the%20Ancient%20Mariner.epub) (1798) ★
@@ -295,6 +333,23 @@
 **Dunlap, William**
 
 - [André](../../books/D/Dunlap%2C%20William/Andre.epub) (1798)
+
+**Edgeworth, Maria**
+
+- [Practical Education, vol. 1](../../books/E/Edgeworth%2C%20Maria/Practical%20Education%20-%20Vol%201.epub) (1798) — with Richard Lovell Edgeworth
+- [Practical Education, vol. 2](../../books/E/Edgeworth%2C%20Maria/Practical%20Education%20-%20Vol%202.epub) (1798) — with Richard Lovell Edgeworth
+- [Castle Rackrent](../../books/E/Edgeworth%2C%20Maria/Castle%20Rackrent.epub) (1800) ★
+- [Belinda](../../books/E/Edgeworth%2C%20Maria/Belinda.epub) (1801) ★ — Tales and Novels, vol. 3
+- [Moral Tales](../../books/E/Edgeworth%2C%20Maria/Moral%20Tales.epub) (1801) — Tales and Novels, vol. 1
+- [Popular Tales](../../books/E/Edgeworth%2C%20Maria/Popular%20Tales.epub) (1804) — Tales and Novels, vol. 2
+- [Ennui, Essay on Irish Bulls, and Other Tales](../../books/E/Edgeworth%2C%20Maria/Ennui%2C%20Essay%20on%20Irish%20Bulls%2C%20and%20Other%20Tales.epub) (1809) — Tales and Novels, vol. 4; also Castle Rackrent, The Dun
+- [Manoeuvring, Almeria, and Vivian](../../books/E/Edgeworth%2C%20Maria/Manoeuvring%2C%20Almeria%2C%20and%20Vivian.epub) (1809) — Tales and Novels, vol. 5
+- [Madame de Fleury, Emilie de Coulanges, and The Modern Griselda](../../books/E/Edgeworth%2C%20Maria/Madame%20de%20Fleury%2C%20Emilie%20de%20Coulanges%2C%20and%20The%20Modern%20Griselda.epub) (1812) — Tales and Novels, vol. 6; also The Absentee
+- [The Absentee](../../books/E/Edgeworth%2C%20Maria/The%20Absentee.epub) (1812) ★
+- [Patronage, vol. 1](../../books/E/Edgeworth%2C%20Maria/Patronage%20-%20Vol%201.epub) (1814) — Tales and Novels, vol. 7
+- [Patronage, vol. 2](../../books/E/Edgeworth%2C%20Maria/Patronage%20-%20Vol%202.epub) (1814) — Tales and Novels, vol. 8; conclusion, with Comic Dramas and the novel Leonora
+- [Ormond, and Harrington](../../books/E/Edgeworth%2C%20Maria/Ormond%2C%20and%20Harrington.epub) (1817) — Tales and Novels, vol. 9; also Thoughts on Bores
+- [Helen](../../books/E/Edgeworth%2C%20Maria/Helen.epub) (1834) — Tales and Novels, vol. 10
 
 **Jenner, Edward**
 
@@ -366,6 +421,10 @@
 
 - [The Sports and Pastimes of the People of England](../../books/S/Strutt%2C%20Joseph/The%20Sports%20and%20Pastimes%20of%20the%20People%20of%20England.epub) (1801) — illustrated; edited by William Hone
 
+**Novalis**
+
+- [Henry of Ofterdingen](../../books/N/Novalis/Henry%20of%20Ofterdingen.epub) (1802) ★
+
 **Scott, Walter**
 
 - [Minstrelsy of the Scottish Border, vol. 1](../../books/S/Scott%2C%20Walter/Minstrelsy%20of%20the%20Scottish%20Border%20-%20Vol%201.epub) (1802) — ballads collected and edited by Scott
@@ -427,6 +486,12 @@
 - [Fugitive Pieces](../../books/B/Byron%2C%20Lord/Fugitive%20Pieces.epub) (1806) — suppressed first collection
 - [Childe Harold's Pilgrimage](../../books/B/Byron%2C%20Lord/Childe%20Harold%27s%20Pilgrimage.epub) (1812) ★
 - [Don Juan](../../books/B/Byron%2C%20Lord/Don%20Juan.epub) (1819) ★
+
+**Franklin, Benjamin**
+
+- [Complete Works in Philosophy, Politics, and Morals, vol. 1](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%201.epub) (1806)
+- [Complete Works in Philosophy, Politics, and Morals, vol. 2](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%202.epub) (1806)
+- [Complete Works in Philosophy, Politics, and Morals, vol. 3](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%203.epub) (1806)
 
 **Lewis, Meriwether**
 
@@ -492,6 +557,10 @@
 
 - [Peter Plymley's Letters, and Selected Essays](../../books/S/Smith%2C%20Sydney/Peter%20Plymley%27s%20Letters%2C%20and%20Selected%20Essays.epub) (1807)
 
+**Staël, Madame de**
+
+- [Corinne; or, Italy](../../books/S/Stael%2C%20Madame%20de/Corinne%3B%20or%2C%20Italy.epub) (1807)
+
 **White, Henry Kirke**
 
 - [Poetical Works](../../books/W/White%2C%20Henry%20Kirke/Poetical%20Works.epub) (1807)
@@ -504,9 +573,17 @@
 
 - [The History of the Abolition of the African Slave-Trade](../../books/C/Clarkson%2C%20Thomas/The%20History%20of%20the%20Abolition%20of%20the%20African%20Slave-Trade.epub) (1808) — 1839 one-volume edition
 
+**Humboldt, Alexander von**
+
+- [Views of Nature](../../books/H/Humboldt%2C%20Alexander%20von/Views%20of%20Nature.epub) (1808)
+
 **Dibdin, Thomas Frognall**
 
 - [Bibliomania; or, Book-Madness](../../books/D/Dibdin%2C%20Thomas%20Frognall/Bibliomania%3B%20or%2C%20Book-Madness.epub) (1809)
+
+**Schlegel, August Wilhelm von**
+
+- [Lectures on Dramatic Art and Literature](../../books/S/Schlegel%2C%20August%20Wilhelm%20von/Lectures%20on%20Dramatic%20Art%20and%20Literature.epub) (1809)
 
 **Crabbe, George**
 
@@ -534,6 +611,11 @@
 
 - [Eighteen Hundred and Eleven](../../books/B/Barbauld%2C%20Anna%20Laetitia/Eighteen%20Hundred%20and%20Eleven.epub) (1812)
 
+**Grimm, Jacob and Wilhelm**
+
+- [Household Stories (Crane)](../../books/G/Grimm%2C%20Jacob%20and%20Wilhelm/Household%20Stories%20%28Crane%29.epub) (1812) — A selection, illustrated by Walter Crane.
+- [Household Tales (Hunt)](../../books/G/Grimm%2C%20Jacob%20and%20Wilhelm/Household%20Tales%20%28Hunt%29.epub) (1812) ★ — The complete collection.
+
 **Smith, Horace**
 
 - [Rejected Addresses](../../books/S/Smith%2C%20Horace/Rejected%20Addresses.epub) (1812) — parodies, with his brother James Smith
@@ -541,6 +623,10 @@
 **Wilson, John**
 
 - [The Isle of Palms, and Other Poems](../../books/W/Wilson%2C%20John/The%20Isle%20of%20Palms%2C%20and%20Other%20Poems.epub) (1812)
+
+**Wyss, Johann David**
+
+- [The Swiss Family Robinson](../../books/W/Wyss%2C%20Johann%20David/The%20Swiss%20Family%20Robinson.epub) (1812) ★ — The Kingston version.
 
 **Allston, Washington**
 
@@ -550,10 +636,29 @@
 
 - [The Heroine](../../books/B/Barrett%2C%20Eaton%20Stannard/The%20Heroine.epub) (1813) — Gothic parody admired by Jane Austen
 
+**Fouqué, Friedrich de la Motte**
+
+- [The Magic Ring, vol. 1](../../books/F/Fouque%2C%20Friedrich%20de%20la%20Motte/The%20Magic%20Ring%20-%20Vol%201.epub) (1813)
+- [The Magic Ring, vol. 2](../../books/F/Fouque%2C%20Friedrich%20de%20la%20Motte/The%20Magic%20Ring%20-%20Vol%202.epub) (1813)
+- [The Magic Ring, vol. 3](../../books/F/Fouque%2C%20Friedrich%20de%20la%20Motte/The%20Magic%20Ring%20-%20Vol%203.epub) (1813)
+
+**Chamisso, Adelbert von**
+
+- [Peter Schlemihl](../../books/C/Chamisso%2C%20Adelbert%20von/Peter%20Schlemihl.epub) (1814) ★
+
 **Flinders, Matthew**
 
 - [A Voyage to Terra Australis, vol. 1](../../books/F/Flinders%2C%20Matthew/A%20Voyage%20to%20Terra%20Australis%20-%20Vol%201.epub) (1814)
 - [A Voyage to Terra Australis, vol. 2](../../books/F/Flinders%2C%20Matthew/A%20Voyage%20to%20Terra%20Australis%20-%20Vol%202.epub) (1814)
+
+**Hoffmann, E. T. A.**
+
+- [The Devil's Elixir, vol. 1](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Devil%27s%20Elixir%20-%20Vol%201.epub) (1815)
+- [The Devil's Elixir, vol. 2](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Devil%27s%20Elixir%20-%20Vol%202.epub) (1815)
+- [Weird Tales, vol. 1](../../books/H/Hoffmann%2C%20E.%20T.%20A/Weird%20Tales%20-%20Vol%201.epub) (1817) ★
+- [Weird Tales, vol. 2](../../books/H/Hoffmann%2C%20E.%20T.%20A/Weird%20Tales%20-%20Vol%202.epub) (1817) ★
+- [The Serapion Brethren, vol. 1](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Serapion%20Brethren%20-%20Vol%201.epub) (1819) ★
+- [The Serapion Brethren, vol. 2](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Serapion%20Brethren%20-%20Vol%202.epub) (1819) ★
 
 **Galt, John**
 
@@ -587,11 +692,23 @@
 - [Liber Amoris](../../books/H/Hazlitt%2C%20William/Liber%20Amoris.epub) (1823)
 - [The Spirit of the Age](../../books/H/Hazlitt%2C%20William/The%20Spirit%20of%20the%20Age.epub) (1825) ★
 
+**Hegel, Georg Wilhelm Friedrich**
+
+- [Philosophy of Mind](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Philosophy%20of%20Mind.epub) (1817) ★
+- [The Logic of Hegel (Encyclopaedia Logic)](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Logic%20of%20Hegel%20%28Encyclopaedia%20Logic%29.epub) (1817) ★
+- [Lectures on the History of Philosophy, vol. 1](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Lectures%20on%20the%20History%20of%20Philosophy%20-%20Vol%201.epub) (1833)
+- [Lectures on the History of Philosophy, vol. 2](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Lectures%20on%20the%20History%20of%20Philosophy%20-%20Vol%202.epub) (1833)
+- [Lectures on the History of Philosophy, vol. 3](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Lectures%20on%20the%20History%20of%20Philosophy%20-%20Vol%203.epub) (1833)
+- [Introduction to the Philosophy of Fine Art (Bosanquet)](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Introduction%20to%20the%20Philosophy%20of%20Fine%20Art%20%28Bosanquet%29.epub) (1835) — The introduction only, in a second translation.
+- [The Philosophy of Fine Art, vol. 1](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Philosophy%20of%20Fine%20Art%20-%20Vol%201.epub) (1835)
+- [The Philosophy of Fine Art, vol. 2](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Philosophy%20of%20Fine%20Art%20-%20Vol%202.epub) (1835)
+- [The Philosophy of Fine Art, vol. 3](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Philosophy%20of%20Fine%20Art%20-%20Vol%203.epub) (1835)
+- [The Philosophy of Fine Art, vol. 4](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Philosophy%20of%20Fine%20Art%20-%20Vol%204.epub) (1835)
+
 **Keats, John**
 
 - [Poems (1817)](../../books/K/Keats%2C%20John/Poems%20%281817%29.epub) (1817) ★
 - [Endymion](../../books/K/Keats%2C%20John/Endymion.epub) (1818) ★
-- [Lamia, Isabella, The Eve of St. Agnes, and Other Poems](../../books/K/Keats%2C%20John/Lamia%2C%20Isabella%2C%20The%20Eve%20of%20St.%20Agnes%2C%20and%20Other%20Poems.epub) (1820) ★ — the 1820 volume, with the odes and Hyperion; annotated by M. Robertson
 
 **Kitchiner, William**
 
@@ -643,13 +760,13 @@
 - [The Private Memoirs and Confessions of a Justified Sinner](../../books/H/Hogg%2C%20James/The%20Private%20Memoirs%20and%20Confessions%20of%20a%20Justified%20Sinner.epub) (1824) ★
 - [The Shepherd's Calendar](../../books/H/Hogg%2C%20James/The%20Shepherd%27s%20Calendar.epub) (1829) — volume 1 only; volume 2 is not on PG
 
-**Sherwood, Mary Martha**
-
-- [The History of the Fairchild Family](../../books/S/Sherwood%2C%20Mary%20Martha/The%20History%20of%20the%20Fairchild%20Family.epub) (1818) — illustrated by Florence M. Rudland; ed. Mary E. Palgrave
-
 **Halleck, Fitz-Greene**
 
 - [Fanny, with Other Poems](../../books/H/Halleck%2C%20Fitz-Greene/Fanny%2C%20with%20Other%20Poems.epub) (1819)
+
+**Oehlenschläger, Adam**
+
+- [The Gods of the North](../../books/O/Oehlenschlager%2C%20Adam/The%20Gods%20of%20the%20North.epub) (1819)
 
 **Polidori, John William**
 
@@ -663,7 +780,6 @@
 
 - [Precaution](../../books/C/Cooper%2C%20James%20Fenimore/Precaution.epub) (1820)
 - [The Spy](../../books/C/Cooper%2C%20James%20Fenimore/The%20Spy.epub) (1821) ★
-- [Tales for Fifteen](../../books/C/Cooper%2C%20James%20Fenimore/Tales%20for%20Fifteen.epub) (1823)
 - [The Pioneers](../../books/C/Cooper%2C%20James%20Fenimore/The%20Pioneers.epub) (1823) ★ — Leatherstocking Tales 4 in story order
 - [The Pilot](../../books/C/Cooper%2C%20James%20Fenimore/The%20Pilot.epub) (1824)
 - [The Last of the Mohicans](../../books/C/Cooper%2C%20James%20Fenimore/The%20Last%20of%20the%20Mohicans.epub) (1826) ★ — Leatherstocking Tales 2 in story order
@@ -709,6 +825,10 @@
 
 - [Adonais](../../books/S/Shelley%2C%20Percy%20Bysshe/Adonais.epub) (1821) — annotated by W. M. Rossetti
 
+**Tieck, Ludwig**
+
+- [The Pictures; The Betrothing](../../books/T/Tieck%2C%20Ludwig/The%20Pictures%3B%20The%20Betrothing.epub) (1822)
+
 **Franklin, John**
 
 - [The Journey to the Polar Sea](../../books/F/Franklin%2C%20John/The%20Journey%20to%20the%20Polar%20Sea.epub) (1823)
@@ -737,6 +857,10 @@
 
 - [The Adventures of Hajji Baba of Ispahan](../../books/M/Morier%2C%20James/The%20Adventures%20of%20Hajji%20Baba%20of%20Ispahan.epub) (1824)
 
+**Brillat-Savarin, Jean Anthelme**
+
+- [The Physiology of Taste](../../books/B/Brillat-Savarin%2C%20Jean%20Anthelme/The%20Physiology%20of%20Taste.epub) (1825)
+
 **Carlyle, Thomas**
 
 - [The Life of Friedrich Schiller](../../books/C/Carlyle%2C%20Thomas/The%20Life%20of%20Friedrich%20Schiller.epub) (1825)
@@ -757,6 +881,10 @@
 - [The Every-Day Book and Table Book, vol. 2](../../books/H/Hone%2C%20William/The%20Every-Day%20Book%20and%20Table%20Book%20-%20Vol%202.epub) (1825)
 - [The Every-Day Book and Table Book, vol. 3](../../books/H/Hone%2C%20William/The%20Every-Day%20Book%20and%20Table%20Book%20-%20Vol%203.epub) (1825)
 
+**Tańska-Hoffmanowa, Klementyna**
+
+- [The Journal of Countess Françoise Krasinska](../../books/T/Tanska-Hoffmanowa%2C%20Klementyna/The%20Journal%20of%20Countess%20Francoise%20Krasinska.epub) (1825)
+
 **Waterton, Charles**
 
 - [Wanderings in South America](../../books/W/Waterton%2C%20Charles/Wanderings%20in%20South%20America.epub) (1825)
@@ -768,6 +896,11 @@
 **Wilson, Harriette**
 
 - [Memoirs](../../books/W/Wilson%2C%20Harriette/Memoirs.epub) (1825) — both volumes of the 1909 edition
+
+**Beethoven, Ludwig van**
+
+- [Beethoven's Letters, 1790-1826, vol. 1](../../books/B/Beethoven%2C%20Ludwig%20van/Beethoven%27s%20Letters%2C%201790-1826%20-%20Vol%201.epub) (1826)
+- [Beethoven's Letters, 1790-1826, vol. 2](../../books/B/Beethoven%2C%20Ludwig%20van/Beethoven%27s%20Letters%2C%201790-1826%20-%20Vol%202.epub) (1826)
 
 **Disraeli, Benjamin**
 
@@ -812,6 +945,11 @@
 - [The Constitutional History of England, vol. 2](../../books/H/Hallam%2C%20Henry/The%20Constitutional%20History%20of%20England%20-%20Vol%202.epub) (1827)
 - [The Constitutional History of England, vol. 3](../../books/H/Hallam%2C%20Henry/The%20Constitutional%20History%20of%20England%20-%20Vol%203.epub) (1827)
 
+**Heine, Heinrich**
+
+- [Poems and Ballads (Lazarus)](../../books/H/Heine%2C%20Heinrich/Poems%20and%20Ballads%20%28Lazarus%29.epub) (1827) — A selection.
+- [Poems, Complete (Bowring)](../../books/H/Heine%2C%20Heinrich/Poems%2C%20Complete%20%28Bowring%29.epub) (1827) ★
+
 **Keble, John**
 
 - [The Christian Year](../../books/K/Keble%2C%20John/The%20Christian%20Year.epub) (1827)
@@ -824,6 +962,10 @@
 **Loudon, Jane**
 
 - [The Mummy! A Tale of the Twenty-Second Century](../../books/L/Loudon%2C%20Jane/The%20Mummy%21%20A%20Tale%20of%20the%20Twenty-Second%20Century.epub) (1827) — early science fiction
+
+**Napoleon**
+
+- [Napoleon's Maxims of War](../../books/N/Napoleon/Napoleon%27s%20Maxims%20of%20War.epub) (1827)
 
 **Sedgwick, Catharine Maria**
 
@@ -852,6 +994,11 @@
 
 - [The Fairy Mythology](../../books/K/Keightley%2C%20Thomas/The%20Fairy%20Mythology.epub) (1828)
 
+**Mickiewicz, Adam**
+
+- [Konrad Wallenrod](../../books/M/Mickiewicz%2C%20Adam/Konrad%20Wallenrod.epub) (1828)
+- [Pan Tadeusz](../../books/M/Mickiewicz%2C%20Adam/Pan%20Tadeusz.epub) (1834) ★ — Prose translation.
+
 **Moir, David Macbeth**
 
 - [The Life of Mansie Wauch](../../books/M/Moir%2C%20David%20Macbeth/The%20Life%20of%20Mansie%20Wauch.epub) (1828) — illustrated by C. Martin Hardie
@@ -869,6 +1016,55 @@
 
 - [Rachel Dyer](../../books/N/Neal%2C%20John/Rachel%20Dyer.epub) (1828)
 
+**Balzac, Honoré de**
+
+- [The Chouans](../../books/B/Balzac%2C%20Honore%20de/The%20Chouans.epub) (1829)
+- [A Passion in the Desert](../../books/B/Balzac%2C%20Honore%20de/A%20Passion%20in%20the%20Desert.epub) (1830)
+- [A Second Home](../../books/B/Balzac%2C%20Honore%20de/A%20Second%20Home.epub) (1830)
+- [Adieu](../../books/B/Balzac%2C%20Honore%20de/Adieu.epub) (1830)
+- [An Episode under the Terror](../../books/B/Balzac%2C%20Honore%20de/An%20Episode%20under%20the%20Terror.epub) (1830)
+- [At the Sign of the Cat and Racket](../../books/B/Balzac%2C%20Honore%20de/At%20the%20Sign%20of%20the%20Cat%20and%20Racket.epub) (1830)
+- [Domestic Peace](../../books/B/Balzac%2C%20Honore%20de/Domestic%20Peace.epub) (1830)
+- [El Verdugo](../../books/B/Balzac%2C%20Honore%20de/El%20Verdugo.epub) (1830)
+- [Gobseck](../../books/B/Balzac%2C%20Honore%20de/Gobseck.epub) (1830)
+- [Sarrasine](../../books/B/Balzac%2C%20Honore%20de/Sarrasine.epub) (1830)
+- [Study of a Woman](../../books/B/Balzac%2C%20Honore%20de/Study%20of%20a%20Woman.epub) (1830)
+- [The Ball at Sceaux](../../books/B/Balzac%2C%20Honore%20de/The%20Ball%20at%20Sceaux.epub) (1830)
+- [Vendetta](../../books/B/Balzac%2C%20Honore%20de/Vendetta.epub) (1830)
+- [Christ in Flanders](../../books/B/Balzac%2C%20Honore%20de/Christ%20in%20Flanders.epub) (1831)
+- [Maître Cornélius](../../books/B/Balzac%2C%20Honore%20de/Maitre%20Cornelius.epub) (1831)
+- [The Hated Son](../../books/B/Balzac%2C%20Honore%20de/The%20Hated%20Son.epub) (1831)
+- [The Hidden Masterpiece](../../books/B/Balzac%2C%20Honore%20de/The%20Hidden%20Masterpiece.epub) (1831) — Le Chef-d'œuvre inconnu (The Unknown Masterpiece).
+- [The Magic Skin](../../books/B/Balzac%2C%20Honore%20de/The%20Magic%20Skin.epub) (1831) ★ — La Peau de chagrin (The Wild Ass's Skin).
+- [The Recruit](../../books/B/Balzac%2C%20Honore%20de/The%20Recruit.epub) (1831)
+- [The Red Inn](../../books/B/Balzac%2C%20Honore%20de/The%20Red%20Inn.epub) (1831)
+- [Colonel Chabert](../../books/B/Balzac%2C%20Honore%20de/Colonel%20Chabert.epub) (1832)
+- [La Grande Bretèche](../../books/B/Balzac%2C%20Honore%20de/La%20Grande%20Breteche.epub) (1832)
+- [La Grenadière](../../books/B/Balzac%2C%20Honore%20de/La%20Grenadiere.epub) (1832)
+- [Madame Firmiani](../../books/B/Balzac%2C%20Honore%20de/Madame%20Firmiani.epub) (1832)
+- [The Deserted Woman](../../books/B/Balzac%2C%20Honore%20de/The%20Deserted%20Woman.epub) (1832)
+- [The Message](../../books/B/Balzac%2C%20Honore%20de/The%20Message.epub) (1832)
+- [The Purse](../../books/B/Balzac%2C%20Honore%20de/The%20Purse.epub) (1832)
+- [The Vicar of Tours](../../books/B/Balzac%2C%20Honore%20de/The%20Vicar%20of%20Tours.epub) (1832)
+- [Eugénie Grandet](../../books/B/Balzac%2C%20Honore%20de/Eugenie%20Grandet.epub) (1833) ★
+- [Ferragus, Chief of the Dévorants](../../books/B/Balzac%2C%20Honore%20de/Ferragus%2C%20Chief%20of%20the%20Devorants.epub) (1833)
+- [The Country Doctor](../../books/B/Balzac%2C%20Honore%20de/The%20Country%20Doctor.epub) (1833)
+- [The Illustrious Gaudissart](../../books/B/Balzac%2C%20Honore%20de/The%20Illustrious%20Gaudissart.epub) (1833)
+- [A Drama on the Seashore](../../books/B/Balzac%2C%20Honore%20de/A%20Drama%20on%20the%20Seashore.epub) (1834)
+- [Juana](../../books/B/Balzac%2C%20Honore%20de/Juana.epub) (1834) — Les Marana.
+- [Seraphita](../../books/B/Balzac%2C%20Honore%20de/Seraphita.epub) (1834)
+- [The Alkahest](../../books/B/Balzac%2C%20Honore%20de/The%20Alkahest.epub) (1834) — La Recherche de l'absolu (The Quest of the Absolute).
+- [The Duchesse de Langeais](../../books/B/Balzac%2C%20Honore%20de/The%20Duchesse%20de%20Langeais.epub) (1834)
+- [Father Goriot](../../books/B/Balzac%2C%20Honore%20de/Father%20Goriot.epub) (1835) ★
+- [Melmoth Reconciled](../../books/B/Balzac%2C%20Honore%20de/Melmoth%20Reconciled.epub) (1835)
+- [The Girl with the Golden Eyes](../../books/B/Balzac%2C%20Honore%20de/The%20Girl%20with%20the%20Golden%20Eyes.epub) (1835)
+- [The Lily of the Valley](../../books/B/Balzac%2C%20Honore%20de/The%20Lily%20of%20the%20Valley.epub) (1835)
+- [The Marriage Contract](../../books/B/Balzac%2C%20Honore%20de/The%20Marriage%20Contract.epub) (1835)
+- [An Old Maid](../../books/B/Balzac%2C%20Honore%20de/An%20Old%20Maid.epub) (1836)
+- [Facino Cane](../../books/B/Balzac%2C%20Honore%20de/Facino%20Cane.epub) (1836)
+- [The Atheist's Mass](../../books/B/Balzac%2C%20Honore%20de/The%20Atheist%27s%20Mass.epub) (1836)
+- [The Commission in Lunacy](../../books/B/Balzac%2C%20Honore%20de/The%20Commission%20in%20Lunacy.epub) (1836)
+
 **Brontë, Charlotte**
 
 - [The Twelve Adventurers, and Other Stories](../../books/B/Bronte%2C%20Charlotte/The%20Twelve%20Adventurers%2C%20and%20Other%20Stories.epub) (1829) — juvenilia, c. 1829-1838
@@ -879,6 +1075,11 @@
 - [The American Frugal Housewife](../../books/C/Child%2C%20Lydia%20Maria/The%20American%20Frugal%20Housewife.epub) (1829)
 - [An Appeal in Favor of That Class of Americans Called Africans](../../books/C/Child%2C%20Lydia%20Maria/An%20Appeal%20in%20Favor%20of%20That%20Class%20of%20Americans%20Called%20Africans.epub) (1833)
 - [Philothea](../../books/C/Child%2C%20Lydia%20Maria/Philothea.epub) (1836)
+
+**Hugo, Victor**
+
+- [The Last Day of a Condemned Man (Under Sentence of Death)](../../books/H/Hugo%2C%20Victor/The%20Last%20Day%20of%20a%20Condemned%20Man%20%28Under%20Sentence%20of%20Death%29.epub) (1829)
+- [Notre-Dame de Paris](../../books/H/Hugo%2C%20Victor/Notre-Dame%20de%20Paris.epub) (1831) ★ — The Hunchback of Notre-Dame.
 
 **James, G. P. R.**
 
@@ -920,18 +1121,6 @@
 - [Reflections on the Decline of Science in England](../../books/B/Babbage%2C%20Charles/Reflections%20on%20the%20Decline%20of%20Science%20in%20England.epub) (1830)
 - [On the Economy of Machinery and Manufactures](../../books/B/Babbage%2C%20Charles/On%20the%20Economy%20of%20Machinery%20and%20Manufactures.epub) (1832)
 
-**Carleton, William**
-
-- [Traits and Stories of the Irish Peasantry, vol. 1](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%201.epub) (1830) ★ — Ned M'Keown and the fireside stories
-- [Traits and Stories of the Irish Peasantry, vol. 2](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%202.epub) (1830) ★ — The Station; The Party Fight and Funeral; The Lough Derg Pilgrim
-- [Traits and Stories of the Irish Peasantry, vol. 3](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%203.epub) (1830) ★ — The Hedge School; The Midnight Mass; The Donagh
-- [Traits and Stories of the Irish Peasantry, vol. 4](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%204.epub) (1830) ★ — Phil Purcel, the Pig-Driver; The Geography of an Irish Oath; The Lianhan Shee
-- [Traits and Stories of the Irish Peasantry, vol. 5](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%205.epub) (1830) ★ — Going to Maynooth
-- [Traits and Stories of the Irish Peasantry, vol. 6](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%206.epub) (1830) ★ — The Poor Scholar and other stories
-- [Traits and Stories of the Irish Peasantry, vol. 7](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%207.epub) (1830) ★ — Phelim O'Toole's Courtship and other stories
-- [The Dead Boxer](../../books/C/Carleton%2C%20William/The%20Dead%20Boxer.epub) (1833)
-- [Lha Dhu; or, The Dark Day](../../books/C/Carleton%2C%20William/Lha%20Dhu%3B%20or%2C%20The%20Dark%20Day.epub) (1834)
-
 **Herschel, John**
 
 - [Preliminary Discourse on the Study of Natural Philosophy](../../books/H/Herschel%2C%20John/Preliminary%20Discourse%20on%20the%20Study%20of%20Natural%20Philosophy.epub) (1830)
@@ -943,6 +1132,16 @@
 **Lyell, Charles**
 
 - [Principles of Geology](../../books/L/Lyell%2C%20Charles/Principles%20of%20Geology.epub) (1830) ★
+
+**Pushkin, Alexander**
+
+- [Poems](../../books/P/Pushkin%2C%20Alexander/Poems.epub) (1830)
+- [Boris Godunov](../../books/P/Pushkin%2C%20Alexander/Boris%20Godunov.epub) (1831)
+- [The Queen of Spades and Other Stories (Edwards)](../../books/P/Pushkin%2C%20Alexander/The%20Queen%20of%20Spades%20and%20Other%20Stories%20%28Edwards%29.epub) (1834)
+
+**Stendhal**
+
+- [The Red and the Black](../../books/S/Stendhal/The%20Red%20and%20the%20Black.epub) (1830) ★
 
 **Tanner, John**
 
@@ -964,9 +1163,9 @@
 
 - [The History of Mary Prince](../../books/P/Prince%2C%20Mary/The%20History%20of%20Mary%20Prince.epub) (1831) — first published life of a Black woman in Britain; born in Bermuda
 
-**Turner, Nat**
+**Said, Omar ibn**
 
-- [The Confessions of Nat Turner](../../books/T/Turner%2C%20Nat/The%20Confessions%20of%20Nat%20Turner.epub) (1831) — recorded by Thomas R. Gray
+- [The Life of Omar ibn Said](../../books/S/Said%2C%20Omar%20ibn/The%20Life%20of%20Omar%20ibn%20Said.epub) (1831)
 
 **Earle, Augustus**
 
@@ -975,6 +1174,11 @@
 **Garrison, William Lloyd**
 
 - [Thoughts on African Colonization](../../books/G/Garrison%2C%20William%20Lloyd/Thoughts%20on%20African%20Colonization.epub) (1832)
+
+**Gogol, Nikolai**
+
+- [Cossack Tales](../../books/G/Gogol%2C%20Nikolai/Cossack%20Tales.epub) (1832) — The Night of Christmas Eve and Taras Bulba, 1860 translation.
+- [The Inspector-General](../../books/G/Gogol%2C%20Nikolai/The%20Inspector-General.epub) (1836) ★
 
 **Hall, Mrs. S. C.**
 
@@ -996,9 +1200,17 @@
 - [Illustrations of Political Economy, vol. 8](../../books/M/Martineau%2C%20Harriet/Illustrations%20of%20Political%20Economy%20-%20Vol%208.epub) (1832)
 - [Illustrations of Political Economy, vol. 9](../../books/M/Martineau%2C%20Harriet/Illustrations%20of%20Political%20Economy%20-%20Vol%209.epub) (1832)
 
+**Pellico, Silvio**
+
+- [My Ten Years' Imprisonment](../../books/P/Pellico%2C%20Silvio/My%20Ten%20Years%27%20Imprisonment.epub) (1832)
+
 **Richardson, John**
 
 - [Wacousta](../../books/R/Richardson%2C%20John/Wacousta.epub) (1832) ★ — complete, all three volumes
+
+**Sand, George**
+
+- [Indiana](../../books/S/Sand%2C%20George/Indiana.epub) (1832)
 
 **Trollope, Frances**
 
@@ -1009,6 +1221,10 @@
 **Black Hawk**
 
 - [Autobiography of Black Hawk](../../books/B/Black%20Hawk/Autobiography%20of%20Black%20Hawk.epub) (1833)
+
+**Mérimée, Prosper**
+
+- [Short Stories](../../books/M/Merimee%2C%20Prosper/Short%20Stories.epub) (1833)
 
 **Scott, Michael**
 
@@ -1073,9 +1289,26 @@
 
 - [Horse-Shoe Robinson](../../books/K/Kennedy%2C%20John%20Pendleton/Horse-Shoe%20Robinson.epub) (1835)
 
+**Leopardi, Giacomo**
+
+- [The Poems of Leopardi](../../books/L/Leopardi%2C%20Giacomo/The%20Poems%20of%20Leopardi.epub) (1835) ★
+
 **Miller, Hugh**
 
 - [Scenes and Legends of the North of Scotland](../../books/M/Miller%2C%20Hugh/Scenes%20and%20Legends%20of%20the%20North%20of%20Scotland.epub) (1835)
+
+**Strauss, David Friedrich**
+
+- [The Life of Jesus Critically Examined](../../books/S/Strauss%2C%20David%20Friedrich/The%20Life%20of%20Jesus%20Critically%20Examined.epub) (1835)
+
+**Tocqueville, Alexis de**
+
+- [Democracy in America, vol. 1](../../books/T/Tocqueville%2C%20Alexis%20de/Democracy%20in%20America%20-%20Vol%201.epub) (1835) ★
+- [Democracy in America, vol. 2](../../books/T/Tocqueville%2C%20Alexis%20de/Democracy%20in%20America%20-%20Vol%202.epub) (1835) ★
+
+**Vigée Le Brun, Élisabeth**
+
+- [The Memoirs of Madame Vigée Lebrun](../../books/V/Vigee%20Le%20Brun%2C%20Elisabeth/The%20Memoirs%20of%20Madame%20Vigee%20Lebrun.epub) (1835)
 
 **Dickens, Charles**
 

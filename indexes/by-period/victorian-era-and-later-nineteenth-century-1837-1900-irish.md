@@ -1,23 +1,10 @@
 # Victorian Era & Later Nineteenth Century (1837–1900) — Irish
 
-208 books. ★ marks the core canon (tier 1). Years are first publication.
+191 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Ferguson, Samuel**
 
 - [Father Tom and the Pope](../../books/F/Ferguson%2C%20Samuel/Father%20Tom%20and%20the%20Pope.epub) (1838)
-
-**Carleton, William**
-
-- [Ellen Duncan; and The Proctor's Daughter](../../books/C/Carleton%2C%20William/Ellen%20Duncan%3B%20and%20The%20Proctor%27s%20Daughter.epub) (1839)
-- [Fardorougha the Miser](../../books/C/Carleton%2C%20William/Fardorougha%20the%20Miser.epub) (1839)
-- [Jane Sinclair; or, The Fawn of Springvale](../../books/C/Carleton%2C%20William/Jane%20Sinclair%3B%20or%2C%20The%20Fawn%20of%20Springvale.epub) (1841)
-- [Valentine M'Clutchy, the Irish Agent](../../books/C/Carleton%2C%20William/Valentine%20M%27Clutchy%2C%20the%20Irish%20Agent.epub) (1845)
-- [The Black Prophet](../../books/C/Carleton%2C%20William/The%20Black%20Prophet.epub) (1847) ★
-- [The Emigrants of Ahadarra](../../books/C/Carleton%2C%20William/The%20Emigrants%20of%20Ahadarra.epub) (1848)
-- [The Tithe-Proctor](../../books/C/Carleton%2C%20William/The%20Tithe-Proctor.epub) (1849)
-- [Willy Reilly](../../books/C/Carleton%2C%20William/Willy%20Reilly.epub) (1855)
-- [The Black Baronet](../../books/C/Carleton%2C%20William/The%20Black%20Baronet.epub) (1858)
-- [The Evil Eye; or, The Black Spectre](../../books/C/Carleton%2C%20William/The%20Evil%20Eye%3B%20or%2C%20The%20Black%20Spectre.epub) (1860)
 
 **Lever, Charles**
 
@@ -100,7 +87,6 @@
 **Reid, Mayne**
 
 - [The Rifle Rangers](../../books/R/Reid%2C%20Mayne/The%20Rifle%20Rangers.epub) (1850)
-- [The Scalp Hunters](../../books/R/Reid%2C%20Mayne/The%20Scalp%20Hunters.epub) (1851)
 - [The Boy Hunters](../../books/R/Reid%2C%20Mayne/The%20Boy%20Hunters.epub) (1853)
 - [The Quadroon](../../books/R/Reid%2C%20Mayne/The%20Quadroon.epub) (1856) — basis of Boucicault's The Octoroon
 - [Osceola the Seminole](../../books/R/Reid%2C%20Mayne/Osceola%20the%20Seminole.epub) (1858)
@@ -113,10 +99,6 @@
 **Kavanagh, Julia**
 
 - [Rachel Gray](../../books/K/Kavanagh%2C%20Julia/Rachel%20Gray.epub) (1856)
-
-**Browne, Frances**
-
-- [Granny's Wonderful Chair](../../books/B/Browne%2C%20Frances/Granny%27s%20Wonderful%20Chair.epub) (1857) — illustrated by Dora Curtis
 
 **de Vere, Aubrey**
 
@@ -250,28 +232,10 @@
 **Meade, L. T.**
 
 - [A World of Girls](../../books/M/Meade%2C%20L.%20T/A%20World%20of%20Girls.epub) (1886)
-- [A Master of Mysteries](../../books/M/Meade%2C%20L.%20T/A%20Master%20of%20Mysteries.epub) (1898) — with Robert Eustace
 
 **Mulholland, Rosa**
 
 - [The Late Miss Hollingford](../../books/M/Mulholland%2C%20Rosa/The%20Late%20Miss%20Hollingford.epub) (1886)
-
-**Yeats, W. B.**
-
-- [Mosada: A Dramatic Poem](../../books/Y/Yeats%2C%20W.%20B/Mosada%20-%20A%20Dramatic%20Poem.epub) (1886)
-- [John Sherman; and Dhoya](../../books/Y/Yeats%2C%20W.%20B/John%20Sherman%3B%20and%20Dhoya.epub) (1891)
-- [The Countess Cathleen](../../books/Y/Yeats%2C%20W.%20B/The%20Countess%20Cathleen.epub) (1892) — revised 1912 text
-- [The Celtic Twilight](../../books/Y/Yeats%2C%20W.%20B/The%20Celtic%20Twilight.epub) (1893) ★
-- [The Land of Heart's Desire](../../books/Y/Yeats%2C%20W.%20B/The%20Land%20of%20Heart%27s%20Desire.epub) (1894) — revised 1912 text
-- [Poems](../../books/Y/Yeats%2C%20W.%20B/Poems.epub) (1895) ★ — The Rose, Crossways, The Wanderings of Usheen, The Countess Cathleen, The Land of Heart's Desire; revised text with notes
-- [Rosa Alchemica](../../books/Y/Yeats%2C%20W.%20B/Rosa%20Alchemica.epub) (1897)
-- [The Secret Rose](../../books/Y/Yeats%2C%20W.%20B/The%20Secret%20Rose.epub) (1897)
-- [The Tables of the Law; and The Adoration of the Magi](../../books/Y/Yeats%2C%20W.%20B/The%20Tables%20of%20the%20Law%3B%20and%20The%20Adoration%20of%20the%20Magi.epub) (1897)
-- [The Wind Among the Reeds](../../books/Y/Yeats%2C%20W.%20B/The%20Wind%20Among%20the%20Reeds.epub) (1899) ★
-
-**Allingham, William**
-
-- [Rhymes for the Young Folk](../../books/A/Allingham%2C%20William/Rhymes%20for%20the%20Young%20Folk.epub) (1887) — illustrated by Helen Allingham and others
 
 **Lawless, Emily**
 
@@ -283,7 +247,6 @@
 - [An Irish Cousin, vol. 1](../../books/S/Somerville%20and%20Ross/An%20Irish%20Cousin%20-%20Vol%201.epub) (1889) — E. Œ. Somerville and Martin Ross
 - [An Irish Cousin, vol. 2](../../books/S/Somerville%20and%20Ross/An%20Irish%20Cousin%20-%20Vol%202.epub) (1889) — E. Œ. Somerville and Martin Ross
 - [In the Vine Country](../../books/S/Somerville%20and%20Ross/In%20the%20Vine%20Country.epub) (1893) — E. Œ. Somerville and Martin Ross
-- [Through Connemara in a Governess Cart](../../books/S/Somerville%20and%20Ross/Through%20Connemara%20in%20a%20Governess%20Cart.epub) (1893) — E. Œ. Somerville and Martin Ross
 - [The Real Charlotte](../../books/S/Somerville%20and%20Ross/The%20Real%20Charlotte.epub) (1894) ★ — E. Œ. Somerville and Martin Ross
 - [Beggars on Horseback: A Riding Tour in North Wales](../../books/S/Somerville%20and%20Ross/Beggars%20on%20Horseback%20-%20A%20Riding%20Tour%20in%20North%20Wales.epub) (1895) — E. Œ. Somerville and Martin Ross
 - [The Silver Fox](../../books/S/Somerville%20and%20Ross/The%20Silver%20Fox.epub) (1897) — E. Œ. Somerville and Martin Ross
@@ -293,14 +256,22 @@
 
 - [Myths and Folk-Lore of Ireland](../../books/C/Curtin%2C%20Jeremiah/Myths%20and%20Folk-Lore%20of%20Ireland.epub) (1890) — Irish-American collector
 
-**Leamy, Edmund**
-
-- [The Golden Spears and Other Fairy Tales](../../books/L/Leamy%2C%20Edmund/The%20Golden%20Spears%20and%20Other%20Fairy%20Tales.epub) (1890)
-
 **Stoker, Bram**
 
 - [The Snake's Pass](../../books/S/Stoker%2C%20Bram/The%20Snake%27s%20Pass.epub) (1890)
 - [Dracula](../../books/S/Stoker%2C%20Bram/Dracula.epub) (1897) ★
+
+**Yeats, W. B.**
+
+- [John Sherman; and Dhoya](../../books/Y/Yeats%2C%20W.%20B/John%20Sherman%3B%20and%20Dhoya.epub) (1891)
+- [The Countess Cathleen](../../books/Y/Yeats%2C%20W.%20B/The%20Countess%20Cathleen.epub) (1892) — revised 1912 text
+- [The Celtic Twilight](../../books/Y/Yeats%2C%20W.%20B/The%20Celtic%20Twilight.epub) (1893) ★
+- [The Land of Heart's Desire](../../books/Y/Yeats%2C%20W.%20B/The%20Land%20of%20Heart%27s%20Desire.epub) (1894) — revised 1912 text
+- [Poems](../../books/Y/Yeats%2C%20W.%20B/Poems.epub) (1895) ★ — The Rose, Crossways, The Wanderings of Usheen, The Countess Cathleen, The Land of Heart's Desire; revised text with notes
+- [Rosa Alchemica](../../books/Y/Yeats%2C%20W.%20B/Rosa%20Alchemica.epub) (1897)
+- [The Secret Rose](../../books/Y/Yeats%2C%20W.%20B/The%20Secret%20Rose.epub) (1897)
+- [The Tables of the Law; and The Adoration of the Magi](../../books/Y/Yeats%2C%20W.%20B/The%20Tables%20of%20the%20Law%3B%20and%20The%20Adoration%20of%20the%20Magi.epub) (1897)
+- [The Wind Among the Reeds](../../books/Y/Yeats%2C%20W.%20B/The%20Wind%20Among%20the%20Reeds.epub) (1899) ★
 
 **Barlow, Jane**
 

@@ -1,8 +1,8 @@
 # Scottish classics
 
-Writing by Scots from Hume and Burns to MacDiarmid, strong on ballads, history, the uncanny and adventure. Some of it uses Scots dialect. (1 of the 29 titles on the full list are not in this edition.)
+Writing by Scots from Hume and Burns to MacDiarmid, strong on ballads, history, the uncanny and adventure. Some of it uses Scots dialect. (2 of the 29 titles on the full list are not in this edition.)
 
-28 books, 18 MB. Fetch just these with `./library get scottish-classics`.
+27 books, 17 MB. Fetch just these with `./library get scottish-classics`.
 
 - David Hume — [An Enquiry Concerning Human Understanding](../../books/H/Hume%2C%20David/An%20Enquiry%20Concerning%20Human%20Understanding.epub) (1748) — Hume's short, readable case that we never observe causes, only habits; includes the essay on miracles.
 - Tobias Smollett — [Humphry Clinker](../../books/S/Smollett%2C%20Tobias/Humphry%20Clinker.epub) (1771) — A bad-tempered Welsh squire tours Britain with his family; the best parts are in Smollett's Scotland.
@@ -19,7 +19,6 @@ Writing by Scots from Hume and Burns to MacDiarmid, strong on ballads, history, 
 - George MacDonald — [Phantastes](../../books/M/MacDonald%2C%20George/Phantastes.epub) (1858) — A young man wakes in fairyland; the book that C. S. Lewis said baptised his imagination.
 - George MacDonald — [The Princess and the Goblin](../../books/M/MacDonald%2C%20George/The%20Princess%20and%20the%20Goblin.epub) (1872) — A princess, a miner's boy and goblins under the mountain; a children's fantasy with real menace.
 - Margaret Oliphant — [A Beleaguered City](../../books/O/Oliphant%2C%20Margaret/A%20Beleaguered%20City.epub) (1880) — The dead drive the living out of a French town; a short, serious ghost story.
-- Robert Louis Stevenson — [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) — Jim Hawkins, Long John Silver and a map; quick, dangerous and well made.
 - Robert Louis Stevenson — [Kidnapped](../../books/S/Stevenson%2C%20Robert%20Louis/Kidnapped.epub) (1886) — A cheated heir and a Jacobite rebel run for their lives across the Highlands.
 - Robert Louis Stevenson — [The Strange Case of Dr. Jekyll and Mr. Hyde](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Strange%20Case%20of%20Dr.%20Jekyll%20and%20Mr.%20Hyde.epub) (1886) — A respectable doctor finds a way to separate out his worse self.
 - Robert Louis Stevenson — [The Merry Men, and Other Tales](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Merry%20Men%2C%20and%20Other%20Tales.epub) (1887) — Read Thrawn Janet, a horror story in Scots, and Markheim, about a murderer on Christmas Day.

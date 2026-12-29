@@ -37,24 +37,15 @@
 - [The Skipper's Wooing and The Brown Man's Servant](../../books/J/Jacobs%2C%20W.%20W/The%20Skipper%27s%20Wooing%20and%20The%20Brown%20Man%27s%20Servant.epub) (1897)
 - [Sea Urchins](../../books/J/Jacobs%2C%20W.%20W/Sea%20Urchins.epub) (1898)
 - [A Master of Craft](../../books/J/Jacobs%2C%20W.%20W/A%20Master%20of%20Craft.epub) (1900)
-- [Light Freights](../../books/J/Jacobs%2C%20W.%20W/Light%20Freights.epub) (1901)
-- [At Sunwich Port](../../books/J/Jacobs%2C%20W.%20W/At%20Sunwich%20Port.epub) (1902)
-- [The Lady of the Barge](../../books/J/Jacobs%2C%20W.%20W/The%20Lady%20of%20the%20Barge.epub) (1902) ★ — includes The Monkey's Paw
-- [Odd Craft](../../books/J/Jacobs%2C%20W.%20W/Odd%20Craft.epub) (1903)
-- [Dialstone Lane](../../books/J/Jacobs%2C%20W.%20W/Dialstone%20Lane.epub) (1904)
-- [Captains All](../../books/J/Jacobs%2C%20W.%20W/Captains%20All.epub) (1905)
-- [Short Cruises](../../books/J/Jacobs%2C%20W.%20W/Short%20Cruises.epub) (1907)
-- [Salthaven](../../books/J/Jacobs%2C%20W.%20W/Salthaven.epub) (1908)
-- [Sailors' Knots](../../books/J/Jacobs%2C%20W.%20W/Sailors%27%20Knots.epub) (1909) — includes The Toll-House
-- [Ship's Company](../../books/J/Jacobs%2C%20W.%20W/Ship%27s%20Company.epub) (1911)
-- [Night Watches](../../books/J/Jacobs%2C%20W.%20W/Night%20Watches.epub) (1914)
-- [Deep Waters](../../books/J/Jacobs%2C%20W.%20W/Deep%20Waters.epub) (1919)
-- [Sea Whispers](../../books/J/Jacobs%2C%20W.%20W/Sea%20Whispers.epub) (1926)
+
+## Jacobsen, Jens Peter (1847–1885)
+
+- [Marie Grubbe](../../books/J/Jacobsen%2C%20Jens%20Peter/Marie%20Grubbe.epub) (1876) ★
+- [Niels Lyhne](../../books/J/Jacobsen%2C%20Jens%20Peter/Niels%20Lyhne.epub) (1880) ★
 
 ## James I, King (1566–1625)
 
 - [Daemonologie](../../books/J/James%20I%2C%20King/Daemonologie.epub) (1597)
-- [A Counterblaste to Tobacco](../../books/J/James%20I%2C%20King/A%20Counterblaste%20to%20Tobacco.epub) (1604)
 
 ## James, G. P. R. (-1860)
 
@@ -69,7 +60,6 @@
 
 ## James, Henry (1843–1916)
 
-- [A Landscape Painter and Other Tales](../../books/J/James%2C%20Henry/A%20Landscape%20Painter%20and%20Other%20Tales.epub) (1866) — early tales
 - [Gabrielle de Bergerac](../../books/J/James%2C%20Henry/Gabrielle%20de%20Bergerac.epub) (1869)
 - [A Passionate Pilgrim](../../books/J/James%2C%20Henry/A%20Passionate%20Pilgrim.epub) (1871)
 - [Watch and Ward](../../books/J/James%2C%20Henry/Watch%20and%20Ward.epub) (1871)
@@ -131,20 +121,13 @@
 - [English Hours](../../books/J/James%2C%20Henry/English%20Hours.epub) (1905) — illustrated by Joseph Pennell
 - [The American Scene](../../books/J/James%2C%20Henry/The%20American%20Scene.epub) (1907) ★
 - [The Jolly Corner](../../books/J/James%2C%20Henry/The%20Jolly%20Corner.epub) (1908) ★
-- [Views and Reviews](../../books/J/James%2C%20Henry/Views%20and%20Reviews.epub) (1908)
 - [Italian Hours](../../books/J/James%2C%20Henry/Italian%20Hours.epub) (1909) ★
 - [The Finer Grain](../../books/J/James%2C%20Henry/The%20Finer%20Grain.epub) (1910)
 - [The Outcry](../../books/J/James%2C%20Henry/The%20Outcry.epub) (1911)
 - [A Small Boy and Others](../../books/J/James%2C%20Henry/A%20Small%20Boy%20and%20Others.epub) (1913) ★
 - [Notes of a Son and Brother](../../books/J/James%2C%20Henry/Notes%20of%20a%20Son%20and%20Brother.epub) (1914) ★
 - [Notes on Novelists](../../books/J/James%2C%20Henry/Notes%20on%20Novelists.epub) (1914)
-- [The Ivory Tower](../../books/J/James%2C%20Henry/The%20Ivory%20Tower.epub) (1917) — unfinished; with James's notes
-- [The Middle Years (Autobiography)](../../books/J/James%2C%20Henry/The%20Middle%20Years%20%28Autobiography%29.epub) (1917)
-- [The Sense of the Past](../../books/J/James%2C%20Henry/The%20Sense%20of%20the%20Past.epub) (1917) — unfinished; with James's notes
 - [Within the Rim and Other Essays](../../books/J/James%2C%20Henry/Within%20the%20Rim%20and%20Other%20Essays.epub) (1918)
-- [The Letters of Henry James, vol. 1](../../books/J/James%2C%20Henry/The%20Letters%20of%20Henry%20James%20-%20Vol%201.epub) (1920) — ed. Percy Lubbock
-- [The Letters of Henry James, vol. 2](../../books/J/James%2C%20Henry/The%20Letters%20of%20Henry%20James%20-%20Vol%202.epub) (1920) — ed. Percy Lubbock
-- [A Most Unholy Trade](../../books/J/James%2C%20Henry/A%20Most%20Unholy%20Trade.epub) (1923) — letters on the drama
 
 ## James, M. R. (1862–1936)
 
@@ -172,7 +155,6 @@
 - [A Pluralistic Universe](../../books/J/James%2C%20William/A%20Pluralistic%20Universe.epub) (1909)
 - [The Meaning of Truth](../../books/J/James%2C%20William/The%20Meaning%20of%20Truth.epub) (1909)
 - [Memories and Studies](../../books/J/James%2C%20William/Memories%20and%20Studies.epub) (1911) — includes The Moral Equivalent of War
-- [Essays in Radical Empiricism](../../books/J/James%2C%20William/Essays%20in%20Radical%20Empiricism.epub) (1912)
 - [The Letters of William James, vol. 1](../../books/J/James%2C%20William/The%20Letters%20of%20William%20James%20-%20Vol%201.epub) (1920)
 - [The Letters of William James, vol. 2](../../books/J/James%2C%20William/The%20Letters%20of%20William%20James%20-%20Vol%202.epub) (1920)
 
@@ -186,6 +168,15 @@
 - [Sacred and Legendary Art, vol. 1](../../books/J/Jameson%2C%20Anna/Sacred%20and%20Legendary%20Art%20-%20Vol%201.epub) (1848) — PG has volume 1 only
 - [Legends of the Madonna](../../books/J/Jameson%2C%20Anna/Legends%20of%20the%20Madonna.epub) (1852)
 - [A Commonplace Book of Thoughts, Memories, and Fancies](../../books/J/Jameson%2C%20Anna/A%20Commonplace%20Book%20of%20Thoughts%2C%20Memories%2C%20and%20Fancies.epub) (1854)
+
+## Jean Paul (1763–1825)
+
+- [The Invisible Lodge](../../books/J/Jean%20Paul/The%20Invisible%20Lodge.epub) (1793)
+- [Hesperus, vol. 1](../../books/J/Jean%20Paul/Hesperus%20-%20Vol%201.epub) (1795)
+- [Hesperus, vol. 2](../../books/J/Jean%20Paul/Hesperus%20-%20Vol%202.epub) (1795)
+- [Flower, Fruit, and Thorn Pieces (Siebenkäs)](../../books/J/Jean%20Paul/Flower%2C%20Fruit%2C%20and%20Thorn%20Pieces%20%28Siebenkas%29.epub) (1796)
+- [Titan, vol. 1](../../books/J/Jean%20Paul/Titan%20-%20Vol%201.epub) (1800)
+- [Titan, vol. 2](../../books/J/Jean%20Paul/Titan%20-%20Vol%202.epub) (1800)
 
 ## Jeans, James (1877–1946)
 
@@ -277,7 +268,6 @@
 - [Mrs. Caudle's Curtain Lectures](../../books/J/Jerrold%2C%20Douglas/Mrs.%20Caudle%27s%20Curtain%20Lectures.epub) (1845) — illustrated by John Leech and others
 - [A Man Made of Money](../../books/J/Jerrold%2C%20Douglas/A%20Man%20Made%20of%20Money.epub) (1849) — illustrated by John Leech
 - [The Barber's Chair; and, The Hedgehog Letters](../../books/J/Jerrold%2C%20Douglas/The%20Barber%27s%20Chair%3B%20and%2C%20The%20Hedgehog%20Letters.epub) (1874)
-- [The Essays of Douglas Jerrold](../../books/J/Jerrold%2C%20Douglas/The%20Essays%20of%20Douglas%20Jerrold.epub) (1903) — illustrated by H. M. Brock
 
 ## Jevons, W. S. (1835–1882)
 
@@ -294,7 +284,6 @@
 - [Strangers and Wayfarers](../../books/J/Jewett%2C%20Sarah%20Orne/Strangers%20and%20Wayfarers.epub) (1890)
 - [The Life of Nancy](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Life%20of%20Nancy.epub) (1895)
 - [The Country of the Pointed Firs](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Country%20of%20the%20Pointed%20Firs.epub) (1896) ★
-- [Betty Leicester's Christmas](../../books/J/Jewett%2C%20Sarah%20Orne/Betty%20Leicester%27s%20Christmas.epub) (1899)
 - [The Queen's Twin and Other Stories](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Queen%27s%20Twin%20and%20Other%20Stories.epub) (1899)
 - [The Tory Lover](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Tory%20Lover.epub) (1901)
 - [The Best Stories of Sarah Orne Jewett, vol. 1](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Best%20Stories%20of%20Sarah%20Orne%20Jewett%20-%20Vol%201.epub) (1925) — ed. Willa Cather; The Country of the Pointed Firs
@@ -347,10 +336,6 @@
 - [Lives of the Poets, vol. 2](../../books/J/Johnson%2C%20Samuel/Lives%20of%20the%20Poets%20-%20Vol%202.epub) (1781) ★ — Works (Oxford 1825), vol. 8
 - [Prayers, Sermons, and Journey to the Hebrides](../../books/J/Johnson%2C%20Samuel/Prayers%2C%20Sermons%2C%20and%20Journey%20to%20the%20Hebrides.epub) (1785) — Works (Oxford 1825), vol. 9
 
-## Johnston, Annie Fellows (1863–1931)
-
-- [The Little Colonel: Maid of Honor](../../books/J/Johnston%2C%20Annie%20Fellows/The%20Little%20Colonel%20-%20Maid%20of%20Honor.epub) (1906)
-
 ## Johnston, Mary (1870–1936)
 
 - [To Have and to Hold](../../books/J/Johnston%2C%20Mary/To%20Have%20and%20to%20Hold.epub) (1900)
@@ -358,9 +343,24 @@
 - [Cease Firing](../../books/J/Johnston%2C%20Mary/Cease%20Firing.epub) (1912) — illustrated by N. C. Wyeth
 - [Hagar](../../books/J/Johnston%2C%20Mary/Hagar.epub) (1913)
 
+## Jókai, Mór (1825–1904)
+
+- ['Midst the Wild Carpathians](../../books/J/Jokai%2C%20Mor/%27Midst%20the%20Wild%20Carpathians.epub) (1852) — The Golden Age of Transylvania.
+- [A Hungarian Nabob](../../books/J/Jokai%2C%20Mor/A%20Hungarian%20Nabob.epub) (1853)
+- [The Corsair King](../../books/J/Jokai%2C%20Mor/The%20Corsair%20King.epub) (1853)
+- [The Slaves of the Padishah](../../books/J/Jokai%2C%20Mor/The%20Slaves%20of%20the%20Padishah.epub) (1853) — Sequel to 'Midst the Wild Carpathians.
+- [Halil the Pedlar](../../books/J/Jokai%2C%20Mor/Halil%20the%20Pedlar.epub) (1854)
+- [The Lion of Janina](../../books/J/Jokai%2C%20Mor/The%20Lion%20of%20Janina.epub) (1854)
+- [The Day of Wrath](../../books/J/Jokai%2C%20Mor/The%20Day%20of%20Wrath.epub) (1856)
+- [The Poor Plutocrats](../../books/J/Jokai%2C%20Mor/The%20Poor%20Plutocrats.epub) (1860)
+- [Pretty Michal](../../books/J/Jokai%2C%20Mor/Pretty%20Michal.epub) (1877)
+- [The Strange Story of Rab Ráby](../../books/J/Jokai%2C%20Mor/The%20Strange%20Story%20of%20Rab%20Raby.epub) (1879)
+- [Eyes Like the Sea](../../books/J/Jokai%2C%20Mor/Eyes%20Like%20the%20Sea.epub) (1890)
+- [Tales from Jókai](../../books/J/Jokai%2C%20Mor/Tales%20from%20Jokai.epub) (1890)
+- [In Love with the Czarina and Other Stories](../../books/J/Jokai%2C%20Mor/In%20Love%20with%20the%20Czarina%20and%20Other%20Stories.epub) (1893)
+
 ## Jones, Henry Arthur (1851–1929)
 
-- [Michael and His Lost Angel](../../books/J/Jones%2C%20Henry%20Arthur/Michael%20and%20His%20Lost%20Angel.epub) (1896)
 - [Dolly Reforming Herself](../../books/J/Jones%2C%20Henry%20Arthur/Dolly%20Reforming%20Herself.epub) (1908)
 
 ## Jonson, Ben (-1637)
@@ -389,4 +389,9 @@
 ## Joyce, P. W. (1827–1914)
 
 - [English As We Speak It in Ireland](../../books/J/Joyce%2C%20P.%20W/English%20As%20We%20Speak%20It%20in%20Ireland.epub) (1910)
+
+## Julian (331–363)
+
+- [The Works of the Emperor Julian, vol. 1](../../books/J/Julian/The%20Works%20of%20the%20Emperor%20Julian%20-%20Vol%201.epub) (362) — PG has volumes 1 and 2 of the three Loeb volumes.
+- [The Works of the Emperor Julian, vol. 2](../../books/J/Julian/The%20Works%20of%20the%20Emperor%20Julian%20-%20Vol%202.epub) (362)
 

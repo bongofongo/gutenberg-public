@@ -1,8 +1,8 @@
 # Science fiction
 
-From Frankenstein to the pulp magazines and Olaf Stapledon. Includes most of the H. G. Wells that people still read. (4 of the 32 titles on the full list are not in this edition.)
+From Frankenstein to the pulp magazines and Olaf Stapledon. Includes most of the H. G. Wells that people still read. (7 of the 32 titles on the full list are not in this edition.)
 
-28 books, 12 MB. Fetch just these with `./library get science-fiction`.
+25 books, 12 MB. Fetch just these with `./library get science-fiction`.
 
 - Mary Shelley — [Frankenstein (1818 text)](../../books/S/Shelley%2C%20Mary/Frankenstein%20%281818%20text%29.epub) (1818) — The 1818 text of the novel that made a scientist, not a magician, responsible for the monster.
 - Mary Shelley — [The Last Man](../../books/S/Shelley%2C%20Mary/The%20Last%20Man.epub) (1826) — A plague ends the human race in the late twenty-first century. Slow to start, bleak by the end.
@@ -22,13 +22,10 @@ From Frankenstein to the pulp magazines and Olaf Stapledon. Includes most of the
 - H. G. Wells — [The Country of the Blind, and Other Stories](../../books/W/Wells%2C%20H.%20G/The%20Country%20of%20the%20Blind%2C%20and%20Other%20Stories.epub) (1911) — Thirty-three Wells stories, including The Door in the Wall and The Star.
 - Edgar Rice Burroughs — [A Princess of Mars](../../books/B/Burroughs%2C%20Edgar%20Rice/A%20Princess%20of%20Mars.epub) (1912) — A Confederate veteran wakes on Mars, where he can jump further than anyone. The start of the Barsoom series.
 - Arthur Conan Doyle — [The Lost World](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Lost%20World.epub) (1912) — Professor Challenger leads an expedition to a plateau where dinosaurs survive.
-- Jack London — [The Scarlet Plague](../../books/L/London%2C%20Jack/The%20Scarlet%20Plague.epub) (1912) — An old man tells his savage grandsons how plague ended civilisation in 2013.
 - Edgar Rice Burroughs — [The Land That Time Forgot](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20Land%20That%20Time%20Forgot.epub) (1918) — A captured submarine reaches an island where evolution happens within a single lifetime.
 - A. Merritt — [The Moon Pool](../../books/M/Merritt%2C%20A/The%20Moon%20Pool.epub) (1919) — Explorers in the Pacific enter an underground realm ruled by a being of light. Lush early pulp.
 - David Lindsay — [A Voyage to Arcturus](../../books/L/Lindsay%2C%20David/A%20Voyage%20to%20Arcturus.epub) (1920) — A man travels to a planet where each day brings new senses, new moralities and a death.
 - Edward Shanks — [The People of the Ruins](../../books/S/Shanks%2C%20Edward/The%20People%20of%20the%20Ruins.epub) (1920) — A man wakes 150 years on to an England that has forgotten how its machines work.
-- H. P. Lovecraft — [The Colour Out of Space](../../books/L/Lovecraft%2C%20H.%20P/The%20Colour%20Out%20of%20Space.epub) (1927) — Something hungry, of no known colour, comes down in a meteorite. Horror written as science fiction.
-- Philip Francis Nowlan — [Armageddon 2419 A.D.](../../books/N/Nowlan%2C%20Philip%20Francis/Armageddon%202419%20A.D.epub) (1928) — The first Buck Rogers story: a man wakes in the twenty-fifth century and joins a guerrilla war.
 - Olaf Stapledon — [Last and First Men](../../books/S/Stapledon%2C%20Olaf/Last%20and%20First%20Men.epub) (1930) — A history of the next two billion years and eighteen human species. No plot, vast scale.
 - Stanley G. Weinbaum — [A Martian Odyssey](../../books/W/Weinbaum%2C%20Stanley%20G/A%20Martian%20Odyssey.epub) (1934) — A stranded explorer walks across Mars with an alien who does not think like a man.
 - H. P. Lovecraft — [At the Mountains of Madness](../../books/L/Lovecraft%2C%20H.%20P/At%20the%20Mountains%20of%20Madness.epub) (1936) — Lovecraft's Antarctic expedition, written as a geologist's report.

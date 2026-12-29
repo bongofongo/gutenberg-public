@@ -1,8 +1,8 @@
 # Gutenberg Library: public domain edition
 
-Project Gutenberg english-language literature epubs from *Beowulf* to the early twentieth century, also offering "collections," packs of books to handle fewer at a time. Only books by authors dead by the end of 1955. A generated mirror of a larger private library with some books not yet public outside the US. It's paired here with an inuitive CLI interface for easy interfacing with collections, files, and covers.
+Project Gutenberg english-language literature epubs from *Beowulf* to the early twentieth century, and the classics of other languages in English translation, also offering "collections," packs of books to handle fewer at a time. Only books by authors and translators dead by the end of 1955. A generated mirror of a larger private library with some books not yet public outside the US. It's paired here with an intuitive CLI interface for easy interfacing with collections, files, and covers. A generated mirror of a larger source library: no direct edits here.
 
-**7614 books · 1592 authors · 327 collections · 3.7 GB.** EPUBs byte-identical to Project Gutenberg's.
+**8351 books · 1880 authors · 433 collections · 3.9 GB.** EPUBs byte-identical to Project Gutenberg's.
 
 ## Start
 
@@ -24,7 +24,7 @@ A small clone: indexes and tools but no books until `get`. First run of `./libra
 | `./library search whale` | books by title or author or description |
 | `./library show dickens-essentials` | one collection with a note per book |
 | `./library get dickens-essentials` | download into `books/` |
-| `./library export NAME --to /path/to/ereader --covers best` | a copy with covers · `--flat` for a single folder |
+| `./library export NAME --to /path/to/ereader --covers best` | a copy with covers · `--flat` for a single folder · `--tidy` for clean titles and authors |
 | `./library sync` | exported folders up to date again |
 | `./library serve` | the library in a browser: covers by click · zips · OPDS for reading apps |
 | `./library download NAME --covers original` | one ready-made zip from the releases |
@@ -52,4 +52,4 @@ One-page guides: [e-reader](docs/guides/ereader.md) · [browser](docs/guides/bro
 
 ## Rights
 
-Every book is by authors dead by the end of 1955: public domain in the United States and under terms of life plus 70 years or less. Longer terms in a few countries: [details](docs/ABOUT.md#copyright).
+Every book is by authors and translators and illustrators dead by the end of 1955: public domain in the United States and under terms of life plus 70 years or less. Longer terms in a few countries: [details](docs/ABOUT.md#copyright).

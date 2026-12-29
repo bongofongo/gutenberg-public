@@ -1,16 +1,14 @@
 # New England
 
-The region from the Pilgrims to Robert Frost: sermons, witches, sea towns, Concord, mill girls and stony farms. (2 of the 28 titles on the full list are not in this edition.)
+The region from the Pilgrims to Robert Frost: sermons, witches, sea towns, Concord, mill girls and stony farms. (4 of the 28 titles on the full list are not in this edition.)
 
-28 books, 19 MB. Fetch just these with `./library get new-england`.
+26 books, 13 MB. Fetch just these with `./library get new-england`.
 
-- William Bradford — [Of Plymouth Plantation (Modern English)](../../books/B/Bradford%2C%20William/Of%20Plymouth%20Plantation%20%28Modern%20English%29.epub) (1651) — The Plymouth governor's history of his colony, in a modern-English version that is much easier than the original spelling.
 - Mary Rowlandson — [Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson](../../books/R/Rowlandson%2C%20Mary/Narrative%20of%20the%20Captivity%20and%20Restoration%20of%20Mrs.%20Mary%20Rowlandson.epub) (1682) — A minister's wife's short account of eleven weeks as a captive during King Philip's War.
 - Cotton Mather — [The Wonders of the Invisible World](../../books/M/Mather%2C%20Cotton/The%20Wonders%20of%20the%20Invisible%20World.epub) (1693) — Mather's defence of the Salem witch trials, written while they were still raw. Read it as evidence rather than for pleasure.
 - Jonathan Edwards — [Selected Sermons](../../books/E/Edwards%2C%20Jonathan/Selected%20Sermons.epub) (1741) — Includes 'Sinners in the Hands of an Angry God' and the gentler 'A Divine and Supernatural Light'.
 - Ralph Waldo Emerson — [Essays: First Series](../../books/E/Emerson%2C%20Ralph%20Waldo/Essays%20-%20First%20Series.epub) (1841) — Includes 'Self-Reliance', 'Circles' and 'The Over-Soul': the place to begin with Emerson.
 - Nathaniel Hawthorne — [Mosses from an Old Manse](../../books/H/Hawthorne%2C%20Nathaniel/Mosses%20from%20an%20Old%20Manse.epub) (1846) — Includes three of Hawthorne's darkest tales: 'Young Goodman Brown', 'The Birth-Mark' and 'Rappaccini's Daughter'.
-- Nathaniel Hawthorne — [The Scarlet Letter](../../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) — A woman is branded for adultery in Puritan Boston while the father stays silent.
 - Nathaniel Hawthorne — [The House of the Seven Gables](../../books/H/Hawthorne%2C%20Nathaniel/The%20House%20of%20the%20Seven%20Gables.epub) (1851) — A cursed Salem family in a decaying mansion; lighter and more domestic than The Scarlet Letter.
 - Henry David Thoreau — [Walden, and On the Duty of Civil Disobedience](../../books/T/Thoreau%2C%20Henry%20David/Walden%2C%20and%20On%20the%20Duty%20of%20Civil%20Disobedience.epub) (1854) — Two years in a cabin by a pond, thinking about how to live; this edition adds 'Civil Disobedience'.
 - Oliver Wendell Holmes Sr. — [The Autocrat of the Breakfast-Table](../../books/H/Holmes%2C%20Oliver%20Wendell%2C%20Sr/The%20Autocrat%20of%20the%20Breakfast-Table.epub) (1858) — Boarding-house table talk by a witty Boston doctor, with 'The Chambered Nautilus' and other poems.

@@ -1,6 +1,6 @@
 # Victorian Era & Later Nineteenth Century (1837–1900) — American
 
-1128 books. ★ marks the core canon (tier 1). Years are first publication.
+1106 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Bird, Robert Montgomery**
 
@@ -42,7 +42,6 @@
 - [Twice-Told Tales](../../books/H/Hawthorne%2C%20Nathaniel/Twice-Told%20Tales.epub) (1837) ★
 - [Grandfather's Chair and Biographical Stories](../../books/H/Hawthorne%2C%20Nathaniel/Grandfather%27s%20Chair%20and%20Biographical%20Stories.epub) (1841) — published as True Stories from History and Biography
 - [Mosses from an Old Manse](../../books/H/Hawthorne%2C%20Nathaniel/Mosses%20from%20an%20Old%20Manse.epub) (1846) ★
-- [The Scarlet Letter](../../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) ★ — illustrated
 - [A Wonder-Book for Girls and Boys](../../books/H/Hawthorne%2C%20Nathaniel/A%20Wonder-Book%20for%20Girls%20and%20Boys.epub) (1851) ★ — illustrated by Walter Crane
 - [The House of the Seven Gables](../../books/H/Hawthorne%2C%20Nathaniel/The%20House%20of%20the%20Seven%20Gables.epub) (1851) ★
 - [Sketches and Studies](../../books/H/Hawthorne%2C%20Nathaniel/Sketches%20and%20Studies.epub) (1852) — contains Life of Franklin Pierce, Chiefly about War Matters, Alice Doane's Appeal, The Ancestral Footstep
@@ -263,7 +262,6 @@
 - [My Study Windows](../../books/L/Lowell%2C%20James%20Russell/My%20Study%20Windows.epub) (1871)
 - [Among My Books, vol. 2](../../books/L/Lowell%2C%20James%20Russell/Among%20My%20Books%20-%20Vol%202.epub) (1876) — Second Series
 - [Political Essays](../../books/L/Lowell%2C%20James%20Russell/Political%20Essays.epub) (1888)
-- [American Ideas for English Readers](../../books/L/Lowell%2C%20James%20Russell/American%20Ideas%20for%20English%20Readers.epub) (1892)
 - [The Old English Dramatists](../../books/L/Lowell%2C%20James%20Russell/The%20Old%20English%20Dramatists.epub) (1892)
 - [The Complete Poetical Works](../../books/L/Lowell%2C%20James%20Russell/The%20Complete%20Poetical%20Works.epub) (1896)
 - [Lectures on English Poets](../../books/L/Lowell%2C%20James%20Russell/Lectures%20on%20English%20Poets.epub) (1897)
@@ -271,10 +269,6 @@
 **Bibb, Henry**
 
 - [Narrative of the Life and Adventures of Henry Bibb](../../books/B/Bibb%2C%20Henry/Narrative%20of%20the%20Life%20and%20Adventures%20of%20Henry%20Bibb.epub) (1849)
-
-**Brown, Henry Box**
-
-- [Narrative of Henry Box Brown](../../books/B/Brown%2C%20Henry%20Box/Narrative%20of%20Henry%20Box%20Brown.epub) (1849)
 
 **Henson, Josiah**
 
@@ -464,15 +458,6 @@
 
 - [The Lamplighter](../../books/C/Cummins%2C%20Maria%20Susanna/The%20Lamplighter.epub) (1854)
 
-**Fern, Fanny**
-
-- [Fern Leaves from Fanny's Port-Folio, Second Series](../../books/F/Fern%2C%20Fanny/Fern%20Leaves%20from%20Fanny%27s%20Port-Folio%2C%20Second%20Series.epub) (1854)
-- [Ruth Hall](../../books/F/Fern%2C%20Fanny/Ruth%20Hall.epub) (1855) ★
-- [Rose Clark](../../books/F/Fern%2C%20Fanny/Rose%20Clark.epub) (1856)
-- [Fresh Leaves](../../books/F/Fern%2C%20Fanny/Fresh%20Leaves.epub) (1857)
-- [Folly as It Flies](../../books/F/Fern%2C%20Fanny/Folly%20as%20It%20Flies.epub) (1868)
-- [Ginger-Snaps](../../books/F/Fern%2C%20Fanny/Ginger-Snaps.epub) (1870)
-
 **Garrison, William Lloyd**
 
 - [No Compromise with Slavery](../../books/G/Garrison%2C%20William%20Lloyd/No%20Compromise%20with%20Slavery.epub) (1854)
@@ -488,6 +473,14 @@
 **Bulfinch, Thomas**
 
 - [Bulfinch's Mythology](../../books/B/Bulfinch%2C%20Thomas/Bulfinch%27s%20Mythology.epub) (1855) ★ — The Age of Fable, The Age of Chivalry and Legends of Charlemagne in one volume, illustrated
+
+**Fern, Fanny**
+
+- [Ruth Hall](../../books/F/Fern%2C%20Fanny/Ruth%20Hall.epub) (1855) ★
+- [Rose Clark](../../books/F/Fern%2C%20Fanny/Rose%20Clark.epub) (1856)
+- [Fresh Leaves](../../books/F/Fern%2C%20Fanny/Fresh%20Leaves.epub) (1857)
+- [Folly as It Flies](../../books/F/Fern%2C%20Fanny/Folly%20as%20It%20Flies.epub) (1868)
+- [Ginger-Snaps](../../books/F/Fern%2C%20Fanny/Ginger-Snaps.epub) (1870)
 
 **Ingraham, Joseph Holt**
 
@@ -628,14 +621,6 @@
 
 - [Peculiar: A Tale of the Great Transition](../../books/S/Sargent%2C%20Epes/Peculiar%20-%20A%20Tale%20of%20the%20Great%20Transition.epub) (1864)
 
-**Dodge, Mary Mapes**
-
-- [Hans Brinker, or The Silver Skates](../../books/D/Dodge%2C%20Mary%20Mapes/Hans%20Brinker%2C%20or%20The%20Silver%20Skates.epub) (1865) ★ — illustrated edition
-
-**Lincoln, Abraham**
-
-- [Speeches and Letters](../../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) ★ — one-volume selection, 1832-1865, ed. Merwin Roe
-
 **Ward, Artemus**
 
 - [Complete Works](../../books/W/Ward%2C%20Artemus/Complete%20Works.epub) (1865) — illustrated
@@ -649,7 +634,6 @@
 - [A Chance Acquaintance](../../books/H/Howells%2C%20William%20Dean/A%20Chance%20Acquaintance.epub) (1873)
 - [Poems](../../books/H/Howells%2C%20William%20Dean/Poems.epub) (1873)
 - [A Foregone Conclusion](../../books/H/Howells%2C%20William%20Dean/A%20Foregone%20Conclusion.epub) (1875)
-- [Mrs. Farrell](../../books/H/Howells%2C%20William%20Dean/Mrs.%20Farrell.epub) (1875)
 - [A Counterfeit Presentment](../../books/H/Howells%2C%20William%20Dean/A%20Counterfeit%20Presentment.epub) (1877) — with The Parlour Car
 - [The Lady of the Aroostook](../../books/H/Howells%2C%20William%20Dean/The%20Lady%20of%20the%20Aroostook.epub) (1879)
 - [A Fearful Responsibility and Other Stories](../../books/H/Howells%2C%20William%20Dean/A%20Fearful%20Responsibility%20and%20Other%20Stories.epub) (1881)
@@ -690,59 +674,6 @@
 - [Their Silver Wedding Journey](../../books/H/Howells%2C%20William%20Dean/Their%20Silver%20Wedding%20Journey.epub) (1899)
 - [Bride Roses](../../books/H/Howells%2C%20William%20Dean/Bride%20Roses.epub) (1900)
 - [Literary Friends and Acquaintance](../../books/H/Howells%2C%20William%20Dean/Literary%20Friends%20and%20Acquaintance.epub) (1900) ★ — includes My Mark Twain
-
-**James, Henry**
-
-- [A Landscape Painter and Other Tales](../../books/J/James%2C%20Henry/A%20Landscape%20Painter%20and%20Other%20Tales.epub) (1866) — early tales
-- [Gabrielle de Bergerac](../../books/J/James%2C%20Henry/Gabrielle%20de%20Bergerac.epub) (1869)
-- [A Passionate Pilgrim](../../books/J/James%2C%20Henry/A%20Passionate%20Pilgrim.epub) (1871)
-- [Watch and Ward](../../books/J/James%2C%20Henry/Watch%20and%20Ward.epub) (1871)
-- [The Madonna of the Future](../../books/J/James%2C%20Henry/The%20Madonna%20of%20the%20Future.epub) (1873)
-- [Eugene Pickering](../../books/J/James%2C%20Henry/Eugene%20Pickering.epub) (1874)
-- [Madame de Mauves](../../books/J/James%2C%20Henry/Madame%20de%20Mauves.epub) (1874)
-- [Roderick Hudson](../../books/J/James%2C%20Henry/Roderick%20Hudson.epub) (1875) — early (pre-New York Edition) text
-- [Four Meetings](../../books/J/James%2C%20Henry/Four%20Meetings.epub) (1877)
-- [The American](../../books/J/James%2C%20Henry/The%20American.epub) (1877) ★ — original 1877 text
-- [Daisy Miller](../../books/J/James%2C%20Henry/Daisy%20Miller.epub) (1878) ★ — first American book text, 1879
-- [The Europeans](../../books/J/James%2C%20Henry/The%20Europeans.epub) (1878) ★
-- [Confidence](../../books/J/James%2C%20Henry/Confidence.epub) (1879)
-- [Hawthorne](../../books/J/James%2C%20Henry/Hawthorne.epub) (1879) — English Men of Letters
-- [The Diary of a Man of Fifty](../../books/J/James%2C%20Henry/The%20Diary%20of%20a%20Man%20of%20Fifty.epub) (1879)
-- [Washington Square](../../books/J/James%2C%20Henry/Washington%20Square.epub) (1880) ★
-- [The Portrait of a Lady, vol. 1](../../books/J/James%2C%20Henry/The%20Portrait%20of%20a%20Lady%20-%20Vol%201.epub) (1881) ★ — New York Edition text
-- [The Portrait of a Lady, vol. 2](../../books/J/James%2C%20Henry/The%20Portrait%20of%20a%20Lady%20-%20Vol%202.epub) (1881) ★ — New York Edition text
-- [Lady Barbarina, The Siege of London, An International Episode, and Other Tales](../../books/J/James%2C%20Henry/Lady%20Barbarina%2C%20The%20Siege%20of%20London%2C%20An%20International%20Episode%2C%20and%20Other%20Tales.epub) (1883) — New York Edition volume; also has The Pension Beaurepas, A Bundle of Letters, The Point of View
-- [Portraits of Places](../../books/J/James%2C%20Henry/Portraits%20of%20Places.epub) (1883)
-- [A Little Tour in France](../../books/J/James%2C%20Henry/A%20Little%20Tour%20in%20France.epub) (1884) — illustrated by Joseph Pennell
-- [Georgina's Reasons](../../books/J/James%2C%20Henry/Georgina%27s%20Reasons.epub) (1884)
-- [Pandora](../../books/J/James%2C%20Henry/Pandora.epub) (1884)
-- [The Author of Beltraffio](../../books/J/James%2C%20Henry/The%20Author%20of%20Beltraffio.epub) (1884)
-- [The Path of Duty](../../books/J/James%2C%20Henry/The%20Path%20of%20Duty.epub) (1884)
-- [The Bostonians, vol. 1](../../books/J/James%2C%20Henry/The%20Bostonians%20-%20Vol%201.epub) (1886) ★
-- [The Bostonians, vol. 2](../../books/J/James%2C%20Henry/The%20Bostonians%20-%20Vol%202.epub) (1886) ★
-- [The Princess Casamassima](../../books/J/James%2C%20Henry/The%20Princess%20Casamassima.epub) (1886) ★
-- [Louisa Pallant](../../books/J/James%2C%20Henry/Louisa%20Pallant.epub) (1888)
-- [Partial Portraits](../../books/J/James%2C%20Henry/Partial%20Portraits.epub) (1888) ★ — includes The Art of Fiction
-- [The Aspern Papers](../../books/J/James%2C%20Henry/The%20Aspern%20Papers.epub) (1888) ★
-- [The Lesson of the Master](../../books/J/James%2C%20Henry/The%20Lesson%20of%20the%20Master.epub) (1888) ★
-- [The Reverberator](../../books/J/James%2C%20Henry/The%20Reverberator.epub) (1888)
-- [A London Life and Other Tales](../../books/J/James%2C%20Henry/A%20London%20Life%20and%20Other%20Tales.epub) (1889) — includes The Patagonia, The Liar
-- [The Tragic Muse](../../books/J/James%2C%20Henry/The%20Tragic%20Muse.epub) (1890)
-- [The Marriages](../../books/J/James%2C%20Henry/The%20Marriages.epub) (1891)
-- [The Pupil](../../books/J/James%2C%20Henry/The%20Pupil.epub) (1891) ★
-- [Picture and Text](../../books/J/James%2C%20Henry/Picture%20and%20Text.epub) (1893)
-- [The Private Life and Other Tales](../../books/J/James%2C%20Henry/The%20Private%20Life%20and%20Other%20Tales.epub) (1893) — includes Owen Wingrave, Lord Beaupré, The Visits, Collaboration
-- [The Real Thing and Other Tales](../../books/J/James%2C%20Henry/The%20Real%20Thing%20and%20Other%20Tales.epub) (1893) ★
-- [The Coxon Fund](../../books/J/James%2C%20Henry/The%20Coxon%20Fund.epub) (1894)
-- [The Death of the Lion](../../books/J/James%2C%20Henry/The%20Death%20of%20the%20Lion.epub) (1894)
-- [The Altar of the Dead](../../books/J/James%2C%20Henry/The%20Altar%20of%20the%20Dead.epub) (1895) ★
-- [Embarrassments](../../books/J/James%2C%20Henry/Embarrassments.epub) (1896) ★ — includes The Figure in the Carpet
-- [The Spoils of Poynton](../../books/J/James%2C%20Henry/The%20Spoils%20of%20Poynton.epub) (1897) ★
-- [What Maisie Knew](../../books/J/James%2C%20Henry/What%20Maisie%20Knew.epub) (1897) ★
-- [In the Cage](../../books/J/James%2C%20Henry/In%20the%20Cage.epub) (1898) ★
-- [The Turn of the Screw](../../books/J/James%2C%20Henry/The%20Turn%20of%20the%20Screw.epub) (1898) ★
-- [The Two Magics](../../books/J/James%2C%20Henry/The%20Two%20Magics.epub) (1898) — The Turn of the Screw and Covering End
-- [The Awkward Age](../../books/J/James%2C%20Henry/The%20Awkward%20Age.epub) (1899) ★
 
 **Mitchell, S. Weir**
 
@@ -809,15 +740,57 @@
 - [Scenes in the Life of Harriet Tubman](../../books/B/Bradford%2C%20Sarah%20H/Scenes%20in%20the%20Life%20of%20Harriet%20Tubman.epub) (1869)
 - [Harriet, the Moses of Her People](../../books/B/Bradford%2C%20Sarah%20H/Harriet%2C%20the%20Moses%20of%20Her%20People.epub) (1886) — revised version of Scenes in the Life of Harriet Tubman
 
-**Harper, Frances E. W.**
+**James, Henry**
 
-- [Minnie's Sacrifice](../../books/H/Harper%2C%20Frances%20E.%20W/Minnie%27s%20Sacrifice.epub) (1869)
-- [Sketches of Southern Life](../../books/H/Harper%2C%20Frances%20E.%20W/Sketches%20of%20Southern%20Life.epub) (1872)
-- [Sowing and Reaping](../../books/H/Harper%2C%20Frances%20E.%20W/Sowing%20and%20Reaping.epub) (1876)
-- [Trial and Triumph](../../books/H/Harper%2C%20Frances%20E.%20W/Trial%20and%20Triumph.epub) (1888)
-- [Iola Leroy](../../books/H/Harper%2C%20Frances%20E.%20W/Iola%20Leroy.epub) (1892) ★
-- [Atlanta Offering](../../books/H/Harper%2C%20Frances%20E.%20W/Atlanta%20Offering.epub) (1895)
-- [Poems](../../books/H/Harper%2C%20Frances%20E.%20W/Poems.epub) (1895)
+- [Gabrielle de Bergerac](../../books/J/James%2C%20Henry/Gabrielle%20de%20Bergerac.epub) (1869)
+- [A Passionate Pilgrim](../../books/J/James%2C%20Henry/A%20Passionate%20Pilgrim.epub) (1871)
+- [Watch and Ward](../../books/J/James%2C%20Henry/Watch%20and%20Ward.epub) (1871)
+- [The Madonna of the Future](../../books/J/James%2C%20Henry/The%20Madonna%20of%20the%20Future.epub) (1873)
+- [Eugene Pickering](../../books/J/James%2C%20Henry/Eugene%20Pickering.epub) (1874)
+- [Madame de Mauves](../../books/J/James%2C%20Henry/Madame%20de%20Mauves.epub) (1874)
+- [Roderick Hudson](../../books/J/James%2C%20Henry/Roderick%20Hudson.epub) (1875) — early (pre-New York Edition) text
+- [Four Meetings](../../books/J/James%2C%20Henry/Four%20Meetings.epub) (1877)
+- [The American](../../books/J/James%2C%20Henry/The%20American.epub) (1877) ★ — original 1877 text
+- [Daisy Miller](../../books/J/James%2C%20Henry/Daisy%20Miller.epub) (1878) ★ — first American book text, 1879
+- [The Europeans](../../books/J/James%2C%20Henry/The%20Europeans.epub) (1878) ★
+- [Confidence](../../books/J/James%2C%20Henry/Confidence.epub) (1879)
+- [Hawthorne](../../books/J/James%2C%20Henry/Hawthorne.epub) (1879) — English Men of Letters
+- [The Diary of a Man of Fifty](../../books/J/James%2C%20Henry/The%20Diary%20of%20a%20Man%20of%20Fifty.epub) (1879)
+- [Washington Square](../../books/J/James%2C%20Henry/Washington%20Square.epub) (1880) ★
+- [The Portrait of a Lady, vol. 1](../../books/J/James%2C%20Henry/The%20Portrait%20of%20a%20Lady%20-%20Vol%201.epub) (1881) ★ — New York Edition text
+- [The Portrait of a Lady, vol. 2](../../books/J/James%2C%20Henry/The%20Portrait%20of%20a%20Lady%20-%20Vol%202.epub) (1881) ★ — New York Edition text
+- [Lady Barbarina, The Siege of London, An International Episode, and Other Tales](../../books/J/James%2C%20Henry/Lady%20Barbarina%2C%20The%20Siege%20of%20London%2C%20An%20International%20Episode%2C%20and%20Other%20Tales.epub) (1883) — New York Edition volume; also has The Pension Beaurepas, A Bundle of Letters, The Point of View
+- [Portraits of Places](../../books/J/James%2C%20Henry/Portraits%20of%20Places.epub) (1883)
+- [A Little Tour in France](../../books/J/James%2C%20Henry/A%20Little%20Tour%20in%20France.epub) (1884) — illustrated by Joseph Pennell
+- [Georgina's Reasons](../../books/J/James%2C%20Henry/Georgina%27s%20Reasons.epub) (1884)
+- [Pandora](../../books/J/James%2C%20Henry/Pandora.epub) (1884)
+- [The Author of Beltraffio](../../books/J/James%2C%20Henry/The%20Author%20of%20Beltraffio.epub) (1884)
+- [The Path of Duty](../../books/J/James%2C%20Henry/The%20Path%20of%20Duty.epub) (1884)
+- [The Bostonians, vol. 1](../../books/J/James%2C%20Henry/The%20Bostonians%20-%20Vol%201.epub) (1886) ★
+- [The Bostonians, vol. 2](../../books/J/James%2C%20Henry/The%20Bostonians%20-%20Vol%202.epub) (1886) ★
+- [The Princess Casamassima](../../books/J/James%2C%20Henry/The%20Princess%20Casamassima.epub) (1886) ★
+- [Louisa Pallant](../../books/J/James%2C%20Henry/Louisa%20Pallant.epub) (1888)
+- [Partial Portraits](../../books/J/James%2C%20Henry/Partial%20Portraits.epub) (1888) ★ — includes The Art of Fiction
+- [The Aspern Papers](../../books/J/James%2C%20Henry/The%20Aspern%20Papers.epub) (1888) ★
+- [The Lesson of the Master](../../books/J/James%2C%20Henry/The%20Lesson%20of%20the%20Master.epub) (1888) ★
+- [The Reverberator](../../books/J/James%2C%20Henry/The%20Reverberator.epub) (1888)
+- [A London Life and Other Tales](../../books/J/James%2C%20Henry/A%20London%20Life%20and%20Other%20Tales.epub) (1889) — includes The Patagonia, The Liar
+- [The Tragic Muse](../../books/J/James%2C%20Henry/The%20Tragic%20Muse.epub) (1890)
+- [The Marriages](../../books/J/James%2C%20Henry/The%20Marriages.epub) (1891)
+- [The Pupil](../../books/J/James%2C%20Henry/The%20Pupil.epub) (1891) ★
+- [Picture and Text](../../books/J/James%2C%20Henry/Picture%20and%20Text.epub) (1893)
+- [The Private Life and Other Tales](../../books/J/James%2C%20Henry/The%20Private%20Life%20and%20Other%20Tales.epub) (1893) — includes Owen Wingrave, Lord Beaupré, The Visits, Collaboration
+- [The Real Thing and Other Tales](../../books/J/James%2C%20Henry/The%20Real%20Thing%20and%20Other%20Tales.epub) (1893) ★
+- [The Coxon Fund](../../books/J/James%2C%20Henry/The%20Coxon%20Fund.epub) (1894)
+- [The Death of the Lion](../../books/J/James%2C%20Henry/The%20Death%20of%20the%20Lion.epub) (1894)
+- [The Altar of the Dead](../../books/J/James%2C%20Henry/The%20Altar%20of%20the%20Dead.epub) (1895) ★
+- [Embarrassments](../../books/J/James%2C%20Henry/Embarrassments.epub) (1896) ★ — includes The Figure in the Carpet
+- [The Spoils of Poynton](../../books/J/James%2C%20Henry/The%20Spoils%20of%20Poynton.epub) (1897) ★
+- [What Maisie Knew](../../books/J/James%2C%20Henry/What%20Maisie%20Knew.epub) (1897) ★
+- [In the Cage](../../books/J/James%2C%20Henry/In%20the%20Cage.epub) (1898) ★
+- [The Turn of the Screw](../../books/J/James%2C%20Henry/The%20Turn%20of%20the%20Screw.epub) (1898) ★
+- [The Two Magics](../../books/J/James%2C%20Henry/The%20Two%20Magics.epub) (1898) — The Turn of the Screw and Covering End
+- [The Awkward Age](../../books/J/James%2C%20Henry/The%20Awkward%20Age.epub) (1899) ★
 
 **Twain, Mark**
 
@@ -952,17 +925,6 @@
 - [Riverby](../../books/B/Burroughs%2C%20John/Riverby.epub) (1894)
 - [Whitman: A Study](../../books/B/Burroughs%2C%20John/Whitman%20-%20A%20Study.epub) (1896)
 
-**Eggleston, Edward**
-
-- [The Hoosier Schoolmaster](../../books/E/Eggleston%2C%20Edward/The%20Hoosier%20Schoolmaster.epub) (1871) ★ — illustrated
-- [The End of the World](../../books/E/Eggleston%2C%20Edward/The%20End%20of%20the%20World.epub) (1872)
-- [The Mystery of Metropolisville](../../books/E/Eggleston%2C%20Edward/The%20Mystery%20of%20Metropolisville.epub) (1873)
-- [The Circuit Rider](../../books/E/Eggleston%2C%20Edward/The%20Circuit%20Rider.epub) (1874)
-- [The Hoosier School-Boy](../../books/E/Eggleston%2C%20Edward/The%20Hoosier%20School-Boy.epub) (1883)
-- [The Graysons](../../books/E/Eggleston%2C%20Edward/The%20Graysons.epub) (1888)
-- [The Faith Doctor](../../books/E/Eggleston%2C%20Edward/The%20Faith%20Doctor.epub) (1891)
-- [The Beginners of a Nation](../../books/E/Eggleston%2C%20Edward/The%20Beginners%20of%20a%20Nation.epub) (1896)
-
 **Hay, John**
 
 - [Castilian Days](../../books/H/Hay%2C%20John/Castilian%20Days.epub) (1871)
@@ -977,6 +939,16 @@
 - [Clover](../../books/C/Coolidge%2C%20Susan/Clover.epub) (1888)
 - [In the High Valley](../../books/C/Coolidge%2C%20Susan/In%20the%20High%20Valley.epub) (1890) — last of the Katy series
 
+**Eggleston, Edward**
+
+- [The End of the World](../../books/E/Eggleston%2C%20Edward/The%20End%20of%20the%20World.epub) (1872)
+- [The Mystery of Metropolisville](../../books/E/Eggleston%2C%20Edward/The%20Mystery%20of%20Metropolisville.epub) (1873)
+- [The Circuit Rider](../../books/E/Eggleston%2C%20Edward/The%20Circuit%20Rider.epub) (1874)
+- [The Hoosier School-Boy](../../books/E/Eggleston%2C%20Edward/The%20Hoosier%20School-Boy.epub) (1883)
+- [The Graysons](../../books/E/Eggleston%2C%20Edward/The%20Graysons.epub) (1888)
+- [The Faith Doctor](../../books/E/Eggleston%2C%20Edward/The%20Faith%20Doctor.epub) (1891)
+- [The Beginners of a Nation](../../books/E/Eggleston%2C%20Edward/The%20Beginners%20of%20a%20Nation.epub) (1896)
+
 **Fiske, John**
 
 - [Myths and Myth-Makers](../../books/F/Fiske%2C%20John/Myths%20and%20Myth-Makers.epub) (1872)
@@ -984,6 +956,13 @@
 - [The Beginnings of New England](../../books/F/Fiske%2C%20John/The%20Beginnings%20of%20New%20England.epub) (1889)
 - [Old Virginia and Her Neighbours, vol. 1](../../books/F/Fiske%2C%20John/Old%20Virginia%20and%20Her%20Neighbours%20-%20Vol%201.epub) (1897)
 - [Old Virginia and Her Neighbours, vol. 2](../../books/F/Fiske%2C%20John/Old%20Virginia%20and%20Her%20Neighbours%20-%20Vol%202.epub) (1897)
+
+**Harper, Frances E. W.**
+
+- [Sketches of Southern Life](../../books/H/Harper%2C%20Frances%20E.%20W/Sketches%20of%20Southern%20Life.epub) (1872)
+- [Iola Leroy](../../books/H/Harper%2C%20Frances%20E.%20W/Iola%20Leroy.epub) (1892) ★
+- [Atlanta Offering](../../books/H/Harper%2C%20Frances%20E.%20W/Atlanta%20Offering.epub) (1895)
+- [Poems](../../books/H/Harper%2C%20Frances%20E.%20W/Poems.epub) (1895)
 
 **King, Clarence**
 
@@ -1005,12 +984,6 @@
 - [Black Beetles in Amber](../../books/B/Bierce%2C%20Ambrose/Black%20Beetles%20in%20Amber.epub) (1892)
 - [Can Such Things Be?](../../books/B/Bierce%2C%20Ambrose/Can%20Such%20Things%20Be.epub) (1893) ★
 - [Fantastic Fables](../../books/B/Bierce%2C%20Ambrose/Fantastic%20Fables.epub) (1899)
-
-**Holley, Marietta**
-
-- [My Opinions and Betsey Bobbet's](../../books/H/Holley%2C%20Marietta/My%20Opinions%20and%20Betsey%20Bobbet%27s.epub) (1873)
-- [Samantha at Saratoga](../../books/H/Holley%2C%20Marietta/Samantha%20at%20Saratoga.epub) (1887)
-- [Samantha Among the Brethren](../../books/H/Holley%2C%20Marietta/Samantha%20Among%20the%20Brethren.epub) (1890)
 
 **Jackson, Helen Hunt**
 
@@ -1125,7 +1098,6 @@
 - [Strangers and Wayfarers](../../books/J/Jewett%2C%20Sarah%20Orne/Strangers%20and%20Wayfarers.epub) (1890)
 - [The Life of Nancy](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Life%20of%20Nancy.epub) (1895)
 - [The Country of the Pointed Firs](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Country%20of%20the%20Pointed%20Firs.epub) (1896) ★
-- [Betty Leicester's Christmas](../../books/J/Jewett%2C%20Sarah%20Orne/Betty%20Leicester%27s%20Christmas.epub) (1899)
 - [The Queen's Twin and Other Stories](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Queen%27s%20Twin%20and%20Other%20Stories.epub) (1899)
 
 **Morgan, Lewis Henry**
@@ -1321,7 +1293,6 @@
 
 - [Neghborly Poems and Dialect Sketches](../../books/R/Riley%2C%20James%20Whitcomb/Neghborly%20Poems%20and%20Dialect%20Sketches.epub) (1883) — includes The Old Swimmin'-Hole
 - [Riley Farm-Rhymes](../../books/R/Riley%2C%20James%20Whitcomb/Riley%20Farm-Rhymes.epub) (1883)
-- [Little Orphant Annie and Billy Miller's Circus-Show](../../books/R/Riley%2C%20James%20Whitcomb/Little%20Orphant%20Annie%20and%20Billy%20Miller%27s%20Circus-Show.epub) (1885) — illustrated by Ethel Franklin Betts
 - [Afterwhiles](../../books/R/Riley%2C%20James%20Whitcomb/Afterwhiles.epub) (1887)
 - [Pipes o' Pan at Zekesbury](../../books/R/Riley%2C%20James%20Whitcomb/Pipes%20o%27%20Pan%20at%20Zekesbury.epub) (1888)
 - [Riley Child-Rhymes](../../books/R/Riley%2C%20James%20Whitcomb/Riley%20Child-Rhymes.epub) (1890) ★
@@ -1387,11 +1358,6 @@
 - [George Washington](../../books/W/Wilson%2C%20Woodrow/George%20Washington.epub) (1896) — illustrated by Howard Pyle
 - [Mere Literature and Other Essays](../../books/W/Wilson%2C%20Woodrow/Mere%20Literature%20and%20Other%20Essays.epub) (1896)
 
-**Barr, Amelia E.**
-
-- [The Bow of Orange Ribbon](../../books/B/Barr%2C%20Amelia%20E/The%20Bow%20of%20Orange%20Ribbon.epub) (1886)
-- [Remember the Alamo](../../books/B/Barr%2C%20Amelia%20E/Remember%20the%20Alamo.epub) (1888)
-
 **Freeman, Mary E. Wilkins**
 
 - [The Adventures of Ann](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/The%20Adventures%20of%20Ann.epub) (1886)
@@ -1444,6 +1410,11 @@
 - [The Deserter and Other Stories](../../books/F/Frederic%2C%20Harold/The%20Deserter%20and%20Other%20Stories.epub) (1898)
 - [The Market-Place](../../books/F/Frederic%2C%20Harold/The%20Market-Place.epub) (1899)
 
+**Holley, Marietta**
+
+- [Samantha at Saratoga](../../books/H/Holley%2C%20Marietta/Samantha%20at%20Saratoga.epub) (1887)
+- [Samantha Among the Brethren](../../books/H/Holley%2C%20Marietta/Samantha%20Among%20the%20Brethren.epub) (1890)
+
 **Peabody, Elizabeth Palmer**
 
 - [Education in the Home, the Kindergarten, and the Primary School](../../books/P/Peabody%2C%20Elizabeth%20Palmer/Education%20in%20the%20Home%2C%20the%20Kindergarten%2C%20and%20the%20Primary%20School.epub) (1887)
@@ -1454,6 +1425,10 @@
 - [Timothy's Quest](../../books/W/Wiggin%2C%20Kate%20Douglas/Timothy%27s%20Quest.epub) (1890)
 - [Polly Oliver's Problem](../../books/W/Wiggin%2C%20Kate%20Douglas/Polly%20Oliver%27s%20Problem.epub) (1893)
 - [Penelope's Progress](../../books/W/Wiggin%2C%20Kate%20Douglas/Penelope%27s%20Progress.epub) (1898)
+
+**Barr, Amelia E.**
+
+- [Remember the Alamo](../../books/B/Barr%2C%20Amelia%20E/Remember%20the%20Alamo.epub) (1888)
 
 **Deland, Margaret**
 
@@ -1503,11 +1478,6 @@
 **Larcom, Lucy**
 
 - [A New England Girlhood](../../books/L/Larcom%2C%20Lucy/A%20New%20England%20Girlhood.epub) (1889)
-
-**Mitchell, John Ames**
-
-- [The Last American](../../books/M/Mitchell%2C%20John%20Ames/The%20Last%20American.epub) (1889) — illustrated
-- [Amos Judd](../../books/M/Mitchell%2C%20John%20Ames/Amos%20Judd.epub) (1895)
 
 **Richards, Laura E.**
 
@@ -1574,11 +1544,6 @@
 
 - [On the Border with Crook](../../books/B/Bourke%2C%20John%20G/On%20the%20Border%20with%20Crook.epub) (1891)
 
-**Bunner, H. C.**
-
-- [Short Sixes](../../books/B/Bunner%2C%20H.%20C/Short%20Sixes.epub) (1891) — illustrated
-- [Jersey Street and Jersey Lane](../../books/B/Bunner%2C%20H.%20C/Jersey%20Street%20and%20Jersey%20Lane.epub) (1896)
-
 **Davis, Richard Harding**
 
 - [Gallegher and Other Stories](../../books/D/Davis%2C%20Richard%20Harding/Gallegher%20and%20Other%20Stories.epub) (1891)
@@ -1623,13 +1588,6 @@
 - [Southern Horrors](../../books/W/Wells%2C%20Ida%20B/Southern%20Horrors.epub) (1892) ★
 - [The Red Record](../../books/W/Wells%2C%20Ida%20B/The%20Red%20Record.epub) (1895) ★
 - [Mob Rule in New Orleans](../../books/W/Wells%2C%20Ida%20B/Mob%20Rule%20in%20New%20Orleans.epub) (1900)
-
-**Wister, Owen**
-
-- [The Dragon of Wantley](../../books/W/Wister%2C%20Owen/The%20Dragon%20of%20Wantley.epub) (1892)
-- [Red Men and White](../../books/W/Wister%2C%20Owen/Red%20Men%20and%20White.epub) (1895) — illustrated by Frederic Remington
-- [Lin McLean](../../books/W/Wister%2C%20Owen/Lin%20McLean.epub) (1897)
-- [The Jimmyjohn Boss and Other Stories](../../books/W/Wister%2C%20Owen/The%20Jimmyjohn%20Boss%20and%20Other%20Stories.epub) (1900)
 
 **Crane, Stephen**
 
@@ -1725,6 +1683,10 @@
 - [Violets and Other Tales](../../books/D/Dunbar-Nelson%2C%20Alice/Violets%20and%20Other%20Tales.epub) (1895)
 - [The Goodness of St. Rocque and Other Stories](../../books/D/Dunbar-Nelson%2C%20Alice/The%20Goodness%20of%20St.%20Rocque%20and%20Other%20Stories.epub) (1899)
 
+**Mitchell, John Ames**
+
+- [Amos Judd](../../books/M/Mitchell%2C%20John%20Ames/Amos%20Judd.epub) (1895)
+
 **Paine, Thomas**
 
 - [Miscellaneous Writings, 1791-1804](../../books/P/Paine%2C%20Thomas/Miscellaneous%20Writings%2C%201791-1804.epub) (1895) — Conway edition of the Writings, vol. 3; includes Agrarian Justice
@@ -1743,6 +1705,16 @@
 - [Little Rivers](../../books/V/van%20Dyke%2C%20Henry/Little%20Rivers.epub) (1895)
 - [The Story of the Other Wise Man](../../books/V/van%20Dyke%2C%20Henry/The%20Story%20of%20the%20Other%20Wise%20Man.epub) (1895)
 - [Fisherman's Luck](../../books/V/van%20Dyke%2C%20Henry/Fisherman%27s%20Luck.epub) (1899)
+
+**Wister, Owen**
+
+- [Red Men and White](../../books/W/Wister%2C%20Owen/Red%20Men%20and%20White.epub) (1895) — illustrated by Frederic Remington
+- [Lin McLean](../../books/W/Wister%2C%20Owen/Lin%20McLean.epub) (1897)
+- [The Jimmyjohn Boss and Other Stories](../../books/W/Wister%2C%20Owen/The%20Jimmyjohn%20Boss%20and%20Other%20Stories.epub) (1900)
+
+**Bunner, H. C.**
+
+- [Jersey Street and Jersey Lane](../../books/B/Bunner%2C%20H.%20C/Jersey%20Street%20and%20Jersey%20Lane.epub) (1896)
 
 **Cahan, Abraham**
 
@@ -1776,10 +1748,6 @@
 
 - [In His Steps](../../books/S/Sheldon%2C%20Charles%20M/In%20His%20Steps.epub) (1896)
 
-**Stuart, Ruth McEnery**
-
-- [Sonny: A Christmas Guest](../../books/S/Stuart%2C%20Ruth%20McEnery/Sonny%20-%20A%20Christmas%20Guest.epub) (1896)
-
 **Tarbell, Ida**
 
 - [Madame Roland](../../books/T/Tarbell%2C%20Ida/Madame%20Roland.epub) (1896)
@@ -1798,12 +1766,6 @@
 
 - [Audubon and His Journals, vol. 1](../../books/A/Audubon%2C%20John%20James/Audubon%20and%20His%20Journals%20-%20Vol%201.epub) (1897)
 - [Audubon and His Journals, vol. 2](../../books/A/Audubon%2C%20John%20James/Audubon%20and%20His%20Journals%20-%20Vol%202.epub) (1897)
-
-**Baum, L. Frank**
-
-- [Mother Goose in Prose](../../books/B/Baum%2C%20L.%20Frank/Mother%20Goose%20in%20Prose.epub) (1897) — illustrated by Maxfield Parrish
-- [The Magical Monarch of Mo](../../books/B/Baum%2C%20L.%20Frank/The%20Magical%20Monarch%20of%20Mo.epub) (1900) — illustrated by Frank Ver Beck
-- [The Wonderful Wizard of Oz](../../books/B/Baum%2C%20L.%20Frank/The%20Wonderful%20Wizard%20of%20Oz.epub) (1900) ★ — illustrated by W. W. Denslow
 
 **Foster, R. F.**
 
@@ -1898,11 +1860,6 @@
 
 - [David Harum](../../books/W/Westcott%2C%20Edward%20Noyes/David%20Harum.epub) (1898)
 
-**Ade, George**
-
-- [Fables in Slang](../../books/A/Ade%2C%20George/Fables%20in%20Slang.epub) (1899) ★ — illustrated
-- [More Fables](../../books/A/Ade%2C%20George/More%20Fables.epub) (1900)
-
 **Antin, Mary**
 
 - [From Plotzk to Boston](../../books/A/Antin%2C%20Mary/From%20Plotzk%20to%20Boston.epub) (1899)
@@ -1968,9 +1925,18 @@
 
 - [Heart of Man](../../books/W/Woodberry%2C%20George%20Edward/Heart%20of%20Man.epub) (1899)
 
+**Ade, George**
+
+- [More Fables](../../books/A/Ade%2C%20George/More%20Fables.epub) (1900)
+
 **Bacheller, Irving**
 
 - [Eben Holden](../../books/B/Bacheller%2C%20Irving/Eben%20Holden.epub) (1900)
+
+**Baum, L. Frank**
+
+- [The Magical Monarch of Mo](../../books/B/Baum%2C%20L.%20Frank/The%20Magical%20Monarch%20of%20Mo.epub) (1900) — illustrated by Frank Ver Beck
+- [The Wonderful Wizard of Oz](../../books/B/Baum%2C%20L.%20Frank/The%20Wonderful%20Wizard%20of%20Oz.epub) (1900) ★ — illustrated by W. W. Denslow
 
 **Cather, Willa**
 

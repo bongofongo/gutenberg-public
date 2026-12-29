@@ -13,7 +13,6 @@
 
 ## Yeats, W. B. (1865–1939)
 
-- [Mosada: A Dramatic Poem](../../books/Y/Yeats%2C%20W.%20B/Mosada%20-%20A%20Dramatic%20Poem.epub) (1886)
 - [John Sherman; and Dhoya](../../books/Y/Yeats%2C%20W.%20B/John%20Sherman%3B%20and%20Dhoya.epub) (1891)
 - [The Countess Cathleen](../../books/Y/Yeats%2C%20W.%20B/The%20Countess%20Cathleen.epub) (1892) — revised 1912 text
 - [The Celtic Twilight](../../books/Y/Yeats%2C%20W.%20B/The%20Celtic%20Twilight.epub) (1893) ★

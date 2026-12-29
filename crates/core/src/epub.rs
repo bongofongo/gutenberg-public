@@ -136,6 +136,8 @@ pub struct Meta<'a> {
     pub description: &'a str,
     /// The set this volume belongs to and its place in it.
     pub series: Option<(&'a str, u32)>,
+    /// Who put the book into English, when the catalog knows and the file may not say.
+    pub translator: Option<&'a str>,
 }
 
 fn esc(s: &str) -> String { s.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;").replace('"', "&quot;") }
@@ -192,15 +194,27 @@ pub fn tidy_opf(opf: &str, m: &Meta) -> Result<String> {
         None => add.push(format!("<dc:creator>{}</dc:creator>", esc(m.author))),
     }
 
-    // the date readers sort by: first publication, not the day the file was made
-    let year = format!("{:04}", m.year.max(1));
-    let date = re(r"(?s)<dc:date\b([^>]*)>.*?</dc:date>");
-    let pick = date.captures_iter(&head).find(|c| c[1].contains(r#"opf:event="publication""#)).or_else(|| date.captures(&head)).map(|c| (c.get(0).unwrap().range(), c[1].to_string()));
-    match pick {
-        Some((r, attrs)) => head.replace_range(r, &format!("<dc:date{attrs}>{year}</dc:date>")),
-        None => add.push(format!("<dc:date>{year}</dc:date>")),
+    // the date readers sort by: first publication, not the day the file was made. A date
+    // before the year 1 cannot be written in the form readers expect, so it is left alone.
+    if m.year >= 1 {
+        let year = format!("{:04}", m.year);
+        let date = re(r"(?s)<dc:date\b([^>]*)>.*?</dc:date>");
+        let pick = date.captures_iter(&head).find(|c| c[1].contains(r#"opf:event="publication""#)).or_else(|| date.captures(&head)).map(|c| (c.get(0).unwrap().range(), c[1].to_string()));
+        match pick {
+            Some((r, attrs)) => head.replace_range(r, &format!("<dc:date{attrs}>{year}</dc:date>")),
+            None => add.push(format!("<dc:date>{year}</dc:date>")),
+        }
     }
 
+    // name the translator when the file does not
+    if let Some(t) = m.translator.filter(|t| !t.is_empty()) {
+        let surname = t.split(" and ").next().unwrap_or(t).split_whitespace().last().unwrap_or(t);
+        if !head.contains(&esc(surname)) {
+            if v3 { add.push(format!(r##"<dc:contributor id="library-translator">{}</dc:contributor><meta property="role" refines="#library-translator" scheme="marc:relators">trl</meta>"##, esc(t))); }
+            else if opf.contains("xmlns:opf=") { add.push(format!(r#"<dc:contributor opf:role="trl">{}</dc:contributor>"#, esc(t))); }
+            else { add.push(format!("<dc:contributor>{}</dc:contributor>", esc(t))); }
+        }
+    }
     if !m.description.is_empty() && !head.contains("<dc:description") { add.push(format!("<dc:description>{}</dc:description>", esc(m.description))); }
     if m.title_sort != m.title && !head.contains(r#"name="calibre:title_sort""#) { add.push(format!(r#"<meta name="calibre:title_sort" content="{}"/>"#, esc(&m.title_sort))); }
     if let Some((name, n)) = m.series {
@@ -249,7 +263,7 @@ fn contains(hay: &[u8], needle: &[u8]) -> bool { hay.windows(needle.len()).any(|
 mod tests {
     use super::*;
     fn meta<'a>() -> Meta<'a> {
-        Meta { title: "The History & Adventures, vol. 2".into(), title_sort: "History & Adventures, vol. 2, The".into(), author: "Lord Acton", author_sort: "Acton, Lord", year: 1759,
+        Meta { title: "The History & Adventures, vol. 2".into(), title_sort: "History & Adventures, vol. 2, The".into(), author: "Lord Acton", author_sort: "Acton, Lord", year: 1759, translator: None,
                description: "A <short> note", series: Some(("The History & Adventures", 2)) }
     }
     #[test]

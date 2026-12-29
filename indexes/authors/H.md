@@ -10,6 +10,10 @@
 
 - [Castara](../../books/H/Habington%2C%20William/Castara.epub) (1634)
 
+## Haeckel, Ernst (1834–1919)
+
+- [The Riddle of the Universe](../../books/H/Haeckel%2C%20Ernst/The%20Riddle%20of%20the%20Universe.epub) (1899)
+
 ## Haggard, H. Rider (1856–1925)
 
 - [Cetywayo and His White Neighbours](../../books/H/Haggard%2C%20H.%20Rider/Cetywayo%20and%20His%20White%20Neighbours.epub) (1882)
@@ -77,9 +81,6 @@
 - [The Principal Navigations, vol. 9](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2009.epub) (1589) — Goldsmid's edition: Asia, part 2
 - [The Principal Navigations, vol. 10](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2010.epub) (1589) — Goldsmid's edition: Asia, part 3
 - [The Principal Navigations, vol. 11](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2011.epub) (1589) — Goldsmid's edition
-- [The Principal Navigations, vol. 12](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2012.epub) (1589) — Goldsmid's edition: America, part 1
-- [The Principal Navigations, vol. 13](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2013.epub) (1589) — Goldsmid's edition: America, part 2
-- [The Principal Navigations, vol. 14](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2014.epub) (1589) — Goldsmid's edition: America, part 3
 
 ## Haldeman-Julius, E. (1888–1951)
 
@@ -96,6 +97,10 @@
 
 - [The Peterkin Papers](../../books/H/Hale%2C%20Lucretia%20P/The%20Peterkin%20Papers.epub) (1880) — illustrated
 - [The Last of the Peterkins](../../books/H/Hale%2C%20Lucretia%20P/The%20Last%20of%20the%20Peterkins.epub) (1886)
+
+## Hálek, Vítězslav (1835–1874)
+
+- [Evening Songs](../../books/H/Halek%2C%20Vitezslav/Evening%20Songs.epub) (1859)
 
 ## Haliburton, Thomas Chandler (1796–1865)
 
@@ -152,6 +157,15 @@
 - [Gallipoli Diary, vol. 1](../../books/H/Hamilton%2C%20Ian/Gallipoli%20Diary%20-%20Vol%201.epub) (1920)
 - [Gallipoli Diary, vol. 2](../../books/H/Hamilton%2C%20Ian/Gallipoli%20Diary%20-%20Vol%202.epub) (1920)
 
+## Hamsun, Knut (1859–1952)
+
+- [Hunger](../../books/H/Hamsun%2C%20Knut/Hunger.epub) (1890) ★
+- [Pan](../../books/H/Hamsun%2C%20Knut/Pan.epub) (1894) ★
+- [Victoria](../../books/H/Hamsun%2C%20Knut/Victoria.epub) (1898) ★
+- [Mothwise (Dreamers)](../../books/H/Hamsun%2C%20Knut/Mothwise%20%28Dreamers%29.epub) (1904)
+- [Wanderers](../../books/H/Hamsun%2C%20Knut/Wanderers.epub) (1906) — Under the Autumn Star and A Wanderer Plays on Muted Strings.
+- [Growth of the Soil](../../books/H/Hamsun%2C%20Knut/Growth%20of%20the%20Soil.epub) (1917) ★
+
 ## Hankin, St. John (1869–1909)
 
 - [Mr. Punch's Dramatic Sequels](../../books/H/Hankin%2C%20St.%20John/Mr.%20Punch%27s%20Dramatic%20Sequels.epub) (1901)
@@ -163,7 +177,6 @@
 
 ## Hapgood, Hutchins (1869–1944)
 
-- [The Spirit of the Ghetto](../../books/H/Hapgood%2C%20Hutchins/The%20Spirit%20of%20the%20Ghetto.epub) (1902) — illustrated by Jacob Epstein
 - [The Autobiography of a Thief](../../books/H/Hapgood%2C%20Hutchins/The%20Autobiography%20of%20a%20Thief.epub) (1903)
 - [An Anarchist Woman](../../books/H/Hapgood%2C%20Hutchins/An%20Anarchist%20Woman.epub) (1909)
 
@@ -217,10 +230,7 @@
 
 ## Harper, Frances E. W. (1825–1911)
 
-- [Minnie's Sacrifice](../../books/H/Harper%2C%20Frances%20E.%20W/Minnie%27s%20Sacrifice.epub) (1869)
 - [Sketches of Southern Life](../../books/H/Harper%2C%20Frances%20E.%20W/Sketches%20of%20Southern%20Life.epub) (1872)
-- [Sowing and Reaping](../../books/H/Harper%2C%20Frances%20E.%20W/Sowing%20and%20Reaping.epub) (1876)
-- [Trial and Triumph](../../books/H/Harper%2C%20Frances%20E.%20W/Trial%20and%20Triumph.epub) (1888)
 - [Iola Leroy](../../books/H/Harper%2C%20Frances%20E.%20W/Iola%20Leroy.epub) (1892) ★
 - [Atlanta Offering](../../books/H/Harper%2C%20Frances%20E.%20W/Atlanta%20Offering.epub) (1895)
 - [Poems](../../books/H/Harper%2C%20Frances%20E.%20W/Poems.epub) (1895)
@@ -267,7 +277,6 @@
 - [The Chronicles of Aunt Minervy Ann](../../books/H/Harris%2C%20Joel%20Chandler/The%20Chronicles%20of%20Aunt%20Minervy%20Ann.epub) (1899)
 - [Gabriel Tolliver](../../books/H/Harris%2C%20Joel%20Chandler/Gabriel%20Tolliver.epub) (1902)
 - [A Little Union Scout](../../books/H/Harris%2C%20Joel%20Chandler/A%20Little%20Union%20Scout.epub) (1904)
-- [Told by Uncle Remus](../../books/H/Harris%2C%20Joel%20Chandler/Told%20by%20Uncle%20Remus.epub) (1905)
 - [Uncle Remus and Brer Rabbit](../../books/H/Harris%2C%20Joel%20Chandler/Uncle%20Remus%20and%20Brer%20Rabbit.epub) (1907)
 
 ## Harrison, Frederic (1831–1923)
@@ -345,14 +354,13 @@
 
 - [Adventures in the Arts](../../books/H/Hartley%2C%20Marsden/Adventures%20in%20the%20Arts.epub) (1921)
 
+## Hauptmann, Gerhart (1862–1946)
+
+- [Atlantis](../../books/H/Hauptmann%2C%20Gerhart/Atlantis.epub) (1912)
+
 ## Hawes, Charles Boardman (1889–1923)
 
 - [The Mutineers](../../books/H/Hawes%2C%20Charles%20Boardman/The%20Mutineers.epub) (1920)
-- [The Dark Frigate](../../books/H/Hawes%2C%20Charles%20Boardman/The%20Dark%20Frigate.epub) (1923) — Newbery Medal 1924
-
-## Hawker, R. S. (-1875)
-
-- [Footprints of Former Men in Far Cornwall](../../books/H/Hawker%2C%20R.%20S/Footprints%20of%20Former%20Men%20in%20Far%20Cornwall.epub) (1870)
 
 ## Hawkesworth, John (1714–1773)
 
@@ -369,7 +377,6 @@
 - [Twice-Told Tales](../../books/H/Hawthorne%2C%20Nathaniel/Twice-Told%20Tales.epub) (1837) ★
 - [Grandfather's Chair and Biographical Stories](../../books/H/Hawthorne%2C%20Nathaniel/Grandfather%27s%20Chair%20and%20Biographical%20Stories.epub) (1841) — published as True Stories from History and Biography
 - [Mosses from an Old Manse](../../books/H/Hawthorne%2C%20Nathaniel/Mosses%20from%20an%20Old%20Manse.epub) (1846) ★
-- [The Scarlet Letter](../../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) ★ — illustrated
 - [A Wonder-Book for Girls and Boys](../../books/H/Hawthorne%2C%20Nathaniel/A%20Wonder-Book%20for%20Girls%20and%20Boys.epub) (1851) ★ — illustrated by Walter Crane
 - [The House of the Seven Gables](../../books/H/Hawthorne%2C%20Nathaniel/The%20House%20of%20the%20Seven%20Gables.epub) (1851) ★
 - [Sketches and Studies](../../books/H/Hawthorne%2C%20Nathaniel/Sketches%20and%20Studies.epub) (1852) — contains Life of Franklin Pierce, Chiefly about War Matters, Alice Doane's Appeal, The Ancestral Footstep
@@ -453,14 +460,31 @@
 - [Japan: An Attempt at Interpretation](../../books/H/Hearn%2C%20Lafcadio/Japan%20-%20An%20Attempt%20at%20Interpretation.epub) (1904)
 - [Kwaidan](../../books/H/Hearn%2C%20Lafcadio/Kwaidan.epub) (1904) ★
 - [The Romance of the Milky Way, and Other Studies and Stories](../../books/H/Hearn%2C%20Lafcadio/The%20Romance%20of%20the%20Milky%20Way%2C%20and%20Other%20Studies%20and%20Stories.epub) (1905)
-- [Letters from the Raven](../../books/H/Hearn%2C%20Lafcadio/Letters%20from%20the%20Raven.epub) (1907)
-- [Leaves from the Diary of an Impressionist](../../books/H/Hearn%2C%20Lafcadio/Leaves%20from%20the%20Diary%20of%20an%20Impressionist.epub) (1911)
 - [Books and Habits](../../books/H/Hearn%2C%20Lafcadio/Books%20and%20Habits.epub) (1921) — Tokyo lectures
 - [Pre-Raphaelite and Other Poets](../../books/H/Hearn%2C%20Lafcadio/Pre-Raphaelite%20and%20Other%20Poets.epub) (1922) — Tokyo lectures
 
-## Hearne, Samuel (1745–1792)
+## Hegel, Georg Wilhelm Friedrich (1770–1831)
 
-- [A Journey from Prince of Wales's Fort in Hudson's Bay to the Northern Ocean](../../books/H/Hearne%2C%20Samuel/A%20Journey%20from%20Prince%20of%20Wales%27s%20Fort%20in%20Hudson%27s%20Bay%20to%20the%20Northern%20Ocean.epub) (1795)
+- [Philosophy of Mind](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Philosophy%20of%20Mind.epub) (1817) ★
+- [The Logic of Hegel (Encyclopaedia Logic)](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Logic%20of%20Hegel%20%28Encyclopaedia%20Logic%29.epub) (1817) ★
+- [Lectures on the History of Philosophy, vol. 1](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Lectures%20on%20the%20History%20of%20Philosophy%20-%20Vol%201.epub) (1833)
+- [Lectures on the History of Philosophy, vol. 2](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Lectures%20on%20the%20History%20of%20Philosophy%20-%20Vol%202.epub) (1833)
+- [Lectures on the History of Philosophy, vol. 3](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Lectures%20on%20the%20History%20of%20Philosophy%20-%20Vol%203.epub) (1833)
+- [Introduction to the Philosophy of Fine Art (Bosanquet)](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/Introduction%20to%20the%20Philosophy%20of%20Fine%20Art%20%28Bosanquet%29.epub) (1835) — The introduction only, in a second translation.
+- [The Philosophy of Fine Art, vol. 1](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Philosophy%20of%20Fine%20Art%20-%20Vol%201.epub) (1835)
+- [The Philosophy of Fine Art, vol. 2](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Philosophy%20of%20Fine%20Art%20-%20Vol%202.epub) (1835)
+- [The Philosophy of Fine Art, vol. 3](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Philosophy%20of%20Fine%20Art%20-%20Vol%203.epub) (1835)
+- [The Philosophy of Fine Art, vol. 4](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich/The%20Philosophy%20of%20Fine%20Art%20-%20Vol%204.epub) (1835)
+
+## Heijermans, Herman (1864–1924)
+
+- [The Ghetto](../../books/H/Heijermans%2C%20Herman/The%20Ghetto.epub) (1898) — Freely adapted by the translator.
+
+## Heine, Heinrich (1797–1856)
+
+- [Poems and Ballads (Lazarus)](../../books/H/Heine%2C%20Heinrich/Poems%20and%20Ballads%20%28Lazarus%29.epub) (1827) — A selection.
+- [Poems, Complete (Bowring)](../../books/H/Heine%2C%20Heinrich/Poems%2C%20Complete%20%28Bowring%29.epub) (1827) ★
+- [Atta Troll](../../books/H/Heine%2C%20Heinrich/Atta%20Troll.epub) (1843)
 
 ## Helper, Hinton Rowan (1829–1909)
 
@@ -473,6 +497,10 @@
 ## Hemans, Felicia (1793–1835)
 
 - [Poems](../../books/H/Hemans%2C%20Felicia/Poems.epub) (1872) — complete collected edition
+
+## Hémon, Louis (1880–1913)
+
+- [Maria Chapdelaine](../../books/H/Hemon%2C%20Louis/Maria%20Chapdelaine.epub) (1913)
 
 ## Hendrick, Burton J. (1870–1949)
 
@@ -496,7 +524,6 @@
 - [The Four Million](../../books/H/Henry%2C%20O/The%20Four%20Million.epub) (1906) ★ — includes The Gift of the Magi
 - [Heart of the West](../../books/H/Henry%2C%20O/Heart%20of%20the%20West.epub) (1907)
 - [The Trimmed Lamp](../../books/H/Henry%2C%20O/The%20Trimmed%20Lamp.epub) (1907) ★ — includes The Last Leaf
-- [The Gentle Grafter](../../books/H/Henry%2C%20O/The%20Gentle%20Grafter.epub) (1908) — illustrated
 - [The Voice of the City](../../books/H/Henry%2C%20O/The%20Voice%20of%20the%20City.epub) (1908)
 - [Options](../../books/H/Henry%2C%20O/Options.epub) (1909)
 - [Roads of Destiny](../../books/H/Henry%2C%20O/Roads%20of%20Destiny.epub) (1909)
@@ -507,7 +534,6 @@
 - [Waifs and Strays](../../books/H/Henry%2C%20O/Waifs%20and%20Strays.epub) (1917) — the stories (part 1)
 - [O. Henryana](../../books/H/Henry%2C%20O/O.%20Henryana.epub) (1920)
 - [Postscripts](../../books/H/Henry%2C%20O/Postscripts.epub) (1923)
-- [O. Henry Encore](../../books/H/Henry%2C%20O/O.%20Henry%20Encore.epub) (1939) — early Houston Post pieces
 
 ## Henson, Josiah (1789–1883)
 
@@ -557,6 +583,11 @@
 - [Cytherea](../../books/H/Hergesheimer%2C%20Joseph/Cytherea.epub) (1922)
 - [The Bright Shawl](../../books/H/Hergesheimer%2C%20Joseph/The%20Bright%20Shawl.epub) (1922)
 
+## Herodotus (-484--430)
+
+- [The History of Herodotus, vol. 1](../../books/H/Herodotus/The%20History%20of%20Herodotus%20-%20Vol%201.epub) (430 BC) ★ — Books 1-4.
+- [The History of Herodotus, vol. 2](../../books/H/Herodotus/The%20History%20of%20Herodotus%20-%20Vol%202.epub) (430 BC) ★ — Books 5-9.
+
 ## Herrick, Robert (1591–1674)
 
 - [Hesperides and Noble Numbers](../../books/H/Herrick%2C%20Robert/Hesperides%20and%20Noble%20Numbers.epub) (1648) ★ — complete; edited by Alfred Pollard, preface by Swinburne
@@ -573,6 +604,15 @@
 ## Herschel, John (1792–1871)
 
 - [Preliminary Discourse on the Study of Natural Philosophy](../../books/H/Herschel%2C%20John/Preliminary%20Discourse%20on%20the%20Study%20of%20Natural%20Philosophy.epub) (1830)
+
+## Herzen, Alexander (1812–1870)
+
+- [My Past and Thoughts, vol. 1](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%201.epub) (1868) ★
+- [My Past and Thoughts, vol. 2](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%202.epub) (1868) ★
+- [My Past and Thoughts, vol. 3](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%203.epub) (1868) ★
+- [My Past and Thoughts, vol. 4](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%204.epub) (1868) ★
+- [My Past and Thoughts, vol. 5](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%205.epub) (1868) ★
+- [My Past and Thoughts, vol. 6](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%206.epub) (1868) ★
 
 ## Hewlett, Maurice (1861–1923)
 
@@ -597,7 +637,6 @@
 ## Heyward, DuBose (1885–1940)
 
 - [Carolina Chansons](../../books/H/Heyward%2C%20DuBose/Carolina%20Chansons.epub) (1922) — with Hervey Allen
-- [Porgy](../../books/H/Heyward%2C%20DuBose/Porgy.epub) (1925) ★ — source of Porgy and Bess
 - [Mamba's Daughters](../../books/H/Heyward%2C%20DuBose/Mamba%27s%20Daughters.epub) (1929)
 
 ## Heywood, Thomas (-1641)
@@ -655,6 +694,15 @@
 - [The Night Land](../../books/H/Hodgson%2C%20William%20Hope/The%20Night%20Land.epub) (1912) ★
 - [Carnacki, the Ghost-Finder](../../books/H/Hodgson%2C%20William%20Hope/Carnacki%2C%20the%20Ghost-Finder.epub) (1913)
 
+## Hoffmann, E. T. A. (1776–1822)
+
+- [The Devil's Elixir, vol. 1](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Devil%27s%20Elixir%20-%20Vol%201.epub) (1815)
+- [The Devil's Elixir, vol. 2](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Devil%27s%20Elixir%20-%20Vol%202.epub) (1815)
+- [Weird Tales, vol. 1](../../books/H/Hoffmann%2C%20E.%20T.%20A/Weird%20Tales%20-%20Vol%201.epub) (1817) ★
+- [Weird Tales, vol. 2](../../books/H/Hoffmann%2C%20E.%20T.%20A/Weird%20Tales%20-%20Vol%202.epub) (1817) ★
+- [The Serapion Brethren, vol. 1](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Serapion%20Brethren%20-%20Vol%201.epub) (1819) ★
+- [The Serapion Brethren, vol. 2](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Serapion%20Brethren%20-%20Vol%202.epub) (1819) ★
+
 ## Hogarth, William (1697–1764)
 
 - [The Analysis of Beauty](../../books/H/Hogarth%2C%20William/The%20Analysis%20of%20Beauty.epub) (1753) ★ — with the plates
@@ -673,6 +721,10 @@
 
 - [Shelley at Oxford](../../books/H/Hogg%2C%20Thomas%20Jefferson/Shelley%20at%20Oxford.epub) (1832)
 
+## Holbach, Baron d' (1723–1789)
+
+- [Christianity Unveiled](../../books/H/Holbach%2C%20Baron%20d%27/Christianity%20Unveiled.epub) (1766)
+
 ## Holcroft, Thomas (1745–1809)
 
 - [Anna St. Ives](../../books/H/Holcroft%2C%20Thomas/Anna%20St.%20Ives.epub) (1792)
@@ -684,7 +736,6 @@
 
 ## Holley, Marietta (1836–1926)
 
-- [My Opinions and Betsey Bobbet's](../../books/H/Holley%2C%20Marietta/My%20Opinions%20and%20Betsey%20Bobbet%27s.epub) (1873)
 - [Samantha at Saratoga](../../books/H/Holley%2C%20Marietta/Samantha%20at%20Saratoga.epub) (1887)
 - [Samantha Among the Brethren](../../books/H/Holley%2C%20Marietta/Samantha%20Among%20the%20Brethren.epub) (1890)
 
@@ -726,6 +777,15 @@
 ## Holyoake, George Jacob (1817–1906)
 
 - [English Secularism](../../books/H/Holyoake%2C%20George%20Jacob/English%20Secularism.epub) (1896)
+
+## Homer (-750--650)
+
+- [The Iliad (Butler)](../../books/H/Homer/The%20Iliad%20%28Butler%29.epub) (750 BC) ★ — Prose translation.
+- [The Iliad (Chapman)](../../books/H/Homer/The%20Iliad%20%28Chapman%29.epub) (750 BC) — Verse translation, 1611.
+- [The Iliad (Pope)](../../books/H/Homer/The%20Iliad%20%28Pope%29.epub) (750 BC) ★ — Verse translation; notes by T. A. Buckley.
+- [The Odyssey (Butler)](../../books/H/Homer/The%20Odyssey%20%28Butler%29.epub) (725 BC) ★ — Prose translation.
+- [The Odyssey (Chapman)](../../books/H/Homer/The%20Odyssey%20%28Chapman%29.epub) (725 BC) — Verse translation, 1616; with the Homeric Hymns, Batrachomyomachia and epigrams.
+- [The Odyssey (Pope)](../../books/H/Homer/The%20Odyssey%20%28Pope%29.epub) (725 BC) ★ — Verse translation.
 
 ## Hone, William (1780–1842)
 
@@ -776,6 +836,11 @@
 - [Winona](../../books/H/Hopkins%2C%20Pauline/Winona.epub) (1902)
 - [Of One Blood](../../books/H/Hopkins%2C%20Pauline/Of%20One%20Blood.epub) (1903) ★
 
+## Horace (-65--8)
+
+- [The Odes and Carmen Saeculare (Conington)](../../books/H/Horace/The%20Odes%20and%20Carmen%20Saeculare%20%28Conington%29.epub) (23 BC) ★ — Verse translation.
+- [The Satires, Epistles, and Art of Poetry (Conington)](../../books/H/Horace/The%20Satires%2C%20Epistles%2C%20and%20Art%20of%20Poetry%20%28Conington%29.epub) (20 BC) — Verse translation.
+
 ## Hornaday, William T. (1854–1937)
 
 - [Our Vanishing Wild Life](../../books/H/Hornaday%2C%20William%20T/Our%20Vanishing%20Wild%20Life.epub) (1913)
@@ -805,7 +870,6 @@
 
 ## Housman, Clemence (1861–1955)
 
-- [The Were-Wolf](../../books/H/Housman%2C%20Clemence/The%20Were-Wolf.epub) (1896) — illustrated by Laurence Housman
 - [The Unknown Sea](../../books/H/Housman%2C%20Clemence/The%20Unknown%20Sea.epub) (1898)
 
 ## Hovey, Richard (1864–1900)
@@ -826,11 +890,6 @@
 
 ## Howard, Robert E. (1906–1936)
 
-- [Red Shadows](../../books/H/Howard%2C%20Robert%20E/Red%20Shadows.epub) (1928) — first Solomon Kane story
-- [Skull-Face](../../books/H/Howard%2C%20Robert%20E/Skull-Face.epub) (1929)
-- [The Shadow Kingdom](../../books/H/Howard%2C%20Robert%20E/The%20Shadow%20Kingdom.epub) (1929) — first King Kull story
-- [Kings of the Night](../../books/H/Howard%2C%20Robert%20E/Kings%20of%20the%20Night.epub) (1930) — Bran Mak Morn and Kull
-- [The Moon of Skulls](../../books/H/Howard%2C%20Robert%20E/The%20Moon%20of%20Skulls.epub) (1930) — Solomon Kane
 - [Queen of the Black Coast](../../books/H/Howard%2C%20Robert%20E/Queen%20of%20the%20Black%20Coast.epub) (1934) — Conan
 - [The People of the Black Circle](../../books/H/Howard%2C%20Robert%20E/The%20People%20of%20the%20Black%20Circle.epub) (1934) — Conan
 - [Beyond the Black River](../../books/H/Howard%2C%20Robert%20E/Beyond%20the%20Black%20River.epub) (1935) — Conan
@@ -860,7 +919,6 @@
 - [A Chance Acquaintance](../../books/H/Howells%2C%20William%20Dean/A%20Chance%20Acquaintance.epub) (1873)
 - [Poems](../../books/H/Howells%2C%20William%20Dean/Poems.epub) (1873)
 - [A Foregone Conclusion](../../books/H/Howells%2C%20William%20Dean/A%20Foregone%20Conclusion.epub) (1875)
-- [Mrs. Farrell](../../books/H/Howells%2C%20William%20Dean/Mrs.%20Farrell.epub) (1875)
 - [A Counterfeit Presentment](../../books/H/Howells%2C%20William%20Dean/A%20Counterfeit%20Presentment.epub) (1877) — with The Parlour Car
 - [The Lady of the Aroostook](../../books/H/Howells%2C%20William%20Dean/The%20Lady%20of%20the%20Aroostook.epub) (1879)
 - [A Fearful Responsibility and Other Stories](../../books/H/Howells%2C%20William%20Dean/A%20Fearful%20Responsibility%20and%20Other%20Stories.epub) (1881)
@@ -934,6 +992,11 @@
 
 - [A Message to Garcia](../../books/H/Hubbard%2C%20Elbert/A%20Message%20to%20Garcia.epub) (1899)
 
+## Huc, Évariste (1813–1860)
+
+- [Travels in Tartary, Thibet, and China, vol. 1](../../books/H/Huc%2C%20Evariste/Travels%20in%20Tartary%2C%20Thibet%2C%20and%20China%20-%20Vol%201.epub) (1850)
+- [Travels in Tartary, Thibet, and China, vol. 2](../../books/H/Huc%2C%20Evariste/Travels%20in%20Tartary%2C%20Thibet%2C%20and%20China%20-%20Vol%202.epub) (1850)
+
 ## Hudson, W. H. (1841–1922)
 
 - [The Purple Land](../../books/H/Hudson%2C%20W.%20H/The%20Purple%20Land.epub) (1885)
@@ -945,8 +1008,6 @@
 - [El Ombú](../../books/H/Hudson%2C%20W.%20H/El%20Ombu.epub) (1902)
 - [Hampshire Days](../../books/H/Hudson%2C%20W.%20H/Hampshire%20Days.epub) (1903)
 - [Green Mansions](../../books/H/Hudson%2C%20W.%20H/Green%20Mansions.epub) (1904) ★
-- [A Little Boy Lost](../../books/H/Hudson%2C%20W.%20H/A%20Little%20Boy%20Lost.epub) (1905) — Illustrated by Dorothy P. Lathrop
-- [The Land's End](../../books/H/Hudson%2C%20W.%20H/The%20Land%27s%20End.epub) (1908)
 - [Afoot in England](../../books/H/Hudson%2C%20W.%20H/Afoot%20in%20England.epub) (1909)
 - [A Shepherd's Life](../../books/H/Hudson%2C%20W.%20H/A%20Shepherd%27s%20Life.epub) (1910) ★
 - [Far Away and Long Ago](../../books/H/Hudson%2C%20W.%20H/Far%20Away%20and%20Long%20Ago.epub) (1918) ★
@@ -962,6 +1023,14 @@
 - [Tom Brown at Oxford](../../books/H/Hughes%2C%20Thomas/Tom%20Brown%20at%20Oxford.epub) (1861)
 - [Memoir of a Brother](../../books/H/Hughes%2C%20Thomas/Memoir%20of%20a%20Brother.epub) (1873)
 
+## Hugo, Victor (1802–1885)
+
+- [The Last Day of a Condemned Man (Under Sentence of Death)](../../books/H/Hugo%2C%20Victor/The%20Last%20Day%20of%20a%20Condemned%20Man%20%28Under%20Sentence%20of%20Death%29.epub) (1829)
+- [Notre-Dame de Paris](../../books/H/Hugo%2C%20Victor/Notre-Dame%20de%20Paris.epub) (1831) ★ — The Hunchback of Notre-Dame.
+- [Les Misérables](../../books/H/Hugo%2C%20Victor/Les%20Miserables.epub) (1862) ★
+- [Toilers of the Sea](../../books/H/Hugo%2C%20Victor/Toilers%20of%20the%20Sea.epub) (1866)
+- [Ninety-Three](../../books/H/Hugo%2C%20Victor/Ninety-Three.epub) (1874)
+
 ## Hull, E. M. (1880–1947)
 
 - [The Sheik](../../books/H/Hull%2C%20E.%20M/The%20Sheik.epub) (1919)
@@ -970,13 +1039,16 @@
 
 - [Cuchulain, the Hound of Ulster](../../books/H/Hull%2C%20Eleanor/Cuchulain%2C%20the%20Hound%20of%20Ulster.epub) (1909)
 
+## Humboldt, Alexander von (1769–1859)
+
+- [Views of Nature](../../books/H/Humboldt%2C%20Alexander%20von/Views%20of%20Nature.epub) (1808)
+
 ## Hume, David (1711–1776)
 
 - [A Treatise of Human Nature](../../books/H/Hume%2C%20David/A%20Treatise%20of%20Human%20Nature.epub) (1739) ★
 - [Essays](../../books/H/Hume%2C%20David/Essays.epub) (1741) ★ — selection of the Essays Moral and Political
 - [An Enquiry Concerning Human Understanding](../../books/H/Hume%2C%20David/An%20Enquiry%20Concerning%20Human%20Understanding.epub) (1748) ★
 - [An Enquiry Concerning the Principles of Morals](../../books/H/Hume%2C%20David/An%20Enquiry%20Concerning%20the%20Principles%20of%20Morals.epub) (1751) ★
-- [Political Discourses](../../books/H/Hume%2C%20David/Political%20Discourses.epub) (1752)
 - [The History of England, vol. 1](../../books/H/Hume%2C%20David/The%20History%20of%20England%20-%20Vol%201.epub) (1754) — to King John
 - [The History of England, vol. 2](../../books/H/Hume%2C%20David/The%20History%20of%20England%20-%20Vol%202.epub) (1754) — Henry III to Richard III
 - [The History of England, vol. 3](../../books/H/Hume%2C%20David/The%20History%20of%20England%20-%20Vol%203.epub) (1754) — Henry VII to Mary
@@ -1045,6 +1117,14 @@
 - [Life and Letters of Thomas Henry Huxley, vol. 1](../../books/H/Huxley%2C%20T.%20H/Life%20and%20Letters%20of%20Thomas%20Henry%20Huxley%20-%20Vol%201.epub) (1900) — edited by Leonard Huxley
 - [Life and Letters of Thomas Henry Huxley, vol. 2](../../books/H/Huxley%2C%20T.%20H/Life%20and%20Letters%20of%20Thomas%20Henry%20Huxley%20-%20Vol%202.epub) (1900) — edited by Leonard Huxley
 - [Life and Letters of Thomas Henry Huxley, vol. 3](../../books/H/Huxley%2C%20T.%20H/Life%20and%20Letters%20of%20Thomas%20Henry%20Huxley%20-%20Vol%203.epub) (1900) — edited by Leonard Huxley
+
+## Huygens, Christiaan (1629–1695)
+
+- [The Celestial Worlds Discover'd](../../books/H/Huygens%2C%20Christiaan/The%20Celestial%20Worlds%20Discover%27d.epub) (1698)
+
+## Huysmans, Joris-Karl (1848–1907)
+
+- [The Cathedral](../../books/H/Huysmans%2C%20Joris-Karl/The%20Cathedral.epub) (1898)
 
 ## Hyde, Douglas (1860–1949)
 

@@ -31,9 +31,18 @@ pub struct Book {
     pub source_url: String,
     pub gutenberg_page: String,
     pub gutenberg_title: String,
-    /// True when every catalogued creator died in or before 1955; null when some dates are unknown.
+    /// True when every catalogued creator, translators and illustrators included, died in or before 1955; null when some dates are unknown.
     pub public_domain_life_plus_70: Option<bool>,
     pub fetched: Option<String>,
+    /// For a translation, the language the work was written in (`grc`, `la`, `fr`, `ru` ...).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub original_language: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub translator: Option<String>,
+    /// In copyright even in the USA: Project Gutenberg distributes the file with the owner's
+    /// permission. Kept in the private library; never in a public edition.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub copyrighted: bool,
 }
 
 impl Book {
@@ -41,6 +50,8 @@ impl Book {
     pub fn full_title(&self) -> String {
         match self.volume { Some(v) => format!("{}, vol. {}", self.title, v), None => self.title.clone() }
     }
+    /// The year of first publication as a reader writes it: `1861`, or `750 BC`.
+    pub fn when(&self) -> String { if self.year < 0 { format!("{} BC", -self.year) } else { self.year.to_string() } }
     /// The author's folder name, e.g. "Dickens, Charles".
     pub fn author_folder(&self) -> &str { self.path.split('/').nth(2).unwrap_or("") }
     pub fn file_name(&self) -> &str { self.path.rsplit('/').next().unwrap_or("") }

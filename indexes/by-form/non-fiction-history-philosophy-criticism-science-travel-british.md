@@ -1,6 +1,6 @@
-# Non-fiction (history, philosophy, criticism, science, travel)
+# Non-fiction (history, philosophy, criticism, science, travel) — British
 
-1397 books. ★ marks the core canon (tier 1). Years are first publication.
+890 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **À Beckett, Gilbert Abbott**
 
@@ -19,72 +19,13 @@
 - [Lectures on Modern History](../../books/A/Acton%2C%20Lord/Lectures%20on%20Modern%20History.epub) (1906)
 - [Lectures on the French Revolution](../../books/A/Acton%2C%20Lord/Lectures%20on%20the%20French%20Revolution.epub) (1910)
 
-**Adams, Brooks**
-
-- [The Emancipation of Massachusetts](../../books/A/Adams%2C%20Brooks/The%20Emancipation%20of%20Massachusetts.epub) (1887)
-- [The Law of Civilization and Decay](../../books/A/Adams%2C%20Brooks/The%20Law%20of%20Civilization%20and%20Decay.epub) (1895)
-- [The Theory of Social Revolutions](../../books/A/Adams%2C%20Brooks/The%20Theory%20of%20Social%20Revolutions.epub) (1913)
-
-**Adams, Henry**
-
-- [History of the United States of America (1801-1817), vol. 1](../../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%201.epub) (1889) ★ — first administration of Jefferson
-- [History of the United States of America (1801-1817), vol. 2](../../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%202.epub) (1889) ★ — first administration of Jefferson
-- [History of the United States of America (1801-1817), vol. 3](../../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%203.epub) (1890) ★ — second administration of Jefferson
-- [History of the United States of America (1801-1817), vol. 4](../../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%204.epub) (1890) ★ — second administration of Jefferson
-- [History of the United States of America (1801-1817), vol. 5](../../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%205.epub) (1890) ★ — first administration of Madison
-- [History of the United States of America (1801-1817), vol. 6](../../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%206.epub) (1890) ★ — first administration of Madison
-- [History of the United States of America (1801-1817), vol. 7](../../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%207.epub) (1891) ★ — second administration of Madison
-- [History of the United States of America (1801-1817), vol. 8](../../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%208.epub) (1891) ★ — second administration of Madison
-- [History of the United States of America (1801-1817), vol. 9](../../books/A/Adams%2C%20Henry/History%20of%20the%20United%20States%20of%20America%20%281801-1817%29%20-%20Vol%209.epub) (1891) ★ — second administration of Madison
-- [Mont-Saint-Michel and Chartres](../../books/A/Adams%2C%20Henry/Mont-Saint-Michel%20and%20Chartres.epub) (1904) ★
-
-**Adams, James Truslow**
-
-- [The Founding of New England](../../books/A/Adams%2C%20James%20Truslow/The%20Founding%20of%20New%20England.epub) (1921)
-
-**Adams, John**
-
-- [Novanglus and Massachusettensis](../../books/A/Adams%2C%20John/Novanglus%20and%20Massachusettensis.epub) (1775) — with Daniel Leonard's opposing essays
-
-**Addams, Jane**
-
-- [Democracy and Social Ethics](../../books/A/Addams%2C%20Jane/Democracy%20and%20Social%20Ethics.epub) (1902)
-- [Newer Ideals of Peace](../../books/A/Addams%2C%20Jane/Newer%20Ideals%20of%20Peace.epub) (1907)
-- [The Spirit of Youth and the City Streets](../../books/A/Addams%2C%20Jane/The%20Spirit%20of%20Youth%20and%20the%20City%20Streets.epub) (1909)
-- [A New Conscience and an Ancient Evil](../../books/A/Addams%2C%20Jane/A%20New%20Conscience%20and%20an%20Ancient%20Evil.epub) (1912)
-- [The Long Road of Woman's Memory](../../books/A/Addams%2C%20Jane/The%20Long%20Road%20of%20Woman%27s%20Memory.epub) (1916)
-
-**Ade, George**
-
-- [In Pastures New](../../books/A/Ade%2C%20George/In%20Pastures%20New.epub) (1906)
-
-**AE**
-
-- [The National Being](../../books/A/AE/The%20National%20Being.epub) (1916) — George William Russell
-
 **Ælfric of Eynsham**
 
 - [The Homilies of the Anglo-Saxon Church](../../books/A/AElfric%20of%20Eynsham/The%20Homilies%20of%20the%20Anglo-Saxon%20Church.epub) (995) — Old English with facing English version by Benjamin Thorpe; first volume only on PG
 
-**Alfred, King**
-
-- [King Alfred's Version of St. Augustine's Soliloquies](../../books/A/Alfred%2C%20King/King%20Alfred%27s%20Version%20of%20St.%20Augustine%27s%20Soliloquies.epub) (890) — Old English adaptation turned into modern English by H. L. Hargrove
-
 **Allen, Grant**
 
 - [The Evolution of the Idea of God](../../books/A/Allen%2C%20Grant/The%20Evolution%20of%20the%20Idea%20of%20God.epub) (1897)
-
-**Anson, George**
-
-- [A Voyage Round the World](../../books/A/Anson%2C%20George/A%20Voyage%20Round%20the%20World.epub) (1748) — compiled by Richard Walter; introduction by John Masefield
-
-**Antin, Mary**
-
-- [They Who Knock at Our Gates](../../books/A/Antin%2C%20Mary/They%20Who%20Knock%20at%20Our%20Gates.epub) (1914)
-
-**Apess, William**
-
-- [Indian Nullification of the Unconstitutional Laws of Massachusetts](../../books/A/Apess%2C%20William/Indian%20Nullification%20of%20the%20Unconstitutional%20Laws%20of%20Massachusetts.epub) (1835)
 
 **Archer, William**
 
@@ -106,19 +47,10 @@
 - [The Natural History of Wiltshire](../../books/A/Aubrey%2C%20John/The%20Natural%20History%20of%20Wiltshire.epub) (1691) — John Britton's edition
 - [Miscellanies upon Various Subjects](../../books/A/Aubrey%2C%20John/Miscellanies%20upon%20Various%20Subjects.epub) (1696)
 
-**Austin, Mary**
-
-- [California: The Land of the Sun](../../books/A/Austin%2C%20Mary/California%20-%20The%20Land%20of%20the%20Sun.epub) (1914) — illustrated by Sutton Palmer
-
 **Babbage, Charles**
 
 - [Reflections on the Decline of Science in England](../../books/B/Babbage%2C%20Charles/Reflections%20on%20the%20Decline%20of%20Science%20in%20England.epub) (1830)
 - [On the Economy of Machinery and Manufactures](../../books/B/Babbage%2C%20Charles/On%20the%20Economy%20of%20Machinery%20and%20Manufactures.epub) (1832)
-
-**Babbitt, Irving**
-
-- [Rousseau and Romanticism](../../books/B/Babbitt%2C%20Irving/Rousseau%20and%20Romanticism.epub) (1919)
-- [Democracy and Leadership](../../books/B/Babbitt%2C%20Irving/Democracy%20and%20Leadership.epub) (1924)
 
 **Bacon, Francis**
 
@@ -160,7 +92,6 @@
 - [Curiosities of Olden Times](../../books/B/Baring-Gould%2C%20Sabine/Curiosities%20of%20Olden%20Times.epub) (1869)
 - [Legends of the Patriarchs and Prophets](../../books/B/Baring-Gould%2C%20Sabine/Legends%20of%20the%20Patriarchs%20and%20Prophets.epub) (1871)
 - [Historic Oddities and Strange Events](../../books/B/Baring-Gould%2C%20Sabine/Historic%20Oddities%20and%20Strange%20Events.epub) (1889)
-- [Old Country Life](../../books/B/Baring-Gould%2C%20Sabine/Old%20Country%20Life.epub) (1890)
 - [A Book of Cornwall](../../books/B/Baring-Gould%2C%20Sabine/A%20Book%20of%20Cornwall.epub) (1899)
 - [A Book of Dartmoor](../../books/B/Baring-Gould%2C%20Sabine/A%20Book%20of%20Dartmoor.epub) (1900)
 - [Devonshire Characters and Strange Events](../../books/B/Baring-Gould%2C%20Sabine/Devonshire%20Characters%20and%20Strange%20Events.epub) (1908) — illustrated
@@ -174,10 +105,6 @@
 
 - [The Mutiny of the Bounty](../../books/B/Barrow%2C%20John/The%20Mutiny%20of%20the%20Bounty.epub) (1831) — The Eventful History of the Mutiny and Piratical Seizure of H.M.S. Bounty
 
-**Bartram, William**
-
-- [Travels](../../books/B/Bartram%2C%20William/Travels.epub) (1791) — through the Carolinas, Georgia and Florida
-
 **Bates, Henry Walter**
 
 - [The Naturalist on the River Amazons](../../books/B/Bates%2C%20Henry%20Walter/The%20Naturalist%20on%20the%20River%20Amazons.epub) (1863) ★
@@ -186,22 +113,10 @@
 
 - [The Saints' Everlasting Rest](../../books/B/Baxter%2C%20Richard/The%20Saints%27%20Everlasting%20Rest.epub) (1650) — Fawcett's standard shorter text
 
-**Beard, Charles A.**
-
-- [An Economic Interpretation of the Constitution of the United States](../../books/B/Beard%2C%20Charles%20A/An%20Economic%20Interpretation%20of%20the%20Constitution%20of%20the%20United%20States.epub) (1913) ★
-
 **Beckford, William**
 
 - [Dreams, Waking Thoughts, and Incidents](../../books/B/Beckford%2C%20William/Dreams%2C%20Waking%20Thoughts%2C%20and%20Incidents.epub) (1783)
 - [Italy; with Sketches of Spain and Portugal](../../books/B/Beckford%2C%20William/Italy%3B%20with%20Sketches%20of%20Spain%20and%20Portugal.epub) (1834)
-
-**Bede**
-
-- [Ecclesiastical History of England](../../books/B/Bede/Ecclesiastical%20History%20of%20England.epub) (731) — translated from the Latin by A. M. Sellar; included as the essential source for early England and the story of Caedmon
-
-**Beecher, Catharine E.**
-
-- [A Treatise on Domestic Economy](../../books/B/Beecher%2C%20Catharine%20E/A%20Treatise%20on%20Domestic%20Economy.epub) (1841)
 
 **Beeton, Isabella**
 
@@ -242,7 +157,6 @@
 - [Miniatures of French History](../../books/B/Belloc%2C%20Hilaire/Miniatures%20of%20French%20History.epub) (1925)
 - [The Cruise of the Nona](../../books/B/Belloc%2C%20Hilaire/The%20Cruise%20of%20the%20Nona.epub) (1925)
 - [The Catholic Church and History](../../books/B/Belloc%2C%20Hilaire/The%20Catholic%20Church%20and%20History.epub) (1926)
-- [Many Cities](../../books/B/Belloc%2C%20Hilaire/Many%20Cities.epub) (1928)
 
 **Belt, Thomas**
 
@@ -260,14 +174,6 @@
 - [From the Log of the Velsa](../../books/B/Bennett%2C%20Arnold/From%20the%20Log%20of%20the%20Velsa.epub) (1914) — illustrated
 - [Over There: War Scenes on the Western Front](../../books/B/Bennett%2C%20Arnold/Over%20There%20-%20War%20Scenes%20on%20the%20Western%20Front.epub) (1915)
 
-**Berkeley, George**
-
-- [An Essay Towards a New Theory of Vision](../../books/B/Berkeley%2C%20George/An%20Essay%20Towards%20a%20New%20Theory%20of%20Vision.epub) (1709)
-- [A Treatise Concerning the Principles of Human Knowledge](../../books/B/Berkeley%2C%20George/A%20Treatise%20Concerning%20the%20Principles%20of%20Human%20Knowledge.epub) (1710) ★
-- [Three Dialogues between Hylas and Philonous](../../books/B/Berkeley%2C%20George/Three%20Dialogues%20between%20Hylas%20and%20Philonous.epub) (1713) ★
-- [Philosophical Works, 1705-21, vol. 1](../../books/B/Berkeley%2C%20George/Philosophical%20Works%2C%201705-21%20-%20Vol%201.epub) (1721) — vol. 1 of 4, the only one on PG; includes the Commonplace Book and De Motu
-- [The Querist](../../books/B/Berkeley%2C%20George/The%20Querist.epub) (1735)
-
 **Besant, Annie**
 
 - [Marriage, As It Was, As It Is, and As It Should Be](../../books/B/Besant%2C%20Annie/Marriage%2C%20As%20It%20Was%2C%20As%20It%20Is%2C%20and%20As%20It%20Should%20Be.epub) (1878)
@@ -277,11 +183,6 @@
 **Besant, Walter**
 
 - [The History of London](../../books/B/Besant%2C%20Walter/The%20History%20of%20London.epub) (1893)
-
-**Bierce, Ambrose**
-
-- [Write It Right](../../books/B/Bierce%2C%20Ambrose/Write%20It%20Right.epub) (1909)
-- [The Devil's Dictionary](../../books/B/Bierce%2C%20Ambrose/The%20Devil%27s%20Dictionary.epub) (1911) ★
 
 **Bird, Isabella**
 
@@ -300,16 +201,6 @@
 
 - [Commentaries on the Laws of England, Book the First, vol. 1](../../books/B/Blackstone%2C%20William/Commentaries%20on%20the%20Laws%20of%20England%2C%20Book%20the%20First%20-%20Vol%201.epub) (1765) — vol. 1 of 4; the other books are not on PG
 
-**Blavatsky, Helena**
-
-- [Isis Unveiled, vol. 1](../../books/B/Blavatsky%2C%20Helena/Isis%20Unveiled%20-%20Vol%201.epub) (1877) — studied by Yeats and AE
-- [Isis Unveiled, vol. 2](../../books/B/Blavatsky%2C%20Helena/Isis%20Unveiled%20-%20Vol%202.epub) (1877)
-- [The Secret Doctrine, vol. 1](../../books/B/Blavatsky%2C%20Helena/The%20Secret%20Doctrine%20-%20Vol%201.epub) (1888)
-- [The Secret Doctrine, vol. 2](../../books/B/Blavatsky%2C%20Helena/The%20Secret%20Doctrine%20-%20Vol%202.epub) (1888)
-- [The Secret Doctrine, vol. 3](../../books/B/Blavatsky%2C%20Helena/The%20Secret%20Doctrine%20-%20Vol%203.epub) (1888)
-- [The Secret Doctrine, vol. 4](../../books/B/Blavatsky%2C%20Helena/The%20Secret%20Doctrine%20-%20Vol%204.epub) (1888)
-- [The Key to Theosophy](../../books/B/Blavatsky%2C%20Helena/The%20Key%20to%20Theosophy.epub) (1889)
-
 **Bligh, William**
 
 - [A Narrative of the Mutiny on Board HMS Bounty](../../books/B/Bligh%2C%20William/A%20Narrative%20of%20the%20Mutiny%20on%20Board%20HMS%20Bounty.epub) (1790)
@@ -323,16 +214,6 @@
 **Blunt, Wilfrid Scawen**
 
 - [Secret History of the English Occupation of Egypt](../../books/B/Blunt%2C%20Wilfrid%20Scawen/Secret%20History%20of%20the%20English%20Occupation%20of%20Egypt.epub) (1907)
-
-**Bly, Nellie**
-
-- [Ten Days in a Mad-House](../../books/B/Bly%2C%20Nellie/Ten%20Days%20in%20a%20Mad-House.epub) (1887)
-- [Six Months in Mexico](../../books/B/Bly%2C%20Nellie/Six%20Months%20in%20Mexico.epub) (1888)
-
-**Boas, Franz**
-
-- [The Mind of Primitive Man](../../books/B/Boas%2C%20Franz/The%20Mind%20of%20Primitive%20Man.epub) (1911) ★
-- [Anthropology and Modern Life](../../books/B/Boas%2C%20Franz/Anthropology%20and%20Modern%20Life.epub) (1928)
 
 **Booth, William**
 
@@ -350,41 +231,9 @@
 - [The Essentials of Logic](../../books/B/Bosanquet%2C%20Bernard/The%20Essentials%20of%20Logic.epub) (1895)
 - [The Philosophical Theory of the State](../../books/B/Bosanquet%2C%20Bernard/The%20Philosophical%20Theory%20of%20the%20State.epub) (1899)
 
-**Bourke, John G.**
-
-- [On the Border with Crook](../../books/B/Bourke%2C%20John%20G/On%20the%20Border%20with%20Crook.epub) (1891)
-
-**Bourne, Randolph**
-
-- [The Gary Schools](../../books/B/Bourne%2C%20Randolph/The%20Gary%20Schools.epub) (1916)
-
-**Boxall, George**
-
-- [History of the Australian Bushrangers](../../books/B/Boxall%2C%20George/History%20of%20the%20Australian%20Bushrangers.epub) (1899)
-
-**Boyle, Robert**
-
-- [The Sceptical Chymist](../../books/B/Boyle%2C%20Robert/The%20Sceptical%20Chymist.epub) (1661)
-- [Experiments and Considerations Touching Colours](../../books/B/Boyle%2C%20Robert/Experiments%20and%20Considerations%20Touching%20Colours.epub) (1664)
-
-**Bradford, William**
-
-- [Of Plymouth Plantation](../../books/B/Bradford%2C%20William/Of%20Plymouth%20Plantation.epub) (1651) ★ — original-spelling text from the manuscript
-- [Of Plymouth Plantation (Modern English)](../../books/B/Bradford%2C%20William/Of%20Plymouth%20Plantation%20%28Modern%20English%29.epub) (1651) — rendered into modern English by Harold Paget
-
 **Bradley, A. C.**
 
 - [Shakespearean Tragedy](../../books/B/Bradley%2C%20A.%20C/Shakespearean%20Tragedy.epub) (1904) ★
-
-**Brandeis, Louis D.**
-
-- [The Right to Privacy](../../books/B/Brandeis%2C%20Louis%20D/The%20Right%20to%20Privacy.epub) (1890) — with Samuel D. Warren
-- [Other People's Money, and How the Bankers Use It](../../books/B/Brandeis%2C%20Louis%20D/Other%20People%27s%20Money%2C%20and%20How%20the%20Bankers%20Use%20It.epub) (1914)
-
-**Brawley, Benjamin**
-
-- [The Negro in Literature and Art in the United States](../../books/B/Brawley%2C%20Benjamin/The%20Negro%20in%20Literature%20and%20Art%20in%20the%20United%20States.epub) (1918)
-- [A Social History of the American Negro](../../books/B/Brawley%2C%20Benjamin/A%20Social%20History%20of%20the%20American%20Negro.epub) (1921)
 
 **Brewer, Ebenezer Cobham**
 
@@ -402,22 +251,9 @@
 
 - [Letters from America](../../books/B/Brooke%2C%20Rupert/Letters%20from%20America.epub) (1916) — preface by Henry James
 
-**Brooke, Stopford**
-
-- [The Poetry of Robert Browning](../../books/B/Brooke%2C%20Stopford/The%20Poetry%20of%20Robert%20Browning.epub) (1902)
-
-**Brown, William Wells**
-
-- [Three Years in Europe](../../books/B/Brown%2C%20William%20Wells/Three%20Years%20in%20Europe.epub) (1852)
-- [The Negro in the American Rebellion](../../books/B/Brown%2C%20William%20Wells/The%20Negro%20in%20the%20American%20Rebellion.epub) (1867)
-
 **Browne, Thomas**
 
 - [Notes and Letters on the Natural History of Norfolk](../../books/B/Browne%2C%20Thomas/Notes%20and%20Letters%20on%20the%20Natural%20History%20of%20Norfolk.epub) (1668)
-
-**Brownson, Orestes**
-
-- [The American Republic](../../books/B/Brownson%2C%20Orestes/The%20American%20Republic.epub) (1865)
 
 **Bruce, James**
 
@@ -426,14 +262,6 @@
 - [Travels to Discover the Source of the Nile, vol. 3](../../books/B/Bruce%2C%20James/Travels%20to%20Discover%20the%20Source%20of%20the%20Nile%20-%20Vol%203.epub) (1790)
 - [Travels to Discover the Source of the Nile, vol. 4](../../books/B/Bruce%2C%20James/Travels%20to%20Discover%20the%20Source%20of%20the%20Nile%20-%20Vol%204.epub) (1790)
 - [Travels to Discover the Source of the Nile, vol. 5](../../books/B/Bruce%2C%20James/Travels%20to%20Discover%20the%20Source%20of%20the%20Nile%20-%20Vol%205.epub) (1790) — natural history specimens
-
-**Bryant, Louise**
-
-- [Mirrors of Moscow](../../books/B/Bryant%2C%20Louise/Mirrors%20of%20Moscow.epub) (1923)
-
-**Bryant, William Cullen**
-
-- [Letters of a Traveller](../../books/B/Bryant%2C%20William%20Cullen/Letters%20of%20a%20Traveller.epub) (1850)
 
 **Bryce, James**
 
@@ -455,10 +283,6 @@
 
 - [Athens: Its Rise and Fall](../../books/B/Bulwer-Lytton%2C%20Edward/Athens%20-%20Its%20Rise%20and%20Fall.epub) (1837)
 
-**Burgess, Gelett**
-
-- [Burgess Unabridged](../../books/B/Burgess%2C%20Gelett/Burgess%20Unabridged.epub) (1914) — coined "blurb"
-
 **Burke, Thomas**
 
 - [Nights in London](../../books/B/Burke%2C%20Thomas/Nights%20in%20London.epub) (1915)
@@ -467,10 +291,6 @@
 
 - [The Sacred Theory of the Earth, vol. 1](../../books/B/Burnet%2C%20Thomas/The%20Sacred%20Theory%20of%20the%20Earth%20-%20Vol%201.epub) (1684)
 - [The Sacred Theory of the Earth, vol. 2](../../books/B/Burnet%2C%20Thomas/The%20Sacred%20Theory%20of%20the%20Earth%20-%20Vol%202.epub) (1690)
-
-**Burroughs, John**
-
-- [Whitman: A Study](../../books/B/Burroughs%2C%20John/Whitman%20-%20A%20Study.epub) (1896)
 
 **Burton, Richard Francis**
 
@@ -501,11 +321,6 @@
 
 - [The Anatomy of Melancholy](../../books/B/Burton%2C%20Robert/The%20Anatomy%20of%20Melancholy.epub) (1621) ★
 
-**Bury, J. B.**
-
-- [A History of Freedom of Thought](../../books/B/Bury%2C%20J.%20B/A%20History%20of%20Freedom%20of%20Thought.epub) (1914)
-- [The Idea of Progress](../../books/B/Bury%2C%20J.%20B/The%20Idea%20of%20Progress.epub) (1920) ★
-
 **Butler, Joseph**
 
 - [The Analogy of Religion](../../books/B/Butler%2C%20Joseph/The%20Analogy%20of%20Religion.epub) (1736)
@@ -527,44 +342,17 @@
 - [Ex Voto](../../books/B/Butler%2C%20Samuel/Ex%20Voto.epub) (1888)
 - [The Authoress of the Odyssey](../../books/B/Butler%2C%20Samuel/The%20Authoress%20of%20the%20Odyssey.epub) (1897)
 
-**Butler, William Francis**
-
-- [The Great Lone Land](../../books/B/Butler%2C%20William%20Francis/The%20Great%20Lone%20Land.epub) (1872)
-- [The Wild North Land](../../books/B/Butler%2C%20William%20Francis/The%20Wild%20North%20Land.epub) (1873)
-
-**Butterworth, Hezekiah**
-
-- [The Story of the Hymns and Tunes](../../books/B/Butterworth%2C%20Hezekiah/The%20Story%20of%20the%20Hymns%20and%20Tunes.epub) (1906) — with Theron Brown
-
 **Byron, John**
 
 - [Narrative of the Loss of the Wager](../../books/B/Byron%2C%20John/Narrative%20of%20the%20Loss%20of%20the%20Wager.epub) (1768) — by the poet's grandfather; used in Don Juan
-
-**Cable, George Washington**
-
-- [The Amateur Garden](../../books/C/Cable%2C%20George%20Washington/The%20Amateur%20Garden.epub) (1914)
 
 **Caird, Mona**
 
 - [Romantic Cities of Provence](../../books/C/Caird%2C%20Mona/Romantic%20Cities%20of%20Provence.epub) (1906)
 
-**Calef, Robert**
-
-- [The Witchcraft Delusion in New England, vol. 1](../../books/C/Calef%2C%20Robert/The%20Witchcraft%20Delusion%20in%20New%20England%20-%20Vol%201.epub) (1700) — ed. Samuel G. Drake; Mather's Wonders with Calef's reply
-- [The Witchcraft Delusion in New England, vol. 2](../../books/C/Calef%2C%20Robert/The%20Witchcraft%20Delusion%20in%20New%20England%20-%20Vol%202.epub) (1700) — Calef's More Wonders of the Invisible World
-- [The Witchcraft Delusion in New England, vol. 3](../../books/C/Calef%2C%20Robert/The%20Witchcraft%20Delusion%20in%20New%20England%20-%20Vol%203.epub) (1700) — Calef's More Wonders of the Invisible World, concluded
-
-**Cameron, Agnes Deans**
-
-- [The New North](../../books/C/Cameron%2C%20Agnes%20Deans/The%20New%20North.epub) (1909)
-
 **Campbell, John Gregorson**
 
 - [Superstitions of the Highlands and Islands of Scotland](../../books/C/Campbell%2C%20John%20Gregorson/Superstitions%20of%20the%20Highlands%20and%20Islands%20of%20Scotland.epub) (1900)
-
-**Campbell, Joseph**
-
-- [Mearing Stones](../../books/C/Campbell%2C%20Joseph/Mearing%20Stones.epub) (1911)
 
 **Carew, Richard**
 
@@ -599,10 +387,6 @@
 - [History of Friedrich II of Prussia: Appendix](../../books/C/Carlyle%2C%20Thomas/History%20of%20Friedrich%20II%20of%20Prussia%20-%20Appendix.epub) (1865)
 - [The Early Kings of Norway](../../books/C/Carlyle%2C%20Thomas/The%20Early%20Kings%20of%20Norway.epub) (1875)
 
-**Carnegie, Andrew**
-
-- [An American Four-in-Hand in Britain](../../books/C/Carnegie%2C%20Andrew/An%20American%20Four-in-Hand%20in%20Britain.epub) (1883)
-
 **Carpenter, Edward**
 
 - [From Adam's Peak to Elephanta](../../books/C/Carpenter%2C%20Edward/From%20Adam%27s%20Peak%20to%20Elephanta.epub) (1892)
@@ -614,16 +398,6 @@
 - [The Game of Logic](../../books/C/Carroll%2C%20Lewis/The%20Game%20of%20Logic.epub) (1886)
 - [Curiosa Mathematica, Part II: Pillow-Problems](../../books/C/Carroll%2C%20Lewis/Curiosa%20Mathematica%2C%20Part%20II%20-%20Pillow-Problems.epub) (1893)
 - [Symbolic Logic](../../books/C/Carroll%2C%20Lewis/Symbolic%20Logic.epub) (1896)
-
-**Casement, Roger**
-
-- [The Congo Report](../../books/C/Casement%2C%20Roger/The%20Congo%20Report.epub) (1904) — Correspondence and Report Respecting the Administration of the Congo
-- [The Crime Against Europe](../../books/C/Casement%2C%20Roger/The%20Crime%20Against%20Europe.epub) (1914)
-
-**Catlin, George**
-
-- [Illustrations of the Manners, Customs, and Condition of the North American Indians, vol. 1](../../books/C/Catlin%2C%20George/Illustrations%20of%20the%20Manners%2C%20Customs%2C%20and%20Condition%20of%20the%20North%20American%20Indians%20-%20Vol%201.epub) (1841) — illustrated
-- [Illustrations of the Manners, Customs, and Condition of the North American Indians, vol. 2](../../books/C/Catlin%2C%20George/Illustrations%20of%20the%20Manners%2C%20Customs%2C%20and%20Condition%20of%20the%20North%20American%20Indians%20-%20Vol%202.epub) (1841) — illustrated
 
 **Cavendish, Margaret**
 
@@ -654,15 +428,6 @@
 - [The Everlasting Man](../../books/C/Chesterton%2C%20G.%20K/The%20Everlasting%20Man.epub) (1925) ★
 - [The Catholic Church and Conversion](../../books/C/Chesterton%2C%20G.%20K/The%20Catholic%20Church%20and%20Conversion.epub) (1926)
 
-**Child, Lydia Maria**
-
-- [The American Frugal Housewife](../../books/C/Child%2C%20Lydia%20Maria/The%20American%20Frugal%20Housewife.epub) (1829)
-- [An Appeal in Favor of That Class of Americans Called Africans](../../books/C/Child%2C%20Lydia%20Maria/An%20Appeal%20in%20Favor%20of%20That%20Class%20of%20Americans%20Called%20Africans.epub) (1833)
-
-**Childers, Erskine**
-
-- [The Framework of Home Rule](../../books/C/Childers%2C%20Erskine/The%20Framework%20of%20Home%20Rule.epub) (1911)
-
 **Church, R. W.**
 
 - [The Oxford Movement](../../books/C/Church%2C%20R.%20W/The%20Oxford%20Movement.epub) (1891)
@@ -670,10 +435,6 @@
 **Clarkson, Thomas**
 
 - [The History of the Abolition of the African Slave-Trade](../../books/C/Clarkson%2C%20Thomas/The%20History%20of%20the%20Abolition%20of%20the%20African%20Slave-Trade.epub) (1808) — 1839 one-volume edition
-
-**Clerke, Agnes Mary**
-
-- [A Popular History of Astronomy during the Nineteenth Century](../../books/C/Clerke%2C%20Agnes%20Mary/A%20Popular%20History%20of%20Astronomy%20during%20the%20Nineteenth%20Century.epub) (1885)
 
 **Cobbett, William**
 
@@ -688,11 +449,6 @@
 - [Aids to Reflection; and Confessions of an Inquiring Spirit](../../books/C/Coleridge%2C%20Samuel%20Taylor/Aids%20to%20Reflection%3B%20and%20Confessions%20of%20an%20Inquiring%20Spirit.epub) (1825)
 - [Hints towards the Formation of a More Comprehensive Theory of Life](../../books/C/Coleridge%2C%20Samuel%20Taylor/Hints%20towards%20the%20Formation%20of%20a%20More%20Comprehensive%20Theory%20of%20Life.epub) (1848)
 
-**Collins, David**
-
-- [An Account of the English Colony in New South Wales, vol. 1](../../books/C/Collins%2C%20David/An%20Account%20of%20the%20English%20Colony%20in%20New%20South%20Wales%20-%20Vol%201.epub) (1798)
-- [An Account of the English Colony in New South Wales, vol. 2](../../books/C/Collins%2C%20David/An%20Account%20of%20the%20English%20Colony%20in%20New%20South%20Wales%20-%20Vol%202.epub) (1798) — second volume first published 1802
-
 **Collins, Wilkie**
 
 - [Rambles Beyond Railways](../../books/C/Collins%2C%20Wilkie/Rambles%20Beyond%20Railways.epub) (1851)
@@ -706,38 +462,13 @@
 - [The Third Voyage of Captain Cook, vol. 2](../../books/C/Cook%2C%20James/The%20Third%20Voyage%20of%20Captain%20Cook%20-%20Vol%202.epub) (1784) — The Three Voyages, vol. 6
 - [The Third Voyage of Captain Cook, vol. 3](../../books/C/Cook%2C%20James/The%20Third%20Voyage%20of%20Captain%20Cook%20-%20Vol%203.epub) (1784) — The Three Voyages, vol. 7; completed by James King
 
-**Cooper, James Fenimore**
-
-- [A Residence in France](../../books/C/Cooper%2C%20James%20Fenimore/A%20Residence%20in%20France.epub) (1836) — with an excursion up the Rhine and a second visit to Switzerland
-- [Gleanings in Europe: England, vol. 1](../../books/C/Cooper%2C%20James%20Fenimore/Gleanings%20in%20Europe%20-%20England%20-%20Vol%201.epub) (1837)
-- [Gleanings in Europe: England, vol. 2](../../books/C/Cooper%2C%20James%20Fenimore/Gleanings%20in%20Europe%20-%20England%20-%20Vol%202.epub) (1837)
-- [Gleanings in Europe: France, vol. 1](../../books/C/Cooper%2C%20James%20Fenimore/Gleanings%20in%20Europe%20-%20France%20-%20Vol%201.epub) (1837)
-- [Gleanings in Europe: France, vol. 2](../../books/C/Cooper%2C%20James%20Fenimore/Gleanings%20in%20Europe%20-%20France%20-%20Vol%202.epub) (1837)
-- [Gleanings in Europe: Italy, vol. 1](../../books/C/Cooper%2C%20James%20Fenimore/Gleanings%20in%20Europe%20-%20Italy%20-%20Vol%201.epub) (1838)
-- [Gleanings in Europe: Italy, vol. 2](../../books/C/Cooper%2C%20James%20Fenimore/Gleanings%20in%20Europe%20-%20Italy%20-%20Vol%202.epub) (1838)
-- [New York](../../books/C/Cooper%2C%20James%20Fenimore/New%20York.epub) (1851)
-
-**Cowan, James**
-
-- [The Adventures of Kimble Bent](../../books/C/Cowan%2C%20James/The%20Adventures%20of%20Kimble%20Bent.epub) (1911)
-
 **Craik, Dinah**
 
 - [An Unsentimental Journey through Cornwall](../../books/C/Craik%2C%20Dinah/An%20Unsentimental%20Journey%20through%20Cornwall.epub) (1884)
 
-**Crawford, F. Marion**
-
-- [The Novel: What It Is](../../books/C/Crawford%2C%20F.%20Marion/The%20Novel%20-%20What%20It%20Is.epub) (1893)
-- [Ave Roma Immortalis, vol. 1](../../books/C/Crawford%2C%20F.%20Marion/Ave%20Roma%20Immortalis%20-%20Vol%201.epub) (1898)
-- [Ave Roma Immortalis, vol. 2](../../books/C/Crawford%2C%20F.%20Marion/Ave%20Roma%20Immortalis%20-%20Vol%202.epub) (1898)
-
 **Creasy, Edward**
 
 - [The Fifteen Decisive Battles of the World](../../books/C/Creasy%2C%20Edward/The%20Fifteen%20Decisive%20Battles%20of%20the%20World.epub) (1851)
-
-**Croly, Herbert**
-
-- [The Promise of American Life](../../books/C/Croly%2C%20Herbert/The%20Promise%20of%20American%20Life.epub) (1909)
 
 **Crowe, Catherine**
 
@@ -761,15 +492,6 @@
 - [A Voyage to New Holland](../../books/D/Dampier%2C%20William/A%20Voyage%20to%20New%20Holland.epub) (1703)
 - [A Continuation of a Voyage to New Holland](../../books/D/Dampier%2C%20William/A%20Continuation%20of%20a%20Voyage%20to%20New%20Holland.epub) (1709)
 
-**Dana, Richard Henry, Jr.**
-
-- [The Seaman's Friend](../../books/D/Dana%2C%20Richard%20Henry%2C%20Jr/The%20Seaman%27s%20Friend.epub) (1841)
-- [To Cuba and Back](../../books/D/Dana%2C%20Richard%20Henry%2C%20Jr/To%20Cuba%20and%20Back.epub) (1859)
-
-**Darrow, Clarence**
-
-- [Crime: Its Cause and Treatment](../../books/D/Darrow%2C%20Clarence/Crime%20-%20Its%20Cause%20and%20Treatment.epub) (1922)
-
 **Darwin, Charles**
 
 - [The Voyage of the Beagle](../../books/D/Darwin%2C%20Charles/The%20Voyage%20of%20the%20Beagle.epub) (1839) ★
@@ -791,12 +513,6 @@
 
 - [Zoonomia, vol. 1](../../books/D/Darwin%2C%20Erasmus/Zoonomia%20-%20Vol%201.epub) (1794)
 - [Zoonomia, vol. 2](../../books/D/Darwin%2C%20Erasmus/Zoonomia%20-%20Vol%202.epub) (1796)
-
-**Davis, Richard Harding**
-
-- [The Congo and Coasts of Africa](../../books/D/Davis%2C%20Richard%20Harding/The%20Congo%20and%20Coasts%20of%20Africa.epub) (1907)
-- [Notes of a War Correspondent](../../books/D/Davis%2C%20Richard%20Harding/Notes%20of%20a%20War%20Correspondent.epub) (1910) — illustrated by Frederic Remington
-- [With the Allies](../../books/D/Davis%2C%20Richard%20Harding/With%20the%20Allies.epub) (1914)
 
 **Davy, Humphry**
 
@@ -820,28 +536,6 @@
 - [The Complete English Tradesman](../../books/D/Defoe%2C%20Daniel/The%20Complete%20English%20Tradesman.epub) (1726)
 - [The History of the Devil](../../books/D/Defoe%2C%20Daniel/The%20History%20of%20the%20Devil.epub) (1726)
 
-**Delany, Martin R.**
-
-- [The Condition, Elevation, Emigration, and Destiny of the Colored People](../../books/D/Delany%2C%20Martin%20R/The%20Condition%2C%20Elevation%2C%20Emigration%2C%20and%20Destiny%20of%20the%20Colored%20People.epub) (1852)
-- [Official Report of the Niger Valley Exploring Party](../../books/D/Delany%2C%20Martin%20R/Official%20Report%20of%20the%20Niger%20Valley%20Exploring%20Party.epub) (1861)
-
-**Dewey, John**
-
-- [Leibniz's New Essays Concerning the Human Understanding](../../books/D/Dewey%2C%20John/Leibniz%27s%20New%20Essays%20Concerning%20the%20Human%20Understanding.epub) (1888)
-- [Outlines of a Critical Theory of Ethics](../../books/D/Dewey%2C%20John/Outlines%20of%20a%20Critical%20Theory%20of%20Ethics.epub) (1891)
-- [The School and Society](../../books/D/Dewey%2C%20John/The%20School%20and%20Society.epub) (1899) — original three-lecture edition
-- [The Child and the Curriculum](../../books/D/Dewey%2C%20John/The%20Child%20and%20the%20Curriculum.epub) (1902)
-- [Studies in Logical Theory](../../books/D/Dewey%2C%20John/Studies%20in%20Logical%20Theory.epub) (1903)
-- [Ethics](../../books/D/Dewey%2C%20John/Ethics.epub) (1908) — with James H. Tufts
-- [Moral Principles in Education](../../books/D/Dewey%2C%20John/Moral%20Principles%20in%20Education.epub) (1909)
-- [How We Think](../../books/D/Dewey%2C%20John/How%20We%20Think.epub) (1910) ★
-- [German Philosophy and Politics](../../books/D/Dewey%2C%20John/German%20Philosophy%20and%20Politics.epub) (1915)
-- [Democracy and Education](../../books/D/Dewey%2C%20John/Democracy%20and%20Education.epub) (1916) ★
-- [Essays in Experimental Logic](../../books/D/Dewey%2C%20John/Essays%20in%20Experimental%20Logic.epub) (1916)
-- [Reconstruction in Philosophy](../../books/D/Dewey%2C%20John/Reconstruction%20in%20Philosophy.epub) (1920) ★
-- [Human Nature and Conduct](../../books/D/Dewey%2C%20John/Human%20Nature%20and%20Conduct.epub) (1922) ★
-- [The Public and Its Problems](../../books/D/Dewey%2C%20John/The%20Public%20and%20Its%20Problems.epub) (1927) ★
-
 **Dibdin, Thomas Frognall**
 
 - [Bibliomania; or, Book-Madness](../../books/D/Dibdin%2C%20Thomas%20Frognall/Bibliomania%3B%20or%2C%20Book-Madness.epub) (1809)
@@ -861,22 +555,9 @@
 - [Appearances](../../books/D/Dickinson%2C%20Goldsworthy%20Lowes/Appearances.epub) (1914)
 - [The European Anarchy](../../books/D/Dickinson%2C%20Goldsworthy%20Lowes/The%20European%20Anarchy.epub) (1916)
 
-**Dickinson, John**
-
-- [Letters from a Farmer in Pennsylvania](../../books/D/Dickinson%2C%20John/Letters%20from%20a%20Farmer%20in%20Pennsylvania.epub) (1768)
-
-**Digby, Kenelm**
-
-- [The Closet of Sir Kenelm Digby Opened](../../books/D/Digby%2C%20Kenelm/The%20Closet%20of%20Sir%20Kenelm%20Digby%20Opened.epub) (1669) — recipe book
-
 **Donne, John**
 
 - [Devotions upon Emergent Occasions](../../books/D/Donne%2C%20John/Devotions%20upon%20Emergent%20Occasions.epub) (1624) ★ — with Death's Duel and Walton's Life of Donne
-
-**Donnelly, Ignatius**
-
-- [Atlantis: The Antediluvian World](../../books/D/Donnelly%2C%20Ignatius/Atlantis%20-%20The%20Antediluvian%20World.epub) (1882)
-- [Ragnarok: The Age of Fire and Gravel](../../books/D/Donnelly%2C%20Ignatius/Ragnarok%20-%20The%20Age%20of%20Fire%20and%20Gravel.epub) (1883)
 
 **Douglas, Norman**
 
@@ -885,10 +566,6 @@
 - [London Street Games](../../books/D/Douglas%2C%20Norman/London%20Street%20Games.epub) (1916)
 - [Alone](../../books/D/Douglas%2C%20Norman/Alone.epub) (1921)
 - [Together](../../books/D/Douglas%2C%20Norman/Together.epub) (1923)
-
-**Dowden, Edward**
-
-- [A History of French Literature](../../books/D/Dowden%2C%20Edward/A%20History%20of%20French%20Literature.epub) (1897)
 
 **Doyle, Arthur Conan**
 
@@ -905,13 +582,7 @@
 - [The British Campaign in France and Flanders, vol. 5](../../books/D/Doyle%2C%20Arthur%20Conan/The%20British%20Campaign%20in%20France%20and%20Flanders%20-%20Vol%205.epub) (1919) — January to July 1918
 - [The Vital Message](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Vital%20Message.epub) (1919)
 - [The British Campaign in France and Flanders, vol. 6](../../books/D/Doyle%2C%20Arthur%20Conan/The%20British%20Campaign%20in%20France%20and%20Flanders%20-%20Vol%206.epub) (1920) — July to November 1918
-- [The Case for Spirit Photography](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Case%20for%20Spirit%20Photography.epub) (1922)
 - [The Coming of the Fairies](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Coming%20of%20the%20Fairies.epub) (1922)
-
-**Dreiser, Theodore**
-
-- [A Traveler at Forty](../../books/D/Dreiser%2C%20Theodore/A%20Traveler%20at%20Forty.epub) (1913)
-- [A Hoosier Holiday](../../books/D/Dreiser%2C%20Theodore/A%20Hoosier%20Holiday.epub) (1916)
 
 **Drinkwater, John**
 
@@ -927,33 +598,11 @@
 
 - [English Society](../../books/D/du%20Maurier%2C%20George/English%20Society.epub) (1897) — Drawings
 
-**Dunderdale, George**
-
-- [The Book of the Bush](../../books/D/Dunderdale%2C%20George/The%20Book%20of%20the%20Bush.epub) (1898)
-
-**Earle, Augustus**
-
-- [A Narrative of a Nine Months' Residence in New Zealand](../../books/E/Earle%2C%20Augustus/A%20Narrative%20of%20a%20Nine%20Months%27%20Residence%20in%20New%20Zealand.epub) (1832)
-
-**Eastman, Charles**
-
-- [The Soul of the Indian](../../books/E/Eastman%2C%20Charles/The%20Soul%20of%20the%20Indian.epub) (1911) ★
-- [The Indian To-day](../../books/E/Eastman%2C%20Charles/The%20Indian%20To-day.epub) (1915)
-
 **Eddington, Arthur**
 
 - [The Theory of Relativity and Its Influence on Scientific Thought](../../books/E/Eddington%2C%20Arthur/The%20Theory%20of%20Relativity%20and%20Its%20Influence%20on%20Scientific%20Thought.epub) (1922) — Romanes Lecture
 - [Stars and Atoms](../../books/E/Eddington%2C%20Arthur/Stars%20and%20Atoms.epub) (1927)
 - [The Nature of the Physical World](../../books/E/Eddington%2C%20Arthur/The%20Nature%20of%20the%20Physical%20World.epub) (1928) ★
-
-**Eddy, Mary Baker**
-
-- [Science and Health with Key to the Scriptures](../../books/E/Eddy%2C%20Mary%20Baker/Science%20and%20Health%20with%20Key%20to%20the%20Scriptures.epub) (1875)
-
-**Edgeworth, Maria**
-
-- [Practical Education, vol. 1](../../books/E/Edgeworth%2C%20Maria/Practical%20Education%20-%20Vol%201.epub) (1798) — with Richard Lovell Edgeworth
-- [Practical Education, vol. 2](../../books/E/Edgeworth%2C%20Maria/Practical%20Education%20-%20Vol%202.epub) (1798) — with Richard Lovell Edgeworth
 
 **Edward, Duke of York**
 
@@ -962,10 +611,6 @@
 **Edwards, Amelia B.**
 
 - [A Thousand Miles up the Nile](../../books/E/Edwards%2C%20Amelia%20B/A%20Thousand%20Miles%20up%20the%20Nile.epub) (1877) ★
-
-**Eggleston, Edward**
-
-- [The Beginners of a Nation](../../books/E/Eggleston%2C%20Edward/The%20Beginners%20of%20a%20Nation.epub) (1896)
 
 **Ellis, Havelock**
 
@@ -978,18 +623,10 @@
 - [The World of Dreams](../../books/E/Ellis%2C%20Havelock/The%20World%20of%20Dreams.epub) (1911)
 - [The Task of Social Hygiene](../../books/E/Ellis%2C%20Havelock/The%20Task%20of%20Social%20Hygiene.epub) (1912)
 
-**Emerson, Ralph Waldo**
-
-- [English Traits](../../books/E/Emerson%2C%20Ralph%20Waldo/English%20Traits.epub) (1856)
-
 **Evelyn, John**
 
 - [Sylva, vol. 1](../../books/E/Evelyn%2C%20John/Sylva%20-%20Vol%201.epub) (1664) — vol. 1 of 2; vol. 2 not on PG
 - [Acetaria: A Discourse of Sallets](../../books/E/Evelyn%2C%20John/Acetaria%20-%20A%20Discourse%20of%20Sallets.epub) (1699)
-
-**Eyre, Edward John**
-
-- [Journals of Expeditions of Discovery into Central Australia](../../books/E/Eyre%2C%20Edward%20John/Journals%20of%20Expeditions%20of%20Discovery%20into%20Central%20Australia.epub) (1845) — both volumes complete
 
 **Falconer, William**
 
@@ -1000,14 +637,6 @@
 - [Experimental Researches in Electricity, vol. 1](../../books/F/Faraday%2C%20Michael/Experimental%20Researches%20in%20Electricity%20-%20Vol%201.epub) (1839) — PG has volume 1 only
 - [On the Various Forces of Nature](../../books/F/Faraday%2C%20Michael/On%20the%20Various%20Forces%20of%20Nature.epub) (1860)
 - [The Chemical History of a Candle](../../books/F/Faraday%2C%20Michael/The%20Chemical%20History%20of%20a%20Candle.epub) (1861) ★
-
-**Farmer, Fannie**
-
-- [The Boston Cooking-School Cook Book](../../books/F/Farmer%2C%20Fannie/The%20Boston%20Cooking-School%20Cook%20Book.epub) (1896) — illustrated
-
-**Favenc, Ernest**
-
-- [The History of Australian Exploration from 1788 to 1888](../../books/F/Favenc%2C%20Ernest/The%20History%20of%20Australian%20Exploration%20from%201788%20to%201888.epub) (1888)
 
 **Fawcett, Millicent Garrett**
 
@@ -1021,47 +650,13 @@
 
 - [A Supplication for the Beggars](../../books/F/Fish%2C%20Simon/A%20Supplication%20for%20the%20Beggars.epub) (1529)
 
-**Fiske, John**
-
-- [Myths and Myth-Makers](../../books/F/Fiske%2C%20John/Myths%20and%20Myth-Makers.epub) (1872)
-- [The Critical Period of American History](../../books/F/Fiske%2C%20John/The%20Critical%20Period%20of%20American%20History.epub) (1888)
-- [The Beginnings of New England](../../books/F/Fiske%2C%20John/The%20Beginnings%20of%20New%20England.epub) (1889)
-- [Old Virginia and Her Neighbours, vol. 1](../../books/F/Fiske%2C%20John/Old%20Virginia%20and%20Her%20Neighbours%20-%20Vol%201.epub) (1897)
-- [Old Virginia and Her Neighbours, vol. 2](../../books/F/Fiske%2C%20John/Old%20Virginia%20and%20Her%20Neighbours%20-%20Vol%202.epub) (1897)
-
-**Fitzhugh, George**
-
-- [Cannibals All!](../../books/F/Fitzhugh%2C%20George/Cannibals%20All%21.epub) (1857) — proslavery polemic
-
-**FitzPatrick, Percy**
-
-- [The Transvaal from Within](../../books/F/FitzPatrick%2C%20Percy/The%20Transvaal%20from%20Within.epub) (1899)
-
-**Fletcher, John Gould**
-
-- [The Two Frontiers](../../books/F/Fletcher%2C%20John%20Gould/The%20Two%20Frontiers.epub) (1930)
-
-**Flinders, Matthew**
-
-- [A Voyage to Terra Australis, vol. 1](../../books/F/Flinders%2C%20Matthew/A%20Voyage%20to%20Terra%20Australis%20-%20Vol%201.epub) (1814)
-- [A Voyage to Terra Australis, vol. 2](../../books/F/Flinders%2C%20Matthew/A%20Voyage%20to%20Terra%20Australis%20-%20Vol%202.epub) (1814)
-
 **Ford, Ford Madox**
 
 - [The English Novel](../../books/F/Ford%2C%20Ford%20Madox/The%20English%20Novel.epub) (1929)
 
-**Fort, Charles**
-
-- [The Book of the Damned](../../books/F/Fort%2C%20Charles/The%20Book%20of%20the%20Damned.epub) (1919)
-- [New Lands](../../books/F/Fort%2C%20Charles/New%20Lands.epub) (1923) — introduction by Booth Tarkington
-
 **Fortune, Robert**
 
 - [Three Years' Wanderings in the Northern Provinces of China](../../books/F/Fortune%2C%20Robert/Three%20Years%27%20Wanderings%20in%20the%20Northern%20Provinces%20of%20China.epub) (1847)
-
-**Foster, R. F.**
-
-- [Foster's Complete Hoyle](../../books/F/Foster%2C%20R.%20F/Foster%27s%20Complete%20Hoyle.epub) (1897) — rules of card and table games
 
 **Fowler, H. W.**
 
@@ -1070,10 +665,6 @@
 **Foxe, John**
 
 - [Foxe's Book of Martyrs](../../books/F/Foxe%2C%20John/Foxe%27s%20Book%20of%20Martyrs.epub) (1563) ★ — the popular nineteenth-century abridgement with later additions; PG has no complete Acts and Monuments
-
-**Franklin, Benjamin**
-
-- [Experiments and Observations on Electricity](../../books/F/Franklin%2C%20Benjamin/Experiments%20and%20Observations%20on%20Electricity.epub) (1751)
 
 **Franklin, John**
 
@@ -1096,18 +687,10 @@
 - [Psyche's Task](../../books/F/Frazer%2C%20James%20George/Psyche%27s%20Task.epub) (1909)
 - [The Golden Bough](../../books/F/Frazer%2C%20James%20George/The%20Golden%20Bough.epub) (1922) ★ — the author's one-volume abridgement
 
-**Frederic, Harold**
-
-- [The Young Emperor, William II of Germany](../../books/F/Frederic%2C%20Harold/The%20Young%20Emperor%2C%20William%20II%20of%20Germany.epub) (1891)
-
 **Freeman, Edward A.**
 
 - [The Growth of the English Constitution](../../books/F/Freeman%2C%20Edward%20A/The%20Growth%20of%20the%20English%20Constitution.epub) (1872)
 - [A Short History of the Norman Conquest](../../books/F/Freeman%2C%20Edward%20A/A%20Short%20History%20of%20the%20Norman%20Conquest.epub) (1880)
-
-**Frémont, John C.**
-
-- [The Exploring Expedition to the Rocky Mountains, Oregon and California](../../books/F/Fremont%2C%20John%20C/The%20Exploring%20Expedition%20to%20the%20Rocky%20Mountains%2C%20Oregon%20and%20California.epub) (1845)
 
 **Froude, J. A.**
 
@@ -1119,12 +702,6 @@
 - [The Divorce of Catherine of Aragon](../../books/F/Froude%2C%20J.%20A/The%20Divorce%20of%20Catherine%20of%20Aragon.epub) (1891)
 - [English Seamen in the Sixteenth Century](../../books/F/Froude%2C%20J.%20A/English%20Seamen%20in%20the%20Sixteenth%20Century.epub) (1895)
 
-**Fuller, Margaret**
-
-- [Summer on the Lakes, in 1843](../../books/F/Fuller%2C%20Margaret/Summer%20on%20the%20Lakes%2C%20in%201843.epub) (1844)
-- [Woman in the Nineteenth Century](../../books/F/Fuller%2C%20Margaret/Woman%20in%20the%20Nineteenth%20Century.epub) (1845) ★
-- [At Home and Abroad](../../books/F/Fuller%2C%20Margaret/At%20Home%20and%20Abroad.epub) (1856)
-
 **Gage, Thomas**
 
 - [The English-American: A New Survey of the West Indies](../../books/G/Gage%2C%20Thomas/The%20English-American%20-%20A%20New%20Survey%20of%20the%20West%20Indies.epub) (1648)
@@ -1135,43 +712,6 @@
 - [The Art of Travel](../../books/G/Galton%2C%20Francis/The%20Art%20of%20Travel.epub) (1855)
 - [Inquiries into Human Faculty and Its Development](../../books/G/Galton%2C%20Francis/Inquiries%20into%20Human%20Faculty%20and%20Its%20Development.epub) (1883)
 
-**Gandhi, Mohandas K.**
-
-- [Indian Home Rule](../../books/G/Gandhi%2C%20Mohandas%20K/Indian%20Home%20Rule.epub) (1910) ★ — Hind Swaraj, in Gandhi's own English
-- [Freedom's Battle](../../books/G/Gandhi%2C%20Mohandas%20K/Freedom%27s%20Battle.epub) (1922)
-
-**Garland, Hamlin**
-
-- [The Trail of the Goldseekers](../../books/G/Garland%2C%20Hamlin/The%20Trail%20of%20the%20Goldseekers.epub) (1899)
-
-**Garrison, William Lloyd**
-
-- [Thoughts on African Colonization](../../books/G/Garrison%2C%20William%20Lloyd/Thoughts%20on%20African%20Colonization.epub) (1832)
-
-**Gayley, Charles Mills**
-
-- [The Classic Myths in English Literature and in Art](../../books/G/Gayley%2C%20Charles%20Mills/The%20Classic%20Myths%20in%20English%20Literature%20and%20in%20Art.epub) (1893) — based on Bulfinch; 1911 second edition
-
-**George, Henry**
-
-- [Progress and Poverty](../../books/G/George%2C%20Henry/Progress%20and%20Poverty.epub) (1879) ★
-
-**Gibbon, Edward**
-
-- [The History of the Decline and Fall of the Roman Empire](../../books/G/Gibbon%2C%20Edward/The%20History%20of%20the%20Decline%20and%20Fall%20of%20the%20Roman%20Empire.epub) (1776) ★ — all six volumes in one ebook, with Milman's notes
-
-**Giles, Ernest**
-
-- [Australia Twice Traversed](../../books/G/Giles%2C%20Ernest/Australia%20Twice%20Traversed.epub) (1889)
-
-**Gilman, Charlotte Perkins**
-
-- [Women and Economics](../../books/G/Gilman%2C%20Charlotte%20Perkins/Women%20and%20Economics.epub) (1898) ★
-- [Concerning Children](../../books/G/Gilman%2C%20Charlotte%20Perkins/Concerning%20Children.epub) (1900)
-- [The Home: Its Work and Influence](../../books/G/Gilman%2C%20Charlotte%20Perkins/The%20Home%20-%20Its%20Work%20and%20Influence.epub) (1903)
-- [Human Work](../../books/G/Gilman%2C%20Charlotte%20Perkins/Human%20Work.epub) (1904)
-- [The Man-Made World; or, Our Androcentric Culture](../../books/G/Gilman%2C%20Charlotte%20Perkins/The%20Man-Made%20World%3B%20or%2C%20Our%20Androcentric%20Culture.epub) (1911)
-
 **Gissing, George**
 
 - [By the Ionian Sea](../../books/G/Gissing%2C%20George/By%20the%20Ionian%20Sea.epub) (1901)
@@ -1180,23 +720,10 @@
 
 - [Lives of the Necromancers](../../books/G/Godwin%2C%20William/Lives%20of%20the%20Necromancers.epub) (1834)
 
-**Goldman, Emma**
-
-- [The Social Significance of the Modern Drama](../../books/G/Goldman%2C%20Emma/The%20Social%20Significance%20of%20the%20Modern%20Drama.epub) (1914)
-
 **Gosse, Philip Henry**
 
 - [Omphalos](../../books/G/Gosse%2C%20Philip%20Henry/Omphalos.epub) (1857)
 - [A Year at the Shore](../../books/G/Gosse%2C%20Philip%20Henry/A%20Year%20at%20the%20Shore.epub) (1865)
-
-**Greeley, Horace**
-
-- [An Overland Journey from New York to San Francisco](../../books/G/Greeley%2C%20Horace/An%20Overland%20Journey%20from%20New%20York%20to%20San%20Francisco.epub) (1860)
-
-**Green, Alice Stopford**
-
-- [Irish Nationality](../../books/G/Green%2C%20Alice%20Stopford/Irish%20Nationality.epub) (1911)
-- [The Old Irish World](../../books/G/Green%2C%20Alice%20Stopford/The%20Old%20Irish%20World.epub) (1912)
 
 **Green, J. R.**
 
@@ -1225,16 +752,6 @@
 
 - [The Seven Curses of London](../../books/G/Greenwood%2C%20James/The%20Seven%20Curses%20of%20London.epub) (1869)
 
-**Gregory, Lady**
-
-- [Arabi and His Household](../../books/G/Gregory%2C%20Lady/Arabi%20and%20His%20Household.epub) (1882)
-- [Poets and Dreamers](../../books/G/Gregory%2C%20Lady/Poets%20and%20Dreamers.epub) (1903)
-- [The Kiltartan History Book](../../books/G/Gregory%2C%20Lady/The%20Kiltartan%20History%20Book.epub) (1909)
-
-**Grey, Zane**
-
-- [The Last of the Plainsmen](../../books/G/Grey%2C%20Zane/The%20Last%20of%20the%20Plainsmen.epub) (1908)
-
 **Griffiths, Arthur**
 
 - [The Chronicles of Newgate, vol. 1](../../books/G/Griffiths%2C%20Arthur/The%20Chronicles%20of%20Newgate%20-%20Vol%201.epub) (1884) — illustrated
@@ -1259,10 +776,6 @@
 - [History of Greece, vol. 11](../../books/G/Grote%2C%20George/History%20of%20Greece%20-%20Vol%2011.epub) (1853)
 - [History of Greece, vol. 12](../../books/G/Grote%2C%20George/History%20of%20Greece%20-%20Vol%2012.epub) (1856)
 
-**Grove, Frederick Philip**
-
-- [Over Prairie Trails](../../books/G/Grove%2C%20Frederick%20Philip/Over%20Prairie%20Trails.epub) (1922) ★
-
 **Haggard, H. Rider**
 
 - [Cetywayo and His White Neighbours](../../books/H/Haggard%2C%20H.%20Rider/Cetywayo%20and%20His%20White%20Neighbours.epub) (1882)
@@ -1280,9 +793,6 @@
 - [The Principal Navigations, vol. 9](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2009.epub) (1589) — Goldsmid's edition: Asia, part 2
 - [The Principal Navigations, vol. 10](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2010.epub) (1589) — Goldsmid's edition: Asia, part 3
 - [The Principal Navigations, vol. 11](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2011.epub) (1589) — Goldsmid's edition
-- [The Principal Navigations, vol. 12](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2012.epub) (1589) — Goldsmid's edition: America, part 1
-- [The Principal Navigations, vol. 13](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2013.epub) (1589) — Goldsmid's edition: America, part 2
-- [The Principal Navigations, vol. 14](../../books/H/Hakluyt%2C%20Richard/The%20Principal%20Navigations%20-%20Vol%2014.epub) (1589) — Goldsmid's edition: America, part 3
 
 **Hallam, Henry**
 
@@ -1290,17 +800,9 @@
 - [The Constitutional History of England, vol. 2](../../books/H/Hallam%2C%20Henry/The%20Constitutional%20History%20of%20England%20-%20Vol%202.epub) (1827)
 - [The Constitutional History of England, vol. 3](../../books/H/Hallam%2C%20Henry/The%20Constitutional%20History%20of%20England%20-%20Vol%203.epub) (1827)
 
-**Hamilton, Alexander**
-
-- [The Federalist Papers](../../books/H/Hamilton%2C%20Alexander/The%20Federalist%20Papers.epub) (1788) ★ — with James Madison and John Jay
-
 **Hamilton, Cicely**
 
 - [Marriage as a Trade](../../books/H/Hamilton%2C%20Cicely/Marriage%20as%20a%20Trade.epub) (1909)
-
-**Hapgood, Hutchins**
-
-- [The Spirit of the Ghetto](../../books/H/Hapgood%2C%20Hutchins/The%20Spirit%20of%20the%20Ghetto.epub) (1902) — illustrated by Jacob Epstein
 
 **Hare, Augustus**
 
@@ -1328,40 +830,10 @@
 
 - [The Science of Fairy Tales](../../books/H/Hartland%2C%20Edwin%20Sidney/The%20Science%20of%20Fairy%20Tales.epub) (1891)
 
-**Hawthorne, Nathaniel**
-
-- [Sketches and Studies](../../books/H/Hawthorne%2C%20Nathaniel/Sketches%20and%20Studies.epub) (1852) — contains Life of Franklin Pierce, Chiefly about War Matters, Alice Doane's Appeal, The Ancestral Footstep
-
-**Hay, John**
-
-- [Castilian Days](../../books/H/Hay%2C%20John/Castilian%20Days.epub) (1871)
-
 **Hazlitt, William**
 
 - [Characters of Shakespeare's Plays](../../books/H/Hazlitt%2C%20William/Characters%20of%20Shakespeare%27s%20Plays.epub) (1817) ★
 - [Lectures on the English Poets](../../books/H/Hazlitt%2C%20William/Lectures%20on%20the%20English%20Poets.epub) (1818)
-
-**Hearn, Lafcadio**
-
-- [Gombo Zhèbes](../../books/H/Hearn%2C%20Lafcadio/Gombo%20Zhebes.epub) (1885) — Creole proverbs
-- [La Cuisine Creole](../../books/H/Hearn%2C%20Lafcadio/La%20Cuisine%20Creole.epub) (1885)
-- [Two Years in the French West Indies](../../books/H/Hearn%2C%20Lafcadio/Two%20Years%20in%20the%20French%20West%20Indies.epub) (1890) — Illustrated
-- [Glimpses of Unfamiliar Japan, vol. 1](../../books/H/Hearn%2C%20Lafcadio/Glimpses%20of%20Unfamiliar%20Japan%20-%20Vol%201.epub) (1894) ★ — First Series
-- [Glimpses of Unfamiliar Japan, vol. 2](../../books/H/Hearn%2C%20Lafcadio/Glimpses%20of%20Unfamiliar%20Japan%20-%20Vol%202.epub) (1894) ★ — Second Series
-- [Japan: An Attempt at Interpretation](../../books/H/Hearn%2C%20Lafcadio/Japan%20-%20An%20Attempt%20at%20Interpretation.epub) (1904)
-
-**Hearne, Samuel**
-
-- [A Journey from Prince of Wales's Fort in Hudson's Bay to the Northern Ocean](../../books/H/Hearne%2C%20Samuel/A%20Journey%20from%20Prince%20of%20Wales%27s%20Fort%20in%20Hudson%27s%20Bay%20to%20the%20Northern%20Ocean.epub) (1795)
-
-**Helper, Hinton Rowan**
-
-- [The Impending Crisis of the South](../../books/H/Helper%2C%20Hinton%20Rowan/The%20Impending%20Crisis%20of%20the%20South.epub) (1857)
-
-**Hergesheimer, Joseph**
-
-- [Hugh Walpole: An Appreciation](../../books/H/Hergesheimer%2C%20Joseph/Hugh%20Walpole%20-%20An%20Appreciation.epub) (1919)
-- [San Cristóbal de la Habana](../../books/H/Hergesheimer%2C%20Joseph/San%20Cristobal%20de%20la%20Habana.epub) (1920)
 
 **Herschel, John**
 
@@ -1394,15 +866,6 @@
 
 - [The Analysis of Beauty](../../books/H/Hogarth%2C%20William/The%20Analysis%20of%20Beauty.epub) (1753) ★ — with the plates
 
-**Holmes, Oliver Wendell, Jr.**
-
-- [The Common Law](../../books/H/Holmes%2C%20Oliver%20Wendell%2C%20Jr/The%20Common%20Law.epub) (1881) ★
-- [The Path of the Law](../../books/H/Holmes%2C%20Oliver%20Wendell%2C%20Jr/The%20Path%20of%20the%20Law.epub) (1897) ★
-
-**Holmes, Oliver Wendell, Sr.**
-
-- [Our Hundred Days in Europe](../../books/H/Holmes%2C%20Oliver%20Wendell%2C%20Sr/Our%20Hundred%20Days%20in%20Europe.epub) (1887)
-
 **Holyoake, George Jacob**
 
 - [English Secularism](../../books/H/Holyoake%2C%20George%20Jacob/English%20Secularism.epub) (1896)
@@ -1425,10 +888,6 @@
 
 - [The Discovery of Witches](../../books/H/Hopkins%2C%20Matthew/The%20Discovery%20of%20Witches.epub) (1647) — by the Witchfinder General
 
-**Hornaday, William T.**
-
-- [Our Vanishing Wild Life](../../books/H/Hornaday%2C%20William%20T/Our%20Vanishing%20Wild%20Life.epub) (1913)
-
 **Hotten, John Camden**
 
 - [The Slang Dictionary](../../books/H/Hotten%2C%20John%20Camden/The%20Slang%20Dictionary.epub) (1859) — revised later edition
@@ -1436,24 +895,6 @@
 **Howard, Ebenezer**
 
 - [Garden Cities of To-Morrow](../../books/H/Howard%2C%20Ebenezer/Garden%20Cities%20of%20To-Morrow.epub) (1898)
-
-**Howe, Julia Ward**
-
-- [A Trip to Cuba](../../books/H/Howe%2C%20Julia%20Ward/A%20Trip%20to%20Cuba.epub) (1860)
-
-**Howells, William Dean**
-
-- [Venetian Life](../../books/H/Howells%2C%20William%20Dean/Venetian%20Life.epub) (1866)
-- [Italian Journeys](../../books/H/Howells%2C%20William%20Dean/Italian%20Journeys.epub) (1867)
-- [Modern Italian Poets](../../books/H/Howells%2C%20William%20Dean/Modern%20Italian%20Poets.epub) (1887)
-- [Criticism and Fiction](../../books/H/Howells%2C%20William%20Dean/Criticism%20and%20Fiction.epub) (1891) ★
-- [A Little Swiss Sojourn](../../books/H/Howells%2C%20William%20Dean/A%20Little%20Swiss%20Sojourn.epub) (1892)
-- [Stories of Ohio](../../books/H/Howells%2C%20William%20Dean/Stories%20of%20Ohio.epub) (1897)
-- [London Films](../../books/H/Howells%2C%20William%20Dean/London%20Films.epub) (1905)
-- [Certain Delightful English Towns](../../books/H/Howells%2C%20William%20Dean/Certain%20Delightful%20English%20Towns.epub) (1906)
-- [Roman Holidays and Others](../../books/H/Howells%2C%20William%20Dean/Roman%20Holidays%20and%20Others.epub) (1908)
-- [Seven English Cities](../../books/H/Howells%2C%20William%20Dean/Seven%20English%20Cities.epub) (1909)
-- [Familiar Spanish Travels](../../books/H/Howells%2C%20William%20Dean/Familiar%20Spanish%20Travels.epub) (1913)
 
 **Howitt, William**
 
@@ -1465,7 +906,6 @@
 - [Birds in London](../../books/H/Hudson%2C%20W.%20H/Birds%20in%20London.epub) (1898)
 - [Birds and Man](../../books/H/Hudson%2C%20W.%20H/Birds%20and%20Man.epub) (1901)
 - [Hampshire Days](../../books/H/Hudson%2C%20W.%20H/Hampshire%20Days.epub) (1903)
-- [The Land's End](../../books/H/Hudson%2C%20W.%20H/The%20Land%27s%20End.epub) (1908)
 - [Afoot in England](../../books/H/Hudson%2C%20W.%20H/Afoot%20in%20England.epub) (1909)
 - [A Shepherd's Life](../../books/H/Hudson%2C%20W.%20H/A%20Shepherd%27s%20Life.epub) (1910) ★
 - [Birds in Town and Village](../../books/H/Hudson%2C%20W.%20H/Birds%20in%20Town%20and%20Village.epub) (1919)
@@ -1484,10 +924,6 @@
 - [The History of England, vol. 6](../../books/H/Hume%2C%20David/The%20History%20of%20England%20-%20Vol%206.epub) (1754) — Charles II to James II
 - [Dialogues Concerning Natural Religion](../../books/H/Hume%2C%20David/Dialogues%20Concerning%20Natural%20Religion.epub) (1779) ★
 
-**Huneker, James**
-
-- [Chopin: The Man and His Music](../../books/H/Huneker%2C%20James/Chopin%20-%20The%20Man%20and%20His%20Music.epub) (1900)
-
 **Hunt, Leigh**
 
 - [The Town: Its Memorable Characters and Events](../../books/H/Hunt%2C%20Leigh/The%20Town%20-%20Its%20Memorable%20Characters%20and%20Events.epub) (1848)
@@ -1502,59 +938,21 @@
 - [Hume](../../books/H/Huxley%2C%20T.%20H/Hume.epub) (1878)
 - [The Crayfish](../../books/H/Huxley%2C%20T.%20H/The%20Crayfish.epub) (1880)
 
-**Hyde, Douglas**
-
-- [A Literary History of Ireland](../../books/H/Hyde%2C%20Douglas/A%20Literary%20History%20of%20Ireland.epub) (1899) ★
-
 **Inge, W. R.**
 
 - [Christian Mysticism](../../books/I/Inge%2C%20W.%20R/Christian%20Mysticism.epub) (1899)
 
-**Irving, Washington**
-
-- [A Chronicle of the Conquest of Granada](../../books/I/Irving%2C%20Washington/A%20Chronicle%20of%20the%20Conquest%20of%20Granada.epub) (1829)
-- [Legends of the Conquest of Spain](../../books/I/Irving%2C%20Washington/Legends%20of%20the%20Conquest%20of%20Spain.epub) (1835)
-- [Astoria](../../books/I/Irving%2C%20Washington/Astoria.epub) (1836)
-- [The Adventures of Captain Bonneville](../../books/I/Irving%2C%20Washington/The%20Adventures%20of%20Captain%20Bonneville.epub) (1837)
-- [Spanish Papers](../../books/I/Irving%2C%20Washington/Spanish%20Papers.epub) (1866)
-
-**Jackson, Helen Hunt**
-
-- [A Century of Dishonor](../../books/J/Jackson%2C%20Helen%20Hunt/A%20Century%20of%20Dishonor.epub) (1881) ★
-- [Glimpses of Three Coasts](../../books/J/Jackson%2C%20Helen%20Hunt/Glimpses%20of%20Three%20Coasts.epub) (1886)
-
 **James I, King**
 
 - [Daemonologie](../../books/J/James%20I%2C%20King/Daemonologie.epub) (1597)
-- [A Counterblaste to Tobacco](../../books/J/James%20I%2C%20King/A%20Counterblaste%20to%20Tobacco.epub) (1604)
 
 **James, G. P. R.**
 
 - [The History of Chivalry](../../books/J/James%2C%20G.%20P.%20R/The%20History%20of%20Chivalry.epub) (1830)
 
-**James, Henry**
-
-- [Hawthorne](../../books/J/James%2C%20Henry/Hawthorne.epub) (1879) — English Men of Letters
-- [Portraits of Places](../../books/J/James%2C%20Henry/Portraits%20of%20Places.epub) (1883)
-- [A Little Tour in France](../../books/J/James%2C%20Henry/A%20Little%20Tour%20in%20France.epub) (1884) — illustrated by Joseph Pennell
-- [English Hours](../../books/J/James%2C%20Henry/English%20Hours.epub) (1905) — illustrated by Joseph Pennell
-- [The American Scene](../../books/J/James%2C%20Henry/The%20American%20Scene.epub) (1907) ★
-- [Italian Hours](../../books/J/James%2C%20Henry/Italian%20Hours.epub) (1909) ★
-
 **James, M. R.**
 
 - [The Wanderings and Homes of Manuscripts](../../books/J/James%2C%20M.%20R/The%20Wanderings%20and%20Homes%20of%20Manuscripts.epub) (1919)
-
-**James, William**
-
-- [The Principles of Psychology, vol. 1](../../books/J/James%2C%20William/The%20Principles%20of%20Psychology%20-%20Vol%201.epub) (1890) ★
-- [The Principles of Psychology, vol. 2](../../books/J/James%2C%20William/The%20Principles%20of%20Psychology%20-%20Vol%202.epub) (1890) ★
-- [Psychology: Briefer Course](../../books/J/James%2C%20William/Psychology%20-%20Briefer%20Course.epub) (1892)
-- [The Varieties of Religious Experience](../../books/J/James%2C%20William/The%20Varieties%20of%20Religious%20Experience.epub) (1902) ★
-- [Pragmatism](../../books/J/James%2C%20William/Pragmatism.epub) (1907) ★
-- [A Pluralistic Universe](../../books/J/James%2C%20William/A%20Pluralistic%20Universe.epub) (1909)
-- [The Meaning of Truth](../../books/J/James%2C%20William/The%20Meaning%20of%20Truth.epub) (1909)
-- [Essays in Radical Empiricism](../../books/J/James%2C%20William/Essays%20in%20Radical%20Empiricism.epub) (1912)
 
 **Jameson, Anna**
 
@@ -1576,10 +974,6 @@
 - [Hodge and His Masters](../../books/J/Jefferies%2C%20Richard/Hodge%20and%20His%20Masters.epub) (1880)
 - [Round About a Great Estate](../../books/J/Jefferies%2C%20Richard/Round%20About%20a%20Great%20Estate.epub) (1880)
 
-**Jefferson, Thomas**
-
-- [The Declaration of Independence](../../books/J/Jefferson%2C%20Thomas/The%20Declaration%20of%20Independence.epub) (1776) ★
-
 **Jenner, Edward**
 
 - [An Inquiry into the Causes and Effects of the Variolae Vaccinae](../../books/J/Jenner%2C%20Edward/An%20Inquiry%20into%20the%20Causes%20and%20Effects%20of%20the%20Variolae%20Vaccinae.epub) (1798)
@@ -1589,17 +983,9 @@
 - [The Principles of Science](../../books/J/Jevons%2C%20W.%20S/The%20Principles%20of%20Science.epub) (1874)
 - [Political Economy](../../books/J/Jevons%2C%20W.%20S/Political%20Economy.epub) (1878) — short introductory primer
 
-**Jewett, Sarah Orne**
-
-- [The Normans](../../books/J/Jewett%2C%20Sarah%20Orne/The%20Normans.epub) (1887)
-
 **Johnson, Charles**
 
 - [A General History of the Pyrates, vol. 2](../../books/J/Johnson%2C%20Charles/A%20General%20History%20of%20the%20Pyrates%20-%20Vol%202.epub) (1724) ★ — 1728 second volume, PG title The History of the Pyrates; sometimes attributed to Defoe
-
-**Johnson, James Weldon**
-
-- [Self-Determining Haiti](../../books/J/Johnson%2C%20James%20Weldon/Self-Determining%20Haiti.epub) (1920)
 
 **Johnson, Samuel**
 
@@ -1607,10 +993,6 @@
 - [Parliamentary Debates, vol. 2](../../books/J/Johnson%2C%20Samuel/Parliamentary%20Debates%20-%20Vol%202.epub) (1743) — Works, vol. 11
 - [A Grammar of the English Tongue](../../books/J/Johnson%2C%20Samuel/A%20Grammar%20of%20the%20English%20Tongue.epub) (1755)
 - [A Journey to the Western Islands of Scotland](../../books/J/Johnson%2C%20Samuel/A%20Journey%20to%20the%20Western%20Islands%20of%20Scotland.epub) (1775) ★
-
-**Joyce, P. W.**
-
-- [English As We Speak It in Ireland](../../books/J/Joyce%2C%20P.%20W/English%20As%20We%20Speak%20It%20in%20Ireland.epub) (1910)
 
 **Kames, Henry Home, Lord**
 
@@ -1626,18 +1008,10 @@
 
 - [The Fairy Mythology](../../books/K/Keightley%2C%20Thomas/The%20Fairy%20Mythology.epub) (1828)
 
-**Kennan, George**
-
-- [Tent Life in Siberia](../../books/K/Kennan%2C%20George/Tent%20Life%20in%20Siberia.epub) (1870)
-
 **Ker, W. P.**
 
 - [Epic and Romance](../../books/K/Ker%2C%20W.%20P/Epic%20and%20Romance.epub) (1897)
 - [Medieval English Literature](../../books/K/Ker%2C%20W.%20P/Medieval%20English%20Literature.epub) (1912)
-
-**Kettle, Tom**
-
-- [The Open Secret of Ireland](../../books/K/Kettle%2C%20Tom/The%20Open%20Secret%20of%20Ireland.epub) (1912)
 
 **Keynes, John Maynard**
 
@@ -1645,10 +1019,6 @@
 - [The Economic Consequences of the Peace](../../books/K/Keynes%2C%20John%20Maynard/The%20Economic%20Consequences%20of%20the%20Peace.epub) (1919) ★
 - [A Revision of the Treaty](../../books/K/Keynes%2C%20John%20Maynard/A%20Revision%20of%20the%20Treaty.epub) (1922)
 - [A Tract on Monetary Reform](../../books/K/Keynes%2C%20John%20Maynard/A%20Tract%20on%20Monetary%20Reform.epub) (1923) — "In the long run we are all dead"
-
-**King, Clarence**
-
-- [Mountaineering in the Sierra Nevada](../../books/K/King%2C%20Clarence/Mountaineering%20in%20the%20Sierra%20Nevada.epub) (1872)
 
 **Kinglake, A. W.**
 
@@ -1667,7 +1037,6 @@
 **Kingsley, Mary**
 
 - [Travels in West Africa](../../books/K/Kingsley%2C%20Mary/Travels%20in%20West%20Africa.epub) (1897) ★
-- [West African Studies](../../books/K/Kingsley%2C%20Mary/West%20African%20Studies.epub) (1899)
 
 **Kipling, Rudyard**
 
@@ -1692,11 +1061,6 @@
 **Knox, John**
 
 - [The First Blast of the Trumpet Against the Monstrous Regiment of Women](../../books/K/Knox%2C%20John/The%20First%20Blast%20of%20the%20Trumpet%20Against%20the%20Monstrous%20Regiment%20of%20Women.epub) (1558)
-- [The History of the Reformation in Scotland](../../books/K/Knox%2C%20John/The%20History%20of%20the%20Reformation%20in%20Scotland.epub) (1586) — modernised by Cuthbert Lennox
-
-**Lajpat Rai, Lala**
-
-- [Young India](../../books/L/Lajpat%20Rai%2C%20Lala/Young%20India.epub) (1916)
 
 **Landor, Walter Savage**
 
@@ -1732,10 +1096,6 @@
 - [History of English Literature](../../books/L/Lang%2C%20Andrew/History%20of%20English%20Literature.epub) (1912) — From Beowulf to Swinburne
 - [Shakespeare, Bacon, and the Great Unknown](../../books/L/Lang%2C%20Andrew/Shakespeare%2C%20Bacon%2C%20and%20the%20Great%20Unknown.epub) (1912)
 
-**Lanier, Sidney**
-
-- [The English Novel](../../books/L/Lanier%2C%20Sidney/The%20English%20Novel.epub) (1883)
-
 **Laski, Harold J.**
 
 - [Political Thought in England from Locke to Bentham](../../books/L/Laski%2C%20Harold%20J/Political%20Thought%20in%20England%20from%20Locke%20to%20Bentham.epub) (1920)
@@ -1745,15 +1105,10 @@
 
 - [Sermons on the Card and Other Discourses](../../books/L/Latimer%2C%20Hugh/Sermons%20on%20the%20Card%20and%20Other%20Discourses.epub) (1529)
 
-**Lawless, Emily**
-
-- [The Story of Ireland](../../books/L/Lawless%2C%20Emily/The%20Story%20of%20Ireland.epub) (1887)
-
 **Lawrence, D. H.**
 
 - [Twilight in Italy](../../books/L/Lawrence%2C%20D.%20H/Twilight%20in%20Italy.epub) (1916)
 - [Psychoanalysis and the Unconscious](../../books/L/Lawrence%2C%20D.%20H/Psychoanalysis%20and%20the%20Unconscious.epub) (1921)
-- [Sea and Sardinia](../../books/L/Lawrence%2C%20D.%20H/Sea%20and%20Sardinia.epub) (1921) ★ — illustrated in colour by Jan Juta
 - [Fantasia of the Unconscious](../../books/L/Lawrence%2C%20D.%20H/Fantasia%20of%20the%20Unconscious.epub) (1922)
 - [Studies in Classic American Literature](../../books/L/Lawrence%2C%20D.%20H/Studies%20in%20Classic%20American%20Literature.epub) (1923) ★
 - [Mornings in Mexico](../../books/L/Lawrence%2C%20D.%20H/Mornings%20in%20Mexico.epub) (1927)
@@ -1766,29 +1121,10 @@
 
 - [October Vagabonds](../../books/L/Le%20Gallienne%2C%20Richard/October%20Vagabonds.epub) (1910)
 
-**Lea, Henry Charles**
-
-- [A History of the Inquisition of the Middle Ages, vol. 1](../../books/L/Lea%2C%20Henry%20Charles/A%20History%20of%20the%20Inquisition%20of%20the%20Middle%20Ages%20-%20Vol%201.epub) (1888)
-- [A History of the Inquisition of the Middle Ages, vol. 2](../../books/L/Lea%2C%20Henry%20Charles/A%20History%20of%20the%20Inquisition%20of%20the%20Middle%20Ages%20-%20Vol%202.epub) (1888)
-- [A History of the Inquisition of the Middle Ages, vol. 3](../../books/L/Lea%2C%20Henry%20Charles/A%20History%20of%20the%20Inquisition%20of%20the%20Middle%20Ages%20-%20Vol%203.epub) (1888)
-
-**Leacock, Stephen**
-
-- [The Unsolved Riddle of Social Justice](../../books/L/Leacock%2C%20Stephen/The%20Unsolved%20Riddle%20of%20Social%20Justice.epub) (1920)
-
-**Lecky, W. E. H.**
-
-- [History of European Morals, vol. 1](../../books/L/Lecky%2C%20W.%20E.%20H/History%20of%20European%20Morals%20-%20Vol%201.epub) (1869)
-- [History of European Morals, vol. 2](../../books/L/Lecky%2C%20W.%20E.%20H/History%20of%20European%20Morals%20-%20Vol%202.epub) (1869)
-
 **Lee, Vernon**
 
 - [The Spirit of Rome](../../books/L/Lee%2C%20Vernon/The%20Spirit%20of%20Rome.epub) (1906)
 - [The Beautiful](../../books/L/Lee%2C%20Vernon/The%20Beautiful.epub) (1913)
-
-**Leichhardt, Ludwig**
-
-- [Journal of an Overland Expedition in Australia](../../books/L/Leichhardt%2C%20Ludwig/Journal%20of%20an%20Overland%20Expedition%20in%20Australia.epub) (1847) — a source for Patrick White's Voss
 
 **Lemprière, John**
 
@@ -1797,14 +1133,6 @@
 **Lewes, George Henry**
 
 - [The Principles of Success in Literature](../../books/L/Lewes%2C%20George%20Henry/The%20Principles%20of%20Success%20in%20Literature.epub) (1865)
-
-**Lewis, Meriwether**
-
-- [The Journals of Lewis and Clark](../../books/L/Lewis%2C%20Meriwether/The%20Journals%20of%20Lewis%20and%20Clark.epub) (1806) ★ — with William Clark
-
-**Lindsay, Vachel**
-
-- [The Art of the Moving Picture](../../books/L/Lindsay%2C%20Vachel/The%20Art%20of%20the%20Moving%20Picture.epub) (1915)
 
 **Linton, Eliza Lynn**
 
@@ -1815,29 +1143,15 @@
 - [Missionary Travels and Researches in South Africa](../../books/L/Livingstone%2C%20David/Missionary%20Travels%20and%20Researches%20in%20South%20Africa.epub) (1857) ★
 - [Expedition to the Zambesi and Its Tributaries](../../books/L/Livingstone%2C%20David/Expedition%20to%20the%20Zambesi%20and%20Its%20Tributaries.epub) (1865)
 
-**Lloyd, Henry Demarest**
-
-- [Wealth Against Commonwealth](../../books/L/Lloyd%2C%20Henry%20Demarest/Wealth%20Against%20Commonwealth.epub) (1894)
-
 **Locke, John**
 
 - [Second Treatise of Government](../../books/L/Locke%2C%20John/Second%20Treatise%20of%20Government.epub) (1689) ★ — the First Treatise is not on PG
 - [An Essay Concerning Human Understanding, vol. 1](../../books/L/Locke%2C%20John/An%20Essay%20Concerning%20Human%20Understanding%20-%20Vol%201.epub) (1690) ★ — Books 1 and 2
 - [An Essay Concerning Human Understanding, vol. 2](../../books/L/Locke%2C%20John/An%20Essay%20Concerning%20Human%20Understanding%20-%20Vol%202.epub) (1690) ★ — Books 3 and 4
 
-**London, Jack**
-
-- [The People of the Abyss](../../books/L/London%2C%20Jack/The%20People%20of%20the%20Abyss.epub) (1903) ★
-- [The Cruise of the Snark](../../books/L/London%2C%20Jack/The%20Cruise%20of%20the%20Snark.epub) (1911)
-
 **Lovelace, Ada**
 
 - [Sketch of the Analytical Engine](../../books/L/Lovelace%2C%20Ada/Sketch%20of%20the%20Analytical%20Engine.epub) (1843) — her translation of Menabrea with her own far longer Notes
-
-**Lowell, Percival**
-
-- [The Soul of the Far East](../../books/L/Lowell%2C%20Percival/The%20Soul%20of%20the%20Far%20East.epub) (1888)
-- [Mars and Its Canals](../../books/L/Lowell%2C%20Percival/Mars%20and%20Its%20Canals.epub) (1906)
 
 **Lowth, Robert**
 
@@ -1872,26 +1186,6 @@
 
 - [Extraordinary Popular Delusions and the Madness of Crowds](../../books/M/Mackay%2C%20Charles/Extraordinary%20Popular%20Delusions%20and%20the%20Madness%20of%20Crowds.epub) (1841) ★ — complete, illustrated
 
-**Mackenzie, Alexander**
-
-- [Voyages from Montreal to the Frozen and Pacific Oceans, vol. 1](../../books/M/Mackenzie%2C%20Alexander/Voyages%20from%20Montreal%20to%20the%20Frozen%20and%20Pacific%20Oceans%20-%20Vol%201.epub) (1801)
-- [Voyages from Montreal to the Frozen and Pacific Oceans, vol. 2](../../books/M/Mackenzie%2C%20Alexander/Voyages%20from%20Montreal%20to%20the%20Frozen%20and%20Pacific%20Oceans%20-%20Vol%202.epub) (1801)
-
-**MacNeill, Eoin**
-
-- [Phases of Irish History](../../books/M/MacNeill%2C%20Eoin/Phases%20of%20Irish%20History.epub) (1919)
-
-**Mahaffy, J. P.**
-
-- [Rambles and Studies in Greece](../../books/M/Mahaffy%2C%20J.%20P/Rambles%20and%20Studies%20in%20Greece.epub) (1876)
-- [The Principles of the Art of Conversation](../../books/M/Mahaffy%2C%20J.%20P/The%20Principles%20of%20the%20Art%20of%20Conversation.epub) (1887)
-
-**Mahan, A. T.**
-
-- [The Influence of Sea Power upon History, 1660-1783](../../books/M/Mahan%2C%20A.%20T/The%20Influence%20of%20Sea%20Power%20upon%20History%2C%201660-1783.epub) (1890) ★
-- [The Influence of Sea Power upon the French Revolution and Empire, vol. 1](../../books/M/Mahan%2C%20A.%20T/The%20Influence%20of%20Sea%20Power%20upon%20the%20French%20Revolution%20and%20Empire%20-%20Vol%201.epub) (1892)
-- [The Influence of Sea Power upon the French Revolution and Empire, vol. 2](../../books/M/Mahan%2C%20A.%20T/The%20Influence%20of%20Sea%20Power%20upon%20the%20French%20Revolution%20and%20Empire%20-%20Vol%202.epub) (1892)
-
 **Maine, Henry Sumner**
 
 - [Ancient Law](../../books/M/Maine%2C%20Henry%20Sumner/Ancient%20Law.epub) (1861)
@@ -1920,10 +1214,6 @@
 
 - [An Enquiry into the Origin of Honour](../../books/M/Mandeville%2C%20Bernard/An%20Enquiry%20into%20the%20Origin%20of%20Honour.epub) (1732)
 
-**Marden, Orison Swett**
-
-- [Pushing to the Front](../../books/M/Marden%2C%20Orison%20Swett/Pushing%20to%20the%20Front.epub) (1894)
-
 **Marryat, Florence**
 
 - [There Is No Death](../../books/M/Marryat%2C%20Florence/There%20Is%20No%20Death.epub) (1891) — spiritualist memoir
@@ -1932,10 +1222,6 @@
 
 - [Diary in America, Series One](../../books/M/Marryat%2C%20Frederick/Diary%20in%20America%2C%20Series%20One.epub) (1839)
 - [Diary in America, Series Two](../../books/M/Marryat%2C%20Frederick/Diary%20in%20America%2C%20Series%20Two.epub) (1839)
-
-**Marsh, George Perkins**
-
-- [Man and Nature](../../books/M/Marsh%2C%20George%20Perkins/Man%20and%20Nature.epub) (1864)
 
 **Martineau, Harriet**
 
@@ -1949,10 +1235,6 @@
 **Masterman, C. F. G.**
 
 - [The Condition of England](../../books/M/Masterman%2C%20C.%20F.%20G/The%20Condition%20of%20England.epub) (1909)
-
-**Mather, Cotton**
-
-- [The Wonders of the Invisible World](../../books/M/Mather%2C%20Cotton/The%20Wonders%20of%20the%20Invisible%20World.epub) (1693) ★ — with Increase Mather's Cases of Conscience
 
 **Mayhew, Henry**
 
@@ -1982,77 +1264,22 @@
 - [The Testimony of the Rocks](../../books/M/Miller%2C%20Hugh/The%20Testimony%20of%20the%20Rocks.epub) (1857)
 - [The Cruise of the Betsey](../../books/M/Miller%2C%20Hugh/The%20Cruise%20of%20the%20Betsey.epub) (1858)
 
-**Mills, Enos**
-
-- [Wild Life on the Rockies](../../books/M/Mills%2C%20Enos/Wild%20Life%20on%20the%20Rockies.epub) (1909)
-
 **Milton, John**
 
 - [Areopagitica](../../books/M/Milton%2C%20John/Areopagitica.epub) (1644) ★
 - [A Treatise of Civil Power in Ecclesiastical Causes](../../books/M/Milton%2C%20John/A%20Treatise%20of%20Civil%20Power%20in%20Ecclesiastical%20Causes.epub) (1659)
 
-**Mitchell, S. Weir**
-
-- [Wear and Tear](../../books/M/Mitchell%2C%20S.%20Weir/Wear%20and%20Tear.epub) (1871)
-- [Fat and Blood](../../books/M/Mitchell%2C%20S.%20Weir/Fat%20and%20Blood.epub) (1877) — the "rest cure"; background to The Yellow Wallpaper
-
-**Mitchell, Thomas**
-
-- [Three Expeditions into the Interior of Eastern Australia, vol. 1](../../books/M/Mitchell%2C%20Thomas/Three%20Expeditions%20into%20the%20Interior%20of%20Eastern%20Australia%20-%20Vol%201.epub) (1838)
-- [Three Expeditions into the Interior of Eastern Australia, vol. 2](../../books/M/Mitchell%2C%20Thomas/Three%20Expeditions%20into%20the%20Interior%20of%20Eastern%20Australia%20-%20Vol%202.epub) (1838)
-- [Journal of an Expedition into the Interior of Tropical Australia](../../books/M/Mitchell%2C%20Thomas/Journal%20of%20an%20Expedition%20into%20the%20Interior%20of%20Tropical%20Australia.epub) (1848)
-
-**Moodie, Susanna**
-
-- [Life in the Clearings versus the Bush](../../books/M/Moodie%2C%20Susanna/Life%20in%20the%20Clearings%20versus%20the%20Bush.epub) (1853)
-
-**Mooney, James**
-
-- [The Ghost-Dance Religion and the Sioux Outbreak of 1890](../../books/M/Mooney%2C%20James/The%20Ghost-Dance%20Religion%20and%20the%20Sioux%20Outbreak%20of%201890.epub) (1896) — illustrated
-- [Myths of the Cherokee](../../books/M/Mooney%2C%20James/Myths%20of%20the%20Cherokee.epub) (1900)
-
 **More, Thomas**
 
 - [Utopia](../../books/M/More%2C%20Thomas/Utopia.epub) (1516) ★ — Burnet's English translation from the Latin (the Robinson translation is not on PG)
-- [A Dialogue of Comfort Against Tribulation](../../books/M/More%2C%20Thomas/A%20Dialogue%20of%20Comfort%20Against%20Tribulation.epub) (1534) — lightly modernised
 
 **Morel, E. D.**
 
 - [Affairs of West Africa](../../books/M/Morel%2C%20E.%20D/Affairs%20of%20West%20Africa.epub) (1902)
 
-**Morgan, Lewis Henry**
-
-- [Ancient Society](../../books/M/Morgan%2C%20Lewis%20Henry/Ancient%20Society.epub) (1877)
-
 **Morley, John**
 
 - [On Compromise](../../books/M/Morley%2C%20John/On%20Compromise.epub) (1874)
-
-**Morris, Edward Ellis**
-
-- [Austral English](../../books/M/Morris%2C%20Edward%20Ellis/Austral%20English.epub) (1898) — dictionary of Australasian words and usages
-
-**Morton, Thomas**
-
-- [The New English Canaan](../../books/M/Morton%2C%20Thomas/The%20New%20English%20Canaan.epub) (1637) — ed. Charles Francis Adams
-
-**Motley, John Lothrop**
-
-- [The Rise of the Dutch Republic](../../books/M/Motley%2C%20John%20Lothrop/The%20Rise%20of%20the%20Dutch%20Republic.epub) (1856) ★ — complete in one ebook
-- [History of the United Netherlands](../../books/M/Motley%2C%20John%20Lothrop/History%20of%20the%20United%20Netherlands.epub) (1860) — complete in one ebook
-- [The Life and Death of John of Barneveld](../../books/M/Motley%2C%20John%20Lothrop/The%20Life%20and%20Death%20of%20John%20of%20Barneveld.epub) (1874) — complete in one ebook
-
-**Muir, John**
-
-- [Cruise of the Revenue-Steamer Corwin: Botanical Notes](../../books/M/Muir%2C%20John/Cruise%20of%20the%20Revenue-Steamer%20Corwin%20-%20Botanical%20Notes.epub) (1883) — botanical notes only, not the full 1917 book
-- [The Mountains of California](../../books/M/Muir%2C%20John/The%20Mountains%20of%20California.epub) (1894) ★ — illustrated
-- [Our National Parks](../../books/M/Muir%2C%20John/Our%20National%20Parks.epub) (1901)
-- [Stickeen](../../books/M/Muir%2C%20John/Stickeen.epub) (1909)
-- [My First Summer in the Sierra](../../books/M/Muir%2C%20John/My%20First%20Summer%20in%20the%20Sierra.epub) (1911) ★
-- [The Yosemite](../../books/M/Muir%2C%20John/The%20Yosemite.epub) (1912)
-- [Travels in Alaska](../../books/M/Muir%2C%20John/Travels%20in%20Alaska.epub) (1915)
-- [A Thousand-Mile Walk to the Gulf](../../books/M/Muir%2C%20John/A%20Thousand-Mile%20Walk%20to%20the%20Gulf.epub) (1916)
-- [Steep Trails](../../books/M/Muir%2C%20John/Steep%20Trails.epub) (1918)
 
 **Mulcaster, Richard**
 
@@ -2077,10 +1304,6 @@
 
 - [Fragmenta Regalia, with Hentzner's Travels in England](../../books/N/Naunton%2C%20Robert/Fragmenta%20Regalia%2C%20with%20Hentzner%27s%20Travels%20in%20England.epub) (1641) — on Queen Elizabeth's court; Hentzner is translated from the Latin by Horace Walpole
 
-**Nesbit, E.**
-
-- [Wings and the Child](../../books/N/Nesbit%2C%20E/Wings%20and%20the%20Child.epub) (1913)
-
 **Nevinson, Henry W.**
 
 - [A Modern Slavery](../../books/N/Nevinson%2C%20Henry%20W/A%20Modern%20Slavery.epub) (1906)
@@ -2102,45 +1325,13 @@
 
 - [Notes on Nursing](../../books/N/Nightingale%2C%20Florence/Notes%20on%20Nursing.epub) (1859) ★
 
-**Norris, Frank**
-
-- [The Surrender of Santiago](../../books/N/Norris%2C%20Frank/The%20Surrender%20of%20Santiago.epub) (1917)
-
-**Nye, Bill**
-
-- [Comic History of the United States](../../books/N/Nye%2C%20Bill/Comic%20History%20of%20the%20United%20States.epub) (1894) — illustrated by F. Opper
-
-**O'Grady, Standish**
-
-- [Early Bardic Literature, Ireland](../../books/O/O%27Grady%2C%20Standish/Early%20Bardic%20Literature%2C%20Ireland.epub) (1879)
-
 **Oliphant, Margaret**
 
 - [Royal Edinburgh](../../books/O/Oliphant%2C%20Margaret/Royal%20Edinburgh.epub) (1890) — illustrated by George Reid
 
-**Olmsted, Frederick Law**
-
-- [Walks and Talks of an American Farmer in England, vol. 1](../../books/O/Olmsted%2C%20Frederick%20Law/Walks%20and%20Talks%20of%20an%20American%20Farmer%20in%20England%20-%20Vol%201.epub) (1852)
-- [Walks and Talks of an American Farmer in England, vol. 2](../../books/O/Olmsted%2C%20Frederick%20Law/Walks%20and%20Talks%20of%20an%20American%20Farmer%20in%20England%20-%20Vol%202.epub) (1852)
-- [The Cotton Kingdom, vol. 1](../../books/O/Olmsted%2C%20Frederick%20Law/The%20Cotton%20Kingdom%20-%20Vol%201.epub) (1861)
-- [The Cotton Kingdom, vol. 2](../../books/O/Olmsted%2C%20Frederick%20Law/The%20Cotton%20Kingdom%20-%20Vol%202.epub) (1861)
-
 **Orr, Alexandra**
 
 - [A Handbook to the Works of Robert Browning](../../books/O/Orr%2C%20Alexandra/A%20Handbook%20to%20the%20Works%20of%20Robert%20Browning.epub) (1885)
-
-**Page, Thomas Nelson**
-
-- [Social Life in Old Virginia Before the War](../../books/P/Page%2C%20Thomas%20Nelson/Social%20Life%20in%20Old%20Virginia%20Before%20the%20War.epub) (1897)
-
-**Paine, Thomas**
-
-- [Common Sense](../../books/P/Paine%2C%20Thomas/Common%20Sense.epub) (1776) ★
-- [The American Crisis](../../books/P/Paine%2C%20Thomas/The%20American%20Crisis.epub) (1776) ★ — Conway edition of the Writings, vol. 1
-- [A Letter Addressed to the Abbe Raynal](../../books/P/Paine%2C%20Thomas/A%20Letter%20Addressed%20to%20the%20Abbe%20Raynal.epub) (1782)
-- [Rights of Man](../../books/P/Paine%2C%20Thomas/Rights%20of%20Man.epub) (1791) ★ — Conway edition of the Writings, vol. 2
-- [The Age of Reason](../../books/P/Paine%2C%20Thomas/The%20Age%20of%20Reason.epub) (1794) ★ — Conway edition of the Writings, vol. 4
-- [Miscellaneous Writings, 1791-1804](../../books/P/Paine%2C%20Thomas/Miscellaneous%20Writings%2C%201791-1804.epub) (1895) — Conway edition of the Writings, vol. 3; includes Agrarian Justice
 
 **Paley, William**
 
@@ -2152,88 +1343,14 @@
 - [Travels in the Interior Districts of Africa](../../books/P/Park%2C%20Mungo/Travels%20in%20the%20Interior%20Districts%20of%20Africa.epub) (1799) ★ — the original edition with plates and maps
 - [The Journal of a Mission to the Interior of Africa in the Year 1805](../../books/P/Park%2C%20Mungo/The%20Journal%20of%20a%20Mission%20to%20the%20Interior%20of%20Africa%20in%20the%20Year%201805.epub) (1815)
 
-**Parker, K. Langloh**
-
-- [The Euahlayi Tribe](../../books/P/Parker%2C%20K.%20Langloh/The%20Euahlayi%20Tribe.epub) (1905)
-
-**Parker, Theodore**
-
-- [The Trial of Theodore Parker](../../books/P/Parker%2C%20Theodore/The%20Trial%20of%20Theodore%20Parker.epub) (1855)
-
-**Parkman, Francis**
-
-- [The Oregon Trail](../../books/P/Parkman%2C%20Francis/The%20Oregon%20Trail.epub) (1849) ★
-- [The Conspiracy of Pontiac](../../books/P/Parkman%2C%20Francis/The%20Conspiracy%20of%20Pontiac.epub) (1851)
-- [Pioneers of France in the New World](../../books/P/Parkman%2C%20Francis/Pioneers%20of%20France%20in%20the%20New%20World.epub) (1865) — France and England in North America, Part 1
-- [The Jesuits in North America](../../books/P/Parkman%2C%20Francis/The%20Jesuits%20in%20North%20America.epub) (1867) — France and England in North America, Part 2
-- [La Salle and the Discovery of the Great West](../../books/P/Parkman%2C%20Francis/La%20Salle%20and%20the%20Discovery%20of%20the%20Great%20West.epub) (1869) — France and England in North America, Part 3
-- [The Old Régime in Canada](../../books/P/Parkman%2C%20Francis/The%20Old%20Regime%20in%20Canada.epub) (1874) — France and England in North America, Part 4
-- [Count Frontenac and New France under Louis XIV](../../books/P/Parkman%2C%20Francis/Count%20Frontenac%20and%20New%20France%20under%20Louis%20XIV.epub) (1877) — France and England in North America, Part 5
-- [Montcalm and Wolfe](../../books/P/Parkman%2C%20Francis/Montcalm%20and%20Wolfe.epub) (1884) — France and England in North America, Part 7
-- [A Half-Century of Conflict, vol. 1](../../books/P/Parkman%2C%20Francis/A%20Half-Century%20of%20Conflict%20-%20Vol%201.epub) (1892) — France and England in North America, Part 6
-- [A Half-Century of Conflict, vol. 2](../../books/P/Parkman%2C%20Francis/A%20Half-Century%20of%20Conflict%20-%20Vol%202.epub) (1892) — France and England in North America, Part 6
-
-**Parrington, Vernon Louis**
-
-- [Main Currents in American Thought](../../books/P/Parrington%2C%20Vernon%20Louis/Main%20Currents%20in%20American%20Thought.epub) (1927) — all three volumes in one; third volume 1930
-
-**Peabody, Elizabeth Palmer**
-
-- [Education in the Home, the Kindergarten, and the Primary School](../../books/P/Peabody%2C%20Elizabeth%20Palmer/Education%20in%20the%20Home%2C%20the%20Kindergarten%2C%20and%20the%20Primary%20School.epub) (1887)
-
-**Pearse, Padraic**
-
-- [Collected Works: Political Writings and Speeches](../../books/P/Pearse%2C%20Padraic/Collected%20Works%20-%20Political%20Writings%20and%20Speeches.epub) (1922)
-
-**Peirce, Charles S.**
-
-- [Chance, Love, and Logic](../../books/P/Peirce%2C%20Charles%20S/Chance%2C%20Love%2C%20and%20Logic.epub) (1923) ★ — includes The Fixation of Belief and How to Make Our Ideas Clear
-
 **Penn, William**
 
 - [No Cross, No Crown](../../books/P/Penn%2C%20William/No%20Cross%2C%20No%20Crown.epub) (1669)
-
-**Phillip, Arthur**
-
-- [The Voyage of Governor Phillip to Botany Bay](../../books/P/Phillip%2C%20Arthur/The%20Voyage%20of%20Governor%20Phillip%20to%20Botany%20Bay.epub) (1789)
 
 **Piozzi, Hester Lynch**
 
 - [Observations and Reflections Made in the Course of a Journey through France, Italy, and Germany, vol. 1](../../books/P/Piozzi%2C%20Hester%20Lynch/Observations%20and%20Reflections%20Made%20in%20the%20Course%20of%20a%20Journey%20through%20France%2C%20Italy%2C%20and%20Germany%20-%20Vol%201.epub) (1789)
 - [Observations and Reflections Made in the Course of a Journey through France, Italy, and Germany, vol. 2](../../books/P/Piozzi%2C%20Hester%20Lynch/Observations%20and%20Reflections%20Made%20in%20the%20Course%20of%20a%20Journey%20through%20France%2C%20Italy%2C%20and%20Germany%20-%20Vol%202.epub) (1789)
-
-**Plaatje, Sol**
-
-- [Native Life in South Africa](../../books/P/Plaatje%2C%20Sol/Native%20Life%20in%20South%20Africa.epub) (1916) ★
-
-**Plunkett, Horace**
-
-- [Ireland in the New Century](../../books/P/Plunkett%2C%20Horace/Ireland%20in%20the%20New%20Century.epub) (1904)
-
-**Plunkitt, George Washington**
-
-- [Plunkitt of Tammany Hall](../../books/P/Plunkitt%2C%20George%20Washington/Plunkitt%20of%20Tammany%20Hall.epub) (1905) — recorded by William L. Riordon
-
-**Poe, Edgar Allan**
-
-- [Eureka](../../books/P/Poe%2C%20Edgar%20Allan/Eureka.epub) (1848)
-
-**Powell, John Wesley**
-
-- [Canyons of the Colorado](../../books/P/Powell%2C%20John%20Wesley/Canyons%20of%20the%20Colorado.epub) (1875) ★ — illustrated
-
-**Prescott, William H.**
-
-- [The History of the Reign of Ferdinand and Isabella, vol. 1](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Reign%20of%20Ferdinand%20and%20Isabella%20-%20Vol%201.epub) (1837)
-- [The History of the Reign of Ferdinand and Isabella, vol. 2](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Reign%20of%20Ferdinand%20and%20Isabella%20-%20Vol%202.epub) (1837)
-- [The History of the Reign of Ferdinand and Isabella, vol. 3](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Reign%20of%20Ferdinand%20and%20Isabella%20-%20Vol%203.epub) (1837)
-- [The History of the Conquest of Mexico, vol. 1](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Conquest%20of%20Mexico%20-%20Vol%201.epub) (1843) ★
-- [The History of the Conquest of Mexico, vol. 2](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Conquest%20of%20Mexico%20-%20Vol%202.epub) (1843) ★
-- [The History of the Conquest of Mexico, vol. 3](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Conquest%20of%20Mexico%20-%20Vol%203.epub) (1843) ★
-- [The History of the Conquest of Mexico, vol. 4](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Conquest%20of%20Mexico%20-%20Vol%204.epub) (1843) ★
-- [The History of the Conquest of Peru](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Conquest%20of%20Peru.epub) (1847) ★
-- [The History of the Reign of Philip the Second, vol. 1](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Reign%20of%20Philip%20the%20Second%20-%20Vol%201.epub) (1855) — volumes 1 and 2 in one ebook; unfinished work
-- [The History of the Reign of Philip the Second, vol. 3](../../books/P/Prescott%2C%20William%20H/The%20History%20of%20the%20Reign%20of%20Philip%20the%20Second%20-%20Vol%203.epub) (1858) — volume 3; unfinished work
 
 **Priestley, Joseph**
 
@@ -2256,7 +1373,6 @@
 
 **Raleigh, Walter**
 
-- [The Last Fight of the Revenge](../../books/R/Raleigh%2C%20Walter/The%20Last%20Fight%20of%20the%20Revenge.epub) (1591) — illustrated by Frank Brangwyn
 - [The Discovery of Guiana](../../books/R/Raleigh%2C%20Walter/The%20Discovery%20of%20Guiana.epub) (1596)
 
 **Raleigh, Walter (critic)**
@@ -2265,19 +1381,6 @@
 - [Style](../../books/R/Raleigh%2C%20Walter%20%28critic%29/Style.epub) (1897)
 - [Milton](../../books/R/Raleigh%2C%20Walter%20%28critic%29/Milton.epub) (1900)
 - [Romance](../../books/R/Raleigh%2C%20Walter%20%28critic%29/Romance.epub) (1916)
-
-**Rauschenbusch, Walter**
-
-- [The Social Principles of Jesus](../../books/R/Rauschenbusch%2C%20Walter/The%20Social%20Principles%20of%20Jesus.epub) (1916)
-
-**Reed, John**
-
-- [Insurgent Mexico](../../books/R/Reed%2C%20John/Insurgent%20Mexico.epub) (1914)
-- [Ten Days That Shook the World](../../books/R/Reed%2C%20John/Ten%20Days%20That%20Shook%20the%20World.epub) (1919) ★
-
-**Reeves, William Pember**
-
-- [The Long White Cloud](../../books/R/Reeves%2C%20William%20Pember/The%20Long%20White%20Cloud.epub) (1898)
 
 **Rhys, John**
 
@@ -2288,19 +1391,9 @@
 
 - [On the Principles of Political Economy and Taxation](../../books/R/Ricardo%2C%20David/On%20the%20Principles%20of%20Political%20Economy%20and%20Taxation.epub) (1817)
 
-**Riis, Jacob**
-
-- [How the Other Half Lives](../../books/R/Riis%2C%20Jacob/How%20the%20Other%20Half%20Lives.epub) (1890) ★ — illustrated
-- [The Children of the Poor](../../books/R/Riis%2C%20Jacob/The%20Children%20of%20the%20Poor.epub) (1892) — illustrated
-- [The Battle with the Slum](../../books/R/Riis%2C%20Jacob/The%20Battle%20with%20the%20Slum.epub) (1902) — illustrated
-
 **Rivers, W. H. R.**
 
 - [Kinship and Social Organisation](../../books/R/Rivers%2C%20W.%20H.%20R/Kinship%20and%20Social%20Organisation.epub) (1914)
-
-**Robert, Henry M.**
-
-- [Robert's Rules of Order Revised](../../books/R/Robert%2C%20Henry%20M/Robert%27s%20Rules%20of%20Order%20Revised.epub) (1915) — the author's enlarged revision of the 1876 manual
 
 **Robison, John**
 
@@ -2321,26 +1414,6 @@
 **Rolle, Richard**
 
 - [The Form of Perfect Living and Other Prose Treatises](../../books/R/Rolle%2C%20Richard/The%20Form%20of%20Perfect%20Living%20and%20Other%20Prose%20Treatises.epub) (1340) — modernised by Geraldine Hodgson
-
-**Rolleston, T. W.**
-
-- [Myths and Legends of the Celtic Race](../../books/R/Rolleston%2C%20T.%20W/Myths%20and%20Legends%20of%20the%20Celtic%20Race.epub) (1911) ★
-
-**Roosevelt, Theodore**
-
-- [The Naval War of 1812](../../books/R/Roosevelt%2C%20Theodore/The%20Naval%20War%20of%201812.epub) (1882)
-- [The Winning of the West, vol. 1](../../books/R/Roosevelt%2C%20Theodore/The%20Winning%20of%20the%20West%20-%20Vol%201.epub) (1889)
-- [The Winning of the West, vol. 2](../../books/R/Roosevelt%2C%20Theodore/The%20Winning%20of%20the%20West%20-%20Vol%202.epub) (1889)
-- [The Wilderness Hunter](../../books/R/Roosevelt%2C%20Theodore/The%20Wilderness%20Hunter.epub) (1893)
-- [The Winning of the West, vol. 3](../../books/R/Roosevelt%2C%20Theodore/The%20Winning%20of%20the%20West%20-%20Vol%203.epub) (1894)
-- [Hero Tales from American History](../../books/R/Roosevelt%2C%20Theodore/Hero%20Tales%20from%20American%20History.epub) (1895) — with Henry Cabot Lodge
-- [The Winning of the West, vol. 4](../../books/R/Roosevelt%2C%20Theodore/The%20Winning%20of%20the%20West%20-%20Vol%204.epub) (1896)
-- [Outdoor Pastimes of an American Hunter](../../books/R/Roosevelt%2C%20Theodore/Outdoor%20Pastimes%20of%20an%20American%20Hunter.epub) (1905)
-- [Through the Brazilian Wilderness](../../books/R/Roosevelt%2C%20Theodore/Through%20the%20Brazilian%20Wilderness.epub) (1914)
-
-**Royce, Josiah**
-
-- [The Sources of Religious Insight](../../books/R/Royce%2C%20Josiah/The%20Sources%20of%20Religious%20Insight.epub) (1912)
 
 **Ruskin, John**
 
@@ -2374,10 +1447,6 @@
 - [Proserpina, vol. 2](../../books/R/Ruskin%2C%20John/Proserpina%20-%20Vol%202.epub) (1882)
 - [The Pleasures of England](../../books/R/Ruskin%2C%20John/The%20Pleasures%20of%20England.epub) (1884)
 
-**Russell, William Howard**
-
-- [The British Expedition to the Crimea](../../books/R/Russell%2C%20William%20Howard/The%20British%20Expedition%20to%20the%20Crimea.epub) (1858)
-
 **Sabatini, Rafael**
 
 - [Torquemada and the Spanish Inquisition](../../books/S/Sabatini%2C%20Rafael/Torquemada%20and%20the%20Spanish%20Inquisition.epub) (1913)
@@ -2404,35 +1473,6 @@
 
 - [Twice Round the Clock](../../books/S/Sala%2C%20George%20Augustus/Twice%20Round%20the%20Clock.epub) (1859) — illustrated by William McConnell
 
-**Saltus, Edgar**
-
-- [The Philosophy of Disenchantment](../../books/S/Saltus%2C%20Edgar/The%20Philosophy%20of%20Disenchantment.epub) (1885)
-- [Imperial Purple](../../books/S/Saltus%2C%20Edgar/Imperial%20Purple.epub) (1892)
-
-**Santayana, George**
-
-- [The Sense of Beauty](../../books/S/Santayana%2C%20George/The%20Sense%20of%20Beauty.epub) (1896) ★
-- [The Life of Reason](../../books/S/Santayana%2C%20George/The%20Life%20of%20Reason.epub) (1905) ★ — all five parts in one ebook
-- [Three Philosophical Poets](../../books/S/Santayana%2C%20George/Three%20Philosophical%20Poets.epub) (1910) ★
-- [Egotism in German Philosophy](../../books/S/Santayana%2C%20George/Egotism%20in%20German%20Philosophy.epub) (1915)
-- [Scepticism and Animal Faith](../../books/S/Santayana%2C%20George/Scepticism%20and%20Animal%20Faith.epub) (1923) ★
-
-**Sapir, Edward**
-
-- [Language](../../books/S/Sapir%2C%20Edward/Language.epub) (1921) ★
-
-**Schoolcraft, Henry Rowe**
-
-- [Algic Researches, vol. 1](../../books/S/Schoolcraft%2C%20Henry%20Rowe/Algic%20Researches%20-%20Vol%201.epub) (1839)
-- [Algic Researches, vol. 2](../../books/S/Schoolcraft%2C%20Henry%20Rowe/Algic%20Researches%20-%20Vol%202.epub) (1839)
-- [The Myth of Hiawatha, and Other Oral Legends](../../books/S/Schoolcraft%2C%20Henry%20Rowe/The%20Myth%20of%20Hiawatha%2C%20and%20Other%20Oral%20Legends.epub) (1856)
-
-**Schreiner, Olive**
-
-- [The South African Question](../../books/S/Schreiner%2C%20Olive/The%20South%20African%20Question.epub) (1899)
-- [Woman and Labour](../../books/S/Schreiner%2C%20Olive/Woman%20and%20Labour.epub) (1911) ★
-- [Thoughts on South Africa](../../books/S/Schreiner%2C%20Olive/Thoughts%20on%20South%20Africa.epub) (1923)
-
 **Scot, Reginald**
 
 - [The Discoverie of Witchcraft](../../books/S/Scot%2C%20Reginald/The%20Discoverie%20of%20Witchcraft.epub) (1584) — a source for Macbeth and Middleton
@@ -2444,18 +1484,6 @@
 **Seebohm, Frederic**
 
 - [The Oxford Reformers](../../books/S/Seebohm%2C%20Frederic/The%20Oxford%20Reformers.epub) (1867) — Colet, Erasmus and More
-
-**Seymour, St. John D.**
-
-- [Irish Witchcraft and Demonology](../../books/S/Seymour%2C%20St.%20John%20D/Irish%20Witchcraft%20and%20Demonology.epub) (1913)
-
-**Shaw, Bernard**
-
-- [The Impossibilities of Anarchism](../../books/S/Shaw%2C%20Bernard/The%20Impossibilities%20of%20Anarchism.epub) (1893)
-- [The Perfect Wagnerite](../../books/S/Shaw%2C%20Bernard/The%20Perfect%20Wagnerite.epub) (1898) ★
-- [Maxims for Revolutionists](../../books/S/Shaw%2C%20Bernard/Maxims%20for%20Revolutionists.epub) (1903) — from Man and Superman
-- [The Revolutionist's Handbook and Pocket Companion](../../books/S/Shaw%2C%20Bernard/The%20Revolutionist%27s%20Handbook%20and%20Pocket%20Companion.epub) (1903) — appendix to Man and Superman
-- [The Intelligent Woman's Guide to Socialism and Capitalism](../../books/S/Shaw%2C%20Bernard/The%20Intelligent%20Woman%27s%20Guide%20to%20Socialism%20and%20Capitalism.epub) (1928)
 
 **Shelley, Mary**
 
@@ -2471,14 +1499,6 @@
 
 - [A Defence of Poesie and Poems](../../books/S/Sidney%2C%20Philip/A%20Defence%20of%20Poesie%20and%20Poems.epub) (1595) ★ — modernised spelling
 
-**Sikes, Wirt**
-
-- [British Goblins](../../books/S/Sikes%2C%20Wirt/British%20Goblins.epub) (1880) — Welsh folklore and fairy mythology
-
-**Simms, William Gilmore**
-
-- [The Lily and the Totem](../../books/S/Simms%2C%20William%20Gilmore/The%20Lily%20and%20the%20Totem.epub) (1850)
-
 **Sims, George R.**
 
 - [How the Poor Live and Horrible London](../../books/S/Sims%2C%20George%20R/How%20the%20Poor%20Live%20and%20Horrible%20London.epub) (1883)
@@ -2491,11 +1511,6 @@
 **Sleeman, W. H.**
 
 - [Rambles and Recollections of an Indian Official](../../books/S/Sleeman%2C%20W.%20H/Rambles%20and%20Recollections%20of%20an%20Indian%20Official.epub) (1844)
-
-**Slocum, Joshua**
-
-- [Voyage of the Liberdade](../../books/S/Slocum%2C%20Joshua/Voyage%20of%20the%20Liberdade.epub) (1890)
-- [Sailing Alone Around the World](../../books/S/Slocum%2C%20Joshua/Sailing%20Alone%20Around%20the%20World.epub) (1900) ★ — illustrated
 
 **Smiles, Samuel**
 
@@ -2513,20 +1528,10 @@
 - [A Summer in Skye, vol. 1](../../books/S/Smith%2C%20Alexander/A%20Summer%20in%20Skye%20-%20Vol%201.epub) (1865)
 - [A Summer in Skye, vol. 2](../../books/S/Smith%2C%20Alexander/A%20Summer%20in%20Skye%20-%20Vol%202.epub) (1865)
 
-**Smith, John**
-
-- [The General History of Virginia, New England and the Summer Isles, vol. 1](../../books/S/Smith%2C%20John/The%20General%20History%20of%20Virginia%2C%20New%20England%20and%20the%20Summer%20Isles%20-%20Vol%201.epub) (1624) — with the True Travels; volume 2 is not on PG
-
 **Smollett, Tobias**
 
 - [The History of England, from William and Mary to George II](../../books/S/Smollett%2C%20Tobias/The%20History%20of%20England%2C%20from%20William%20and%20Mary%20to%20George%20II.epub) (1757) — continuation of Hume
 - [Travels through France and Italy](../../books/S/Smollett%2C%20Tobias/Travels%20through%20France%20and%20Italy.epub) (1766)
-
-**Somerville and Ross**
-
-- [In the Vine Country](../../books/S/Somerville%20and%20Ross/In%20the%20Vine%20Country.epub) (1893) — E. Œ. Somerville and Martin Ross
-- [Through Connemara in a Governess Cart](../../books/S/Somerville%20and%20Ross/Through%20Connemara%20in%20a%20Governess%20Cart.epub) (1893) — E. Œ. Somerville and Martin Ross
-- [Beggars on Horseback: A Riding Tour in North Wales](../../books/S/Somerville%20and%20Ross/Beggars%20on%20Horseback%20-%20A%20Riding%20Tour%20in%20North%20Wales.epub) (1895) — E. Œ. Somerville and Martin Ross
 
 **Somerville, Mary**
 
@@ -2559,29 +1564,11 @@
 - [In Darkest Africa, vol. 1](../../books/S/Stanley%2C%20Henry%20M/In%20Darkest%20Africa%20-%20Vol%201.epub) (1890)
 - [In Darkest Africa, vol. 2](../../books/S/Stanley%2C%20Henry%20M/In%20Darkest%20Africa%20-%20Vol%202.epub) (1890)
 
-**Stanton, Elizabeth Cady**
-
-- [The Woman's Bible](../../books/S/Stanton%2C%20Elizabeth%20Cady/The%20Woman%27s%20Bible.epub) (1895)
-
-**Stedman, John Gabriel**
-
-- [Narrative of a Five Years' Expedition against the Revolted Negroes of Surinam, vol. 1](../../books/S/Stedman%2C%20John%20Gabriel/Narrative%20of%20a%20Five%20Years%27%20Expedition%20against%20the%20Revolted%20Negroes%20of%20Surinam%20-%20Vol%201.epub) (1796) — plates by William Blake
-- [Narrative of a Five Years' Expedition against the Revolted Negroes of Surinam, vol. 2](../../books/S/Stedman%2C%20John%20Gabriel/Narrative%20of%20a%20Five%20Years%27%20Expedition%20against%20the%20Revolted%20Negroes%20of%20Surinam%20-%20Vol%202.epub) (1796) — plates by William Blake
-
-**Steffens, Lincoln**
-
-- [The Shame of the Cities](../../books/S/Steffens%2C%20Lincoln/The%20Shame%20of%20the%20Cities.epub) (1904) ★
-
 **Stephen, Leslie**
 
 - [The English Utilitarians, vol. 1](../../books/S/Stephen%2C%20Leslie/The%20English%20Utilitarians%20-%20Vol%201.epub) (1900) — Jeremy Bentham; PG lacks volume 3
 - [The English Utilitarians, vol. 2](../../books/S/Stephen%2C%20Leslie/The%20English%20Utilitarians%20-%20Vol%202.epub) (1900) — James Mill; PG lacks volume 3
 - [English Literature and Society in the Eighteenth Century](../../books/S/Stephen%2C%20Leslie/English%20Literature%20and%20Society%20in%20the%20Eighteenth%20Century.epub) (1904)
-
-**Stephens, John Lloyd**
-
-- [Incidents of Travel in Yucatan, vol. 1](../../books/S/Stephens%2C%20John%20Lloyd/Incidents%20of%20Travel%20in%20Yucatan%20-%20Vol%201.epub) (1843) — illustrated by Frederick Catherwood
-- [Incidents of Travel in Yucatan, vol. 2](../../books/S/Stephens%2C%20John%20Lloyd/Incidents%20of%20Travel%20in%20Yucatan%20-%20Vol%202.epub) (1843) — illustrated by Frederick Catherwood
 
 **Steuart, James**
 
@@ -2599,61 +1586,22 @@
 - [Prayers Written at Vailima, and A Lowden Sabbath Morn](../../books/S/Stevenson%2C%20Robert%20Louis/Prayers%20Written%20at%20Vailima%2C%20and%20A%20Lowden%20Sabbath%20Morn.epub) (1904)
 - [Essays of Travel](../../books/S/Stevenson%2C%20Robert%20Louis/Essays%20of%20Travel.epub) (1905) — Includes The Amateur Emigrant (first part)
 
-**Still, William**
-
-- [The Underground Railroad](../../books/S/Still%2C%20William/The%20Underground%20Railroad.epub) (1872)
-
-**Stockton, Frank R.**
-
-- [Buccaneers and Pirates of Our Coasts](../../books/S/Stockton%2C%20Frank%20R/Buccaneers%20and%20Pirates%20of%20Our%20Coasts.epub) (1898)
-
-**Stoker, Bram**
-
-- [Famous Impostors](../../books/S/Stoker%2C%20Bram/Famous%20Impostors.epub) (1910)
-
 **Stow, John**
 
 - [The Survey of London](../../books/S/Stow%2C%20John/The%20Survey%20of%20London.epub) (1598)
-
-**Stowe, Harriet Beecher**
-
-- [A Key to Uncle Tom's Cabin](../../books/S/Stowe%2C%20Harriet%20Beecher/A%20Key%20to%20Uncle%20Tom%27s%20Cabin.epub) (1853)
-- [Sunny Memories of Foreign Lands, vol. 1](../../books/S/Stowe%2C%20Harriet%20Beecher/Sunny%20Memories%20of%20Foreign%20Lands%20-%20Vol%201.epub) (1854)
-- [Sunny Memories of Foreign Lands, vol. 2](../../books/S/Stowe%2C%20Harriet%20Beecher/Sunny%20Memories%20of%20Foreign%20Lands%20-%20Vol%202.epub) (1854)
-- [The American Woman's Home](../../books/S/Stowe%2C%20Harriet%20Beecher/The%20American%20Woman%27s%20Home.epub) (1869) — with Catharine E. Beecher
-- [Lady Byron Vindicated](../../books/S/Stowe%2C%20Harriet%20Beecher/Lady%20Byron%20Vindicated.epub) (1870)
-- [Palmetto-Leaves](../../books/S/Stowe%2C%20Harriet%20Beecher/Palmetto-Leaves.epub) (1873)
-- [Woman in Sacred History](../../books/S/Stowe%2C%20Harriet%20Beecher/Woman%20in%20Sacred%20History.epub) (1873)
 
 **Strachey, Lytton**
 
 - [Landmarks in French Literature](../../books/S/Strachey%2C%20Lytton/Landmarks%20in%20French%20Literature.epub) (1912)
 
-**Stratton-Porter, Gene**
-
-- [Moths of the Limberlost](../../books/S/Stratton-Porter%2C%20Gene/Moths%20of%20the%20Limberlost.epub) (1912)
-
-**Strunk, William**
-
-- [The Elements of Style](../../books/S/Strunk%2C%20William/The%20Elements%20of%20Style.epub) (1918) ★ — 1920 Harcourt edition
-
 **Strutt, Joseph**
 
 - [The Sports and Pastimes of the People of England](../../books/S/Strutt%2C%20Joseph/The%20Sports%20and%20Pastimes%20of%20the%20People%20of%20England.epub) (1801) — illustrated; edited by William Hone
-
-**Stuart, John McDouall**
-
-- [Explorations in Australia](../../books/S/Stuart%2C%20John%20McDouall/Explorations%20in%20Australia.epub) (1864)
 
 **Stukeley, William**
 
 - [Stonehenge, a Temple Restor'd to the British Druids](../../books/S/Stukeley%2C%20William/Stonehenge%2C%20a%20Temple%20Restor%27d%20to%20the%20British%20Druids.epub) (1740)
 - [Abury, a Temple of the British Druids](../../books/S/Stukeley%2C%20William/Abury%2C%20a%20Temple%20of%20the%20British%20Druids.epub) (1743)
-
-**Sturt, Charles**
-
-- [Two Expeditions into the Interior of Southern Australia](../../books/S/Sturt%2C%20Charles/Two%20Expeditions%20into%20the%20Interior%20of%20Southern%20Australia.epub) (1833) — both volumes complete
-- [Narrative of an Expedition into Central Australia](../../books/S/Sturt%2C%20Charles/Narrative%20of%20an%20Expedition%20into%20Central%20Australia.epub) (1849)
 
 **Sturt, George**
 
@@ -2662,15 +1610,6 @@
 **Summers, Montague**
 
 - [The History of Witchcraft and Demonology](../../books/S/Summers%2C%20Montague/The%20History%20of%20Witchcraft%20and%20Demonology.epub) (1926)
-
-**Sumner, William Graham**
-
-- [What Social Classes Owe to Each Other](../../books/S/Sumner%2C%20William%20Graham/What%20Social%20Classes%20Owe%20to%20Each%20Other.epub) (1883)
-- [Folkways](../../books/S/Sumner%2C%20William%20Graham/Folkways.epub) (1906) ★
-
-**Swift, Jonathan**
-
-- [Historical Writings](../../books/S/Swift%2C%20Jonathan/Historical%20Writings.epub) (1758) — Prose Works, vol. 10; includes The Four Last Years of the Queen
 
 **Swinburne, Algernon Charles**
 
@@ -2699,32 +1638,9 @@
 - [The Symbolist Movement in Literature](../../books/S/Symons%2C%20Arthur/The%20Symbolist%20Movement%20in%20Literature.epub) (1899) ★ — the book that introduced Eliot to Laforgue
 - [Charles Baudelaire: A Study](../../books/S/Symons%2C%20Arthur/Charles%20Baudelaire%20-%20A%20Study.epub) (1920)
 
-**Synge, J. M.**
-
-- [The Aran Islands](../../books/S/Synge%2C%20J.%20M/The%20Aran%20Islands.epub) (1907) ★
-- [In Wicklow and West Kerry](../../books/S/Synge%2C%20J.%20M/In%20Wicklow%20and%20West%20Kerry.epub) (1912)
-
-**Tarbell, Ida**
-
-- [The History of the Standard Oil Company](../../books/T/Tarbell%2C%20Ida/The%20History%20of%20the%20Standard%20Oil%20Company.epub) (1904) ★ — both volumes in one ebook
-- [The Business of Being a Woman](../../books/T/Tarbell%2C%20Ida/The%20Business%20of%20Being%20a%20Woman.epub) (1912)
-
-**Taylor, Bayard**
-
-- [Views A-Foot](../../books/T/Taylor%2C%20Bayard/Views%20A-Foot.epub) (1846)
-
-**Taylor, Frederick Winslow**
-
-- [The Principles of Scientific Management](../../books/T/Taylor%2C%20Frederick%20Winslow/The%20Principles%20of%20Scientific%20Management.epub) (1911)
-
 **Taylor, John**
 
 - [The Pennyless Pilgrimage](../../books/T/Taylor%2C%20John/The%20Pennyless%20Pilgrimage.epub) (1618) — by the Water Poet
-
-**Tench, Watkin**
-
-- [A Narrative of the Expedition to Botany Bay](../../books/T/Tench%2C%20Watkin/A%20Narrative%20of%20the%20Expedition%20to%20Botany%20Bay.epub) (1789) ★
-- [A Complete Account of the Settlement at Port Jackson](../../books/T/Tench%2C%20Watkin/A%20Complete%20Account%20of%20the%20Settlement%20at%20Port%20Jackson.epub) (1793) ★
 
 **Thackeray, William Makepeace**
 
@@ -2733,11 +1649,6 @@
 - [Little Travels and Roadside Sketches](../../books/T/Thackeray%2C%20William%20Makepeace/Little%20Travels%20and%20Roadside%20Sketches.epub) (1844)
 - [Notes of a Journey from Cornhill to Grand Cairo](../../books/T/Thackeray%2C%20William%20Makepeace/Notes%20of%20a%20Journey%20from%20Cornhill%20to%20Grand%20Cairo.epub) (1846)
 
-**Thaxter, Celia**
-
-- [Among the Isles of Shoals](../../books/T/Thaxter%2C%20Celia/Among%20the%20Isles%20of%20Shoals.epub) (1873)
-- [An Island Garden](../../books/T/Thaxter%2C%20Celia/An%20Island%20Garden.epub) (1894) — illustrated by Childe Hassam
-
 **Thomas, Edward**
 
 - [Oxford](../../books/T/Thomas%2C%20Edward/Oxford.epub) (1903)
@@ -2745,43 +1656,16 @@
 - [The Heart of England](../../books/T/Thomas%2C%20Edward/The%20Heart%20of%20England.epub) (1906)
 - [The South Country](../../books/T/Thomas%2C%20Edward/The%20South%20Country.epub) (1909) ★
 - [Windsor Castle](../../books/T/Thomas%2C%20Edward/Windsor%20Castle.epub) (1910)
-- [The Icknield Way](../../books/T/Thomas%2C%20Edward/The%20Icknield%20Way.epub) (1913)
 - [In Pursuit of Spring](../../books/T/Thomas%2C%20Edward/In%20Pursuit%20of%20Spring.epub) (1914) ★
-
-**Thomas, J. J.**
-
-- [Froudacity](../../books/T/Thomas%2C%20J.%20J/Froudacity.epub) (1889) ★
 
 **Thompson, D'Arcy Wentworth**
 
 - [On Growth and Form](../../books/T/Thompson%2C%20D%27Arcy%20Wentworth/On%20Growth%20and%20Form.epub) (1917) ★
 
-**Thoreau, Henry David**
-
-- [A Week on the Concord and Merrimack Rivers](../../books/T/Thoreau%2C%20Henry%20David/A%20Week%20on%20the%20Concord%20and%20Merrimack%20Rivers.epub) (1849) ★
-- [Walden, and On the Duty of Civil Disobedience](../../books/T/Thoreau%2C%20Henry%20David/Walden%2C%20and%20On%20the%20Duty%20of%20Civil%20Disobedience.epub) (1854) ★
-- [The Maine Woods](../../books/T/Thoreau%2C%20Henry%20David/The%20Maine%20Woods.epub) (1864)
-- [Cape Cod](../../books/T/Thoreau%2C%20Henry%20David/Cape%20Cod.epub) (1865) — illustrated by Clifton Johnson
-
-**Thurman, Wallace**
-
-- [Negro Life in New York's Harlem](../../books/T/Thurman%2C%20Wallace/Negro%20Life%20in%20New%20York%27s%20Harlem.epub) (1928)
-
-**Ticknor, George**
-
-- [History of Spanish Literature, vol. 1](../../books/T/Ticknor%2C%20George/History%20of%20Spanish%20Literature%20-%20Vol%201.epub) (1849)
-- [History of Spanish Literature, vol. 2](../../books/T/Ticknor%2C%20George/History%20of%20Spanish%20Literature%20-%20Vol%202.epub) (1849)
-- [History of Spanish Literature, vol. 3](../../books/T/Ticknor%2C%20George/History%20of%20Spanish%20Literature%20-%20Vol%203.epub) (1849)
-
-**Traill, Catharine Parr**
-
-- [North American Wild Flowers](../../books/T/Traill%2C%20Catharine%20Parr/North%20American%20Wild%20Flowers.epub) (1868) — illustrated by Agnes Fitzgibbon
-
 **Trench, Richard Chenevix**
 
 - [On the Study of Words](../../books/T/Trench%2C%20Richard%20Chenevix/On%20the%20Study%20of%20Words.epub) (1851)
 - [Proverbs and Their Lessons](../../books/T/Trench%2C%20Richard%20Chenevix/Proverbs%20and%20Their%20Lessons.epub) (1853)
-- [English Past and Present](../../books/T/Trench%2C%20Richard%20Chenevix/English%20Past%20and%20Present.epub) (1855)
 
 **Trevelyan, George Otto**
 
@@ -2802,24 +1686,6 @@
 - [Paris and the Parisians in 1835, vol. 1](../../books/T/Trollope%2C%20Frances/Paris%20and%20the%20Parisians%20in%201835%20-%20Vol%201.epub) (1836)
 - [Paris and the Parisians in 1835, vol. 2](../../books/T/Trollope%2C%20Frances/Paris%20and%20the%20Parisians%20in%201835%20-%20Vol%202.epub) (1836)
 
-**Turner, Frederick Jackson**
-
-- [The Frontier in American History](../../books/T/Turner%2C%20Frederick%20Jackson/The%20Frontier%20in%20American%20History.epub) (1920) ★ — includes The Significance of the Frontier in American History (1893)
-
-**Turner, W. J.**
-
-- [Orpheus; or, The Music of the Future](../../books/T/Turner%2C%20W.%20J/Orpheus%3B%20or%2C%20The%20Music%20of%20the%20Future.epub) (1926)
-
-**Twain, Mark**
-
-- [The Innocents Abroad](../../books/T/Twain%2C%20Mark/The%20Innocents%20Abroad.epub) (1869) ★ — illustrated first-edition transcription
-- [Roughing It](../../books/T/Twain%2C%20Mark/Roughing%20It.epub) (1872) ★ — illustrated
-- [Some Rambling Notes of an Idle Excursion](../../books/T/Twain%2C%20Mark/Some%20Rambling%20Notes%20of%20an%20Idle%20Excursion.epub) (1877)
-- [A Tramp Abroad](../../books/T/Twain%2C%20Mark/A%20Tramp%20Abroad.epub) (1880) ★ — illustrated
-- [Life on the Mississippi](../../books/T/Twain%2C%20Mark/Life%20on%20the%20Mississippi.epub) (1883) ★ — illustrated
-- [Following the Equator](../../books/T/Twain%2C%20Mark/Following%20the%20Equator.epub) (1897) ★ — illustrated
-- [Christian Science](../../books/T/Twain%2C%20Mark/Christian%20Science.epub) (1907)
-
 **Tylor, E. B.**
 
 - [Anahuac](../../books/T/Tylor%2C%20E.%20B/Anahuac.epub) (1861)
@@ -2827,34 +1693,10 @@
 - [Primitive Culture, vol. 2](../../books/T/Tylor%2C%20E.%20B/Primitive%20Culture%20-%20Vol%202.epub) (1871)
 - [Anthropology](../../books/T/Tylor%2C%20E.%20B/Anthropology.epub) (1881)
 
-**Tyndall, John**
-
-- [The Glaciers of the Alps](../../books/T/Tyndall%2C%20John/The%20Glaciers%20of%20the%20Alps.epub) (1860)
-- [Fragments of Science](../../books/T/Tyndall%2C%20John/Fragments%20of%20Science.epub) (1871) — volumes 1-2 in one ebook
-- [Hours of Exercise in the Alps](../../books/T/Tyndall%2C%20John/Hours%20of%20Exercise%20in%20the%20Alps.epub) (1871)
-- [Six Lectures on Light](../../books/T/Tyndall%2C%20John/Six%20Lectures%20on%20Light.epub) (1873)
-- [The Belfast Address](../../books/T/Tyndall%2C%20John/The%20Belfast%20Address.epub) (1874) — Address Delivered Before the British Association
-
 **Underhill, Evelyn**
 
 - [Practical Mysticism](../../books/U/Underhill%2C%20Evelyn/Practical%20Mysticism.epub) (1914)
 - [The Life of the Spirit and the Life of To-Day](../../books/U/Underhill%2C%20Evelyn/The%20Life%20of%20the%20Spirit%20and%20the%20Life%20of%20To-Day.epub) (1922)
-
-**Van Doren, Carl**
-
-- [Contemporary American Novelists, 1900-1920](../../books/V/Van%20Doren%2C%20Carl/Contemporary%20American%20Novelists%2C%201900-1920.epub) (1922)
-- [James Branch Cabell](../../books/V/Van%20Doren%2C%20Carl/James%20Branch%20Cabell.epub) (1925)
-
-**Van Loon, Hendrik Willem**
-
-- [The Story of Mankind](../../books/V/Van%20Loon%2C%20Hendrik%20Willem/The%20Story%20of%20Mankind.epub) (1921) — illustrated by the author; first Newbery Medal
-- [Tolerance](../../books/V/Van%20Loon%2C%20Hendrik%20Willem/Tolerance.epub) (1925)
-
-**Veblen, Thorstein**
-
-- [The Theory of the Leisure Class](../../books/V/Veblen%2C%20Thorstein/The%20Theory%20of%20the%20Leisure%20Class.epub) (1899) ★
-- [The Instinct of Workmanship](../../books/V/Veblen%2C%20Thorstein/The%20Instinct%20of%20Workmanship.epub) (1914)
-- [An Inquiry into the Nature of Peace](../../books/V/Veblen%2C%20Thorstein/An%20Inquiry%20into%20the%20Nature%20of%20Peace.epub) (1917)
 
 **Waite, Arthur Edward**
 
@@ -2893,20 +1735,6 @@
 
 - [England's Effort](../../books/W/Ward%2C%20Mrs.%20Humphry/England%27s%20Effort.epub) (1916)
 
-**Warner, Charles Dudley**
-
-- [Baddeck, and That Sort of Thing](../../books/W/Warner%2C%20Charles%20Dudley/Baddeck%2C%20and%20That%20Sort%20of%20Thing.epub) (1874)
-- [My Winter on the Nile](../../books/W/Warner%2C%20Charles%20Dudley/My%20Winter%20on%20the%20Nile.epub) (1876)
-
-**Washington, Booker T.**
-
-- [The Future of the American Negro](../../books/W/Washington%2C%20Booker%20T/The%20Future%20of%20the%20American%20Negro.epub) (1899)
-- [The Man Farthest Down](../../books/W/Washington%2C%20Booker%20T/The%20Man%20Farthest%20Down.epub) (1912)
-
-**Washington, George**
-
-- [Rules of Civility](../../books/W/Washington%2C%20George/Rules%20of%20Civility.epub) (1748) — ed. Moncure D. Conway
-
 **Waterton, Charles**
 
 - [Wanderings in South America](../../books/W/Waterton%2C%20Charles/Wanderings%20in%20South%20America.epub) (1825)
@@ -2915,10 +1743,6 @@
 
 - [The History of Trade Unionism](../../books/W/Webb%2C%20Beatrice%20and%20Sidney/The%20History%20of%20Trade%20Unionism.epub) (1894) — revised to 1920
 - [English Poor Law Policy](../../books/W/Webb%2C%20Beatrice%20and%20Sidney/English%20Poor%20Law%20Policy.epub) (1910)
-
-**Webster, Noah**
-
-- [Dissertations on the English Language](../../books/W/Webster%2C%20Noah/Dissertations%20on%20the%20English%20Language.epub) (1789)
 
 **Wells, H. G.**
 
@@ -2936,18 +1760,11 @@
 - [War and the Future](../../books/W/Wells%2C%20H.%20G/War%20and%20the%20Future.epub) (1917)
 - [In the Fourth Year](../../books/W/Wells%2C%20H.%20G/In%20the%20Fourth%20Year.epub) (1918)
 - [Russia in the Shadows](../../books/W/Wells%2C%20H.%20G/Russia%20in%20the%20Shadows.epub) (1920)
-- [The Outline of History](../../books/W/Wells%2C%20H.%20G/The%20Outline%20of%20History.epub) (1920) ★
 - [The New Teaching of History](../../books/W/Wells%2C%20H.%20G/The%20New%20Teaching%20of%20History.epub) (1921)
 - [The Salvaging of Civilization](../../books/W/Wells%2C%20H.%20G/The%20Salvaging%20of%20Civilization.epub) (1921)
 - [A Short History of the World](../../books/W/Wells%2C%20H.%20G/A%20Short%20History%20of%20the%20World.epub) (1922) ★
 - [Washington and the Riddle of Peace](../../books/W/Wells%2C%20H.%20G/Washington%20and%20the%20Riddle%20of%20Peace.epub) (1922)
 - [The Open Conspiracy](../../books/W/Wells%2C%20H.%20G/The%20Open%20Conspiracy.epub) (1928)
-
-**Wells, Ida B.**
-
-- [Southern Horrors](../../books/W/Wells%2C%20Ida%20B/Southern%20Horrors.epub) (1892) ★
-- [The Red Record](../../books/W/Wells%2C%20Ida%20B/The%20Red%20Record.epub) (1895) ★
-- [Mob Rule in New Orleans](../../books/W/Wells%2C%20Ida%20B/Mob%20Rule%20in%20New%20Orleans.epub) (1900)
 
 **Westermarck, Edvard**
 
@@ -2963,32 +1780,13 @@
 - [The Legend of Sir Lancelot du Lac](../../books/W/Weston%2C%20Jessie%20L/The%20Legend%20of%20Sir%20Lancelot%20du%20Lac.epub) (1901)
 - [From Ritual to Romance](../../books/W/Weston%2C%20Jessie%20L/From%20Ritual%20to%20Romance.epub) (1920) ★ — key source for The Waste Land
 
-**Wharton, Edith**
-
-- [The Decoration of Houses](../../books/W/Wharton%2C%20Edith/The%20Decoration%20of%20Houses.epub) (1897) — with Ogden Codman; illustrated
-- [Italian Villas and Their Gardens](../../books/W/Wharton%2C%20Edith/Italian%20Villas%20and%20Their%20Gardens.epub) (1904) — illustrated by Maxfield Parrish
-- [Italian Backgrounds](../../books/W/Wharton%2C%20Edith/Italian%20Backgrounds.epub) (1905)
-- [A Motor-Flight Through France](../../books/W/Wharton%2C%20Edith/A%20Motor-Flight%20Through%20France.epub) (1908)
-- [Fighting France](../../books/W/Wharton%2C%20Edith/Fighting%20France.epub) (1915)
-- [French Ways and Their Meaning](../../books/W/Wharton%2C%20Edith/French%20Ways%20and%20Their%20Meaning.epub) (1919)
-- [In Morocco](../../books/W/Wharton%2C%20Edith/In%20Morocco.epub) (1920) — illustrated
-- [The Writing of Fiction](../../books/W/Wharton%2C%20Edith/The%20Writing%20of%20Fiction.epub) (1925)
-
 **Whewell, William**
 
 - [History of the Inductive Sciences](../../books/W/Whewell%2C%20William/History%20of%20the%20Inductive%20Sciences.epub) (1837)
 
-**White, Andrew Dickson**
-
-- [A History of the Warfare of Science with Theology in Christendom](../../books/W/White%2C%20Andrew%20Dickson/A%20History%20of%20the%20Warfare%20of%20Science%20with%20Theology%20in%20Christendom.epub) (1896)
-
 **White, Gilbert**
 
 - [The Natural History of Selborne](../../books/W/White%2C%20Gilbert/The%20Natural%20History%20of%20Selborne.epub) (1789) ★
-
-**White, Stewart Edward**
-
-- [The Forest](../../books/W/White%2C%20Stewart%20Edward/The%20Forest.epub) (1903)
 
 **Whitehead, Alfred North**
 
@@ -3009,48 +1807,11 @@
 
 - [The Discovery of a World in the Moone](../../books/W/Wilkins%2C%20John/The%20Discovery%20of%20a%20World%20in%20the%20Moone.epub) (1638)
 
-**Williams, George Washington**
-
-- [History of the Negro Race in America from 1619 to 1880, vol. 1](../../books/W/Williams%2C%20George%20Washington/History%20of%20the%20Negro%20Race%20in%20America%20from%201619%20to%201880%20-%20Vol%201.epub) (1882)
-- [History of the Negro Race in America from 1619 to 1880, vol. 2](../../books/W/Williams%2C%20George%20Washington/History%20of%20the%20Negro%20Race%20in%20America%20from%201619%20to%201880%20-%20Vol%202.epub) (1882)
-
-**Willis, Nathaniel Parker**
-
-- [Pencillings by the Way](../../books/W/Willis%2C%20Nathaniel%20Parker/Pencillings%20by%20the%20Way.epub) (1835)
-
-**Wills, William John**
-
-- [A Successful Exploration through the Interior of Australia](../../books/W/Wills%2C%20William%20John/A%20Successful%20Exploration%20through%20the%20Interior%20of%20Australia.epub) (1863) — the Burke and Wills expedition, from Wills's journals and letters
-
-**Wilson, Woodrow**
-
-- [Congressional Government](../../books/W/Wilson%2C%20Woodrow/Congressional%20Government.epub) (1885)
-- [The New Freedom](../../books/W/Wilson%2C%20Woodrow/The%20New%20Freedom.epub) (1913)
-
-**Winslow, Edward**
-
-- [Good News from New England](../../books/W/Winslow%2C%20Edward/Good%20News%20from%20New%20England.epub) (1624)
-
 **Wollstonecraft, Mary**
 
 - [A Vindication of the Rights of Woman](../../books/W/Wollstonecraft%2C%20Mary/A%20Vindication%20of%20the%20Rights%20of%20Woman.epub) (1792) ★
 - [An Historical and Moral View of the French Revolution](../../books/W/Wollstonecraft%2C%20Mary/An%20Historical%20and%20Moral%20View%20of%20the%20French%20Revolution.epub) (1794)
 - [Letters Written in Sweden, Norway, and Denmark](../../books/W/Wollstonecraft%2C%20Mary/Letters%20Written%20in%20Sweden%2C%20Norway%2C%20and%20Denmark.epub) (1796) ★
-
-**Woodson, Carter G.**
-
-- [The Education of the Negro Prior to 1861](../../books/W/Woodson%2C%20Carter%20G/The%20Education%20of%20the%20Negro%20Prior%20to%201861.epub) (1915)
-- [A Century of Negro Migration](../../books/W/Woodson%2C%20Carter%20G/A%20Century%20of%20Negro%20Migration.epub) (1918)
-- [The History of the Negro Church](../../books/W/Woodson%2C%20Carter%20G/The%20History%20of%20the%20Negro%20Church.epub) (1921)
-
-**Woolson, Constance Fenimore**
-
-- [Mentone, Cairo, and Corfu](../../books/W/Woolson%2C%20Constance%20Fenimore/Mentone%2C%20Cairo%2C%20and%20Corfu.epub) (1896)
-
-**Wyckoff, Walter A.**
-
-- [The Workers: The East](../../books/W/Wyckoff%2C%20Walter%20A/The%20Workers%20-%20The%20East.epub) (1897)
-- [The Workers: The West](../../books/W/Wyckoff%2C%20Walter%20A/The%20Workers%20-%20The%20West.epub) (1898)
 
 **Wycliffe, John**
 

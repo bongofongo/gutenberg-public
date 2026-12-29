@@ -1,6 +1,6 @@
 # Children's Books
 
-374 books. ★ marks the core canon (tier 1). Years are first publication.
+356 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Aikin, John**
 
@@ -21,14 +21,9 @@
 - [Lulu's Library, vol. 2](../../books/A/Alcott%2C%20Louisa%20May/Lulu%27s%20Library%20-%20Vol%202.epub) (1887)
 - [Lulu's Library, vol. 3](../../books/A/Alcott%2C%20Louisa%20May/Lulu%27s%20Library%20-%20Vol%203.epub) (1889)
 
-**Allingham, William**
-
-- [Rhymes for the Young Folk](../../books/A/Allingham%2C%20William/Rhymes%20for%20the%20Young%20Folk.epub) (1887) — illustrated by Helen Allingham and others
-
 **Austin, Mary**
 
 - [The Basket Woman](../../books/A/Austin%2C%20Mary/The%20Basket%20Woman.epub) (1904)
-- [The Trail Book](../../books/A/Austin%2C%20Mary/The%20Trail%20Book.epub) (1918)
 
 **Ballantyne, R. M.**
 
@@ -56,12 +51,10 @@
 
 **Baum, L. Frank**
 
-- [Mother Goose in Prose](../../books/B/Baum%2C%20L.%20Frank/Mother%20Goose%20in%20Prose.epub) (1897) — illustrated by Maxfield Parrish
 - [The Magical Monarch of Mo](../../books/B/Baum%2C%20L.%20Frank/The%20Magical%20Monarch%20of%20Mo.epub) (1900) — illustrated by Frank Ver Beck
 - [The Wonderful Wizard of Oz](../../books/B/Baum%2C%20L.%20Frank/The%20Wonderful%20Wizard%20of%20Oz.epub) (1900) ★ — illustrated by W. W. Denslow
 - [American Fairy Tales](../../books/B/Baum%2C%20L.%20Frank/American%20Fairy%20Tales.epub) (1901)
 - [Dot and Tot of Merryland](../../books/B/Baum%2C%20L.%20Frank/Dot%20and%20Tot%20of%20Merryland.epub) (1901) — illustrated by W. W. Denslow
-- [The Master Key](../../books/B/Baum%2C%20L.%20Frank/The%20Master%20Key.epub) (1901) — illustrated by Fanny Y. Cory
 - [The Life and Adventures of Santa Claus](../../books/B/Baum%2C%20L.%20Frank/The%20Life%20and%20Adventures%20of%20Santa%20Claus.epub) (1902)
 - [The Enchanted Island of Yew](../../books/B/Baum%2C%20L.%20Frank/The%20Enchanted%20Island%20of%20Yew.epub) (1903)
 - [The Marvelous Land of Oz](../../books/B/Baum%2C%20L.%20Frank/The%20Marvelous%20Land%20of%20Oz.epub) (1904) — illustrated by John R. Neill
@@ -97,17 +90,12 @@
 
 **Brazil, Angela**
 
-- [The Nicest Girl in the School](../../books/B/Brazil%2C%20Angela/The%20Nicest%20Girl%20in%20the%20School.epub) (1909)
 - [The Madcap of the School](../../books/B/Brazil%2C%20Angela/The%20Madcap%20of%20the%20School.epub) (1917)
 
 **Brooke, L. Leslie**
 
 - [Johnny Crow's Garden](../../books/B/Brooke%2C%20L.%20Leslie/Johnny%20Crow%27s%20Garden.epub) (1903) — illustrated by the author
 - [The Golden Goose Book](../../books/B/Brooke%2C%20L.%20Leslie/The%20Golden%20Goose%20Book.epub) (1905) — illustrated by Brooke; includes The Three Little Pigs and The Three Bears
-
-**Browne, Frances**
-
-- [Granny's Wonderful Chair](../../books/B/Browne%2C%20Frances/Granny%27s%20Wonderful%20Chair.epub) (1857) — illustrated by Dora Curtis
 
 **Burgess, Gelett**
 
@@ -119,10 +107,13 @@
 - [Sara Crewe](../../books/B/Burnett%2C%20Frances%20Hodgson/Sara%20Crewe.epub) (1888) — earlier short version of A Little Princess
 - [Little Saint Elizabeth and Other Stories](../../books/B/Burnett%2C%20Frances%20Hodgson/Little%20Saint%20Elizabeth%20and%20Other%20Stories.epub) (1890)
 - [Two Little Pilgrims' Progress](../../books/B/Burnett%2C%20Frances%20Hodgson/Two%20Little%20Pilgrims%27%20Progress.epub) (1895)
-- [A Little Princess](../../books/B/Burnett%2C%20Frances%20Hodgson/A%20Little%20Princess.epub) (1905) ★ — illustrated by Ethel Franklin Betts
-- [Racketty-Packetty House](../../books/B/Burnett%2C%20Frances%20Hodgson/Racketty-Packetty%20House.epub) (1906)
 - [The Secret Garden](../../books/B/Burnett%2C%20Frances%20Hodgson/The%20Secret%20Garden.epub) (1911) ★
 - [The Lost Prince](../../books/B/Burnett%2C%20Frances%20Hodgson/The%20Lost%20Prince.epub) (1915)
+
+**Busch, Wilhelm**
+
+- [Max and Maurice](../../books/B/Busch%2C%20Wilhelm/Max%20and%20Maurice.epub) (1865)
+- [Plish and Plum](../../books/B/Busch%2C%20Wilhelm/Plish%20and%20Plum.epub) (1882)
 
 **Caldecott, Randolph**
 
@@ -137,7 +128,6 @@
 - [Alice's Adventures in Wonderland](../../books/C/Carroll%2C%20Lewis/Alice%27s%20Adventures%20in%20Wonderland.epub) (1865) ★ — illustrated by Arthur Rackham; PG has no English text with Tenniel's plates
 - [Through the Looking-Glass](../../books/C/Carroll%2C%20Lewis/Through%20the%20Looking-Glass.epub) (1871) ★ — unillustrated
 - [Sylvie and Bruno](../../books/C/Carroll%2C%20Lewis/Sylvie%20and%20Bruno.epub) (1889) — illustrated by Harry Furniss
-- [The Nursery "Alice"](../../books/C/Carroll%2C%20Lewis/The%20Nursery%20Alice.epub) (1890) — with Tenniel's coloured illustrations
 - [Sylvie and Bruno Concluded](../../books/C/Carroll%2C%20Lewis/Sylvie%20and%20Bruno%20Concluded.epub) (1893) — illustrated by Harry Furniss
 
 **Carryl, Charles E.**
@@ -145,9 +135,9 @@
 - [Davy and the Goblin](../../books/C/Carryl%2C%20Charles%20E/Davy%20and%20the%20Goblin.epub) (1885)
 - [The Admiral's Caravan](../../books/C/Carryl%2C%20Charles%20E/The%20Admiral%27s%20Caravan.epub) (1892)
 
-**Chrisman, Arthur Bowie**
+**Comenius, John Amos**
 
-- [Shen of the Sea](../../books/C/Chrisman%2C%20Arthur%20Bowie/Shen%20of%20the%20Sea.epub) (1925) — Newbery Medal 1926
+- [The Orbis Pictus](../../books/C/Comenius%2C%20John%20Amos/The%20Orbis%20Pictus.epub) (1658)
 
 **Coolidge, Susan**
 
@@ -165,7 +155,6 @@
 **Craik, Dinah**
 
 - [The Adventures of a Brownie](../../books/C/Craik%2C%20Dinah/The%20Adventures%20of%20a%20Brownie.epub) (1872)
-- [The Little Lame Prince](../../books/C/Craik%2C%20Dinah/The%20Little%20Lame%20Prince.epub) (1875) — illustrated by Hope Dunlap
 
 **Crane, Walter**
 
@@ -178,6 +167,10 @@
 
 - [The History of Sandford and Merton](../../books/D/Day%2C%20Thomas/The%20History%20of%20Sandford%20and%20Merton.epub) (1783)
 
+**De Amicis, Edmondo**
+
+- [Cuore (Heart): An Italian Schoolboy's Journal](../../books/D/De%20Amicis%2C%20Edmondo/Cuore%20%28Heart%29%20-%20An%20Italian%20Schoolboy%27s%20Journal.epub) (1886) ★
+
 **De Morgan, Mary**
 
 - [The Necklace of Princess Fiorimonde and Other Stories](../../books/D/De%20Morgan%2C%20Mary/The%20Necklace%20of%20Princess%20Fiorimonde%20and%20Other%20Stories.epub) (1880) — illustrated by Walter Crane
@@ -187,10 +180,6 @@
 
 - [A Book for Kids](../../books/D/Dennis%2C%20C.%20J/A%20Book%20for%20Kids.epub) (1921)
 
-**Dodge, Mary Mapes**
-
-- [Hans Brinker, or The Silver Skates](../../books/D/Dodge%2C%20Mary%20Mapes/Hans%20Brinker%2C%20or%20The%20Silver%20Skates.epub) (1865) ★ — illustrated edition
-
 **Duncan, Sara Jeannette**
 
 - [The Story of Sonny Sahib](../../books/D/Duncan%2C%20Sara%20Jeannette/The%20Story%20of%20Sonny%20Sahib.epub) (1894)
@@ -198,10 +187,6 @@
 **Eastman, Charles**
 
 - [Wigwam Evenings](../../books/E/Eastman%2C%20Charles/Wigwam%20Evenings.epub) (1909) — with Elaine Goodale Eastman
-
-**Edgeworth, Maria**
-
-- [The Parent's Assistant](../../books/E/Edgeworth%2C%20Maria/The%20Parent%27s%20Assistant.epub) (1796) — stories for children; illustrated by Chris Hammond
 
 **Eggleston, Edward**
 
@@ -215,13 +200,16 @@
 
 - [Mrs. Overtheway's Remembrances](../../books/E/Ewing%2C%20Juliana%20Horatia/Mrs.%20Overtheway%27s%20Remembrances.epub) (1869)
 - [The Brownies and Other Tales](../../books/E/Ewing%2C%20Juliana%20Horatia/The%20Brownies%20and%20Other%20Tales.epub) (1870) — source of the Brownie Guides' name
-- [A Flat Iron for a Farthing](../../books/E/Ewing%2C%20Juliana%20Horatia/A%20Flat%20Iron%20for%20a%20Farthing.epub) (1872)
 - [Lob Lie-by-the-Fire and Other Tales](../../books/E/Ewing%2C%20Juliana%20Horatia/Lob%20Lie-by-the-Fire%20and%20Other%20Tales.epub) (1874)
 - [Six to Sixteen](../../books/E/Ewing%2C%20Juliana%20Horatia/Six%20to%20Sixteen.epub) (1875)
 - [Jan of the Windmill](../../books/E/Ewing%2C%20Juliana%20Horatia/Jan%20of%20the%20Windmill.epub) (1876)
 - [A Great Emergency and Other Tales](../../books/E/Ewing%2C%20Juliana%20Horatia/A%20Great%20Emergency%20and%20Other%20Tales.epub) (1877)
 - [Old-Fashioned Fairy Tales](../../books/E/Ewing%2C%20Juliana%20Horatia/Old-Fashioned%20Fairy%20Tales.epub) (1882)
 - [Jackanapes, Daddy Darwin's Dovecot and Other Stories](../../books/E/Ewing%2C%20Juliana%20Horatia/Jackanapes%2C%20Daddy%20Darwin%27s%20Dovecot%20and%20Other%20Stories.epub) (1884) — illustrated by Randolph Caldecott
+
+**Fabre, Jean-Henri**
+
+- [The Story-Book of Science](../../books/F/Fabre%2C%20Jean-Henri/The%20Story-Book%20of%20Science.epub) (1869)
 
 **Farrar, F. W.**
 
@@ -235,10 +223,6 @@
 **Fielding, Sarah**
 
 - [The Governess; or, The Little Female Academy](../../books/F/Fielding%2C%20Sarah/The%20Governess%3B%20or%2C%20The%20Little%20Female%20Academy.epub) (1749)
-
-**Finger, Charles J.**
-
-- [Tales from Silver Lands](../../books/F/Finger%2C%20Charles%20J/Tales%20from%20Silver%20Lands.epub) (1924) — Newbery Medal 1925
 
 **Finley, Martha**
 
@@ -254,6 +238,10 @@
 - [The Feather](../../books/F/Ford%2C%20Ford%20Madox/The%20Feather.epub) (1892) — illustrated by Ford Madox Brown
 - [The Queen Who Flew](../../books/F/Ford%2C%20Ford%20Madox/The%20Queen%20Who%20Flew.epub) (1894)
 
+**France, Anatole**
+
+- [Child Life in Town and Country](../../books/F/France%2C%20Anatole/Child%20Life%20in%20Town%20and%20Country.epub) (1887)
+
 **Freeman, Mary E. Wilkins**
 
 - [The Adventures of Ann](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/The%20Adventures%20of%20Ann.epub) (1886)
@@ -267,12 +255,6 @@
 **Gilbert, W. S.**
 
 - [The Pinafore Picture Book](../../books/G/Gilbert%2C%20W.%20S/The%20Pinafore%20Picture%20Book.epub) (1908) — illustrated by Alice B. Woodward
-
-**Grahame, Kenneth**
-
-- [The Golden Age](../../books/G/Grahame%2C%20Kenneth/The%20Golden%20Age.epub) (1895) ★ — illustrated by Maxfield Parrish
-- [Dream Days](../../books/G/Grahame%2C%20Kenneth/Dream%20Days.epub) (1898) ★ — illustrated by Maxfield Parrish; includes The Reluctant Dragon
-- [The Wind in the Willows](../../books/G/Grahame%2C%20Kenneth/The%20Wind%20in%20the%20Willows.epub) (1908) ★ — illustrated by Paul Bransom
 
 **Greenaway, Kate**
 
@@ -306,7 +288,6 @@
 **Hawes, Charles Boardman**
 
 - [The Mutineers](../../books/H/Hawes%2C%20Charles%20Boardman/The%20Mutineers.epub) (1920)
-- [The Dark Frigate](../../books/H/Hawes%2C%20Charles%20Boardman/The%20Dark%20Frigate.epub) (1923) — Newbery Medal 1924
 
 **Hawthorne, Nathaniel**
 
@@ -331,10 +312,6 @@
 
 - [Christmas Every Day and Other Stories](../../books/H/Howells%2C%20William%20Dean/Christmas%20Every%20Day%20and%20Other%20Stories.epub) (1892)
 - [The Flight of Pony Baker](../../books/H/Howells%2C%20William%20Dean/The%20Flight%20of%20Pony%20Baker.epub) (1902)
-
-**Hudson, W. H.**
-
-- [A Little Boy Lost](../../books/H/Hudson%2C%20W.%20H/A%20Little%20Boy%20Lost.epub) (1905) — Illustrated by Dorothy P. Lathrop
 
 **Hughes, Thomas**
 
@@ -368,11 +345,6 @@
 **Jewett, Sarah Orne**
 
 - [Betty Leicester](../../books/J/Jewett%2C%20Sarah%20Orne/Betty%20Leicester.epub) (1890)
-- [Betty Leicester's Christmas](../../books/J/Jewett%2C%20Sarah%20Orne/Betty%20Leicester%27s%20Christmas.epub) (1899)
-
-**Johnston, Annie Fellows**
-
-- [The Little Colonel: Maid of Honor](../../books/J/Johnston%2C%20Annie%20Fellows/The%20Little%20Colonel%20-%20Maid%20of%20Honor.epub) (1906)
 
 **Kilner, Dorothy**
 
@@ -388,7 +360,6 @@
 
 - [Peter the Whaler](../../books/K/Kingston%2C%20W.%20H.%20G/Peter%20the%20Whaler.epub) (1851)
 - [From Powder Monkey to Admiral](../../books/K/Kingston%2C%20W.%20H.%20G/From%20Powder%20Monkey%20to%20Admiral.epub) (1870)
-- [The Three Midshipmen](../../books/K/Kingston%2C%20W.%20H.%20G/The%20Three%20Midshipmen.epub) (1873)
 
 **Kipling, Rudyard**
 
@@ -398,6 +369,14 @@
 - [Puck of Pook's Hill](../../books/K/Kipling%2C%20Rudyard/Puck%20of%20Pook%27s%20Hill.epub) (1906) ★ — Illustrated by H. R. Millar
 - [Rewards and Fairies](../../books/K/Kipling%2C%20Rudyard/Rewards%20and%20Fairies.epub) (1910) ★ — Illustrated by Frank Craig; includes If--
 - [Land and Sea Tales for Boys and Girls](../../books/K/Kipling%2C%20Rudyard/Land%20and%20Sea%20Tales%20for%20Boys%20and%20Girls.epub) (1923)
+
+**Laboulaye, Édouard**
+
+- [Laboulaye's Fairy Book](../../books/L/Laboulaye%2C%20Edouard/Laboulaye%27s%20Fairy%20Book.epub) (1864)
+
+**Lagerlöf, Selma**
+
+- [The Wonderful Adventures of Nils](../../books/L/Lagerlof%2C%20Selma/The%20Wonderful%20Adventures%20of%20Nils.epub) (1906) ★ — The first part; PG lacks The Further Adventures of Nils.
 
 **Lamb, Charles**
 
@@ -419,14 +398,6 @@
 - [Tales of Troy and Greece](../../books/L/Lang%2C%20Andrew/Tales%20of%20Troy%20and%20Greece.epub) (1907) — illustrated by H. J. Ford
 - [The Lilac Fairy Book](../../books/L/Lang%2C%20Andrew/The%20Lilac%20Fairy%20Book.epub) (1910) — retold and translated tales; illustrated by H. J. Ford
 
-**Leamy, Edmund**
-
-- [The Golden Spears and Other Fairy Tales](../../books/L/Leamy%2C%20Edmund/The%20Golden%20Spears%20and%20Other%20Fairy%20Tales.epub) (1890)
-
-**Lewis, Sinclair**
-
-- [Hike and the Aeroplane](../../books/L/Lewis%2C%20Sinclair/Hike%20and%20the%20Aeroplane.epub) (1912) — published as Tom Graham
-
 **Lofting, Hugh**
 
 - [The Story of Doctor Dolittle](../../books/L/Lofting%2C%20Hugh/The%20Story%20of%20Doctor%20Dolittle.epub) (1920) ★ — illustrated by the author
@@ -444,12 +415,15 @@
 - [The Light Princess and Other Fairy Stories](../../books/M/MacDonald%2C%20George/The%20Light%20Princess%20and%20Other%20Fairy%20Stories.epub) (1864)
 - [Cross Purposes and The Shadows](../../books/M/MacDonald%2C%20George/Cross%20Purposes%20and%20The%20Shadows.epub) (1867)
 - [At the Back of the North Wind](../../books/M/MacDonald%2C%20George/At%20the%20Back%20of%20the%20North%20Wind.epub) (1871) ★
-- [Ranald Bannerman's Boyhood](../../books/M/MacDonald%2C%20George/Ranald%20Bannerman%27s%20Boyhood.epub) (1871)
 - [The Princess and the Goblin](../../books/M/MacDonald%2C%20George/The%20Princess%20and%20the%20Goblin.epub) (1872) ★ — illustrated by Jessie Willcox Smith
 - [Gutta-Percha Willie](../../books/M/MacDonald%2C%20George/Gutta-Percha%20Willie.epub) (1873)
 - [The Wise Woman](../../books/M/MacDonald%2C%20George/The%20Wise%20Woman.epub) (1875) — PG title: A Double Story (also published as The Lost Princess)
 - [The Princess and Curdie](../../books/M/MacDonald%2C%20George/The%20Princess%20and%20Curdie.epub) (1883) ★
 - [A Rough Shaking](../../books/M/MacDonald%2C%20George/A%20Rough%20Shaking.epub) (1890)
+
+**Malot, Hector**
+
+- [Nobody's Boy (Sans famille)](../../books/M/Malot%2C%20Hector/Nobody%27s%20Boy%20%28Sans%20famille%29.epub) (1878)
 
 **Marryat, Frederick**
 
@@ -507,7 +481,6 @@
 **Mukerji, Dhan Gopal**
 
 - [Kari the Elephant](../../books/M/Mukerji%2C%20Dhan%20Gopal/Kari%20the%20Elephant.epub) (1922)
-- [Gay-Neck: The Story of a Pigeon](../../books/M/Mukerji%2C%20Dhan%20Gopal/Gay-Neck%20-%20The%20Story%20of%20a%20Pigeon.epub) (1927) — Newbery Medal; illustrated by Boris Artzybasheff
 
 **Nesbit, E.**
 
@@ -527,7 +500,6 @@
 - [Harding's Luck](../../books/N/Nesbit%2C%20E/Harding%27s%20Luck.epub) (1909) — illustrated by H. R. Millar
 - [The Magic City](../../books/N/Nesbit%2C%20E/The%20Magic%20City.epub) (1910) — illustrated by H. R. Millar
 - [The Wonderful Garden](../../books/N/Nesbit%2C%20E/The%20Wonderful%20Garden.epub) (1911) — illustrated by H. R. Millar
-- [The Magic World](../../books/N/Nesbit%2C%20E/The%20Magic%20World.epub) (1912) — illustrated by H. R. Millar
 - [Wet Magic](../../books/N/Nesbit%2C%20E/Wet%20Magic.epub) (1913) — illustrated by H. R. Millar
 
 **Ollivant, Alfred**
@@ -546,11 +518,6 @@
 **Paget, Francis Edward**
 
 - [The Hope of the Katzekopfs](../../books/P/Paget%2C%20Francis%20Edward/The%20Hope%20of%20the%20Katzekopfs.epub) (1844) — early English literary fairy tale
-
-**Paine, Albert Bigelow**
-
-- [The Hollow Tree and Deep Woods Book](../../books/P/Paine%2C%20Albert%20Bigelow/The%20Hollow%20Tree%20and%20Deep%20Woods%20Book.epub) (1901) — illustrated by J. M. Condé
-- [The Hollow Tree Snowed-In Book](../../books/P/Paine%2C%20Albert%20Bigelow/The%20Hollow%20Tree%20Snowed-In%20Book.epub) (1910) — illustrated by J. M. Condé
 
 **Phelps, Elizabeth Stuart**
 
@@ -643,10 +610,6 @@
 
 - [Black Beauty](../../books/S/Sewell%2C%20Anna/Black%20Beauty.epub) (1877) ★
 
-**Sherwood, Mary Martha**
-
-- [The History of the Fairchild Family](../../books/S/Sherwood%2C%20Mary%20Martha/The%20History%20of%20the%20Fairchild%20Family.epub) (1818) — illustrated by Florence M. Rudland; ed. Mary E. Palgrave
-
 **Sidney, Margaret**
 
 - [Five Little Peppers and How They Grew](../../books/S/Sidney%2C%20Margaret/Five%20Little%20Peppers%20and%20How%20They%20Grew.epub) (1881)
@@ -659,6 +622,11 @@
 **Sorabji, Cornelia**
 
 - [Indian Tales of the Great Ones](../../books/S/Sorabji%2C%20Cornelia/Indian%20Tales%20of%20the%20Great%20Ones.epub) (1916)
+
+**Spyri, Johanna**
+
+- [Rico and Wiseli](../../books/S/Spyri%2C%20Johanna/Rico%20and%20Wiseli.epub) (1878)
+- [Gritli's Children](../../books/S/Spyri%2C%20Johanna/Gritli%27s%20Children.epub) (1883)
 
 **Steel, Flora Annie**
 
@@ -692,6 +660,10 @@
 **Thackeray, William Makepeace**
 
 - [The Rose and the Ring](../../books/T/Thackeray%2C%20William%20Makepeace/The%20Rose%20and%20the%20Ring.epub) (1855) — also included in The Christmas Books
+
+**Tolstoy, Leo**
+
+- [Fables and Stories for Children](../../books/T/Tolstoy%2C%20Leo/Fables%20and%20Stories%20for%20Children.epub) (1872)
 
 **Traill, Catharine Parr**
 
@@ -745,6 +717,10 @@
 **Woolson, Constance Fenimore**
 
 - [The Old Stone House](../../books/W/Woolson%2C%20Constance%20Fenimore/The%20Old%20Stone%20House.epub) (1873)
+
+**Wyss, Johann David**
+
+- [The Swiss Family Robinson](../../books/W/Wyss%2C%20Johann%20David/The%20Swiss%20Family%20Robinson.epub) (1812) ★ — The Kingston version.
 
 **Yonge, Charlotte M.**
 

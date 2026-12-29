@@ -63,6 +63,94 @@
 - [The Lighthouse](../../books/B/Ballantyne%2C%20R.%20M/The%20Lighthouse.epub) (1865)
 - [Personal Reminiscences in Book-Making](../../books/B/Ballantyne%2C%20R.%20M/Personal%20Reminiscences%20in%20Book-Making.epub) (1893)
 
+## Balmes, Jaime (1810–1848)
+
+- [Fundamental Philosophy, vol. 1](../../books/B/Balmes%2C%20Jaime/Fundamental%20Philosophy%20-%20Vol%201.epub) (1846)
+- [Fundamental Philosophy, vol. 2](../../books/B/Balmes%2C%20Jaime/Fundamental%20Philosophy%20-%20Vol%202.epub) (1846)
+
+## Balzac, Honoré de (1799–1850)
+
+- [The Chouans](../../books/B/Balzac%2C%20Honore%20de/The%20Chouans.epub) (1829)
+- [A Passion in the Desert](../../books/B/Balzac%2C%20Honore%20de/A%20Passion%20in%20the%20Desert.epub) (1830)
+- [A Second Home](../../books/B/Balzac%2C%20Honore%20de/A%20Second%20Home.epub) (1830)
+- [Adieu](../../books/B/Balzac%2C%20Honore%20de/Adieu.epub) (1830)
+- [An Episode under the Terror](../../books/B/Balzac%2C%20Honore%20de/An%20Episode%20under%20the%20Terror.epub) (1830)
+- [At the Sign of the Cat and Racket](../../books/B/Balzac%2C%20Honore%20de/At%20the%20Sign%20of%20the%20Cat%20and%20Racket.epub) (1830)
+- [Domestic Peace](../../books/B/Balzac%2C%20Honore%20de/Domestic%20Peace.epub) (1830)
+- [El Verdugo](../../books/B/Balzac%2C%20Honore%20de/El%20Verdugo.epub) (1830)
+- [Gobseck](../../books/B/Balzac%2C%20Honore%20de/Gobseck.epub) (1830)
+- [Sarrasine](../../books/B/Balzac%2C%20Honore%20de/Sarrasine.epub) (1830)
+- [Study of a Woman](../../books/B/Balzac%2C%20Honore%20de/Study%20of%20a%20Woman.epub) (1830)
+- [The Ball at Sceaux](../../books/B/Balzac%2C%20Honore%20de/The%20Ball%20at%20Sceaux.epub) (1830)
+- [Vendetta](../../books/B/Balzac%2C%20Honore%20de/Vendetta.epub) (1830)
+- [Christ in Flanders](../../books/B/Balzac%2C%20Honore%20de/Christ%20in%20Flanders.epub) (1831)
+- [Maître Cornélius](../../books/B/Balzac%2C%20Honore%20de/Maitre%20Cornelius.epub) (1831)
+- [The Hated Son](../../books/B/Balzac%2C%20Honore%20de/The%20Hated%20Son.epub) (1831)
+- [The Hidden Masterpiece](../../books/B/Balzac%2C%20Honore%20de/The%20Hidden%20Masterpiece.epub) (1831) — Le Chef-d'œuvre inconnu (The Unknown Masterpiece).
+- [The Magic Skin](../../books/B/Balzac%2C%20Honore%20de/The%20Magic%20Skin.epub) (1831) ★ — La Peau de chagrin (The Wild Ass's Skin).
+- [The Recruit](../../books/B/Balzac%2C%20Honore%20de/The%20Recruit.epub) (1831)
+- [The Red Inn](../../books/B/Balzac%2C%20Honore%20de/The%20Red%20Inn.epub) (1831)
+- [Colonel Chabert](../../books/B/Balzac%2C%20Honore%20de/Colonel%20Chabert.epub) (1832)
+- [La Grande Bretèche](../../books/B/Balzac%2C%20Honore%20de/La%20Grande%20Breteche.epub) (1832)
+- [La Grenadière](../../books/B/Balzac%2C%20Honore%20de/La%20Grenadiere.epub) (1832)
+- [Madame Firmiani](../../books/B/Balzac%2C%20Honore%20de/Madame%20Firmiani.epub) (1832)
+- [The Deserted Woman](../../books/B/Balzac%2C%20Honore%20de/The%20Deserted%20Woman.epub) (1832)
+- [The Message](../../books/B/Balzac%2C%20Honore%20de/The%20Message.epub) (1832)
+- [The Purse](../../books/B/Balzac%2C%20Honore%20de/The%20Purse.epub) (1832)
+- [The Vicar of Tours](../../books/B/Balzac%2C%20Honore%20de/The%20Vicar%20of%20Tours.epub) (1832)
+- [Eugénie Grandet](../../books/B/Balzac%2C%20Honore%20de/Eugenie%20Grandet.epub) (1833) ★
+- [Ferragus, Chief of the Dévorants](../../books/B/Balzac%2C%20Honore%20de/Ferragus%2C%20Chief%20of%20the%20Devorants.epub) (1833)
+- [The Country Doctor](../../books/B/Balzac%2C%20Honore%20de/The%20Country%20Doctor.epub) (1833)
+- [The Illustrious Gaudissart](../../books/B/Balzac%2C%20Honore%20de/The%20Illustrious%20Gaudissart.epub) (1833)
+- [A Drama on the Seashore](../../books/B/Balzac%2C%20Honore%20de/A%20Drama%20on%20the%20Seashore.epub) (1834)
+- [Juana](../../books/B/Balzac%2C%20Honore%20de/Juana.epub) (1834) — Les Marana.
+- [Seraphita](../../books/B/Balzac%2C%20Honore%20de/Seraphita.epub) (1834)
+- [The Alkahest](../../books/B/Balzac%2C%20Honore%20de/The%20Alkahest.epub) (1834) — La Recherche de l'absolu (The Quest of the Absolute).
+- [The Duchesse de Langeais](../../books/B/Balzac%2C%20Honore%20de/The%20Duchesse%20de%20Langeais.epub) (1834)
+- [Father Goriot](../../books/B/Balzac%2C%20Honore%20de/Father%20Goriot.epub) (1835) ★
+- [Melmoth Reconciled](../../books/B/Balzac%2C%20Honore%20de/Melmoth%20Reconciled.epub) (1835)
+- [The Girl with the Golden Eyes](../../books/B/Balzac%2C%20Honore%20de/The%20Girl%20with%20the%20Golden%20Eyes.epub) (1835)
+- [The Lily of the Valley](../../books/B/Balzac%2C%20Honore%20de/The%20Lily%20of%20the%20Valley.epub) (1835)
+- [The Marriage Contract](../../books/B/Balzac%2C%20Honore%20de/The%20Marriage%20Contract.epub) (1835)
+- [An Old Maid](../../books/B/Balzac%2C%20Honore%20de/An%20Old%20Maid.epub) (1836)
+- [Facino Cane](../../books/B/Balzac%2C%20Honore%20de/Facino%20Cane.epub) (1836)
+- [The Atheist's Mass](../../books/B/Balzac%2C%20Honore%20de/The%20Atheist%27s%20Mass.epub) (1836)
+- [The Commission in Lunacy](../../books/B/Balzac%2C%20Honore%20de/The%20Commission%20in%20Lunacy.epub) (1836)
+- [Lost Illusions](../../books/B/Balzac%2C%20Honore%20de/Lost%20Illusions.epub) (1837) ★ — Parts one and three (Two Poets; Eve and David). Part two is A Distinguished Provincial at Paris.
+- [The Rise and Fall of César Birotteau](../../books/B/Balzac%2C%20Honore%20de/The%20Rise%20and%20Fall%20of%20Cesar%20Birotteau.epub) (1837)
+- [A Daughter of Eve](../../books/B/Balzac%2C%20Honore%20de/A%20Daughter%20of%20Eve.epub) (1838)
+- [Bureaucracy](../../books/B/Balzac%2C%20Honore%20de/Bureaucracy.epub) (1838)
+- [The Collection of Antiquities](../../books/B/Balzac%2C%20Honore%20de/The%20Collection%20of%20Antiquities.epub) (1838)
+- [A Distinguished Provincial at Paris](../../books/B/Balzac%2C%20Honore%20de/A%20Distinguished%20Provincial%20at%20Paris.epub) (1839) ★ — The middle part of Lost Illusions.
+- [Beatrix](../../books/B/Balzac%2C%20Honore%20de/Beatrix.epub) (1839)
+- [Pierre Grassou](../../books/B/Balzac%2C%20Honore%20de/Pierre%20Grassou.epub) (1839)
+- [The Secrets of the Princesse de Cadignan](../../books/B/Balzac%2C%20Honore%20de/The%20Secrets%20of%20the%20Princesse%20de%20Cadignan.epub) (1839)
+- [The Village Rector](../../books/B/Balzac%2C%20Honore%20de/The%20Village%20Rector.epub) (1839)
+- [A Prince of Bohemia](../../books/B/Balzac%2C%20Honore%20de/A%20Prince%20of%20Bohemia.epub) (1840)
+- [Pierrette](../../books/B/Balzac%2C%20Honore%20de/Pierrette.epub) (1840)
+- [Z. Marcas](../../books/B/Balzac%2C%20Honore%20de/Z.%20Marcas.epub) (1840)
+- [An Historical Mystery (The Gondreville Mystery)](../../books/B/Balzac%2C%20Honore%20de/An%20Historical%20Mystery%20%28The%20Gondreville%20Mystery%29.epub) (1841)
+- [Paz (La Fausse Maîtresse)](../../books/B/Balzac%2C%20Honore%20de/Paz%20%28La%20Fausse%20Maitresse%29.epub) (1841)
+- [Ursula](../../books/B/Balzac%2C%20Honore%20de/Ursula.epub) (1841)
+- [A Start in Life](../../books/B/Balzac%2C%20Honore%20de/A%20Start%20in%20Life.epub) (1842)
+- [A Woman of Thirty](../../books/B/Balzac%2C%20Honore%20de/A%20Woman%20of%20Thirty.epub) (1842)
+- [Albert Savarus](../../books/B/Balzac%2C%20Honore%20de/Albert%20Savarus.epub) (1842)
+- [Another Study of Woman](../../books/B/Balzac%2C%20Honore%20de/Another%20Study%20of%20Woman.epub) (1842)
+- [Catherine de' Medici](../../books/B/Balzac%2C%20Honore%20de/Catherine%20de%27%20Medici.epub) (1842)
+- [The Two Brothers](../../books/B/Balzac%2C%20Honore%20de/The%20Two%20Brothers.epub) (1842) — La Rabouilleuse (The Black Sheep).
+- [Honorine](../../books/B/Balzac%2C%20Honore%20de/Honorine.epub) (1843)
+- [Gaudissart II](../../books/B/Balzac%2C%20Honore%20de/Gaudissart%20II.epub) (1844)
+- [Modeste Mignon](../../books/B/Balzac%2C%20Honore%20de/Modeste%20Mignon.epub) (1844)
+- [Sons of the Soil](../../books/B/Balzac%2C%20Honore%20de/Sons%20of%20the%20Soil.epub) (1844) — Les Paysans (The Peasantry).
+- [A Man of Business](../../books/B/Balzac%2C%20Honore%20de/A%20Man%20of%20Business.epub) (1845)
+- [A Street of Paris and Its Inhabitant](../../books/B/Balzac%2C%20Honore%20de/A%20Street%20of%20Paris%20and%20Its%20Inhabitant.epub) (1845)
+- [Unconscious Comedians](../../books/B/Balzac%2C%20Honore%20de/Unconscious%20Comedians.epub) (1846)
+- [Cousin Pons](../../books/B/Balzac%2C%20Honore%20de/Cousin%20Pons.epub) (1847) ★
+- [The Deputy of Arcis](../../books/B/Balzac%2C%20Honore%20de/The%20Deputy%20of%20Arcis.epub) (1847)
+- [The Brotherhood of Consolation](../../books/B/Balzac%2C%20Honore%20de/The%20Brotherhood%20of%20Consolation.epub) (1848) — L'Envers de l'histoire contemporaine (The Seamy Side of History).
+- [The Lesser Bourgeoisie](../../books/B/Balzac%2C%20Honore%20de/The%20Lesser%20Bourgeoisie.epub) (1854) — Les Petits Bourgeois (The Middle Classes).
+- [Letters to Madame Hanska](../../books/B/Balzac%2C%20Honore%20de/Letters%20to%20Madame%20Hanska.epub) (1899)
+
 ## Bangs, John Kendrick (1862–1922)
 
 - [The Water Ghost and Others](../../books/B/Bangs%2C%20John%20Kendrick/The%20Water%20Ghost%20and%20Others.epub) (1894)
@@ -82,11 +170,16 @@
 ## Barbellion, W. N. P. (1889–1919)
 
 - [The Journal of a Disappointed Man](../../books/B/Barbellion%2C%20W.%20N.%20P/The%20Journal%20of%20a%20Disappointed%20Man.epub) (1919) ★ — introduction by H. G. Wells
-- [A Last Diary](../../books/B/Barbellion%2C%20W.%20N.%20P/A%20Last%20Diary.epub) (1920)
 
 ## Barbour, John (-1395)
 
 - [The Bruce](../../books/B/Barbour%2C%20John/The%20Bruce.epub) (1375) — edited by W. M. Mackenzie
+
+## Barbusse, Henri (1873–1935)
+
+- [The Inferno](../../books/B/Barbusse%2C%20Henri/The%20Inferno.epub) (1908)
+- [Under Fire: The Story of a Squad](../../books/B/Barbusse%2C%20Henri/Under%20Fire%20-%20The%20Story%20of%20a%20Squad.epub) (1916) ★
+- [Light](../../books/B/Barbusse%2C%20Henri/Light.epub) (1919)
 
 ## Barclay, Florence L. (1862–1921)
 
@@ -127,7 +220,6 @@
 - [John Herring, vol. 3](../../books/B/Baring-Gould%2C%20Sabine/John%20Herring%20-%20Vol%203.epub) (1883)
 - [Grettir the Outlaw](../../books/B/Baring-Gould%2C%20Sabine/Grettir%20the%20Outlaw.epub) (1889)
 - [Historic Oddities and Strange Events](../../books/B/Baring-Gould%2C%20Sabine/Historic%20Oddities%20and%20Strange%20Events.epub) (1889)
-- [Old Country Life](../../books/B/Baring-Gould%2C%20Sabine/Old%20Country%20Life.epub) (1890)
 - [In the Roar of the Sea](../../books/B/Baring-Gould%2C%20Sabine/In%20the%20Roar%20of%20the%20Sea.epub) (1892)
 - [The Broom-Squire](../../books/B/Baring-Gould%2C%20Sabine/The%20Broom-Squire.epub) (1896)
 - [A Book of Cornwall](../../books/B/Baring-Gould%2C%20Sabine/A%20Book%20of%20Cornwall.epub) (1899)
@@ -151,7 +243,6 @@
 - [Bog-Land Studies](../../books/B/Barlow%2C%20Jane/Bog-Land%20Studies.epub) (1892)
 - [Strangers at Lisconnel](../../books/B/Barlow%2C%20Jane/Strangers%20at%20Lisconnel.epub) (1895) — second series of Irish Idylls
 - [A Creel of Irish Stories](../../books/B/Barlow%2C%20Jane/A%20Creel%20of%20Irish%20Stories.epub) (1897)
-- [By Beach and Bog-Land](../../books/B/Barlow%2C%20Jane/By%20Beach%20and%20Bog-Land.epub) (1905)
 
 ## Barlow, Joel (1754–1812)
 
@@ -168,7 +259,6 @@
 
 ## Barr, Amelia E. (1831–1919)
 
-- [The Bow of Orange Ribbon](../../books/B/Barr%2C%20Amelia%20E/The%20Bow%20of%20Orange%20Ribbon.epub) (1886)
 - [Remember the Alamo](../../books/B/Barr%2C%20Amelia%20E/Remember%20the%20Alamo.epub) (1888)
 
 ## Barr, Robert (1850–1912)
@@ -187,7 +277,6 @@
 - [A Window in Thrums](../../books/B/Barrie%2C%20J.%20M/A%20Window%20in%20Thrums.epub) (1889)
 - [An Edinburgh Eleven](../../books/B/Barrie%2C%20J.%20M/An%20Edinburgh%20Eleven.epub) (1889)
 - [My Lady Nicotine](../../books/B/Barrie%2C%20J.%20M/My%20Lady%20Nicotine.epub) (1890) — illustrated by M. B. Prendergast
-- [The Little Minister](../../books/B/Barrie%2C%20J.%20M/The%20Little%20Minister.epub) (1891)
 - [A Holiday in Bed and Other Sketches](../../books/B/Barrie%2C%20J.%20M/A%20Holiday%20in%20Bed%20and%20Other%20Sketches.epub) (1892)
 - [Margaret Ogilvy](../../books/B/Barrie%2C%20J.%20M/Margaret%20Ogilvy.epub) (1896)
 - [Sentimental Tommy](../../books/B/Barrie%2C%20J.%20M/Sentimental%20Tommy.epub) (1896)
@@ -222,18 +311,21 @@
 
 - [Travels](../../books/B/Bartram%2C%20William/Travels.epub) (1791) — through the Carolinas, Georgia and Florida
 
+## Bastiat, Frédéric (1801–1850)
+
+- [Economic Sophisms](../../books/B/Bastiat%2C%20Frederic/Economic%20Sophisms.epub) (1845)
+- [Harmonies of Political Economy](../../books/B/Bastiat%2C%20Frederic/Harmonies%20of%20Political%20Economy.epub) (1850)
+
 ## Bates, Henry Walter (1825–1892)
 
 - [The Naturalist on the River Amazons](../../books/B/Bates%2C%20Henry%20Walter/The%20Naturalist%20on%20the%20River%20Amazons.epub) (1863) ★
 
 ## Baum, L. Frank (1856–1919)
 
-- [Mother Goose in Prose](../../books/B/Baum%2C%20L.%20Frank/Mother%20Goose%20in%20Prose.epub) (1897) — illustrated by Maxfield Parrish
 - [The Magical Monarch of Mo](../../books/B/Baum%2C%20L.%20Frank/The%20Magical%20Monarch%20of%20Mo.epub) (1900) — illustrated by Frank Ver Beck
 - [The Wonderful Wizard of Oz](../../books/B/Baum%2C%20L.%20Frank/The%20Wonderful%20Wizard%20of%20Oz.epub) (1900) ★ — illustrated by W. W. Denslow
 - [American Fairy Tales](../../books/B/Baum%2C%20L.%20Frank/American%20Fairy%20Tales.epub) (1901)
 - [Dot and Tot of Merryland](../../books/B/Baum%2C%20L.%20Frank/Dot%20and%20Tot%20of%20Merryland.epub) (1901) — illustrated by W. W. Denslow
-- [The Master Key](../../books/B/Baum%2C%20L.%20Frank/The%20Master%20Key.epub) (1901) — illustrated by Fanny Y. Cory
 - [The Life and Adventures of Santa Claus](../../books/B/Baum%2C%20L.%20Frank/The%20Life%20and%20Adventures%20of%20Santa%20Claus.epub) (1902)
 - [The Enchanted Island of Yew](../../books/B/Baum%2C%20L.%20Frank/The%20Enchanted%20Island%20of%20Yew.epub) (1903)
 - [The Marvelous Land of Oz](../../books/B/Baum%2C%20L.%20Frank/The%20Marvelous%20Land%20of%20Oz.epub) (1904) — illustrated by John R. Neill
@@ -281,6 +373,14 @@
 
 - [Poetical Works](../../books/B/Beattie%2C%20James/Poetical%20Works.epub) (1771) — Aldine edition with a memoir by Alexander Dyce; includes The Minstrel
 
+## Beaumarchais, Pierre (1732–1799)
+
+- [The Marriage of Figaro (The Follies of a Day)](../../books/B/Beaumarchais%2C%20Pierre/The%20Marriage%20of%20Figaro%20%28The%20Follies%20of%20a%20Day%29.epub) (1784) — Holcroft's 1785 stage adaptation, not a full translation.
+
+## Bebel, August (1840–1913)
+
+- [Woman and Socialism](../../books/B/Bebel%2C%20August/Woman%20and%20Socialism.epub) (1879)
+
 ## Becke, Louis (1855–1913)
 
 - [By Reef and Palm](../../books/B/Becke%2C%20Louis/By%20Reef%20and%20Palm.epub) (1894)
@@ -295,17 +395,26 @@
 - [Vathek](../../books/B/Beckford%2C%20William/Vathek.epub) (1786) ★ — Henley's translation from Beckford's French, with notes
 - [Italy; with Sketches of Spain and Portugal](../../books/B/Beckford%2C%20William/Italy%3B%20with%20Sketches%20of%20Spain%20and%20Portugal.epub) (1834)
 
-## Bede (673–735)
+## Bécquer, Gustavo Adolfo (1836–1870)
 
-- [Ecclesiastical History of England](../../books/B/Bede/Ecclesiastical%20History%20of%20England.epub) (731) — translated from the Latin by A. M. Sellar; included as the essential source for early England and the story of Caedmon
+- [Romantic Legends of Spain](../../books/B/Becquer%2C%20Gustavo%20Adolfo/Romantic%20Legends%20of%20Spain.epub) (1871) ★
 
 ## Bede, Cuthbert (1827–1889)
 
 - [The Adventures of Mr. Verdant Green](../../books/B/Bede%2C%20Cuthbert/The%20Adventures%20of%20Mr.%20Verdant%20Green.epub) (1857) — all three parts; pseudonym of Edward Bradley
 
+## Bédier, Joseph (1864–1938)
+
+- [The Romance of Tristan and Iseult](../../books/B/Bedier%2C%20Joseph/The%20Romance%20of%20Tristan%20and%20Iseult.epub) (1900) — Bédier's reconstruction of the medieval legend.
+
 ## Beecher, Catharine E. (1800–1878)
 
 - [A Treatise on Domestic Economy](../../books/B/Beecher%2C%20Catharine%20E/A%20Treatise%20on%20Domestic%20Economy.epub) (1841)
+
+## Beethoven, Ludwig van (1770–1827)
+
+- [Beethoven's Letters, 1790-1826, vol. 1](../../books/B/Beethoven%2C%20Ludwig%20van/Beethoven%27s%20Letters%2C%201790-1826%20-%20Vol%201.epub) (1826)
+- [Beethoven's Letters, 1790-1826, vol. 2](../../books/B/Beethoven%2C%20Ludwig%20van/Beethoven%27s%20Letters%2C%201790-1826%20-%20Vol%202.epub) (1826)
 
 ## Beeton, Isabella (1836–1865)
 
@@ -323,7 +432,6 @@
 
 ## Belasco, David (1853–1931)
 
-- [The Girl of the Golden West](../../books/B/Belasco%2C%20David/The%20Girl%20of%20the%20Golden%20West.epub) (1911) — Belasco's own novelization of his 1905 play; illustrated
 - [The Return of Peter Grimm](../../books/B/Belasco%2C%20David/The%20Return%20of%20Peter%20Grimm.epub) (1911)
 
 ## Bell, Gertrude (1868–1926)
@@ -404,17 +512,10 @@
 - [The Catholic Church and History](../../books/B/Belloc%2C%20Hilaire/The%20Catholic%20Church%20and%20History.epub) (1926)
 - [The Emerald of Catherine the Great](../../books/B/Belloc%2C%20Hilaire/The%20Emerald%20of%20Catherine%20the%20Great.epub) (1926) — illustrated by G. K. Chesterton
 - [The Haunted House](../../books/B/Belloc%2C%20Hilaire/The%20Haunted%20House.epub) (1927) — illustrated by G. K. Chesterton
-- [Many Cities](../../books/B/Belloc%2C%20Hilaire/Many%20Cities.epub) (1928)
 
 ## Belt, Thomas (1832–1878)
 
 - [The Naturalist in Nicaragua](../../books/B/Belt%2C%20Thomas/The%20Naturalist%20in%20Nicaragua.epub) (1874)
-
-## Benchley, Robert (1889–1945)
-
-- [Of All Things](../../books/B/Benchley%2C%20Robert/Of%20All%20Things.epub) (1921) — illustrated by Gluyas Williams
-- [Love Conquers All](../../books/B/Benchley%2C%20Robert/Love%20Conquers%20All.epub) (1922) — illustrated by Gluyas Williams
-- [The Early Worm](../../books/B/Benchley%2C%20Robert/The%20Early%20Worm.epub) (1927)
 
 ## Benét, Stephen Vincent (1898–1943)
 
@@ -509,7 +610,6 @@
 - [The Room in the Tower, and Other Stories](../../books/B/Benson%2C%20E.%20F/The%20Room%20in%20the%20Tower%2C%20and%20Other%20Stories.epub) (1912) ★ — ghost stories
 - [Dodo's Daughter](../../books/B/Benson%2C%20E.%20F/Dodo%27s%20Daughter.epub) (1913) — UK title: Dodo the Second
 - [David Blaize](../../books/B/Benson%2C%20E.%20F/David%20Blaize.epub) (1916)
-- [The Freaks of Mayfair](../../books/B/Benson%2C%20E.%20F/The%20Freaks%20of%20Mayfair.epub) (1916)
 - [An Autumn Sowing](../../books/B/Benson%2C%20E.%20F/An%20Autumn%20Sowing.epub) (1917)
 - [David Blaize and the Blue Door](../../books/B/Benson%2C%20E.%20F/David%20Blaize%20and%20the%20Blue%20Door.epub) (1918) — illustrated by H. J. Ford
 - [Up and Down](../../books/B/Benson%2C%20E.%20F/Up%20and%20Down.epub) (1918)
@@ -553,6 +653,13 @@
 - [The Jervaise Comedy](../../books/B/Beresford%2C%20J.%20D/The%20Jervaise%20Comedy.epub) (1919)
 - [Signs and Wonders](../../books/B/Beresford%2C%20J.%20D/Signs%20and%20Wonders.epub) (1921)
 - [The Prisoners of Hartling](../../books/B/Beresford%2C%20J.%20D/The%20Prisoners%20of%20Hartling.epub) (1922)
+
+## Bergson, Henri (1859–1941)
+
+- [Time and Free Will](../../books/B/Bergson%2C%20Henri/Time%20and%20Free%20Will.epub) (1889)
+- [Laughter: An Essay on the Meaning of the Comic](../../books/B/Bergson%2C%20Henri/Laughter%20-%20An%20Essay%20on%20the%20Meaning%20of%20the%20Comic.epub) (1900)
+- [Dreams](../../books/B/Bergson%2C%20Henri/Dreams.epub) (1901)
+- [Creative Evolution](../../books/B/Bergson%2C%20Henri/Creative%20Evolution.epub) (1907) ★
 
 ## Berkeley, George (1685–1753)
 
@@ -616,7 +723,6 @@
 - [The Devil's Dictionary](../../books/B/Bierce%2C%20Ambrose/The%20Devil%27s%20Dictionary.epub) (1911) ★
 - [Collected Works, Volume 11: Antepenultimata](../../books/B/Bierce%2C%20Ambrose/Collected%20Works%2C%20Volume%2011%20-%20Antepenultimata.epub) (1912)
 - [Collected Works, Volume 12: In Motley](../../books/B/Bierce%2C%20Ambrose/Collected%20Works%2C%20Volume%2012%20-%20In%20Motley.epub) (1912)
-- [The Letters of Ambrose Bierce](../../books/B/Bierce%2C%20Ambrose/The%20Letters%20of%20Ambrose%20Bierce.epub) (1922) — ed. Bertha Clark Pope; memoir by George Sterling
 
 ## Biggers, Earl Derr (1884–1933)
 
@@ -681,6 +787,16 @@
 - [The Life and Letters of Lafcadio Hearn, vol. 1](../../books/B/Bisland%2C%20Elizabeth/The%20Life%20and%20Letters%20of%20Lafcadio%20Hearn%20-%20Vol%201.epub) (1906)
 - [The Life and Letters of Lafcadio Hearn, vol. 2](../../books/B/Bisland%2C%20Elizabeth/The%20Life%20and%20Letters%20of%20Lafcadio%20Hearn%20-%20Vol%202.epub) (1906)
 
+## Bjørnson, Bjørnstjerne (1832–1910)
+
+- [Arne; Early Tales and Sketches](../../books/B/Bjornson%2C%20Bjornstjerne/Arne%3B%20Early%20Tales%20and%20Sketches.epub) (1859) ★
+- [A Happy Boy](../../books/B/Bjornson%2C%20Bjornstjerne/A%20Happy%20Boy.epub) (1860) ★
+- [Poems and Songs](../../books/B/Bjornson%2C%20Bjornstjerne/Poems%20and%20Songs.epub) (1870)
+- [The Bridal March; One Day](../../books/B/Bjornson%2C%20Bjornstjerne/The%20Bridal%20March%3B%20One%20Day.epub) (1872)
+- [Three Dramas: The Editor, The Bankrupt, The King](../../books/B/Bjornson%2C%20Bjornstjerne/Three%20Dramas%20-%20The%20Editor%2C%20The%20Bankrupt%2C%20The%20King.epub) (1875)
+- [Magnhild; Dust](../../books/B/Bjornson%2C%20Bjornstjerne/Magnhild%3B%20Dust.epub) (1877)
+- [Three Comedies: The Newly-Married Couple, Leonarda, A Gauntlet](../../books/B/Bjornson%2C%20Bjornstjerne/Three%20Comedies%20-%20The%20Newly-Married%20Couple%2C%20Leonarda%2C%20A%20Gauntlet.epub) (1879)
+
 ## Black Hawk (1767–1838)
 
 - [Autobiography of Black Hawk](../../books/B/Black%20Hawk/Autobiography%20of%20Black%20Hawk.epub) (1833)
@@ -716,7 +832,6 @@
 - [Perlycross](../../books/B/Blackmore%2C%20R.%20D/Perlycross.epub) (1894)
 - [Fringilla](../../books/B/Blackmore%2C%20R.%20D/Fringilla.epub) (1895)
 - [Tales from the Telling-House](../../books/B/Blackmore%2C%20R.%20D/Tales%20from%20the%20Telling-House.epub) (1896) — includes "Slain by the Doones"
-- [Dariel](../../books/B/Blackmore%2C%20R.%20D/Dariel.epub) (1897)
 
 ## Blackstone, William (1723–1780)
 
@@ -753,6 +868,13 @@
 - [The Marriage of Heaven and Hell](../../books/B/Blake%2C%20William/The%20Marriage%20of%20Heaven%20and%20Hell.epub) (1790) ★
 - [Songs of Innocence and of Experience](../../books/B/Blake%2C%20William/Songs%20of%20Innocence%20and%20of%20Experience.epub) (1794) ★ — with Blake's illuminated plates
 - [Illustrations of the Book of Job](../../books/B/Blake%2C%20William/Illustrations%20of%20the%20Book%20of%20Job.epub) (1826) — engravings
+
+## Blasco Ibáñez, Vicente (1867–1928)
+
+- [Mayflower (Flor de Mayo)](../../books/B/Blasco%20Ibanez%2C%20Vicente/Mayflower%20%28Flor%20de%20Mayo%29.epub) (1895)
+- [The Torrent (Entre Naranjos)](../../books/B/Blasco%20Ibanez%2C%20Vicente/The%20Torrent%20%28Entre%20Naranjos%29.epub) (1900)
+- [Luna Benamor](../../books/B/Blasco%20Ibanez%2C%20Vicente/Luna%20Benamor.epub) (1909)
+- [The Enemies of Women](../../books/B/Blasco%20Ibanez%2C%20Vicente/The%20Enemies%20of%20Women.epub) (1919)
 
 ## Blavatsky, Helena (1831–1891)
 
@@ -802,15 +924,31 @@
 - [The Mind of Primitive Man](../../books/B/Boas%2C%20Franz/The%20Mind%20of%20Primitive%20Man.epub) (1911) ★
 - [Anthropology and Modern Life](../../books/B/Boas%2C%20Franz/Anthropology%20and%20Modern%20Life.epub) (1928)
 
+## Boccaccio, Giovanni (1313–1375)
+
+- [The Decameron (Florio), vol. 1](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Florio%29%20-%20Vol%201.epub) (1353) ★ — The first English translation, 1620. Days 1-5.
+- [The Decameron (Florio), vol. 2](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Florio%29%20-%20Vol%202.epub) (1353) ★ — The first English translation, 1620. Days 6-10.
+- [The Decameron (Payne)](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Payne%29.epub) (1353) ★
+- [The Decameron (Rigg), vol. 1](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Rigg%29%20-%20Vol%201.epub) (1353) ★
+- [The Decameron (Rigg), vol. 2](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Rigg%29%20-%20Vol%202.epub) (1353) ★
+
 ## Bodenheim, Maxwell (1893–1954)
 
-- [Minna and Myself](../../books/B/Bodenheim%2C%20Maxwell/Minna%20and%20Myself.epub) (1918)
 - [Advice](../../books/B/Bodenheim%2C%20Maxwell/Advice.epub) (1920)
 - [Introducing Irony](../../books/B/Bodenheim%2C%20Maxwell/Introducing%20Irony.epub) (1922)
 - [Against This Age](../../books/B/Bodenheim%2C%20Maxwell/Against%20This%20Age.epub) (1923)
 - [Blackguard](../../books/B/Bodenheim%2C%20Maxwell/Blackguard.epub) (1923)
 - [The Sardonic Arm](../../books/B/Bodenheim%2C%20Maxwell/The%20Sardonic%20Arm.epub) (1923)
 - [Ninth Avenue](../../books/B/Bodenheim%2C%20Maxwell/Ninth%20Avenue.epub) (1926)
+
+## Boethius (480–524)
+
+- [The Consolation of Philosophy (James)](../../books/B/Boethius/The%20Consolation%20of%20Philosophy%20%28James%29.epub) (524) ★
+- [Theological Tractates; Consolation of Philosophy (Stewart and Rand)](../../books/B/Boethius/Theological%20Tractates%3B%20Consolation%20of%20Philosophy%20%28Stewart%20and%20Rand%29.epub) (524) — Parallel Latin and English; the Consolation in the 1609 translation of 'I. T.'
+
+## Boiardo, Matteo Maria (1440–1494)
+
+- [Orlando Innamorato](../../books/B/Boiardo%2C%20Matteo%20Maria/Orlando%20Innamorato.epub) (1495) — Abridged prose and verse rendering of Berni's version.
 
 ## Bok, Edward (1863–1930)
 
@@ -891,7 +1029,6 @@
 - [The Gary Schools](../../books/B/Bourne%2C%20Randolph/The%20Gary%20Schools.epub) (1916)
 - [Education and Living](../../books/B/Bourne%2C%20Randolph/Education%20and%20Living.epub) (1917)
 - [Untimely Papers](../../books/B/Bourne%2C%20Randolph/Untimely%20Papers.epub) (1919) — includes The State
-- [History of a Literary Radical and Other Essays](../../books/B/Bourne%2C%20Randolph/History%20of%20a%20Literary%20Radical%20and%20Other%20Essays.epub) (1920) — includes Trans-National America
 
 ## Bowen, Marjorie (1888–1952)
 
@@ -954,7 +1091,6 @@
 ## Bradford, William (1590–1657)
 
 - [Of Plymouth Plantation](../../books/B/Bradford%2C%20William/Of%20Plymouth%20Plantation.epub) (1651) ★ — original-spelling text from the manuscript
-- [Of Plymouth Plantation (Modern English)](../../books/B/Bradford%2C%20William/Of%20Plymouth%20Plantation%20%28Modern%20English%29.epub) (1651) — rendered into modern English by Harold Paget
 
 ## Bradlaugh, Charles (1833–1891)
 
@@ -986,6 +1122,16 @@
 - [The Right to Privacy](../../books/B/Brandeis%2C%20Louis%20D/The%20Right%20to%20Privacy.epub) (1890) — with Samuel D. Warren
 - [Other People's Money, and How the Bankers Use It](../../books/B/Brandeis%2C%20Louis%20D/Other%20People%27s%20Money%2C%20and%20How%20the%20Bankers%20Use%20It.epub) (1914)
 
+## Brandes, Georg (1842–1927)
+
+- [Eminent Authors of the Nineteenth Century](../../books/B/Brandes%2C%20Georg/Eminent%20Authors%20of%20the%20Nineteenth%20Century.epub) (1883)
+- [Friedrich Nietzsche](../../books/B/Brandes%2C%20Georg/Friedrich%20Nietzsche.epub) (1889)
+
+## Brantôme, Pierre de (-1614)
+
+- [Lives of Fair and Gallant Ladies, vol. 1](../../books/B/Brantome%2C%20Pierre%20de/Lives%20of%20Fair%20and%20Gallant%20Ladies%20-%20Vol%201.epub) (1666)
+- [Lives of Fair and Gallant Ladies, vol. 2](../../books/B/Brantome%2C%20Pierre%20de/Lives%20of%20Fair%20and%20Gallant%20Ladies%20-%20Vol%202.epub) (1666)
+
 ## Brawley, Benjamin (1882–1939)
 
 - [The Negro in Literature and Art in the United States](../../books/B/Brawley%2C%20Benjamin/The%20Negro%20in%20Literature%20and%20Art%20in%20the%20United%20States.epub) (1918)
@@ -993,8 +1139,12 @@
 
 ## Brazil, Angela (1869–1947)
 
-- [The Nicest Girl in the School](../../books/B/Brazil%2C%20Angela/The%20Nicest%20Girl%20in%20the%20School.epub) (1909)
 - [The Madcap of the School](../../books/B/Brazil%2C%20Angela/The%20Madcap%20of%20the%20School.epub) (1917)
+
+## Bremer, Fredrika (1801–1865)
+
+- [The Home; or, Life in Sweden](../../books/B/Bremer%2C%20Fredrika/The%20Home%3B%20or%2C%20Life%20in%20Sweden.epub) (1839)
+- [Strife and Peace](../../books/B/Bremer%2C%20Fredrika/Strife%20and%20Peace.epub) (1840)
 
 ## Brewer, Ebenezer Cobham (1810–1897)
 
@@ -1013,6 +1163,14 @@
 - [Poetical Works, Excluding the Eight Dramas](../../books/B/Bridges%2C%20Robert/Poetical%20Works%2C%20Excluding%20the%20Eight%20Dramas.epub) (1912) ★ — Prometheus, Eros and Psyche, The Growth of Love, Shorter Poems, later poems
 - [On English Homophones](../../books/B/Bridges%2C%20Robert/On%20English%20Homophones.epub) (1919)
 - [October and Other Poems](../../books/B/Bridges%2C%20Robert/October%20and%20Other%20Poems.epub) (1920)
+
+## Brieux, Eugène (1858–1932)
+
+- [Woman on Her Own, False Gods and The Red Robe](../../books/B/Brieux%2C%20Eugene/Woman%20on%20Her%20Own%2C%20False%20Gods%20and%20The%20Red%20Robe.epub) (1900)
+
+## Brillat-Savarin, Jean Anthelme (1755–1826)
+
+- [The Physiology of Taste](../../books/B/Brillat-Savarin%2C%20Jean%20Anthelme/The%20Physiology%20of%20Taste.epub) (1825)
 
 ## Brontë, Anne (1820–1849)
 
@@ -1050,7 +1208,6 @@
 ## Brooke, Rupert (1887–1915)
 
 - [1914 and Other Poems](../../books/B/Brooke%2C%20Rupert/1914%20and%20Other%20Poems.epub) (1915)
-- [Collected Poems](../../books/B/Brooke%2C%20Rupert/Collected%20Poems.epub) (1915) ★ — introduction by George Edward Woodberry
 - [Letters from America](../../books/B/Brooke%2C%20Rupert/Letters%20from%20America.epub) (1916) — preface by Henry James
 
 ## Brooke, Stopford (1832–1916)
@@ -1092,14 +1249,6 @@
 
 - [The House with the Green Shutters](../../books/B/Brown%2C%20George%20Douglas/The%20House%20with%20the%20Green%20Shutters.epub) (1901) ★
 
-## Brown, Henry Box (1815–1897)
-
-- [Narrative of Henry Box Brown](../../books/B/Brown%2C%20Henry%20Box/Narrative%20of%20Henry%20Box%20Brown.epub) (1849)
-
-## Brown, John (of Edinburgh) (1810–1882)
-
-- [Horae Subsecivae: Rab and His Friends, and Other Papers](../../books/B/Brown%2C%20John%20%28of%20Edinburgh%29/Horae%20Subsecivae%20-%20Rab%20and%20His%20Friends%2C%20and%20Other%20Papers.epub) (1858)
-
 ## Brown, William Hill (1765–1793)
 
 - [The Power of Sympathy](../../books/B/Brown%2C%20William%20Hill/The%20Power%20of%20Sympathy.epub) (1789) — the first American novel
@@ -1114,10 +1263,6 @@
 - [Clotelle; or, The Colored Heroine](../../books/B/Brown%2C%20William%20Wells/Clotelle%3B%20or%2C%20The%20Colored%20Heroine.epub) (1867) — much-revised later version of Clotel
 - [The Negro in the American Rebellion](../../books/B/Brown%2C%20William%20Wells/The%20Negro%20in%20the%20American%20Rebellion.epub) (1867)
 - [My Southern Home](../../books/B/Brown%2C%20William%20Wells/My%20Southern%20Home.epub) (1880)
-
-## Browne, Frances (1816–1879)
-
-- [Granny's Wonderful Chair](../../books/B/Browne%2C%20Frances/Granny%27s%20Wonderful%20Chair.epub) (1857) — illustrated by Dora Curtis
 
 ## Browne, Mattie Griffith (1828–1906)
 
@@ -1207,7 +1352,6 @@
 ## Buchanan, Robert (1841–1901)
 
 - [Saint Abe and His Seven Wives](../../books/B/Buchanan%2C%20Robert/Saint%20Abe%20and%20His%20Seven%20Wives.epub) (1872)
-- [The Martyrdom of Madeline](../../books/B/Buchanan%2C%20Robert/The%20Martyrdom%20of%20Madeline.epub) (1882) — Satirises the Aesthetes
 
 ## Buckle, Henry Thomas (1821–1862)
 
@@ -1266,9 +1410,12 @@
 - [The Parisians](../../books/B/Bulwer-Lytton%2C%20Edward/The%20Parisians.epub) (1873)
 - [Pausanias, the Spartan](../../books/B/Bulwer-Lytton%2C%20Edward/Pausanias%2C%20the%20Spartan.epub) (1876) — unfinished; volume also reprints The Haunted and the Haunters
 
+## Bunin, Ivan (1870–1953)
+
+- [The Village](../../books/B/Bunin%2C%20Ivan/The%20Village.epub) (1910)
+
 ## Bunner, H. C. (1855–1896)
 
-- [Short Sixes](../../books/B/Bunner%2C%20H.%20C/Short%20Sixes.epub) (1891) — illustrated
 - [Jersey Street and Jersey Lane](../../books/B/Bunner%2C%20H.%20C/Jersey%20Street%20and%20Jersey%20Lane.epub) (1896)
 
 ## Bunyan, John (1628–1688)
@@ -1333,8 +1480,6 @@
 - [His Grace of Osmonde](../../books/B/Burnett%2C%20Frances%20Hodgson/His%20Grace%20of%20Osmonde.epub) (1897)
 - [In Connection with the De Willoughby Claim](../../books/B/Burnett%2C%20Frances%20Hodgson/In%20Connection%20with%20the%20De%20Willoughby%20Claim.epub) (1899)
 - [Emily Fox-Seton](../../books/B/Burnett%2C%20Frances%20Hodgson/Emily%20Fox-Seton.epub) (1901) — The Making of a Marchioness and The Methods of Lady Walderhurst
-- [A Little Princess](../../books/B/Burnett%2C%20Frances%20Hodgson/A%20Little%20Princess.epub) (1905) ★ — illustrated by Ethel Franklin Betts
-- [Racketty-Packetty House](../../books/B/Burnett%2C%20Frances%20Hodgson/Racketty-Packetty%20House.epub) (1906)
 - [The Dawn of a To-morrow](../../books/B/Burnett%2C%20Frances%20Hodgson/The%20Dawn%20of%20a%20To-morrow.epub) (1906)
 - [The Shuttle](../../books/B/Burnett%2C%20Frances%20Hodgson/The%20Shuttle.epub) (1907)
 - [The Secret Garden](../../books/B/Burnett%2C%20Frances%20Hodgson/The%20Secret%20Garden.epub) (1911) ★
@@ -1397,19 +1542,11 @@
 - [Tarzan the Terrible](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20the%20Terrible.epub) (1921)
 - [The Chessmen of Mars](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20Chessmen%20of%20Mars.epub) (1922)
 - [The Girl from Hollywood](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20Girl%20from%20Hollywood.epub) (1922)
-- [Tarzan and the Golden Lion](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20and%20the%20Golden%20Lion.epub) (1923)
 - [Tarzan and the Ant Men](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20and%20the%20Ant%20Men.epub) (1924)
-- [The Moon Maid](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20Moon%20Maid.epub) (1926) — illustrated by J. Allen St. John
 - [The Master Mind of Mars](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20Master%20Mind%20of%20Mars.epub) (1927)
 - [The War Chief](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20War%20Chief.epub) (1927)
 - [Apache Devil](../../books/B/Burroughs%2C%20Edgar%20Rice/Apache%20Devil.epub) (1928)
 - [Tarzan, Lord of the Jungle](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%2C%20Lord%20of%20the%20Jungle.epub) (1928)
-- [Tanar of Pellucidar](../../books/B/Burroughs%2C%20Edgar%20Rice/Tanar%20of%20Pellucidar.epub) (1929)
-- [Tarzan and the Lost Empire](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20and%20the%20Lost%20Empire.epub) (1929)
-- [A Fighting Man of Mars](../../books/B/Burroughs%2C%20Edgar%20Rice/A%20Fighting%20Man%20of%20Mars.epub) (1930)
-- [Tarzan at the Earth's Core](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20at%20the%20Earth%27s%20Core.epub) (1930)
-- [Pirates of Venus](../../books/B/Burroughs%2C%20Edgar%20Rice/Pirates%20of%20Venus.epub) (1932)
-- [Lost on Venus](../../books/B/Burroughs%2C%20Edgar%20Rice/Lost%20on%20Venus.epub) (1933)
 
 ## Burroughs, John (1837–1921)
 
@@ -1467,10 +1604,18 @@
 - [A History of Freedom of Thought](../../books/B/Bury%2C%20J.%20B/A%20History%20of%20Freedom%20of%20Thought.epub) (1914)
 - [The Idea of Progress](../../books/B/Bury%2C%20J.%20B/The%20Idea%20of%20Progress.epub) (1920) ★
 
+## Bury, Richard de (1287–1345)
+
+- [The Philobiblon](../../books/B/Bury%2C%20Richard%20de/The%20Philobiblon.epub) (1345)
+
+## Busch, Wilhelm (1832–1908)
+
+- [Max and Maurice](../../books/B/Busch%2C%20Wilhelm/Max%20and%20Maurice.epub) (1865)
+- [Plish and Plum](../../books/B/Busch%2C%20Wilhelm/Plish%20and%20Plum.epub) (1882)
+
 ## Butler, Ellis Parker (1869–1937)
 
 - [Pigs Is Pigs](../../books/B/Butler%2C%20Ellis%20Parker/Pigs%20Is%20Pigs.epub) (1905)
-- [Philo Gubb, Correspondence-School Detective](../../books/B/Butler%2C%20Ellis%20Parker/Philo%20Gubb%2C%20Correspondence-School%20Detective.epub) (1918)
 
 ## Butler, Joseph (1692–1752)
 
@@ -1481,7 +1626,6 @@
 
 - [The Constitution Violated](../../books/B/Butler%2C%20Josephine/The%20Constitution%20Violated.epub) (1871)
 - [Personal Reminiscences of a Great Crusade](../../books/B/Butler%2C%20Josephine/Personal%20Reminiscences%20of%20a%20Great%20Crusade.epub) (1896)
-- [An Autobiographical Memoir](../../books/B/Butler%2C%20Josephine/An%20Autobiographical%20Memoir.epub) (1909)
 
 ## Butler, Samuel (1835–1902)
 
@@ -1503,10 +1647,6 @@
 - [The Humour of Homer, and Other Essays](../../books/B/Butler%2C%20Samuel/The%20Humour%20of%20Homer%2C%20and%20Other%20Essays.epub) (1913) — Contains all of Essays on Life, Art and Science, with a sketch of Butler's life by H. F. Jones
 - [Cambridge Pieces](../../books/B/Butler%2C%20Samuel/Cambridge%20Pieces.epub) (1914) — Undergraduate writings
 - [Canterbury Pieces](../../books/B/Butler%2C%20Samuel/Canterbury%20Pieces.epub) (1914) — Newspaper pieces of 1862-64, incl. Darwin Among the Machines
-
-## Butler, Samuel (1612–1680) (1612–1680)
-
-- [Hudibras](../../books/B/Butler%2C%20Samuel%20%281612-1680%29/Hudibras.epub) (1663) ★ — all three parts, 1663-78
 
 ## Butler, William Francis (1838–1910)
 

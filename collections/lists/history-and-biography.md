@@ -1,12 +1,11 @@
 # History and biography
 
-Narrative histories and lives that are read for the writing as much as the facts. Modern research has overtaken most of the histories. (2 of the 25 titles on the full list are not in this edition.)
+Narrative histories and lives that are read for the writing as much as the facts. Modern research has overtaken most of the histories. (3 of the 25 titles on the full list are not in this edition.)
 
-46 books, 50 MB. Fetch just these with `./library get history-and-biography`.
+45 books, 46 MB. Fetch just these with `./library get history-and-biography`.
 
 - John Aubrey — [Brief Lives, vol. 1](../../books/A/Aubrey%2C%20John/Brief%20Lives%20-%20Vol%201.epub) (1696) — Gossip about famous seventeenth-century people, noted down as Aubrey heard it. For dipping into.
 - John Aubrey — [Brief Lives, vol. 2](../../books/A/Aubrey%2C%20John/Brief%20Lives%20-%20Vol%202.epub) (1696) — Gossip about famous seventeenth-century people, noted down as Aubrey heard it. For dipping into.
-- Edward Gibbon — [The History of the Decline and Fall of the Roman Empire](../../books/G/Gibbon%2C%20Edward/The%20History%20of%20the%20Decline%20and%20Fall%20of%20the%20Roman%20Empire.epub) (1776) — Thirteen centuries in six volumes of ironic prose. Try the first few chapters and the ones on Christianity.
 - Samuel Johnson — [Lives of the Poets, vol. 1](../../books/J/Johnson%2C%20Samuel/Lives%20of%20the%20Poets%20-%20Vol%201.epub) (1779) — Critical biographies of English poets; start with Milton, Pope and Savage.
 - Samuel Johnson — [Lives of the Poets, vol. 2](../../books/J/Johnson%2C%20Samuel/Lives%20of%20the%20Poets%20-%20Vol%202.epub) (1781) — Critical biographies of English poets; start with Milton, Pope and Savage.
 - James Boswell — [The Life of Samuel Johnson, vol. 1](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%201.epub) (1791) — The life of Samuel Johnson by a friend who wrote down twenty years of his talk.

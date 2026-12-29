@@ -1,6 +1,6 @@
 # About the library
 
-{{books}} Project Gutenberg EPUBs by {{authors}} authors, {{gigabytes}} GB: literature originally written in English, from *Beowulf* to 1930. Each book is the edition a curator judged the best one Gutenberg has: complete, unabridged, in a single file where possible, and illustrated where the original illustrations matter.
+{{books}} Project Gutenberg EPUBs by {{authors}} authors, {{gigabytes}} GB: literature written in English from *Beowulf* to 1930, the world's classics in English translation, and a few Greek classics in Greek. Each book is the edition a curator judged the best one Gutenberg has: complete, unabridged, in a single file where possible, and illustrated where the original illustrations matter.
 
 Commands are in [COMMANDS.md](COMMANDS.md); this page describes what the library holds.
 
@@ -13,7 +13,7 @@ Commands are in [COMMANDS.md](COMMANDS.md); this page describes what the library
 | only that you want something good | [indexes/essentials.md](../indexes/essentials.md): the {{tier1}} core-canon books in chronological order |
 | the period | [indexes/by-period](../indexes/by-period/README.md) |
 | the kind of book | [indexes/by-form](../indexes/by-form/README.md): novels, poetry, drama, essays, children's books… |
-| the country | [indexes/by-tradition](../indexes/by-tradition/README.md): American, British, Irish, other Anglophone |
+| the country | [indexes/by-tradition](../indexes/by-tradition/README.md): American, British, Irish, other Anglophone, world literature in translation |
 | a Gutenberg number, or you are a program | [catalog.json](../catalog.json) / [catalog.csv](../catalog.csv) |
 
 File and folder names are plain ASCII (`Bronte, Charlotte`) so they survive FAT-formatted e-reader cards; the catalog and indexes keep the proper spelling (Brontë). Multi-volume works are numbered `Title - Vol 1.epub`. Where two texts of one work are both worth having (*Frankenstein* 1818 and 1831, *Dorian Gray* 1890 and 1891) the title says which is which.
@@ -44,7 +44,7 @@ Most-represented authors: {{top_authors}}.
 
 The catalog was divided into fifteen domains (Dickens; Shakespeare; British literature by period; American literature by period; Irish writing; children's and genre classics; other Anglophone literatures and the reference shelf). For each, a curator worked through Project Gutenberg's catalog and picked one edition per work, preferring in order: the author's complete text; one file for the whole work; the best-proofread transcription; original illustrations.{{curation}}
 
-- **Originally in English only.** The sanctioned exceptions are translations that are themselves landmarks of English writing and are flagged in each book's `note`: the King James Bible, FitzGerald's *Rubáiyát*, modern-English versions of Old and Middle English texts, More's *Utopia*, Lang's fairy books, Guest's *Mabinogion*, an English Aesop, Tagore's own English versions, and a few similar cases.
+- **Translations.** Works written in other languages are here in the English translation a curator judged best, under the tradition `World`; `original_language` and `translator` are in the catalog. A second translation is kept where it is a classic in its own right (Pope's Homer, Dryden's Virgil) or where the best one is by a translator who died after 1955, so that an edition free everywhere exists too. A few Greek classics are also here in Greek (`language` other than `en`).
 - **Not everything exists.** Some notable works are missing because Project Gutenberg does not have them, or has them only in part.{{gaps}}
 - **Multi-volume sets** are included whole where Gutenberg has every volume, and flagged in `note` where it does not.
 

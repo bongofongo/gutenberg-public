@@ -181,7 +181,7 @@ fn build(cx: &Ctx, kind: Kind, name: &str) -> Result<Value> {
         }
         members.push((format!("{top}/{}/{}", b.author_folder(), b.file_name()), data));
         let vol = b.volume.map(|v| format!(", vol. {v}")).unwrap_or_default();
-        lines.push(format!("{:>3}. {}: {}{} ({})", n + 1, b.author, b.title, vol, b.year));
+        lines.push(format!("{:>3}. {}: {}{} ({})", n + 1, b.author, b.title, vol, b.when()));
         if let Some(note) = c.note(b.id) { lines.push(format!("     {note}")); }
         entry.insert("file".into(), json!(format!("{}/{}", b.author_folder(), b.file_name())));
         manifest.push(Value::Object(entry));

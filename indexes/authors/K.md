@@ -2,11 +2,23 @@
 
 ★ marks the core canon (tier 1). Years are first publication.
 
+## Kabir (-1518)
+
+- [Songs of Kabir](../../books/K/Kabir/Songs%20of%20Kabir.epub) (1500) ★
+
 ## Kames, Henry Home, Lord (1696–1782)
 
 - [Elements of Criticism, vol. 1](../../books/K/Kames%2C%20Henry%20Home%2C%20Lord/Elements%20of%20Criticism%20-%20Vol%201.epub) (1762)
 - [Elements of Criticism, vol. 2](../../books/K/Kames%2C%20Henry%20Home%2C%20Lord/Elements%20of%20Criticism%20-%20Vol%202.epub) (1762)
 - [Elements of Criticism, vol. 3](../../books/K/Kames%2C%20Henry%20Home%2C%20Lord/Elements%20of%20Criticism%20-%20Vol%203.epub) (1762)
+
+## Kant, Immanuel (1724–1804)
+
+- [The Critique of Pure Reason](../../books/K/Kant%2C%20Immanuel/The%20Critique%20of%20Pure%20Reason.epub) (1781) ★
+- [Fundamental Principles of the Metaphysic of Morals](../../books/K/Kant%2C%20Immanuel/Fundamental%20Principles%20of%20the%20Metaphysic%20of%20Morals.epub) (1785) ★
+- [The Critique of Practical Reason](../../books/K/Kant%2C%20Immanuel/The%20Critique%20of%20Practical%20Reason.epub) (1788) ★
+- [The Critique of Judgement](../../books/K/Kant%2C%20Immanuel/The%20Critique%20of%20Judgement.epub) (1790) ★
+- [The Metaphysical Elements of Ethics](../../books/K/Kant%2C%20Immanuel/The%20Metaphysical%20Elements%20of%20Ethics.epub) (1797)
 
 ## Kavanagh, Julia (1824–1877)
 
@@ -20,7 +32,6 @@
 
 - [Poems (1817)](../../books/K/Keats%2C%20John/Poems%20%281817%29.epub) (1817) ★
 - [Endymion](../../books/K/Keats%2C%20John/Endymion.epub) (1818) ★
-- [Lamia, Isabella, The Eve of St. Agnes, and Other Poems](../../books/K/Keats%2C%20John/Lamia%2C%20Isabella%2C%20The%20Eve%20of%20St.%20Agnes%2C%20and%20Other%20Poems.epub) (1820) ★ — the 1820 volume, with the odes and Hyperion; annotated by M. Robertson
 - [Letters to Fanny Brawne](../../books/K/Keats%2C%20John/Letters%20to%20Fanny%20Brawne.epub) (1878) — ed. H. Buxton Forman
 - [Letters to His Family and Friends](../../books/K/Keats%2C%20John/Letters%20to%20His%20Family%20and%20Friends.epub) (1891) ★ — ed. Sidney Colvin
 
@@ -36,6 +47,10 @@
 ## Keightley, Thomas (1789–1872)
 
 - [The Fairy Mythology](../../books/K/Keightley%2C%20Thomas/The%20Fairy%20Mythology.epub) (1828)
+
+## Keller, Gottfried (1819–1890)
+
+- [Seldwyla Folks: Three Singular Tales](../../books/K/Keller%2C%20Gottfried/Seldwyla%20Folks%20-%20Three%20Singular%20Tales.epub) (1856) ★
 
 ## Kemble, Fanny (1809–1893)
 
@@ -74,7 +89,11 @@
 
 - [The Open Secret of Ireland](../../books/K/Kettle%2C%20Tom/The%20Open%20Secret%20of%20Ireland.epub) (1912)
 - [Poems and Parodies](../../books/K/Kettle%2C%20Tom/Poems%20and%20Parodies.epub) (1916)
-- [The Ways of War](../../books/K/Kettle%2C%20Tom/The%20Ways%20of%20War.epub) (1917)
+
+## Key, Ellen (1849–1926)
+
+- [The Century of the Child](../../books/K/Key%2C%20Ellen/The%20Century%20of%20the%20Child.epub) (1900)
+- [Love and Marriage](../../books/K/Key%2C%20Ellen/Love%20and%20Marriage.epub) (1903)
 
 ## Keynes, John Maynard (1883–1946)
 
@@ -83,9 +102,11 @@
 - [A Revision of the Treaty](../../books/K/Keynes%2C%20John%20Maynard/A%20Revision%20of%20the%20Treaty.epub) (1922)
 - [A Tract on Monetary Reform](../../books/K/Keynes%2C%20John%20Maynard/A%20Tract%20on%20Monetary%20Reform.epub) (1923) — "In the long run we are all dead"
 
-## Killigrew, Anne (1660–1685)
+## Kielland, Alexander (1849–1906)
 
-- [Poems](../../books/K/Killigrew%2C%20Anne/Poems.epub) (1686) — includes Dryden's ode to her memory
+- [Tales of Two Countries](../../books/K/Kielland%2C%20Alexander/Tales%20of%20Two%20Countries.epub) (1879)
+- [Norse Tales and Sketches](../../books/K/Kielland%2C%20Alexander/Norse%20Tales%20and%20Sketches.epub) (1880)
+- [Elsie: A Christmas Story](../../books/K/Kielland%2C%20Alexander/Elsie%20-%20A%20Christmas%20Story.epub) (1881)
 
 ## Kilmer, Joyce (1886–1918)
 
@@ -155,13 +176,11 @@
 ## Kingsley, Mary (1862–1900)
 
 - [Travels in West Africa](../../books/K/Kingsley%2C%20Mary/Travels%20in%20West%20Africa.epub) (1897) ★
-- [West African Studies](../../books/K/Kingsley%2C%20Mary/West%20African%20Studies.epub) (1899)
 
 ## Kingston, W. H. G. (1814–1880)
 
 - [Peter the Whaler](../../books/K/Kingston%2C%20W.%20H.%20G/Peter%20the%20Whaler.epub) (1851)
 - [From Powder Monkey to Admiral](../../books/K/Kingston%2C%20W.%20H.%20G/From%20Powder%20Monkey%20to%20Admiral.epub) (1870)
-- [The Three Midshipmen](../../books/K/Kingston%2C%20W.%20H.%20G/The%20Three%20Midshipmen.epub) (1873)
 
 ## Kipling, Rudyard (1865–1936)
 
@@ -221,6 +240,10 @@
 
 - [The Cook's Oracle](../../books/K/Kitchiner%2C%20William/The%20Cook%27s%20Oracle.epub) (1817)
 
+## Klinger, Friedrich Maximilian (1752–1831)
+
+- [Faustus: His Life, Death, and Doom](../../books/K/Klinger%2C%20Friedrich%20Maximilian/Faustus%20-%20His%20Life%2C%20Death%2C%20and%20Doom.epub) (1791)
+
 ## Knight, E. F. (1852–1925)
 
 - [The Cruise of the Alerte](../../books/K/Knight%2C%20E.%20F/The%20Cruise%20of%20the%20Alerte.epub) (1890)
@@ -228,7 +251,26 @@
 ## Knox, John (-1572)
 
 - [The First Blast of the Trumpet Against the Monstrous Regiment of Women](../../books/K/Knox%2C%20John/The%20First%20Blast%20of%20the%20Trumpet%20Against%20the%20Monstrous%20Regiment%20of%20Women.epub) (1558)
-- [The History of the Reformation in Scotland](../../books/K/Knox%2C%20John/The%20History%20of%20the%20Reformation%20in%20Scotland.epub) (1586) — modernised by Cuthbert Lennox
+
+## Korolenko, Vladimir (1853–1921)
+
+- [Makar's Dream and Other Stories](../../books/K/Korolenko%2C%20Vladimir/Makar%27s%20Dream%20and%20Other%20Stories.epub) (1885)
+- [The Blind Musician](../../books/K/Korolenko%2C%20Vladimir/The%20Blind%20Musician.epub) (1886)
+
+## Kotzebue, August von (1761–1819)
+
+- [The Stranger](../../books/K/Kotzebue%2C%20August%20von/The%20Stranger.epub) (1789)
+
+## Krafft-Ebing, Richard von (1840–1902)
+
+- [Psychopathia Sexualis](../../books/K/Krafft-Ebing%2C%20Richard%20von/Psychopathia%20Sexualis.epub) (1886)
+
+## Kropotkin, Peter (1842–1921)
+
+- [Fields, Factories and Workshops](../../books/K/Kropotkin%2C%20Peter/Fields%2C%20Factories%20and%20Workshops.epub) (1899) — Written in English.
+- [Memoirs of a Revolutionist](../../books/K/Kropotkin%2C%20Peter/Memoirs%20of%20a%20Revolutionist.epub) (1899) ★ — Written in English.
+- [Mutual Aid: A Factor of Evolution](../../books/K/Kropotkin%2C%20Peter/Mutual%20Aid%20-%20A%20Factor%20of%20Evolution.epub) (1902) ★ — Written in English.
+- [Russian Literature: Ideals and Realities](../../books/K/Kropotkin%2C%20Peter/Russian%20Literature%20-%20Ideals%20and%20Realities.epub) (1905) — Lectures written in English.
 
 ## Kyd, Thomas (1558–1594)
 

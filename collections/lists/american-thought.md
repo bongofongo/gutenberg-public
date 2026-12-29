@@ -1,20 +1,18 @@
 # American thought
 
-Essays, philosophy, social criticism and political argument that shaped how Americans think, from Edwards to Dewey and Mencken. (4 of the 35 titles on the full list are not in this edition.)
+Essays, philosophy, social criticism and political argument that shaped how Americans think, from Edwards to Dewey and Mencken. (7 of the 35 titles on the full list are not in this edition.)
 
-31 books, 21 MB. Fetch just these with `./library get american-thought`.
+28 books, 14 MB. Fetch just these with `./library get american-thought`.
 
 - Jonathan Edwards — [Selected Sermons](../../books/E/Edwards%2C%20Jonathan/Selected%20Sermons.epub) (1741) — Includes 'Sinners in the Hands of an Angry God' and the gentler 'A Divine and Supernatural Light'.
 - Thomas Paine — [Common Sense](../../books/P/Paine%2C%20Thomas/Common%20Sense.epub) (1776) — The short pamphlet that turned a tax dispute into a case for independence.
 - Thomas Jefferson — [The Declaration of Independence](../../books/J/Jefferson%2C%20Thomas/The%20Declaration%20of%20Independence.epub) (1776) — The founding statement, a few minutes' reading.
 - Thomas Jefferson — [The Writings of Thomas Jefferson, vol. 8](../../books/J/Jefferson%2C%20Thomas/The%20Writings%20of%20Thomas%20Jefferson%20-%20Vol%208.epub) (1854) — Read 'Notes on the State of Virginia' here: Jefferson on nature, law, religion and, disturbingly, race. Skip the rest.
 - Alexander Hamilton — [The Federalist Papers](../../books/H/Hamilton%2C%20Alexander/The%20Federalist%20Papers.epub) (1788) — Hamilton, Madison and Jay argue for the Constitution. Start with numbers 10, 51 and 78.
-- Benjamin Franklin — [The Autobiography of Benjamin Franklin](../../books/F/Franklin%2C%20Benjamin/The%20Autobiography%20of%20Benjamin%20Franklin.epub) (1791) — A candle-maker's son explains how he made himself; the original American success story, and a funny one.
 - Ralph Waldo Emerson — [Essays: First Series](../../books/E/Emerson%2C%20Ralph%20Waldo/Essays%20-%20First%20Series.epub) (1841) — Includes 'Self-Reliance', 'Circles' and 'The Over-Soul': the place to begin with Emerson.
 - Margaret Fuller — [Woman in the Nineteenth Century](../../books/F/Fuller%2C%20Margaret/Woman%20in%20the%20Nineteenth%20Century.epub) (1845) — A pioneering American feminist book: digressive and learned, and still sharp about marriage and work.
 - Ralph Waldo Emerson — [Nature, Addresses, and Lectures](../../books/E/Emerson%2C%20Ralph%20Waldo/Nature%2C%20Addresses%2C%20and%20Lectures.epub) (1849) — Holds 'Nature', 'The American Scholar' and the Divinity School Address, where Transcendentalism starts.
 - Henry David Thoreau — [Walden, and On the Duty of Civil Disobedience](../../books/T/Thoreau%2C%20Henry%20David/Walden%2C%20and%20On%20the%20Duty%20of%20Civil%20Disobedience.epub) (1854) — Two years in a cabin by a pond, thinking about how to live; this edition adds 'Civil Disobedience'.
-- Abraham Lincoln — [Speeches and Letters](../../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) — A one-volume selection that includes the Gettysburg Address, the Second Inaugural and many letters.
 - Henry George — [Progress and Poverty](../../books/G/George%2C%20Henry/Progress%20and%20Poverty.epub) (1879) — Why does poverty persist as wealth grows? George's answer was a tax on land, and huge numbers read it.
 - Jacob Riis — [How the Other Half Lives](../../books/R/Riis%2C%20Jacob/How%20the%20Other%20Half%20Lives.epub) (1890) — The reporting and pictures that forced New Yorkers to look at their tenements.
 - Walt Whitman — [Complete Prose Works](../../books/W/Whitman%2C%20Walt/Complete%20Prose%20Works.epub) (1892) — Go to 'Specimen Days' for the war hospitals and 'Democratic Vistas' for his hopes and doubts about America.
@@ -30,7 +28,6 @@ Essays, philosophy, social criticism and political argument that shaped how Amer
 - Franz Boas — [The Mind of Primitive Man](../../books/B/Boas%2C%20Franz/The%20Mind%20of%20Primitive%20Man.epub) (1911) — The anthropologist's argument that differences between peoples come from culture and history, not race.
 - Charles A. Beard — [An Economic Interpretation of the Constitution of the United States](../../books/B/Beard%2C%20Charles%20A/An%20Economic%20Interpretation%20of%20the%20Constitution%20of%20the%20United%20States.epub) (1913) — Beard's much-disputed claim that the framers were protecting their own investments.
 - John Dewey — [Democracy and Education](../../books/D/Dewey%2C%20John/Democracy%20and%20Education.epub) (1916) — Dewey's case that schools are where a democracy is made. Heavy going, but the source of much that followed.
-- Randolph Bourne — [History of a Literary Radical and Other Essays](../../books/B/Bourne%2C%20Randolph/History%20of%20a%20Literary%20Radical%20and%20Other%20Essays.epub) (1920) — Bourne's essays, including 'Trans-National America', an early argument for a many-cultured country.
 - George Santayana — [Character and Opinion in the United States](../../books/S/Santayana%2C%20George/Character%20and%20Opinion%20in%20the%20United%20States.epub) (1920) — A Spanish-born philosopher looks back at Harvard, William James and American optimism with cool affection.
 - Frederick Jackson Turner — [The Frontier in American History](../../books/T/Turner%2C%20Frederick%20Jackson/The%20Frontier%20in%20American%20History.epub) (1920) — Includes the famous 1893 paper arguing that the frontier made Americans what they are.
 - Charles S. Peirce — [Chance, Love, and Logic](../../books/P/Peirce%2C%20Charles%20S/Chance%2C%20Love%2C%20and%20Logic.epub) (1923) — Peirce's most readable papers, including 'How to Make Our Ideas Clear', where pragmatism begins.

@@ -22,6 +22,10 @@
 - [Bellarion the Fortunate](../../books/S/Sabatini%2C%20Rafael/Bellarion%20the%20Fortunate.epub) (1926)
 - [The Hounds of God](../../books/S/Sabatini%2C%20Rafael/The%20Hounds%20of%20God.epub) (1928)
 
+## Said, Omar ibn (-1863)
+
+- [The Life of Omar ibn Said](../../books/S/Said%2C%20Omar%20ibn/The%20Life%20of%20Omar%20ibn%20Said.epub) (1831)
+
 ## Saintsbury, George (1845–1933)
 
 - [A Short History of French Literature](../../books/S/Saintsbury%2C%20George/A%20Short%20History%20of%20French%20Literature.epub) (1882)
@@ -45,7 +49,6 @@
 - [The Westminster Alice](../../books/S/Saki/The%20Westminster%20Alice.epub) (1902) — illustrated by F. Carruthers Gould
 - [Reginald](../../books/S/Saki/Reginald.epub) (1904)
 - [Reginald in Russia, and Other Sketches](../../books/S/Saki/Reginald%20in%20Russia%2C%20and%20Other%20Sketches.epub) (1910)
-- [The Chronicles of Clovis](../../books/S/Saki/The%20Chronicles%20of%20Clovis.epub) (1911) ★ — includes Tobermory and Sredni Vashtar
 - [The Unbearable Bassington](../../books/S/Saki/The%20Unbearable%20Bassington.epub) (1912)
 - [When William Came](../../books/S/Saki/When%20William%20Came.epub) (1913)
 - [Beasts and Super-Beasts](../../books/S/Saki/Beasts%20and%20Super-Beasts.epub) (1914) ★ — includes The Open Window
@@ -58,6 +61,10 @@
 - [The Strange Adventures of Captain Dangerous, vol. 2](../../books/S/Sala%2C%20George%20Augustus/The%20Strange%20Adventures%20of%20Captain%20Dangerous%20-%20Vol%202.epub) (1863)
 - [The Strange Adventures of Captain Dangerous, vol. 3](../../books/S/Sala%2C%20George%20Augustus/The%20Strange%20Adventures%20of%20Captain%20Dangerous%20-%20Vol%203.epub) (1863)
 
+## Sallust (-86--34)
+
+- [Conspiracy of Catiline and the Jugurthine War](../../books/S/Sallust/Conspiracy%20of%20Catiline%20and%20the%20Jugurthine%20War.epub) (41 BC)
+
 ## Saltus, Edgar (1855–1921)
 
 - [The Philosophy of Disenchantment](../../books/S/Saltus%2C%20Edgar/The%20Philosophy%20of%20Disenchantment.epub) (1885)
@@ -67,6 +74,20 @@
 ## Sancho, Ignatius (1729–1780)
 
 - [Letters of the Late Ignatius Sancho, an African](../../books/S/Sancho%2C%20Ignatius/Letters%20of%20the%20Late%20Ignatius%20Sancho%2C%20an%20African.epub) (1782)
+
+## Sand, George (1804–1876)
+
+- [Indiana](../../books/S/Sand%2C%20George/Indiana.epub) (1832)
+- [The Countess of Rudolstadt](../../books/S/Sand%2C%20George/The%20Countess%20of%20Rudolstadt.epub) (1843) — The sequel to Consuelo, which PG lacks in English.
+- [The Sin of Monsieur Antoine, vol. 1](../../books/S/Sand%2C%20George/The%20Sin%20of%20Monsieur%20Antoine%20-%20Vol%201.epub) (1845)
+- [The Sin of Monsieur Antoine, vol. 2](../../books/S/Sand%2C%20George/The%20Sin%20of%20Monsieur%20Antoine%20-%20Vol%202.epub) (1845)
+- [The Devil's Pool](../../books/S/Sand%2C%20George/The%20Devil%27s%20Pool.epub) (1846)
+- [The Piccinino, vol. 1](../../books/S/Sand%2C%20George/The%20Piccinino%20-%20Vol%201.epub) (1847)
+- [The Piccinino, vol. 2](../../books/S/Sand%2C%20George/The%20Piccinino%20-%20Vol%202.epub) (1847)
+- [Les Beaux Messieurs de Bois-Doré, vol. 1](../../books/S/Sand%2C%20George/Les%20Beaux%20Messieurs%20de%20Bois-Dore%20-%20Vol%201.epub) (1858)
+- [Les Beaux Messieurs de Bois-Doré, vol. 2](../../books/S/Sand%2C%20George/Les%20Beaux%20Messieurs%20de%20Bois-Dore%20-%20Vol%202.epub) (1858)
+- [The Marquis de Villemer](../../books/S/Sand%2C%20George/The%20Marquis%20de%20Villemer.epub) (1860)
+- [Antonia](../../books/S/Sand%2C%20George/Antonia.epub) (1863)
 
 ## Sangster, Charles (1822–1893)
 
@@ -104,12 +125,49 @@
 
 - [Beautiful Joe](../../books/S/Saunders%2C%20Marshall/Beautiful%20Joe.epub) (1893)
 
+## Scheffel, Joseph Victor von (1826–1886)
+
+- [The Trumpeter of Säkkingen](../../books/S/Scheffel%2C%20Joseph%20Victor%20von/The%20Trumpeter%20of%20Sakkingen.epub) (1854)
+- [Ekkehard, vol. 1](../../books/S/Scheffel%2C%20Joseph%20Victor%20von/Ekkehard%20-%20Vol%201.epub) (1855)
+- [Ekkehard, vol. 2](../../books/S/Scheffel%2C%20Joseph%20Victor%20von/Ekkehard%20-%20Vol%202.epub) (1855)
+
+## Schiller, Friedrich (1759–1805)
+
+- [Don Carlos](../../books/S/Schiller%2C%20Friedrich/Don%20Carlos.epub) (1787) ★
+- [History of the Revolt of the Netherlands](../../books/S/Schiller%2C%20Friedrich/History%20of%20the%20Revolt%20of%20the%20Netherlands.epub) (1788)
+- [The History of the Thirty Years' War](../../books/S/Schiller%2C%20Friedrich/The%20History%20of%20the%20Thirty%20Years%27%20War.epub) (1791)
+- [The Death of Wallenstein](../../books/S/Schiller%2C%20Friedrich/The%20Death%20of%20Wallenstein.epub) (1799) ★
+- [The Piccolomini](../../books/S/Schiller%2C%20Friedrich/The%20Piccolomini.epub) (1799) ★
+- [Mary Stuart](../../books/S/Schiller%2C%20Friedrich/Mary%20Stuart.epub) (1800) ★
+- [The Maid of Orleans](../../books/S/Schiller%2C%20Friedrich/The%20Maid%20of%20Orleans.epub) (1801) ★
+- [Turandot](../../books/S/Schiller%2C%20Friedrich/Turandot.epub) (1802)
+- [Wilhelm Tell](../../books/S/Schiller%2C%20Friedrich/Wilhelm%20Tell.epub) (1804) ★
+
+## Schlegel, August Wilhelm von (1767–1845)
+
+- [Lectures on Dramatic Art and Literature](../../books/S/Schlegel%2C%20August%20Wilhelm%20von/Lectures%20on%20Dramatic%20Art%20and%20Literature.epub) (1809)
+
+## Schnitzler, Arthur (1862–1931)
+
+- [The Lonely Way; Intermezzo; Countess Mizzie](../../books/S/Schnitzler%2C%20Arthur/The%20Lonely%20Way%3B%20Intermezzo%3B%20Countess%20Mizzie.epub) (1904)
+- [The Road to the Open](../../books/S/Schnitzler%2C%20Arthur/The%20Road%20to%20the%20Open.epub) (1908)
+
 ## Schoolcraft, Henry Rowe (1793–1864)
 
 - [Algic Researches, vol. 1](../../books/S/Schoolcraft%2C%20Henry%20Rowe/Algic%20Researches%20-%20Vol%201.epub) (1839)
 - [Algic Researches, vol. 2](../../books/S/Schoolcraft%2C%20Henry%20Rowe/Algic%20Researches%20-%20Vol%202.epub) (1839)
 - [Personal Memoirs of a Residence of Thirty Years with the Indian Tribes](../../books/S/Schoolcraft%2C%20Henry%20Rowe/Personal%20Memoirs%20of%20a%20Residence%20of%20Thirty%20Years%20with%20the%20Indian%20Tribes.epub) (1851)
 - [The Myth of Hiawatha, and Other Oral Legends](../../books/S/Schoolcraft%2C%20Henry%20Rowe/The%20Myth%20of%20Hiawatha%2C%20and%20Other%20Oral%20Legends.epub) (1856)
+
+## Schopenhauer, Arthur (1788–1860)
+
+- [Essays: Counsels and Maxims](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20Counsels%20and%20Maxims.epub) (1851) ★
+- [Essays: On Human Nature](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20On%20Human%20Nature.epub) (1851)
+- [Essays: Religion, a Dialogue](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20Religion%2C%20a%20Dialogue.epub) (1851)
+- [Essays: Studies in Pessimism](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20Studies%20in%20Pessimism.epub) (1851) ★
+- [Essays: The Art of Controversy](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20The%20Art%20of%20Controversy.epub) (1851)
+- [Essays: The Art of Literature](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20The%20Art%20of%20Literature.epub) (1851)
+- [Essays: The Wisdom of Life](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20The%20Wisdom%20of%20Life.epub) (1851) ★
 
 ## Schreiner, Olive (1855–1920)
 
@@ -195,10 +253,6 @@
 - [Kafir Stories](../../books/S/Scully%2C%20W.%20C/Kafir%20Stories.epub) (1895)
 - [Reminiscences of a South African Pioneer](../../books/S/Scully%2C%20W.%20C/Reminiscences%20of%20a%20South%20African%20Pioneer.epub) (1913)
 
-## Seacole, Mary (1805–1881)
-
-- [Wonderful Adventures of Mrs. Seacole in Many Lands](../../books/S/Seacole%2C%20Mary/Wonderful%20Adventures%20of%20Mrs.%20Seacole%20in%20Many%20Lands.epub) (1857) ★
-
 ## Sedgwick, Anne Douglas (1873–1935)
 
 - [Tante](../../books/S/Sedgwick%2C%20Anne%20Douglas/Tante.epub) (1911)
@@ -216,6 +270,14 @@
 ## Seeger, Alan (1888–1916)
 
 - [Poems](../../books/S/Seeger%2C%20Alan/Poems.epub) (1916) — includes "I Have a Rendezvous with Death"
+
+## Seneca (-65)
+
+- [Minor Dialogues, Together with the Dialogue on Clemency](../../books/S/Seneca/Minor%20Dialogues%2C%20Together%20with%20the%20Dialogue%20on%20Clemency.epub) (50) ★
+- [Apocolocyntosis](../../books/S/Seneca/Apocolocyntosis.epub) (54)
+- [The Tragedies of Seneca](../../books/S/Seneca/The%20Tragedies%20of%20Seneca.epub) (55) — Verse translation of all ten plays.
+- [Morals: Of a Happy Life, Benefits, Anger and Clemency (L'Estrange)](../../books/S/Seneca/Morals%20-%20Of%20a%20Happy%20Life%2C%20Benefits%2C%20Anger%20and%20Clemency%20%28L%27Estrange%29.epub) (60) — Abridged by the translator.
+- [On Benefits](../../books/S/Seneca/On%20Benefits.epub) (60)
 
 ## Serviss, Garrett P. (1851–1929)
 
@@ -360,7 +422,6 @@
 - [Heartbreak House](../../books/S/Shaw%2C%20Bernard/Heartbreak%20House.epub) (1919) ★
 - [Back to Methuselah](../../books/S/Shaw%2C%20Bernard/Back%20to%20Methuselah.epub) (1921) ★
 - [Saint Joan](../../books/S/Shaw%2C%20Bernard/Saint%20Joan.epub) (1923) ★
-- [The Intelligent Woman's Guide to Socialism and Capitalism](../../books/S/Shaw%2C%20Bernard/The%20Intelligent%20Woman%27s%20Guide%20to%20Socialism%20and%20Capitalism.epub) (1928)
 
 ## Sheehan, Patrick Augustine (1852–1913)
 
@@ -396,7 +457,6 @@
 ## Shelley, Percy Bysshe (1792–1822)
 
 - [Adonais](../../books/S/Shelley%2C%20Percy%20Bysshe/Adonais.epub) (1821) — annotated by W. M. Rossetti
-- [Complete Poetical Works](../../books/S/Shelley%2C%20Percy%20Bysshe/Complete%20Poetical%20Works.epub) (1839) ★ — Hutchinson edition, with Mary Shelley's notes; single ebook
 - [A Defence of Poetry and Other Essays](../../books/S/Shelley%2C%20Percy%20Bysshe/A%20Defence%20of%20Poetry%20and%20Other%20Essays.epub) (1840) ★
 - [Prose Works, vol. 1](../../books/S/Shelley%2C%20Percy%20Bysshe/Prose%20Works%20-%20Vol%201.epub) (1888) — Shepherd edition
 - [Prose Works, vol. 2](../../books/S/Shelley%2C%20Percy%20Bysshe/Prose%20Works%20-%20Vol%202.epub) (1888) — Shepherd edition; includes the letters from Italy
@@ -426,9 +486,13 @@
 
 - [Memoirs of General William T. Sherman](../../books/S/Sherman%2C%20William%20T/Memoirs%20of%20General%20William%20T.%20Sherman.epub) (1875) — complete
 
-## Sherwood, Mary Martha (1775–1851)
+## Shestov, Lev (1866–1938)
 
-- [The History of the Fairchild Family](../../books/S/Sherwood%2C%20Mary%20Martha/The%20History%20of%20the%20Fairchild%20Family.epub) (1818) — illustrated by Florence M. Rudland; ed. Mary E. Palgrave
+- [All Things Are Possible](../../books/S/Shestov%2C%20Lev/All%20Things%20Are%20Possible.epub) (1905) — Foreword by D. H. Lawrence.
+
+## Shevchenko, Taras (1814–1861)
+
+- [The Kobzar of the Ukraine: Select Poems (Hunter)](../../books/S/Shevchenko%2C%20Taras/The%20Kobzar%20of%20the%20Ukraine%20-%20Select%20Poems%20%28Hunter%29.epub) (1840)
 
 ## Shiel, M. P. (1865–1947)
 
@@ -441,6 +505,10 @@
 ## Shirley, James (1596–1666)
 
 - [The Lady of Pleasure](../../books/S/Shirley%2C%20James/The%20Lady%20of%20Pleasure.epub) (1635)
+
+## Sholem Aleichem (1859–1916)
+
+- [Jewish Children](../../books/S/Sholem%20Aleichem/Jewish%20Children.epub) (1900)
 
 ## Shorter, Clement K. (1857–1926)
 
@@ -477,6 +545,24 @@
 - [Astrophel and Stella](../../books/S/Sidney%2C%20Philip/Astrophel%20and%20Stella.epub) (1591) ★
 - [The Countess of Pembroke's Arcadia](../../books/S/Sidney%2C%20Philip/The%20Countess%20of%20Pembroke%27s%20Arcadia.epub) (1593) ★ — modernised Routledge edition with the continuations
 - [A Defence of Poesie and Poems](../../books/S/Sidney%2C%20Philip/A%20Defence%20of%20Poesie%20and%20Poems.epub) (1595) ★ — modernised spelling
+
+## Sienkiewicz, Henryk (1846–1916)
+
+- [In Vain](../../books/S/Sienkiewicz%2C%20Henryk/In%20Vain.epub) (1872)
+- [Hania](../../books/S/Sienkiewicz%2C%20Henryk/Hania.epub) (1876)
+- [With Fire and Sword](../../books/S/Sienkiewicz%2C%20Henryk/With%20Fire%20and%20Sword.epub) (1884) ★
+- [The Deluge, vol. 1](../../books/S/Sienkiewicz%2C%20Henryk/The%20Deluge%20-%20Vol%201.epub) (1886) ★
+- [The Deluge, vol. 2](../../books/S/Sienkiewicz%2C%20Henryk/The%20Deluge%20-%20Vol%202.epub) (1886) ★
+- [Pan Michael](../../books/S/Sienkiewicz%2C%20Henryk/Pan%20Michael.epub) (1888) ★
+- [Let Us Follow Him](../../books/S/Sienkiewicz%2C%20Henryk/Let%20Us%20Follow%20Him.epub) (1893)
+- [Children of the Soil](../../books/S/Sienkiewicz%2C%20Henryk/Children%20of%20the%20Soil.epub) (1894)
+- [Lillian Morris and Other Stories](../../books/S/Sienkiewicz%2C%20Henryk/Lillian%20Morris%20and%20Other%20Stories.epub) (1894)
+- [Quo Vadis](../../books/S/Sienkiewicz%2C%20Henryk/Quo%20Vadis.epub) (1896) ★
+- [The Knights of the Cross](../../books/S/Sienkiewicz%2C%20Henryk/The%20Knights%20of%20the%20Cross.epub) (1900)
+- [Life and Death and Other Legends and Stories](../../books/S/Sienkiewicz%2C%20Henryk/Life%20and%20Death%20and%20Other%20Legends%20and%20Stories.epub) (1904)
+- [On the Field of Glory](../../books/S/Sienkiewicz%2C%20Henryk/On%20the%20Field%20of%20Glory.epub) (1906)
+- [Whirlpools](../../books/S/Sienkiewicz%2C%20Henryk/Whirlpools.epub) (1910)
+- [In Desert and Wilderness](../../books/S/Sienkiewicz%2C%20Henryk/In%20Desert%20and%20Wilderness.epub) (1911)
 
 ## Sigourney, Lydia Huntley (1791–1865)
 
@@ -630,12 +716,15 @@
 - [Travels through France and Italy](../../books/S/Smollett%2C%20Tobias/Travels%20through%20France%20and%20Italy.epub) (1766)
 - [Humphry Clinker](../../books/S/Smollett%2C%20Tobias/Humphry%20Clinker.epub) (1771) ★
 
+## Snorri Sturluson (-1241)
+
+- [The Prose Edda](../../books/S/Snorri%20Sturluson/The%20Prose%20Edda.epub) (1220) ★
+
 ## Somerville and Ross
 
 - [An Irish Cousin, vol. 1](../../books/S/Somerville%20and%20Ross/An%20Irish%20Cousin%20-%20Vol%201.epub) (1889) — E. Œ. Somerville and Martin Ross
 - [An Irish Cousin, vol. 2](../../books/S/Somerville%20and%20Ross/An%20Irish%20Cousin%20-%20Vol%202.epub) (1889) — E. Œ. Somerville and Martin Ross
 - [In the Vine Country](../../books/S/Somerville%20and%20Ross/In%20the%20Vine%20Country.epub) (1893) — E. Œ. Somerville and Martin Ross
-- [Through Connemara in a Governess Cart](../../books/S/Somerville%20and%20Ross/Through%20Connemara%20in%20a%20Governess%20Cart.epub) (1893) — E. Œ. Somerville and Martin Ross
 - [The Real Charlotte](../../books/S/Somerville%20and%20Ross/The%20Real%20Charlotte.epub) (1894) ★ — E. Œ. Somerville and Martin Ross
 - [Beggars on Horseback: A Riding Tour in North Wales](../../books/S/Somerville%20and%20Ross/Beggars%20on%20Horseback%20-%20A%20Riding%20Tour%20in%20North%20Wales.epub) (1895) — E. Œ. Somerville and Martin Ross
 - [The Silver Fox](../../books/S/Somerville%20and%20Ross/The%20Silver%20Fox.epub) (1897) — E. Œ. Somerville and Martin Ross
@@ -651,6 +740,11 @@
 
 - [On the Connexion of the Physical Sciences](../../books/S/Somerville%2C%20Mary/On%20the%20Connexion%20of%20the%20Physical%20Sciences.epub) (1834)
 - [Personal Recollections](../../books/S/Somerville%2C%20Mary/Personal%20Recollections.epub) (1873)
+
+## Sophocles (-496--406)
+
+- [The Seven Plays in English Verse (Campbell)](../../books/S/Sophocles/The%20Seven%20Plays%20in%20English%20Verse%20%28Campbell%29.epub) (440 BC) ★ — All seven surviving plays.
+- [Oedipus the King; Oedipus at Colonus; Antigone (Storr)](../../books/S/Sophocles/Oedipus%20the%20King%3B%20Oedipus%20at%20Colonus%3B%20Antigone%20%28Storr%29.epub) (429 BC) ★ — The three Theban plays.
 
 ## Sorabji, Cornelia (1866–1954)
 
@@ -719,16 +813,39 @@
 - [Amoretti, Epithalamion, Complaints, and Other Poems](../../books/S/Spenser%2C%20Edmund/Amoretti%2C%20Epithalamion%2C%20Complaints%2C%20and%20Other%20Poems.epub) (1595) ★ — volume 5 of Child's Poetical Works: also Mother Hubberds Tale, Muiopotmos, Prothalamion, Fowre Hymnes
 - [The Faerie Queene, vol. 2](../../books/S/Spenser%2C%20Edmund/The%20Faerie%20Queene%20-%20Vol%202.epub) (1596) ★ — Books IV-VII; edited by J. C. Smith, original spelling
 
+## Spielhagen, Friedrich (1829–1911)
+
+- [Problematic Characters](../../books/S/Spielhagen%2C%20Friedrich/Problematic%20Characters.epub) (1861)
+- [Hammer and Anvil](../../books/S/Spielhagen%2C%20Friedrich/Hammer%20and%20Anvil.epub) (1869)
+
+## Spinoza, Baruch (1632–1677)
+
+- [Theologico-Political Treatise, vol. 1](../../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%201.epub) (1670) ★
+- [Theologico-Political Treatise, vol. 2](../../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%202.epub) (1670) ★
+- [Theologico-Political Treatise, vol. 3](../../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%203.epub) (1670) ★
+- [Theologico-Political Treatise, vol. 4](../../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%204.epub) (1670) ★
+- [Ethics](../../books/S/Spinoza%2C%20Baruch/Ethics.epub) (1677) ★
+- [On the Improvement of the Understanding](../../books/S/Spinoza%2C%20Baruch/On%20the%20Improvement%20of%20the%20Understanding.epub) (1677)
+
 ## Spofford, Harriet Prescott (1835–1921)
 
 - [A Scarlet Poppy and Other Stories](../../books/S/Spofford%2C%20Harriet%20Prescott/A%20Scarlet%20Poppy%20and%20Other%20Stories.epub) (1894)
 - [Three Heroines of New England Romance](../../books/S/Spofford%2C%20Harriet%20Prescott/Three%20Heroines%20of%20New%20England%20Romance.epub) (1894) — with Louise Imogen Guiney and Alice Brown
+
+## Spyri, Johanna (1827–1901)
+
+- [Rico and Wiseli](../../books/S/Spyri%2C%20Johanna/Rico%20and%20Wiseli.epub) (1878)
+- [Gritli's Children](../../books/S/Spyri%2C%20Johanna/Gritli%27s%20Children.epub) (1883)
 
 ## Stacpoole, H. de Vere (1863–1951)
 
 - [The Blue Lagoon](../../books/S/Stacpoole%2C%20H.%20de%20Vere/The%20Blue%20Lagoon.epub) (1908)
 - [The Garden of God](../../books/S/Stacpoole%2C%20H.%20de%20Vere/The%20Garden%20of%20God.epub) (1923)
 - [The Gates of Morning](../../books/S/Stacpoole%2C%20H.%20de%20Vere/The%20Gates%20of%20Morning.epub) (1925)
+
+## Staël, Madame de (1766–1817)
+
+- [Corinne; or, Italy](../../books/S/Stael%2C%20Madame%20de/Corinne%3B%20or%2C%20Italy.epub) (1807)
 
 ## Stanhope, Hester (1776–1839)
 
@@ -762,11 +879,6 @@
 
 - [Poetical Works](../../books/S/Stedman%2C%20Edmund%20Clarence/Poetical%20Works.epub) (1873)
 
-## Stedman, John Gabriel (1744–1797)
-
-- [Narrative of a Five Years' Expedition against the Revolted Negroes of Surinam, vol. 1](../../books/S/Stedman%2C%20John%20Gabriel/Narrative%20of%20a%20Five%20Years%27%20Expedition%20against%20the%20Revolted%20Negroes%20of%20Surinam%20-%20Vol%201.epub) (1796) — plates by William Blake
-- [Narrative of a Five Years' Expedition against the Revolted Negroes of Surinam, vol. 2](../../books/S/Stedman%2C%20John%20Gabriel/Narrative%20of%20a%20Five%20Years%27%20Expedition%20against%20the%20Revolted%20Negroes%20of%20Surinam%20-%20Vol%202.epub) (1796) — plates by William Blake
-
 ## Steel, Flora Annie (1847–1929)
 
 - [From the Five Rivers](../../books/S/Steel%2C%20Flora%20Annie/From%20the%20Five%20Rivers.epub) (1893)
@@ -799,6 +911,17 @@
 - [Geography and Plays](../../books/S/Stein%2C%20Gertrude/Geography%20and%20Plays.epub) (1922) — portraits, prose and plays
 - [Matisse Picasso and Gertrude Stein](../../books/S/Stein%2C%20Gertrude/Matisse%20Picasso%20and%20Gertrude%20Stein.epub) (1933) — with two shorter stories
 
+## Steiner, Rudolf (1861–1925)
+
+- [The Way of Initiation](../../books/S/Steiner%2C%20Rudolf/The%20Way%20of%20Initiation.epub) (1904)
+
+## Stendhal (1783–1842)
+
+- [The Red and the Black](../../books/S/Stendhal/The%20Red%20and%20the%20Black.epub) (1830) ★
+- [The Charterhouse of Parma (Loyd)](../../books/S/Stendhal/The%20Charterhouse%20of%20Parma%20%28Loyd%29.epub) (1839) ★
+- [The Charterhouse of Parma (Scott Moncrieff), vol. 1](../../books/S/Stendhal/The%20Charterhouse%20of%20Parma%20%28Scott%20Moncrieff%29%20-%20Vol%201.epub) (1839) ★
+- [The Charterhouse of Parma (Scott Moncrieff), vol. 2](../../books/S/Stendhal/The%20Charterhouse%20of%20Parma%20%28Scott%20Moncrieff%29%20-%20Vol%202.epub) (1839) ★
+
 ## Stephen, Leslie (1832–1904)
 
 - [Hours in a Library, vol. 1](../../books/S/Stephen%2C%20Leslie/Hours%20in%20a%20Library%20-%20Vol%201.epub) (1874)
@@ -820,7 +943,6 @@
 
 ## Stephens, James (1882–1950)
 
-- [The Charwoman's Daughter](../../books/S/Stephens%2C%20James/The%20Charwoman%27s%20Daughter.epub) (1912) — published in the US as Mary, Mary; introduction by Padraic Colum
 - [The Crock of Gold](../../books/S/Stephens%2C%20James/The%20Crock%20of%20Gold.epub) (1912) ★
 - [Here Are Ladies](../../books/S/Stephens%2C%20James/Here%20Are%20Ladies.epub) (1913)
 - [The Demi-Gods](../../books/S/Stephens%2C%20James/The%20Demi-Gods.epub) (1914)
@@ -869,7 +991,6 @@
 - [Moral Emblems](../../books/S/Stevenson%2C%20Robert%20Louis/Moral%20Emblems.epub) (1882) — With Stevenson's own woodcuts
 - [New Arabian Nights](../../books/S/Stevenson%2C%20Robert%20Louis/New%20Arabian%20Nights.epub) (1882) ★
 - [The Silverado Squatters](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Silverado%20Squatters.epub) (1883)
-- [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) ★ — Illustrated by Milo Winter; unabridged
 - [A Child's Garden of Verses](../../books/S/Stevenson%2C%20Robert%20Louis/A%20Child%27s%20Garden%20of%20Verses.epub) (1885) ★
 - [Prince Otto](../../books/S/Stevenson%2C%20Robert%20Louis/Prince%20Otto.epub) (1885)
 - [The Dynamiter](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Dynamiter.epub) (1885) — With Fanny Van de Grift Stevenson; also called More New Arabian Nights
@@ -1008,16 +1129,33 @@
 - [Moths of the Limberlost](../../books/S/Stratton-Porter%2C%20Gene/Moths%20of%20the%20Limberlost.epub) (1912)
 - [Laddie](../../books/S/Stratton-Porter%2C%20Gene/Laddie.epub) (1913)
 
+## Strauss, David Friedrich (1808–1874)
+
+- [The Life of Jesus Critically Examined](../../books/S/Strauss%2C%20David%20Friedrich/The%20Life%20of%20Jesus%20Critically%20Examined.epub) (1835)
+
 ## Stretton, Hesba (1832–1911)
 
 - [Jessica's First Prayer](../../books/S/Stretton%2C%20Hesba/Jessica%27s%20First%20Prayer.epub) (1867) — with its sequel Jessica's Mother
 - [Little Meg's Children](../../books/S/Stretton%2C%20Hesba/Little%20Meg%27s%20Children.epub) (1868)
 
+## Strindberg, August (1849–1912)
+
+- [Master Olof](../../books/S/Strindberg%2C%20August/Master%20Olof.epub) (1872)
+- [Lucky Pehr](../../books/S/Strindberg%2C%20August/Lucky%20Pehr.epub) (1882)
+- [The Growth of a Soul](../../books/S/Strindberg%2C%20August/The%20Growth%20of%20a%20Soul.epub) (1886)
+- [The Son of a Servant](../../books/S/Strindberg%2C%20August/The%20Son%20of%20a%20Servant.epub) (1886) ★
+- [Plays, Second Series](../../books/S/Strindberg%2C%20August/Plays%2C%20Second%20Series.epub) (1888) ★ — There Are Crimes and Crimes, Miss Julia, The Stronger, Creditors, Pariah.
+- [The German Lieutenant, and Other Stories](../../books/S/Strindberg%2C%20August/The%20German%20Lieutenant%2C%20and%20Other%20Stories.epub) (1890)
+- [The Inferno](../../books/S/Strindberg%2C%20August/The%20Inferno.epub) (1897) ★
+- [Plays, First Series](../../books/S/Strindberg%2C%20August/Plays%2C%20First%20Series.epub) (1901) ★ — The Dream Play, The Link, The Dance of Death.
+- [Historical Miniatures](../../books/S/Strindberg%2C%20August/Historical%20Miniatures.epub) (1905)
+- [Plays, Fourth Series](../../books/S/Strindberg%2C%20August/Plays%2C%20Fourth%20Series.epub) (1907) ★ — The Bridal Crown, The Spook Sonata, The First Warning, Gustavus Vasa.
+- [Plays, Third Series](../../books/S/Strindberg%2C%20August/Plays%2C%20Third%20Series.epub) (1907) — Swanwhite, Simoom, Debit and Credit, Advent, The Thunderstorm, After the Fire.
+- [Zones of the Spirit (A Blue Book)](../../books/S/Strindberg%2C%20August/Zones%20of%20the%20Spirit%20%28A%20Blue%20Book%29.epub) (1907)
+
 ## Stringer, Arthur (1874–1950)
 
 - [The Prairie Wife](../../books/S/Stringer%2C%20Arthur/The%20Prairie%20Wife.epub) (1915)
-- [The Prairie Mother](../../books/S/Stringer%2C%20Arthur/The%20Prairie%20Mother.epub) (1920)
-- [The Prairie Child](../../books/S/Stringer%2C%20Arthur/The%20Prairie%20Child.epub) (1922)
 
 ## Strunk, William (1869–1946)
 
@@ -1031,10 +1169,6 @@
 
 - [Explorations in Australia](../../books/S/Stuart%2C%20John%20McDouall/Explorations%20in%20Australia.epub) (1864)
 
-## Stuart, Ruth McEnery (1856–1917)
-
-- [Sonny: A Christmas Guest](../../books/S/Stuart%2C%20Ruth%20McEnery/Sonny%20-%20A%20Christmas%20Guest.epub) (1896)
-
 ## Stukeley, William (1687–1765)
 
 - [Stonehenge, a Temple Restor'd to the British Druids](../../books/S/Stukeley%2C%20William/Stonehenge%2C%20a%20Temple%20Restor%27d%20to%20the%20British%20Druids.epub) (1740)
@@ -1045,6 +1179,10 @@
 - [Tim](../../books/S/Sturgis%2C%20Howard%20Overing/Tim.epub) (1891)
 - [Belchamber](../../books/S/Sturgis%2C%20Howard%20Overing/Belchamber.epub) (1904)
 
+## Sturla Þórðarson (1214–1284)
+
+- [The Norwegian Account of Haco's Expedition against Scotland](../../books/S/Sturla%20Thordarson/The%20Norwegian%20Account%20of%20Haco%27s%20Expedition%20against%20Scotland.epub) (1265)
+
 ## Sturt, Charles (1795–1869)
 
 - [Two Expeditions into the Interior of Southern Australia](../../books/S/Sturt%2C%20Charles/Two%20Expeditions%20into%20the%20Interior%20of%20Southern%20Australia.epub) (1833) — both volumes complete
@@ -1054,6 +1192,36 @@
 
 - [Memoirs of a Surrey Labourer](../../books/S/Sturt%2C%20George/Memoirs%20of%20a%20Surrey%20Labourer.epub) (1907)
 - [Change in the Village](../../books/S/Sturt%2C%20George/Change%20in%20the%20Village.epub) (1912) ★ — published as "George Bourne"
+
+## Sudermann, Hermann (1857–1928)
+
+- [Regina; or, The Sins of the Fathers](../../books/S/Sudermann%2C%20Hermann/Regina%3B%20or%2C%20The%20Sins%20of%20the%20Fathers.epub) (1889)
+- [Iolanthe's Wedding](../../books/S/Sudermann%2C%20Hermann/Iolanthe%27s%20Wedding.epub) (1892)
+- [The Undying Past](../../books/S/Sudermann%2C%20Hermann/The%20Undying%20Past.epub) (1894)
+- [Morituri: Three One-Act Plays](../../books/S/Sudermann%2C%20Hermann/Morituri%20-%20Three%20One-Act%20Plays.epub) (1896)
+- [John the Baptist](../../books/S/Sudermann%2C%20Hermann/John%20the%20Baptist.epub) (1898)
+- [The Joy of Living](../../books/S/Sudermann%2C%20Hermann/The%20Joy%20of%20Living.epub) (1902)
+- [The Song of Songs](../../books/S/Sudermann%2C%20Hermann/The%20Song%20of%20Songs.epub) (1908)
+- [The Indian Lily and Other Stories](../../books/S/Sudermann%2C%20Hermann/The%20Indian%20Lily%20and%20Other%20Stories.epub) (1911)
+
+## Sue, Eugène (1804–1857)
+
+- [The Gold Sickle](../../books/S/Sue%2C%20Eugene/The%20Gold%20Sickle.epub) (1849) — The Mysteries of the People 1.
+- [The Branding Needle](../../books/S/Sue%2C%20Eugene/The%20Branding%20Needle.epub) (1850) — The Mysteries of the People 7.
+- [The Casque's Lark](../../books/S/Sue%2C%20Eugene/The%20Casque%27s%20Lark.epub) (1850) — The Mysteries of the People 5.
+- [The Poniard's Hilt](../../books/S/Sue%2C%20Eugene/The%20Poniard%27s%20Hilt.epub) (1850) — The Mysteries of the People 6.
+- [The Silver Cross; or, The Carpenter of Nazareth](../../books/S/Sue%2C%20Eugene/The%20Silver%20Cross%3B%20or%2C%20The%20Carpenter%20of%20Nazareth.epub) (1850) — The Mysteries of the People 4.
+- [The Abbatial Crosier](../../books/S/Sue%2C%20Eugene/The%20Abbatial%20Crosier.epub) (1851) — The Mysteries of the People 8.
+- [The Carlovingian Coins](../../books/S/Sue%2C%20Eugene/The%20Carlovingian%20Coins.epub) (1851) — The Mysteries of the People 9.
+- [The Iron Arrow Head](../../books/S/Sue%2C%20Eugene/The%20Iron%20Arrow%20Head.epub) (1851) — The Mysteries of the People 10.
+- [The Infant's Skull](../../books/S/Sue%2C%20Eugene/The%20Infant%27s%20Skull.epub) (1852) — The Mysteries of the People 11.
+- [The Pilgrim's Shell](../../books/S/Sue%2C%20Eugene/The%20Pilgrim%27s%20Shell.epub) (1852) — The Mysteries of the People 12.
+- [The Iron Pincers](../../books/S/Sue%2C%20Eugene/The%20Iron%20Pincers.epub) (1853) — The Mysteries of the People 13.
+- [The Iron Trevet](../../books/S/Sue%2C%20Eugene/The%20Iron%20Trevet.epub) (1853) — The Mysteries of the People 14.
+- [The Executioner's Knife; or, Joan of Arc](../../books/S/Sue%2C%20Eugene/The%20Executioner%27s%20Knife%3B%20or%2C%20Joan%20of%20Arc.epub) (1854) — The Mysteries of the People 15.
+- [The Blacksmith's Hammer](../../books/S/Sue%2C%20Eugene/The%20Blacksmith%27s%20Hammer.epub) (1855) — The Mysteries of the People 17.
+- [The Pocket Bible](../../books/S/Sue%2C%20Eugene/The%20Pocket%20Bible.epub) (1855) — The Mysteries of the People 16.
+- [The Galley Slave's Ring](../../books/S/Sue%2C%20Eugene/The%20Galley%20Slave%27s%20Ring.epub) (1856) — The Mysteries of the People 19.
 
 ## Sui Sin Far (1865–1914)
 
@@ -1067,7 +1235,6 @@
 
 - [What Social Classes Owe to Each Other](../../books/S/Sumner%2C%20William%20Graham/What%20Social%20Classes%20Owe%20to%20Each%20Other.epub) (1883)
 - [Folkways](../../books/S/Sumner%2C%20William%20Graham/Folkways.epub) (1906) ★
-- [The Forgotten Man and Other Essays](../../books/S/Sumner%2C%20William%20Graham/The%20Forgotten%20Man%20and%20Other%20Essays.epub) (1918)
 
 ## Surtees, R. S. (1805–1864)
 
@@ -1079,6 +1246,11 @@
 
 - [Mollentrave on Women](../../books/S/Sutro%2C%20Alfred/Mollentrave%20on%20Women.epub) (1905)
 - [Five Little Plays](../../books/S/Sutro%2C%20Alfred/Five%20Little%20Plays.epub) (1912)
+
+## Swedenborg, Emanuel (1688–1772)
+
+- [Heaven and Its Wonders and Hell](../../books/S/Swedenborg%2C%20Emanuel/Heaven%20and%20Its%20Wonders%20and%20Hell.epub) (1758) ★
+- [Divine Love and Wisdom](../../books/S/Swedenborg%2C%20Emanuel/Divine%20Love%20and%20Wisdom.epub) (1763)
 
 ## Swift, Jonathan (1667–1745)
 
@@ -1094,8 +1266,6 @@
 - [A Modest Proposal](../../books/S/Swift%2C%20Jonathan/A%20Modest%20Proposal.epub) (1729) ★
 - [Historical and Political Tracts: Irish](../../books/S/Swift%2C%20Jonathan/Historical%20and%20Political%20Tracts%20-%20Irish.epub) (1729) — Prose Works, vol. 7
 - [Polite Conversation](../../books/S/Swift%2C%20Jonathan/Polite%20Conversation.epub) (1738)
-- [The Poems of Jonathan Swift, vol. 1](../../books/S/Swift%2C%20Jonathan/The%20Poems%20of%20Jonathan%20Swift%20-%20Vol%201.epub) (1745) ★
-- [The Poems of Jonathan Swift, vol. 2](../../books/S/Swift%2C%20Jonathan/The%20Poems%20of%20Jonathan%20Swift%20-%20Vol%202.epub) (1745) ★
 - [Historical Writings](../../books/S/Swift%2C%20Jonathan/Historical%20Writings.epub) (1758) — Prose Works, vol. 10; includes The Four Last Years of the Queen
 
 ## Swinburne, Algernon Charles (1837–1909)

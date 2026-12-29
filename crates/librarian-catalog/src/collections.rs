@@ -23,7 +23,7 @@ use std::path::{Path, PathBuf};
 
 /// Groups shown first on the collections page, in this order; other groups follow in the order
 /// they first appear, and `Authors` comes last, sorted by name.
-const LEADING_GROUPS: [&str; 5] = ["Start here", "Periods and movements", "American literature", "Forms", "Genres and themes"];
+const LEADING_GROUPS: [&str; 6] = ["Start here", "Periods and movements", "American literature", "World literature", "Forms", "Genres and themes"];
 const AUTHORS_GROUP: &str = "Authors";
 
 /// The `*.jsonl` files of a folder, in name order.
@@ -134,7 +134,7 @@ pub fn write_collections(out_root: &Path, books: &[Book], collections: &[Collect
                 _ => b.title.clone(),
             };
             let note = if note.is_empty() { String::new() } else { format!(" — {note}") };
-            page.push(format!("- {} — [{title}](../../{}) ({}){note}", b.author, quote(&b.path), b.year));
+            page.push(format!("- {} — [{title}](../../{}) ({}){note}", b.author, quote(&b.path), b.when()));
         }
         let path = lists.join(format!("{}.md", c.slug));
         std::fs::write(&path, page.join("\n") + "\n").with_context(|| format!("writing {}", path.display()))?;

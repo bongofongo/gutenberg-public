@@ -1,6 +1,6 @@
 # Other Anglophone (Canada, Australia, NZ, India, Africa, Caribbean) authors
 
-121 authors, 352 books, in order of each author's earliest book. ★ counts are core-canon titles.
+117 authors, 336 books, in order of each author's earliest book. ★ counts are core-canon titles.
 
 
 ## Restoration & Eighteenth Century (1660–1789)
@@ -11,7 +11,6 @@
 
 ## Romantic Era (1790–1836)
 
-- [Hearne, Samuel](../../books/H/Hearne%2C%20Samuel) (1745–1792) — 1 book
 - [Collins, David](../../books/C/Collins%2C%20David) (1756–1810) — 2 books
 - [Mackenzie, Alexander](../../books/M/Mackenzie%2C%20Alexander) (1764–1820) — 2 books
 - [Flinders, Matthew](../../books/F/Flinders%2C%20Matthew) (1774–1814) — 2 books
@@ -29,7 +28,6 @@
 - [Eyre, Edward John](../../books/E/Eyre%2C%20Edward%20John) (1815–1901) — 1 book
 - [Leichhardt, Ludwig](../../books/L/Leichhardt%2C%20Ludwig) (1813–1848) — 1 book
 - [Philip, Michel Maxwell](../../books/P/Philip%2C%20Michel%20Maxwell) (1829–1888) — 2 books
-- [Seacole, Mary](../../books/S/Seacole%2C%20Mary) (1805–1881) — 1 book, 1 ★
 - [Sangster, Charles](../../books/S/Sangster%2C%20Charles) (1822–1893) — 1 book
 - [Maning, Frederick Edward](../../books/M/Maning%2C%20Frederick%20Edward) (1812–1883) — 1 book, 1 ★
 - [Wills, William John](../../books/W/Wills%2C%20William%20John) (1834–1861) — 1 book
@@ -48,19 +46,19 @@
 - [Day, Lal Behari](../../books/D/Day%2C%20Lal%20Behari) (1826–1894) — 1 book
 - [Schreiner, Olive](../../books/S/Schreiner%2C%20Olive) (1855–1920) — 7 books, 2 ★
 - [Crawford, Isabella Valancy](../../books/C/Crawford%2C%20Isabella%20Valancy) (1850–1887) — 1 book, 1 ★
-- [Hearn, Lafcadio](../../books/H/Hearn%2C%20Lafcadio) (1850–1904) — 22 books, 4 ★
+- [Hearn, Lafcadio](../../books/H/Hearn%2C%20Lafcadio) (1850–1904) — 20 books, 4 ★
 - [Adams, Francis](../../books/A/Adams%2C%20Francis) (1862–1893) — 2 books
 - [Hume, Fergus](../../books/H/Hume%2C%20Fergus) (1859–1932) — 1 book
 - [Kendall, Henry](../../books/K/Kendall%2C%20Henry) (1839–1882) — 1 book, 1 ★
 - [Mair, Charles](../../books/M/Mair%2C%20Charles) (1838–1927) — 1 book
-- [Roberts, Charles G. D.](../../books/R/Roberts%2C%20Charles%20G.%20D) (1860–1943) — 16 books, 1 ★
+- [Roberts, Charles G. D.](../../books/R/Roberts%2C%20Charles%20G.%20D) (1860–1943) — 15 books, 1 ★
 - [Cox, Palmer](../../books/C/Cox%2C%20Palmer) (1840–1924) — 2 books
 - [Favenc, Ernest](../../books/F/Favenc%2C%20Ernest) (1846–1908) — 1 book
 - [Lampman, Archibald](../../books/L/Lampman%2C%20Archibald) (1861–1899) — 3 books, 1 ★
 - [Giles, Ernest](../../books/G/Giles%2C%20Ernest) (1835–1897) — 1 book
 - [Thomas, J. J.](../../books/T/Thomas%2C%20J.%20J) (1840–1889) — 1 book, 1 ★
 - [Martin, Catherine](../../books/M/Martin%2C%20Catherine) (1848–1937) — 1 book
-- [Cambridge, Ada](../../books/C/Cambridge%2C%20Ada) (1844–1926) — 5 books
+- [Cambridge, Ada](../../books/C/Cambridge%2C%20Ada) (1844–1926) — 4 books
 - [Duncan, Sara Jeannette](../../books/D/Duncan%2C%20Sara%20Jeannette) (1861–1922) — 10 books, 1 ★
 - [Parker, Gilbert](../../books/P/Parker%2C%20Gilbert) (1862–1932) — 10 books, 1 ★
 - [Campbell, Wilfred](../../books/C/Campbell%2C%20Wilfred) (-1918) — 2 books
@@ -76,11 +74,9 @@
 - [Scully, W. C.](../../books/S/Scully%2C%20W.%20C) (1855–1943) — 2 books
 - [Lawson, Henry](../../books/L/Lawson%2C%20Henry) (1867–1922) — 8 books, 4 ★
 - [Parker, K. Langloh](../../books/P/Parker%2C%20K.%20Langloh) (1856–1940) — 2 books
-- [Drummond, William Henry](../../books/D/Drummond%2C%20William%20Henry) (1854–1907) — 2 books, 1 ★
+- [Drummond, William Henry](../../books/D/Drummond%2C%20William%20Henry) (1854–1907) — 1 book, 1 ★
 - [FitzPatrick, Percy](../../books/F/FitzPatrick%2C%20Percy) (1862–1931) — 3 books, 1 ★
-- [Glanville, Ernest](../../books/G/Glanville%2C%20Ernest) (1856–1925) — 1 book
 - [Connor, Ralph](../../books/C/Connor%2C%20Ralph) (1860–1937) — 8 books, 2 ★
-- [Dunderdale, George](../../books/D/Dunderdale%2C%20George) (1822–1903) — 1 book
 - [Morris, Edward Ellis](../../books/M/Morris%2C%20Edward%20Ellis) (1843–1901) — 1 book
 - [Reeves, William Pember](../../books/R/Reeves%2C%20William%20Pember) (1857–1932) — 1 book
 - [Seton, Ernest Thompson](../../books/S/Seton%2C%20Ernest%20Thompson) (1860–1946) — 5 books, 1 ★
@@ -115,20 +111,20 @@
 - [Leacock, Stephen](../../books/L/Leacock%2C%20Stephen) (1869–1944) — 12 books, 3 ★
 - [Cowan, James](../../books/C/Cowan%2C%20James) (1870–1943) — 1 book
 - [Gibbon, Perceval](../../books/G/Gibbon%2C%20Perceval) (1879–1926) — 1 book
-- [Mansfield, Katherine](../../books/M/Mansfield%2C%20Katherine) (1888–1923) — 5 books, 2 ★
+- [Mansfield, Katherine](../../books/M/Mansfield%2C%20Katherine) (1888–1923) — 4 books, 2 ★
 - [Stone, Louis](../../books/S/Stone%2C%20Louis) (1871–1935) — 1 book
-- [Tagore, Rabindranath](../../books/T/Tagore%2C%20Rabindranath) (1861–1941) — 19 books, 8 ★
+- [Tagore, Rabindranath](../../books/T/Tagore%2C%20Rabindranath) (1861–1941) — 17 books, 7 ★
 - [Roberts, Theodore Goodridge](../../books/R/Roberts%2C%20Theodore%20Goodridge) (1877–1953) — 1 book
 - [Murphy, Emily](../../books/M/Murphy%2C%20Emily) (1868–1933) — 1 book
 - [de Lisser, H. G.](../../books/D/de%20Lisser%2C%20H.%20G) (1878–1944) — 1 book
-- [Dennis, C. J.](../../books/D/Dennis%2C%20C.%20J) (1876–1938) — 4 books, 1 ★
+- [Dennis, C. J.](../../books/D/Dennis%2C%20C.%20J) (1876–1938) — 3 books, 1 ★
 - [McArthur, Peter](../../books/M/McArthur%2C%20Peter) (1866–1924) — 2 books
 - [Praed, Rosa](../../books/P/Praed%2C%20Rosa) (1851–1935) — 1 book
-- [Stringer, Arthur](../../books/S/Stringer%2C%20Arthur) (1874–1950) — 3 books
+- [Stringer, Arthur](../../books/S/Stringer%2C%20Arthur) (1874–1950) — 1 book
 - [Jacobs, Joseph](../../books/J/Jacobs%2C%20Joseph) (1854–1916) — 1 book
 - [Lajpat Rai, Lala](../../books/L/Lajpat%20Rai%2C%20Lala) (1865–1928) — 1 book
 - [Plaatje, Sol](../../books/P/Plaatje%2C%20Sol) (1876–1932) — 1 book, 1 ★
-- [Mukerji, Dhan Gopal](../../books/M/Mukerji%2C%20Dhan%20Gopal) (1890–1936) — 3 books
+- [Mukerji, Dhan Gopal](../../books/M/Mukerji%2C%20Dhan%20Gopal) (1890–1936) — 2 books
 - [Packard, Frank L.](../../books/P/Packard%2C%20Frank%20L) (1877–1942) — 1 book
 - [Thomson, Edward William](../../books/T/Thomson%2C%20Edward%20William) (1849–1924) — 1 book
 - [McCrae, John](../../books/M/McCrae%2C%20John) (1872–1918) — 1 book, 1 ★

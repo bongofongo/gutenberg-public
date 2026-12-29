@@ -1,10 +1,9 @@
 # British literature: the essentials
 
-About eighty books that give a general reader the best of British writing from Beowulf to 1929, in date order. Irish writers such as Swift, Wilde and Joyce have their own list. (7 of the 85 titles on the full list are not in this edition.)
+About eighty books that give a general reader the best of British writing from Beowulf to 1929, in date order. Irish writers such as Swift, Wilde and Joyce have their own list. (14 of the 85 titles on the full list are not in this edition.)
 
-84 books, 82 MB. Fetch just these with `./library get british-essentials`.
+77 books, 68 MB. Fetch just these with `./library get british-essentials`.
 
-- Pearl Poet — [Sir Gawain and the Green Knight](../../books/P/Pearl%20Poet/Sir%20Gawain%20and%20the%20Green%20Knight.epub) (1390) — A knight's strange New Year bargain with a stranger who survives beheading; Jessie Weston's modern prose version.
 - Geoffrey Chaucer — [The Canterbury Tales and Other Poems](../../books/C/Chaucer%2C%20Geoffrey/The%20Canterbury%20Tales%20and%20Other%20Poems.epub) (1400) — Pilgrims swap stories bawdy, pious and comic; the spelling is lightly modernised and hard words are explained.
 - Thomas Malory — [Le Morte d'Arthur, vol. 1](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%201.epub) (1485) — The source of most later Arthur stories: Lancelot, Guinevere, the Grail and the fall of the Round Table.
 - Thomas Malory — [Le Morte d'Arthur, vol. 2](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%202.epub) (1485) — The source of most later Arthur stories: Lancelot, Guinevere, the Grail and the fall of the Round Table.
@@ -20,7 +19,6 @@ About eighty books that give a general reader the best of British writing from B
 - Ben Jonson — [Volpone](../../books/J/Jonson%2C%20Ben/Volpone.epub) (1606) — A rich Venetian pretends to be dying so that legacy-hunters will shower him with gifts.
 - William Shakespeare — [Sonnets](../../books/S/Shakespeare%2C%20William/Sonnets.epub) (1609) — 154 poems on love, time, jealousy and betrayal, addressed to a young man and a dark-haired woman.
 - William Shakespeare — [The Tempest](../../books/S/Shakespeare%2C%20William/The%20Tempest.epub) (1611) — An exiled magician strands his enemies on his island; a late play about power and letting it go.
-- John Donne — [Poems, vol. 1](../../books/D/Donne%2C%20John/Poems%20-%20Vol%201.epub) (1633) — Love poems and holy sonnets that argue, joke and plead; original spelling, with The Flea and Death be not proud.
 - John Milton — [Paradise Lost](../../books/M/Milton%2C%20John/Paradise%20Lost.epub) (1667) — Satan's rebellion and the fall of Adam and Eve, told in blank verse.
 - John Bunyan — [The Pilgrim's Progress](../../books/B/Bunyan%2C%20John/The%20Pilgrim%27s%20Progress.epub) (1678) — A man walks from the City of Destruction to the Celestial City; plain, vivid allegory by a jailed preacher.
 - Alexander Pope — [The Rape of the Lock, and Other Poems](../../books/P/Pope%2C%20Alexander/The%20Rape%20of%20the%20Lock%2C%20and%20Other%20Poems.epub) (1714) — A stolen lock of hair becomes a mock-epic; with other poems in Pope's couplets.
@@ -43,10 +41,8 @@ About eighty books that give a general reader the best of British writing from B
 - Mary Shelley — [Frankenstein (1818 text)](../../books/S/Shelley%2C%20Mary/Frankenstein%20%281818%20text%29.epub) (1818) — A young scientist abandons what he has made; the original 1818 text.
 - Lord Byron — [Don Juan](../../books/B/Byron%2C%20Lord/Don%20Juan.epub) (1819) — A long, funny, digressive poem about a young man whom women keep seducing.
 - Walter Scott — [Ivanhoe](../../books/S/Scott%2C%20Walter/Ivanhoe.epub) (1820) — Knights, outlaws and a persecuted Jewish heroine in the England of Richard I.
-- John Keats — [Lamia, Isabella, The Eve of St. Agnes, and Other Poems](../../books/K/Keats%2C%20John/Lamia%2C%20Isabella%2C%20The%20Eve%20of%20St.%20Agnes%2C%20and%20Other%20Poems.epub) (1820) — The 1820 volume: the great odes, The Eve of St Agnes and Hyperion.
 - Thomas De Quincey — [Confessions of an English Opium-Eater](../../books/D/De%20Quincey%2C%20Thomas/Confessions%20of%20an%20English%20Opium-Eater.epub) (1821) — A runaway schoolboy's account of London poverty, opium pleasures and opium nightmares.
 - James Hogg — [The Private Memoirs and Confessions of a Justified Sinner](../../books/H/Hogg%2C%20James/The%20Private%20Memoirs%20and%20Confessions%20of%20a%20Justified%20Sinner.epub) (1824) — A religious fanatic, sure he is saved, is led to murder by a stranger; told twice, two ways.
-- Percy Bysshe Shelley — [Complete Poetical Works](../../books/S/Shelley%2C%20Percy%20Bysshe/Complete%20Poetical%20Works.epub) (1839) — Ozymandias, the odes, Adonais and Prometheus Unbound in one volume, with Mary Shelley's notes.
 - Alfred Tennyson — [Early Poems](../../books/T/Tennyson%2C%20Alfred/Early%20Poems.epub) (1842) — The early poems, including The Lady of Shalott, Ulysses and The Lotos-Eaters.
 - Charles Dickens — [A Christmas Carol](../../books/D/Dickens%2C%20Charles/A%20Christmas%20Carol.epub) (1843) — A miser is visited by three spirits; short enough for one evening.
 - Charlotte Brontë — [Jane Eyre](../../books/B/Bronte%2C%20Charlotte/Jane%20Eyre.epub) (1847) — A governess with a will of her own falls for an employer with a secret.
@@ -67,7 +63,6 @@ About eighty books that give a general reader the best of British writing from B
 - Wilkie Collins — [The Moonstone](../../books/C/Collins%2C%20Wilkie/The%20Moonstone.epub) (1868) — A cursed diamond vanishes from a country house, and several narrators explain what they saw.
 - George Eliot — [Middlemarch](../../books/E/Eliot%2C%20George/Middlemarch.epub) (1871) — Marriages, money and thwarted hopes in a provincial town, seen from inside many minds.
 - Thomas Hardy — [Far from the Madding Crowd](../../books/H/Hardy%2C%20Thomas/Far%20from%20the%20Madding%20Crowd.epub) (1874) — A woman farmer and three suitors; the most hopeful of Hardy's major novels.
-- Robert Louis Stevenson — [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) — Jim Hawkins, Long John Silver and a map; quick, dangerous and well made.
 - Robert Louis Stevenson — [The Strange Case of Dr. Jekyll and Mr. Hyde](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Strange%20Case%20of%20Dr.%20Jekyll%20and%20Mr.%20Hyde.epub) (1886) — A respectable doctor finds a way to separate out his worse self.
 - Jerome K. Jerome — [Three Men in a Boat](../../books/J/Jerome%2C%20Jerome%20K/Three%20Men%20in%20a%20Boat.epub) (1889) — Three clerks and a dog go up the Thames and are defeated by tins, tents and weather.
 - Thomas Hardy — [Tess of the d'Urbervilles](../../books/H/Hardy%2C%20Thomas/Tess%20of%20the%20d%27Urbervilles.epub) (1891) — A country girl is wronged by two men and by what society calls purity.
@@ -78,13 +73,11 @@ About eighty books that give a general reader the best of British writing from B
 - Rudyard Kipling — [Kim](../../books/K/Kipling%2C%20Rudyard/Kim.epub) (1901) — An orphan boy roams India with a holy man and is drawn into spying; Kipling's best novel.
 - Samuel Butler — [The Way of All Flesh](../../books/B/Butler%2C%20Samuel/The%20Way%20of%20All%20Flesh.epub) (1903) — A savage account of growing up under a pious father, held back until after the author's death.
 - Joseph Conrad — [The Secret Agent](../../books/C/Conrad%2C%20Joseph/The%20Secret%20Agent.epub) (1907) — An embassy orders a double agent to blow up Greenwich Observatory; grim, ironic London.
-- Kenneth Grahame — [The Wind in the Willows](../../books/G/Grahame%2C%20Kenneth/The%20Wind%20in%20the%20Willows.epub) (1908) — Mole, Rat, Badger and the unspeakable Toad on their stretch of river.
 - Arnold Bennett — [The Old Wives' Tale](../../books/B/Bennett%2C%20Arnold/The%20Old%20Wives%27%20Tale.epub) (1908) — Two draper's daughters, one who stays home and one who runs to Paris, followed to old age.
 - D. H. Lawrence — [Sons and Lovers](../../books/L/Lawrence%2C%20D.%20H/Sons%20and%20Lovers.epub) (1913) — A miner's son is held between his mother and the women he loves; close to Lawrence's own youth.
 - Ford Madox Ford — [The Good Soldier](../../books/F/Ford%2C%20Ford%20Madox/The%20Good%20Soldier.epub) (1915) — A husband slowly reveals what was going on among two well-bred couples; do not trust him.
 - Edward Thomas — [Poems](../../books/T/Thomas%2C%20Edward/Poems.epub) (1917) — Quiet, precise poems of country and unease, including Adlestrop; he was killed at Arras in 1917.
 - Gerard Manley Hopkins — [Poems](../../books/H/Hopkins%2C%20Gerard%20Manley/Poems.epub) (1918) — Compressed, strange poems by a Jesuit, mostly written in the 1870s and 80s but not collected until 1918.
 - Lytton Strachey — [Eminent Victorians](../../books/S/Strachey%2C%20Lytton/Eminent%20Victorians.epub) (1918) — Four short lives, including Florence Nightingale, that ended the respectful biography.
-- Wilfred Owen — [Poems](../../books/O/Owen%2C%20Wilfred/Poems.epub) (1920) — Dulce et Decorum Est, Strange Meeting and the other war poems, published after his death.
 - D. H. Lawrence — [Women in Love](../../books/L/Lawrence%2C%20D.%20H/Women%20in%20Love.epub) (1920) — Two sisters and two men test how close people can be; tense and combative.
 - Virginia Woolf — [Mrs. Dalloway](../../books/W/Woolf%2C%20Virginia/Mrs.%20Dalloway.epub) (1925) — One June day in London, moving between a hostess and a shell-shocked veteran.

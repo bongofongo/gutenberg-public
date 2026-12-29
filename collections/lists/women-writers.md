@@ -1,8 +1,8 @@
 # Women writers: the essential books
 
-Novels, poems, memoirs and arguments by women from the fourteenth century to 1929, British, Irish, American and from further afield. (9 of the 66 titles on the full list are not in this edition.)
+Novels, poems, memoirs and arguments by women from the fourteenth century to 1929, British, Irish, American and from further afield. (10 of the 66 titles on the full list are not in this edition.)
 
-58 books, 32 MB. Fetch just these with `./library get women-writers`.
+57 books, 31 MB. Fetch just these with `./library get women-writers`.
 
 - Dorothy Osborne — [Love Letters to Sir William Temple](../../books/O/Osborne%2C%20Dorothy/Love%20Letters%20to%20Sir%20William%20Temple.epub) (1654) — Letters written in the 1650s by a young woman to the man her family would not let her marry.
 - Aphra Behn — [The Works of Aphra Behn, vol. 5](../../books/B/Behn%2C%20Aphra/The%20Works%20of%20Aphra%20Behn%20-%20Vol%205.epub) (1688) — Read Oroonoko, the story of an African prince sold into slavery; her other short novels are here too.
@@ -25,7 +25,6 @@ Novels, poems, memoirs and arguments by women from the fourteenth century to 192
 - Elizabeth Gaskell — [Cranford](../../books/G/Gaskell%2C%20Elizabeth/Cranford.epub) (1853) — The small economies and loyalties of a town run by elderly women.
 - Elizabeth Gaskell — [North and South](../../books/G/Gaskell%2C%20Elizabeth/North%20and%20South.epub) (1855) — A southern clergyman's daughter and a mill owner clash in a strike-bound town.
 - Elizabeth Barrett Browning — [Aurora Leigh](../../books/B/Browning%2C%20Elizabeth%20Barrett/Aurora%20Leigh.epub) (1856) — A novel in verse about a woman who chooses to be a poet.
-- Mary Seacole — [Wonderful Adventures of Mrs. Seacole in Many Lands](../../books/S/Seacole%2C%20Mary/Wonderful%20Adventures%20of%20Mrs.%20Seacole%20in%20Many%20Lands.epub) (1857) — A Jamaican healer sets up her own hotel for soldiers in the Crimean War.
 - Elizabeth Gaskell — [The Life of Charlotte Brontë, vol. 1](../../books/G/Gaskell%2C%20Elizabeth/The%20Life%20of%20Charlotte%20Bronte%20-%20Vol%201.epub) (1857) — A novelist's life of her friend, and the source of most of what people picture about the Brontës.
 - Elizabeth Gaskell — [The Life of Charlotte Brontë, vol. 2](../../books/G/Gaskell%2C%20Elizabeth/The%20Life%20of%20Charlotte%20Bronte%20-%20Vol%202.epub) (1857) — A novelist's life of her friend, and the source of most of what people picture about the Brontës.
 - George Eliot — [The Mill on the Floss](../../books/E/Eliot%2C%20George/The%20Mill%20on%20the%20Floss.epub) (1860) — A clever girl and her rigid brother grow up beside a river.

@@ -6,6 +6,11 @@
 
 - [Ralph Roister Doister](../../books/U/Udall%2C%20Nicholas/Ralph%20Roister%20Doister.epub) (1553) — the first English comedy
 
+## Unamuno, Miguel de (1864–1936)
+
+- [Tragic Sense of Life](../../books/U/Unamuno%2C%20Miguel%20de/Tragic%20Sense%20of%20Life.epub) (1913) ★
+- [Essays and Soliloquies](../../books/U/Unamuno%2C%20Miguel%20de/Essays%20and%20Soliloquies.epub) (1924)
+
 ## Underhill, Evelyn (1875–1941)
 
 - [Practical Mysticism](../../books/U/Underhill%2C%20Evelyn/Practical%20Mysticism.epub) (1914)

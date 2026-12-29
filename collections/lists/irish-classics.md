@@ -1,8 +1,8 @@
 # Irish classics: Swift to Bowen
 
-Irish writing in English from Gulliver to 1929, with the plays, folklore and poetry of the Revival at its centre. (4 of the 46 titles on the full list are not in this edition.)
+Irish writing in English from Gulliver to 1929, with the plays, folklore and poetry of the Revival at its centre. (5 of the 46 titles on the full list are not in this edition.)
 
-47 books, 23 MB. Fetch just these with `./library get irish-classics`.
+46 books, 22 MB. Fetch just these with `./library get irish-classics`.
 
 - Jonathan Swift — [Gulliver's Travels](../../books/S/Swift%2C%20Jonathan/Gulliver%27s%20Travels.epub) (1726) — Four voyages, from tiny people to talking horses; far angrier than the children's versions suggest.
 - Jonathan Swift — [A Modest Proposal](../../books/S/Swift%2C%20Jonathan/A%20Modest%20Proposal.epub) (1729) — A few pages of deadpan advice on how Ireland might profit from its hungry children.
@@ -46,7 +46,6 @@ Irish writing in English from Gulliver to 1929, with the plays, folklore and poe
 - James Joyce — [A Portrait of the Artist as a Young Man](../../books/J/Joyce%2C%20James/A%20Portrait%20of%20the%20Artist%20as%20a%20Young%20Man.epub) (1916) — A Dublin boy grows out of family, church and nation, in prose that grows up with him.
 - James Stephens — [The Insurrection in Dublin](../../books/S/Stephens%2C%20James/The%20Insurrection%20in%20Dublin.epub) (1916) — A day-by-day account of Easter Week 1916 by a novelist on the Dublin streets.
 - W. B. Yeats — [The Wild Swans at Coole](../../books/Y/Yeats%2C%20W.%20B/The%20Wild%20Swans%20at%20Coole.epub) (1917) — Poems of middle age and regret, beginning with the title poem.
-- Francis Ledwidge — [Complete Poems](../../books/L/Ledwidge%2C%20Francis/Complete%20Poems.epub) (1919) — Country lyrics by a labourer from Meath killed near Ypres in 1917.
 - W. B. Yeats — [Michael Robartes and the Dancer](../../books/Y/Yeats%2C%20W.%20B/Michael%20Robartes%20and%20the%20Dancer.epub) (1921) — A slim book with Easter, 1916 and The Second Coming.
 - James Joyce — [Ulysses](../../books/J/Joyce%2C%20James/Ulysses.epub) (1922) — One day in Dublin, 16 June 1904, in a different style for each episode.
 - Bernard Shaw — [Saint Joan](../../books/S/Shaw%2C%20Bernard/Saint%20Joan.epub) (1923) — Joan of Arc against church and state, each given a fair hearing.

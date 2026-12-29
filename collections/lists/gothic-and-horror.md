@@ -1,8 +1,8 @@
 # Gothic and horror
 
-From the haunted castles of the 1760s to H. P. Lovecraft. For readers who like dread, monsters and old houses; the ghost story proper has its own list. (1 of the 40 titles on the full list are not in this edition.)
+From the haunted castles of the 1760s to H. P. Lovecraft. For readers who like dread, monsters and old houses; the ghost story proper has its own list. (3 of the 40 titles on the full list are not in this edition.)
 
-44 books, 19 MB. Fetch just these with `./library get gothic-and-horror`.
+42 books, 18 MB. Fetch just these with `./library get gothic-and-horror`.
 
 - Horace Walpole — [The Castle of Otranto](../../books/W/Walpole%2C%20Horace/The%20Castle%20of%20Otranto.epub) (1764) — The first Gothic novel: a giant helmet falls from the sky and a tyrant's line begins to collapse.
 - William Beckford — [Vathek](../../books/B/Beckford%2C%20William/Vathek.epub) (1786) — An Arabian fantasy about a caliph who bargains with hell; short, cruel and funny.
@@ -43,8 +43,6 @@ From the haunted castles of the 1760s to H. P. Lovecraft. For readers who like d
 - F. Marion Crawford — [Wandering Ghosts](../../books/C/Crawford%2C%20F.%20Marion/Wandering%20Ghosts.epub) (1911) — Read The Upper Berth, about a ship's cabin that passengers do not survive.
 - Marie Belloc Lowndes — [The Lodger](../../books/L/Lowndes%2C%20Marie%20Belloc/The%20Lodger.epub) (1913) — A London landlady comes to suspect that her quiet lodger is the man killing women in the fog.
 - Edward Lucas White — [Lukundoo and Other Stories](../../books/W/White%2C%20Edward%20Lucas/Lukundoo%20and%20Other%20Stories.epub) (1927) — Stories taken from the author's own nightmares; the title piece concerns an explorer and a curse.
-- H. P. Lovecraft — [The Colour Out of Space](../../books/L/Lovecraft%2C%20H.%20P/The%20Colour%20Out%20of%20Space.epub) (1927) — A meteorite poisons a farm and everyone on it. A good first Lovecraft.
 - H. P. Lovecraft — [The Call of Cthulhu](../../books/L/Lovecraft%2C%20H.%20P/The%20Call%20of%20Cthulhu.epub) (1928) — Scattered papers reveal a cult that worships something asleep under the Pacific.
 - H. P. Lovecraft — [The Dunwich Horror](../../books/L/Lovecraft%2C%20H.%20P/The%20Dunwich%20Horror.epub) (1929) — A backwoods family raises a child who is not wholly human.
 - H. P. Lovecraft — [At the Mountains of Madness](../../books/L/Lovecraft%2C%20H.%20P/At%20the%20Mountains%20of%20Madness.epub) (1936) — An Antarctic expedition finds a city older than mankind.
-- H. P. Lovecraft — [The Shadow over Innsmouth](../../books/L/Lovecraft%2C%20H.%20P/The%20Shadow%20over%20Innsmouth.epub) (1936) — A tourist spends a night in a decayed fishing port and learns what its people have bred with.

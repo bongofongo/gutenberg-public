@@ -1,8 +1,8 @@
 # Short story essentials
 
-Collections by the writers who made the short story in English, from Washington Irving to Hemingway. In chronological order; read one or two stories from each. (6 of the 45 titles on the full list are not in this edition.)
+Collections by the writers who made the short story in English, from Washington Irving to Hemingway. In chronological order; read one or two stories from each. (7 of the 45 titles on the full list are not in this edition.)
 
-41 books, 17 MB. Fetch just these with `./library get short-story-essentials`.
+40 books, 17 MB. Fetch just these with `./library get short-story-essentials`.
 
 - Washington Irving — [The Sketch-Book of Geoffrey Crayon, Gent.](../../books/I/Irving%2C%20Washington/The%20Sketch-Book%20of%20Geoffrey%20Crayon%2C%20Gent.epub) (1819) — Essays and tales; Rip Van Winkle and The Legend of Sleepy Hollow are here.
 - Nathaniel Hawthorne — [Twice-Told Tales](../../books/H/Hawthorne%2C%20Nathaniel/Twice-Told%20Tales.epub) (1837) — Allegorical New England tales, including The Minister's Black Veil and Wakefield.
@@ -35,7 +35,6 @@ Collections by the writers who made the short story in English, from Washington 
 - O. Henry — [The Four Million](../../books/H/Henry%2C%20O/The%20Four%20Million.epub) (1906) — New York stories with twists, including The Gift of the Magi.
 - Jack London — [Lost Face](../../books/L/London%2C%20Jack/Lost%20Face.epub) (1910) — Klondike stories, including To Build a Fire.
 - H. G. Wells — [The Country of the Blind, and Other Stories](../../books/W/Wells%2C%20H.%20G/The%20Country%20of%20the%20Blind%2C%20and%20Other%20Stories.epub) (1911) — Wells's own choice of his stories, including The Door in the Wall and The Star.
-- Saki — [The Chronicles of Clovis](../../books/S/Saki/The%20Chronicles%20of%20Clovis.epub) (1911) — Wicked little stories, including Tobermory the talking cat and Sredni Vashtar.
 - G. K. Chesterton — [The Innocence of Father Brown](../../books/C/Chesterton%2C%20G.%20K/The%20Innocence%20of%20Father%20Brown.epub) (1911) — A small, unnoticed priest solves crimes by understanding sinners.
 - Joseph Conrad — ['Twixt Land and Sea](../../books/C/Conrad%2C%20Joseph/%27Twixt%20Land%20and%20Sea.epub) (1912) — Three sea stories, including The Secret Sharer.
 - James Joyce — [Dubliners](../../books/J/Joyce%2C%20James/Dubliners.epub) (1914) — Fifteen stories of a stalled city, ending with The Dead.

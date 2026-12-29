@@ -1,6 +1,6 @@
 # Poetry
 
-650 books. ★ marks the core canon (tier 1). Years are first publication.
+684 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Abercrombie, Lascelles**
 
@@ -39,6 +39,14 @@
 **Allston, Washington**
 
 - [The Sylphs of the Seasons, with Other Poems](../../books/A/Allston%2C%20Washington/The%20Sylphs%20of%20the%20Seasons%2C%20with%20Other%20Poems.epub) (1813)
+
+**Anonymous**
+
+- [The Elder Edda and the Younger Edda (Thorpe and Blackwell)](../../books/A/Anonymous/The%20Elder%20Edda%20and%20the%20Younger%20Edda%20%28Thorpe%20and%20Blackwell%29.epub) (1270) — Thorpe's Poetic Edda with Blackwell's Prose Edda.
+
+**Ariosto, Ludovico**
+
+- [Orlando Furioso](../../books/A/Ariosto%2C%20Ludovico/Orlando%20Furioso.epub) (1532) ★
 
 **Armstrong, John**
 
@@ -124,6 +132,10 @@
 
 - [The Sirens: An Ode](../../books/B/Binyon%2C%20Laurence/The%20Sirens%20-%20An%20Ode.epub) (1924)
 
+**Bjørnson, Bjørnstjerne**
+
+- [Poems and Songs](../../books/B/Bjornson%2C%20Bjornstjerne/Poems%20and%20Songs.epub) (1870)
+
 **Blackmore, R. D.**
 
 - [Fringilla](../../books/B/Blackmore%2C%20R.%20D/Fringilla.epub) (1895)
@@ -152,11 +164,14 @@
 
 **Bodenheim, Maxwell**
 
-- [Minna and Myself](../../books/B/Bodenheim%2C%20Maxwell/Minna%20and%20Myself.epub) (1918)
 - [Advice](../../books/B/Bodenheim%2C%20Maxwell/Advice.epub) (1920)
 - [Introducing Irony](../../books/B/Bodenheim%2C%20Maxwell/Introducing%20Irony.epub) (1922)
 - [Against This Age](../../books/B/Bodenheim%2C%20Maxwell/Against%20This%20Age.epub) (1923)
 - [The Sardonic Arm](../../books/B/Bodenheim%2C%20Maxwell/The%20Sardonic%20Arm.epub) (1923)
+
+**Boiardo, Matteo Maria**
+
+- [Orlando Innamorato](../../books/B/Boiardo%2C%20Matteo%20Maria/Orlando%20Innamorato.epub) (1495) — Abridged prose and verse rendering of Berni's version.
 
 **Boswell, James**
 
@@ -184,7 +199,6 @@
 **Brooke, Rupert**
 
 - [1914 and Other Poems](../../books/B/Brooke%2C%20Rupert/1914%20and%20Other%20Poems.epub) (1915)
-- [Collected Poems](../../books/B/Brooke%2C%20Rupert/Collected%20Poems.epub) (1915) ★ — introduction by George Edward Woodberry
 
 **Browning, Elizabeth Barrett**
 
@@ -228,10 +242,6 @@
 
 - [The Kasîdah of Hâjî Abdû El-Yezdî](../../books/B/Burton%2C%20Richard%20Francis/The%20Kasidah%20of%20Haji%20Abdu%20El-Yezdi.epub) (1880) — Burton's own poem, presented as a translation
 
-**Butler, Samuel (1612–1680)**
-
-- [Hudibras](../../books/B/Butler%2C%20Samuel%20%281612-1680%29/Hudibras.epub) (1663) ★ — all three parts, 1663-78
-
 **Byron, Lord**
 
 - [Fugitive Pieces](../../books/B/Byron%2C%20Lord/Fugitive%20Pieces.epub) (1806) — suppressed first collection
@@ -249,6 +259,12 @@
 
 - [Verses and Translations](../../books/C/Calverley%2C%20C.%20S/Verses%20and%20Translations.epub) (1862)
 - [Fly Leaves](../../books/C/Calverley%2C%20C.%20S/Fly%20Leaves.epub) (1872)
+
+**Camões, Luís de**
+
+- [The Lusiads (Burton), vol. 1](../../books/C/Camoes%2C%20Luis%20de/The%20Lusiads%20%28Burton%29%20-%20Vol%201.epub) (1572) ★
+- [The Lusiads (Burton), vol. 2](../../books/C/Camoes%2C%20Luis%20de/The%20Lusiads%20%28Burton%29%20-%20Vol%202.epub) (1572) ★
+- [The Lusiads (Mickle)](../../books/C/Camoes%2C%20Luis%20de/The%20Lusiads%20%28Mickle%29.epub) (1572) ★ — The free heroic-couplet version of 1776.
 
 **Campbell, Joseph**
 
@@ -282,7 +298,6 @@
 
 - [Phantasmagoria and Other Poems](../../books/C/Carroll%2C%20Lewis/Phantasmagoria%20and%20Other%20Poems.epub) (1869) — illustrated by A. B. Frost
 - [The Hunting of the Snark](../../books/C/Carroll%2C%20Lewis/The%20Hunting%20of%20the%20Snark.epub) (1876) ★ — illustrated by Henry Holiday
-- [Three Sunsets and Other Poems](../../books/C/Carroll%2C%20Lewis/Three%20Sunsets%20and%20Other%20Poems.epub) (1898)
 
 **Carryl, Guy Wetmore**
 
@@ -297,6 +312,11 @@
 
 - [April Twilights and Other Poems](../../books/C/Cather%2C%20Willa/April%20Twilights%20and%20Other%20Poems.epub) (1903)
 
+**Catullus**
+
+- [The Carmina of Catullus (Burton and Smithers)](../../books/C/Catullus/The%20Carmina%20of%20Catullus%20%28Burton%20and%20Smithers%29.epub) (55 BC) ★ — Burton's verse with Smithers's prose.
+- [The Poems and Fragments of Catullus (Ellis)](../../books/C/Catullus/The%20Poems%20and%20Fragments%20of%20Catullus%20%28Ellis%29.epub) (55 BC) — In the metres of the original.
+
 **Cawein, Madison**
 
 - [Kentucky Poems](../../books/C/Cawein%2C%20Madison/Kentucky%20Poems.epub) (1902) — introduction by Edmund Gosse
@@ -309,7 +329,6 @@
 **Chaucer, Geoffrey**
 
 - [Troilus and Criseyde](../../books/C/Chaucer%2C%20Geoffrey/Troilus%20and%20Criseyde.epub) (1385) ★ — Middle English text
-- [Complete Poetical Works in Modern English](../../books/C/Chaucer%2C%20Geoffrey/Complete%20Poetical%20Works%20in%20Modern%20English.epub) (1400) ★ — The Modern Reader's Chaucer, prose translation by Tatlock and MacKaye (1912); illustrated by Warwick Goble
 - [The Canterbury Tales and Other Poems](../../books/C/Chaucer%2C%20Geoffrey/The%20Canterbury%20Tales%20and%20Other%20Poems.epub) (1400) ★ — Purves edition: lightly modernised spelling with glosses; verse tales complete, but the two prose tales and Troilus are abridged; see Skeat volume 4 for the full text
 
 **Chesterton, G. K.**
@@ -366,10 +385,6 @@
 - [Complete Poems, vol. 2](../../books/C/Crabbe%2C%20George/Complete%20Poems%20-%20Vol%202.epub) (1905) — A. W. Ward edition
 - [Complete Poems, vol. 3](../../books/C/Crabbe%2C%20George/Complete%20Poems%20-%20Vol%203.epub) (1905) — A. W. Ward edition
 
-**Crane, Hart**
-
-- [White Buildings](../../books/C/Crane%2C%20Hart/White%20Buildings.epub) (1926) ★
-
 **Crane, Stephen**
 
 - [The Black Riders and Other Lines](../../books/C/Crane%2C%20Stephen/The%20Black%20Riders%20and%20Other%20Lines.epub) (1895) ★
@@ -396,6 +411,15 @@
 **Custance, Olive**
 
 - [The Inn of Dreams](../../books/C/Custance%2C%20Olive/The%20Inn%20of%20Dreams.epub) (1911)
+
+**Dante Alighieri**
+
+- [The New Life (La Vita Nuova)](../../books/D/Dante%20Alighieri/The%20New%20Life%20%28La%20Vita%20Nuova%29.epub) (1294) ★
+- [The Divine Comedy (Cary)](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Cary%29.epub) (1320) ★ — Blank-verse translation, 1814.
+- [The Divine Comedy (Longfellow)](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Longfellow%29.epub) (1320) ★ — Blank-verse translation.
+- [The Divine Comedy (Norton), vol. 1](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Norton%29%20-%20Vol%201.epub) (1320) ★ — Prose translation. Hell.
+- [The Divine Comedy (Norton), vol. 2](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Norton%29%20-%20Vol%202.epub) (1320) ★ — Prose translation. Purgatory.
+- [The Divine Comedy (Norton), vol. 3](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Norton%29%20-%20Vol%203.epub) (1320) ★ — Prose translation. Paradise.
 
 **Darwin, Erasmus**
 
@@ -427,7 +451,6 @@
 
 - [The Songs of a Sentimental Bloke](../../books/D/Dennis%2C%20C.%20J/The%20Songs%20of%20a%20Sentimental%20Bloke.epub) (1915) ★
 - [The Glugs of Gosh](../../books/D/Dennis%2C%20C.%20J/The%20Glugs%20of%20Gosh.epub) (1917)
-- [Digger Smith](../../books/D/Dennis%2C%20C.%20J/Digger%20Smith.epub) (1918)
 
 **Dickens, Charles**
 
@@ -441,15 +464,6 @@
 **Dobson, Austin**
 
 - [Collected Poems, vol. 2](../../books/D/Dobson%2C%20Austin/Collected%20Poems%20-%20Vol%202.epub) (1895) — PG lacks volume 1
-
-**Donne, John**
-
-- [Poems, vol. 1](../../books/D/Donne%2C%20John/Poems%20-%20Vol%201.epub) (1633) ★ — edited by H. J. C. Grierson, original spelling; the text
-- [Poems, vol. 2](../../books/D/Donne%2C%20John/Poems%20-%20Vol%202.epub) (1633) — edited by H. J. C. Grierson; introduction and commentary
-
-**Douglas, Alfred**
-
-- [The Placid Pug and Other Rhymes](../../books/D/Douglas%2C%20Alfred/The%20Placid%20Pug%20and%20Other%20Rhymes.epub) (1906)
 
 **Dowden, Edward**
 
@@ -479,7 +493,6 @@
 **Drummond, William Henry**
 
 - [The Habitant, and Other French-Canadian Poems](../../books/D/Drummond%2C%20William%20Henry/The%20Habitant%2C%20and%20Other%20French-Canadian%20Poems.epub) (1897) ★
-- [The Voyageur, and Other Poems](../../books/D/Drummond%2C%20William%20Henry/The%20Voyageur%2C%20and%20Other%20Poems.epub) (1905)
 
 **Dryden, John**
 
@@ -516,7 +529,6 @@
 - [Second Book of Verse](../../books/F/Field%2C%20Eugene/Second%20Book%20of%20Verse.epub) (1892)
 - [With Trumpet and Drum](../../books/F/Field%2C%20Eugene/With%20Trumpet%20and%20Drum.epub) (1892)
 - [Love-Songs of Childhood](../../books/F/Field%2C%20Eugene/Love-Songs%20of%20Childhood.epub) (1894)
-- [Poems of Childhood](../../books/F/Field%2C%20Eugene/Poems%20of%20Childhood.epub) (1904) ★ — illustrated by Maxfield Parrish; includes Wynken, Blynken, and Nod
 
 **Figgis, Darrell**
 
@@ -534,7 +546,6 @@
 
 - [Irradiations; Sand and Spray](../../books/F/Fletcher%2C%20John%20Gould/Irradiations%3B%20Sand%20and%20Spray.epub) (1915)
 - [Goblins and Pagodas](../../books/F/Fletcher%2C%20John%20Gould/Goblins%20and%20Pagodas.epub) (1916)
-- [Japanese Prints](../../books/F/Fletcher%2C%20John%20Gould/Japanese%20Prints.epub) (1918) — illustrated by Dorothy Pulis Lathrop
 
 **Frankau, Gilbert**
 
@@ -553,6 +564,14 @@
 **Gale, Zona**
 
 - [The Secret Way](../../books/G/Gale%2C%20Zona/The%20Secret%20Way.epub) (1921)
+
+**Garcilaso de la Vega**
+
+- [The Works of Garcilaso de la Vega](../../books/G/Garcilaso%20de%20la%20Vega/The%20Works%20of%20Garcilaso%20de%20la%20Vega.epub) (1543)
+
+**Gautier, Théophile**
+
+- [Enamels and Cameos and Other Poems](../../books/G/Gautier%2C%20Theophile/Enamels%20and%20Cameos%20and%20Other%20Poems.epub) (1852)
 
 **Gibran, Kahlil**
 
@@ -573,6 +592,12 @@
 
 - [The Freeman, and Other Poems](../../books/G/Glasgow%2C%20Ellen/The%20Freeman%2C%20and%20Other%20Poems.epub) (1902)
 
+**Goethe, Johann Wolfgang von**
+
+- [Poems](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Poems.epub) (1790) ★
+- [Hermann and Dorothea](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Hermann%20and%20Dorothea.epub) (1797)
+- [Xenions](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Xenions.epub) (1797) — With Schiller; a selection.
+
 **Goldsmith, Oliver**
 
 - [Complete Poetical Works](../../books/G/Goldsmith%2C%20Oliver/Complete%20Poetical%20Works.epub) (1770) ★ — Oxford edition, ed. Austin Dobson; includes The Deserted Village
@@ -588,7 +613,6 @@
 **Graham, Harry**
 
 - [Ruthless Rhymes for Heartless Homes](../../books/G/Graham%2C%20Harry/Ruthless%20Rhymes%20for%20Heartless%20Homes.epub) (1898)
-- [Misrepresentative Men](../../books/G/Graham%2C%20Harry/Misrepresentative%20Men.epub) (1904)
 
 **Graves, Alfred Perceval**
 
@@ -624,6 +648,10 @@
 
 - [Poems](../../books/H/Hake%2C%20Thomas%20Gordon/Poems.epub) (1894) — selected by Alice Meynell
 
+**Hálek, Vítězslav**
+
+- [Evening Songs](../../books/H/Halek%2C%20Vitezslav/Evening%20Songs.epub) (1859)
+
 **Hall, Radclyffe**
 
 - ['Twixt Earth and Stars](../../books/H/Hall%2C%20Radclyffe/%27Twixt%20Earth%20and%20Stars.epub) (1906)
@@ -658,6 +686,12 @@
 
 - [Pike County Ballads and Other Poems](../../books/H/Hay%2C%20John/Pike%20County%20Ballads%20and%20Other%20Poems.epub) (1871)
 
+**Heine, Heinrich**
+
+- [Poems and Ballads (Lazarus)](../../books/H/Heine%2C%20Heinrich/Poems%20and%20Ballads%20%28Lazarus%29.epub) (1827) — A selection.
+- [Poems, Complete (Bowring)](../../books/H/Heine%2C%20Heinrich/Poems%2C%20Complete%20%28Bowring%29.epub) (1827) ★
+- [Atta Troll](../../books/H/Heine%2C%20Heinrich/Atta%20Troll.epub) (1843)
+
 **Hemans, Felicia**
 
 - [Poems](../../books/H/Hemans%2C%20Felicia/Poems.epub) (1872) — complete collected edition
@@ -691,6 +725,15 @@
 
 - [Complete Poetical Works](../../books/H/Holmes%2C%20Oliver%20Wendell%2C%20Sr/Complete%20Poetical%20Works.epub) (1893)
 
+**Homer**
+
+- [The Iliad (Butler)](../../books/H/Homer/The%20Iliad%20%28Butler%29.epub) (750 BC) ★ — Prose translation.
+- [The Iliad (Chapman)](../../books/H/Homer/The%20Iliad%20%28Chapman%29.epub) (750 BC) — Verse translation, 1611.
+- [The Iliad (Pope)](../../books/H/Homer/The%20Iliad%20%28Pope%29.epub) (750 BC) ★ — Verse translation; notes by T. A. Buckley.
+- [The Odyssey (Butler)](../../books/H/Homer/The%20Odyssey%20%28Butler%29.epub) (725 BC) ★ — Prose translation.
+- [The Odyssey (Chapman)](../../books/H/Homer/The%20Odyssey%20%28Chapman%29.epub) (725 BC) — Verse translation, 1616; with the Homeric Hymns, Batrachomyomachia and epigrams.
+- [The Odyssey (Pope)](../../books/H/Homer/The%20Odyssey%20%28Pope%29.epub) (725 BC) ★ — Verse translation.
+
 **Hood, Thomas**
 
 - [Poetical Works](../../books/H/Hood%2C%20Thomas/Poetical%20Works.epub) (1846) — includes The Song of the Shirt and The Bridge of Sighs
@@ -703,6 +746,11 @@
 **Hopkins, Gerard Manley**
 
 - [Poems](../../books/H/Hopkins%2C%20Gerard%20Manley/Poems.epub) (1918) ★ — first edition, edited by Robert Bridges
+
+**Horace**
+
+- [The Odes and Carmen Saeculare (Conington)](../../books/H/Horace/The%20Odes%20and%20Carmen%20Saeculare%20%28Conington%29.epub) (23 BC) ★ — Verse translation.
+- [The Satires, Epistles, and Art of Poetry (Conington)](../../books/H/Horace/The%20Satires%2C%20Epistles%2C%20and%20Art%20of%20Poetry%20%28Conington%29.epub) (20 BC) — Verse translation.
 
 **Housman, A. E.**
 
@@ -725,6 +773,14 @@
 
 - [Poems, vol. 1](../../books/I/Ingelow%2C%20Jean/Poems%20-%20Vol%201.epub) (1863)
 - [Poems, vol. 2](../../books/I/Ingelow%2C%20Jean/Poems%20-%20Vol%202.epub) (1863)
+
+**Iqbal, Muhammad**
+
+- [The Secrets of the Self](../../books/I/Iqbal%2C%20Muhammad/The%20Secrets%20of%20the%20Self.epub) (1915)
+
+**Iriarte, Tomás de**
+
+- [Literary Fables](../../books/I/Iriarte%2C%20Tomas%20de/Literary%20Fables.epub) (1782)
 
 **Jackson, Helen Hunt**
 
@@ -752,11 +808,14 @@
 
 - [Chamber Music](../../books/J/Joyce%2C%20James/Chamber%20Music.epub) (1907)
 
+**Kabir**
+
+- [Songs of Kabir](../../books/K/Kabir/Songs%20of%20Kabir.epub) (1500) ★
+
 **Keats, John**
 
 - [Poems (1817)](../../books/K/Keats%2C%20John/Poems%20%281817%29.epub) (1817) ★
 - [Endymion](../../books/K/Keats%2C%20John/Endymion.epub) (1818) ★
-- [Lamia, Isabella, The Eve of St. Agnes, and Other Poems](../../books/K/Keats%2C%20John/Lamia%2C%20Isabella%2C%20The%20Eve%20of%20St.%20Agnes%2C%20and%20Other%20Poems.epub) (1820) ★ — the 1820 volume, with the odes and Hyperion; annotated by M. Robertson
 
 **Keble, John**
 
@@ -769,10 +828,6 @@
 **Kettle, Tom**
 
 - [Poems and Parodies](../../books/K/Kettle%2C%20Tom/Poems%20and%20Parodies.epub) (1916)
-
-**Killigrew, Anne**
-
-- [Poems](../../books/K/Killigrew%2C%20Anne/Poems.epub) (1686) — includes Dryden's ode to her memory
 
 **Kilmer, Joyce**
 
@@ -820,10 +875,6 @@
 - [Poems](../../books/L/Lanier%2C%20Sidney/Poems.epub) (1884) ★
 - [Poem Outlines](../../books/L/Lanier%2C%20Sidney/Poem%20Outlines.epub) (1908)
 
-**Lardner, Ring**
-
-- [Bib Ballads](../../books/L/Lardner%2C%20Ring/Bib%20Ballads.epub) (1915)
-
 **Lawless, Emily**
 
 - [The Inalienable Heritage and Other Poems](../../books/L/Lawless%2C%20Emily/The%20Inalienable%20Heritage%20and%20Other%20Poems.epub) (1914)
@@ -859,13 +910,13 @@
 - [More Nonsense](../../books/L/Lear%2C%20Edward/More%20Nonsense.epub) (1872) — illustrated by the author
 - [Laughable Lyrics](../../books/L/Lear%2C%20Edward/Laughable%20Lyrics.epub) (1877) ★ — illustrated by the author; includes The Dong with a Luminous Nose
 
-**Ledwidge, Francis**
-
-- [Complete Poems](../../books/L/Ledwidge%2C%20Francis/Complete%20Poems.epub) (1919) ★ — introductions by Lord Dunsany
-
 **Lee-Hamilton, Eugene**
 
 - [Apollo and Marsyas and Other Poems](../../books/L/Lee-Hamilton%2C%20Eugene/Apollo%20and%20Marsyas%20and%20Other%20Poems.epub) (1884)
+
+**Leopardi, Giacomo**
+
+- [The Poems of Leopardi](../../books/L/Leopardi%2C%20Giacomo/The%20Poems%20of%20Leopardi.epub) (1835) ★
 
 **Leprohon, Rosanna**
 
@@ -883,6 +934,10 @@
 - [The Chinese Nightingale, and Other Poems](../../books/L/Lindsay%2C%20Vachel/The%20Chinese%20Nightingale%2C%20and%20Other%20Poems.epub) (1917)
 - [The Golden Whales of California](../../books/L/Lindsay%2C%20Vachel/The%20Golden%20Whales%20of%20California.epub) (1920)
 - [Going-to-the-Sun](../../books/L/Lindsay%2C%20Vachel/Going-to-the-Sun.epub) (1923)
+
+**Llull, Ramon**
+
+- [The Book of the Lover and the Beloved](../../books/L/Llull%2C%20Ramon/The%20Book%20of%20the%20Lover%20and%20the%20Beloved.epub) (1283)
 
 **Locker-Lampson, Frederick**
 
@@ -917,6 +972,14 @@
 - [The Biglow Papers](../../books/L/Lowell%2C%20James%20Russell/The%20Biglow%20Papers.epub) (1848) — ed. Thomas Hughes
 - [The Complete Poetical Works](../../books/L/Lowell%2C%20James%20Russell/The%20Complete%20Poetical%20Works.epub) (1896)
 
+**Lucretius**
+
+- [On the Nature of Things](../../books/L/Lucretius/On%20the%20Nature%20of%20Things.epub) (55 BC) ★ — Verse translation.
+
+**Maarri, Abu al-Ala al-**
+
+- [The Luzumiyat](../../books/M/Maarri%2C%20Abu%20al-Ala%20al-/The%20Luzumiyat.epub) (1030) — Selections.
+
 **Macaulay, Thomas Babington**
 
 - [Lays of Ancient Rome](../../books/M/Macaulay%2C%20Thomas%20Babington/Lays%20of%20Ancient%20Rome.epub) (1842) ★
@@ -932,11 +995,10 @@
 **Macpherson, James**
 
 - [Fragments of Ancient Poetry](../../books/M/Macpherson%2C%20James/Fragments%20of%20Ancient%20Poetry.epub) (1760)
-- [The Poems of Ossian](../../books/M/Macpherson%2C%20James/The%20Poems%20of%20Ossian.epub) (1773) ★
 
-**Mandeville, Bernard**
+**Maeterlinck, Maurice**
 
-- [Aesop Dress'd](../../books/M/Mandeville%2C%20Bernard/Aesop%20Dress%27d.epub) (1704)
+- [Poems](../../books/M/Maeterlinck%2C%20Maurice/Poems.epub) (1889) — Serres chaudes and the songs.
 
 **Mansfield, Katherine**
 
@@ -970,10 +1032,6 @@
 
 - [In Flanders Fields, and Other Poems](../../books/M/McCrae%2C%20John/In%20Flanders%20Fields%2C%20and%20Other%20Poems.epub) (1919) ★ — with a memoir by Sir Andrew Macphail
 
-**McKay, Claude**
-
-- [Harlem Shadows](../../books/M/McKay%2C%20Claude/Harlem%20Shadows.epub) (1922) ★
-
 **Melville, Herman**
 
 - [Battle-Pieces and Aspects of the War](../../books/M/Melville%2C%20Herman/Battle-Pieces%20and%20Aspects%20of%20the%20War.epub) (1866)
@@ -998,6 +1056,15 @@
 - [Preludes](../../books/M/Meynell%2C%20Alice/Preludes.epub) (1875) — illustrated by Elizabeth Butler
 - [Poems](../../books/M/Meynell%2C%20Alice/Poems.epub) (1923) — complete edition of 1923
 
+**Michelangelo Buonarroti**
+
+- [The Sonnets of Michelangelo and Tommaso Campanella](../../books/M/Michelangelo%20Buonarroti/The%20Sonnets%20of%20Michelangelo%20and%20Tommaso%20Campanella.epub) (1564)
+
+**Mickiewicz, Adam**
+
+- [Konrad Wallenrod](../../books/M/Mickiewicz%2C%20Adam/Konrad%20Wallenrod.epub) (1828)
+- [Pan Tadeusz](../../books/M/Mickiewicz%2C%20Adam/Pan%20Tadeusz.epub) (1834) ★ — Prose translation.
+
 **Millay, Edna St. Vincent**
 
 - [Renascence, and Other Poems](../../books/M/Millay%2C%20Edna%20St.%20Vincent/Renascence%2C%20and%20Other%20Poems.epub) (1917) ★
@@ -1013,11 +1080,14 @@
 **Milton, John**
 
 - [Latin and Italian Poems](../../books/M/Milton%2C%20John/Latin%20and%20Italian%20Poems.epub) (1645) — William Cowper's verse translations
-- [Minor Poems](../../books/M/Milton%2C%20John/Minor%20Poems.epub) (1645) ★ — annotated and modernised, edited by Samuel Thurber: L'Allegro, Il Penseroso, Comus, Lycidas and others
 - [Paradise Lost](../../books/M/Milton%2C%20John/Paradise%20Lost.epub) (1667) ★ — twelve-book text of 1674
 - [Paradise Lost (Ten-Book Text)](../../books/M/Milton%2C%20John/Paradise%20Lost%20%28Ten-Book%20Text%29.epub) (1667) — first-edition text in ten books, original spelling
 - [Paradise Regained](../../books/M/Milton%2C%20John/Paradise%20Regained.epub) (1671) ★
 - [Complete Poetical Works](../../books/M/Milton%2C%20John/Complete%20Poetical%20Works.epub) (1674) ★ — edited by H. C. Beeching, original spelling, includes Samson Agonistes; image EPUB is 63 MB, no-images version 0.5 MB
+
+**Mistral, Frédéric**
+
+- [Mirèio: A Provençal Poem](../../books/M/Mistral%2C%20Frederic/Mireio%20-%20A%20Provencal%20Poem.epub) (1859) — Written in Provençal.
 
 **Moodie, Susanna**
 
@@ -1035,10 +1105,6 @@
 
 - [Lalla Rookh](../../books/M/Moore%2C%20Thomas/Lalla%20Rookh.epub) (1817) — illustrated by John Tenniel
 - [Complete Poems](../../books/M/Moore%2C%20Thomas/Complete%20Poems.epub) (1841) ★ — includes the Irish Melodies and Lalla Rookh, with the author's notes
-
-**More, Henry**
-
-- [Democritus Platonissans](../../books/M/More%2C%20Henry/Democritus%20Platonissans.epub) (1646) — by the Cambridge Platonist
 
 **Morris, George Pope**
 
@@ -1093,9 +1159,17 @@
 
 - [An Epic of Women, and Other Poems](../../books/O/O%27Shaughnessy%2C%20Arthur/An%20Epic%20of%20Women%2C%20and%20Other%20Poems.epub) (1870)
 
-**Owen, Wilfred**
+**Oehlenschläger, Adam**
 
-- [Poems](../../books/O/Owen%2C%20Wilfred/Poems.epub) (1920) ★ — introduction by Siegfried Sassoon
+- [The Gods of the North](../../books/O/Oehlenschlager%2C%20Adam/The%20Gods%20of%20the%20North.epub) (1819)
+
+**Ovid**
+
+- [The Amores](../../books/O/Ovid/The%20Amores.epub) (16 BC) — Literal prose.
+- [Ars Amatoria; or, The Art of Love](../../books/O/Ovid/Ars%20Amatoria%3B%20or%2C%20The%20Art%20of%20Love.epub) (2) ★ — Literal prose.
+- [Remedia Amoris; or, The Remedy of Love](../../books/O/Ovid/Remedia%20Amoris%3B%20or%2C%20The%20Remedy%20of%20Love.epub) (2) — Literal prose.
+- [The Metamorphoses, vol. 1](../../books/O/Ovid/The%20Metamorphoses%20-%20Vol%201.epub) (8) ★ — Literal prose. Books 1-7.
+- [The Metamorphoses, vol. 2](../../books/O/Ovid/The%20Metamorphoses%20-%20Vol%202.epub) (8) ★ — Books 8-15.
 
 **Oxenham, John**
 
@@ -1121,6 +1195,10 @@
 
 - [Pearl](../../books/P/Pearl%20Poet/Pearl.epub) (1390) ★ — modern verse translation by Sophie Jewett
 
+**Petrarch**
+
+- [Fifteen Sonnets of Petrarch](../../books/P/Petrarch/Fifteen%20Sonnets%20of%20Petrarch.epub) (1374) — Selection; parallel Italian and English.
+
 **Phelps, Elizabeth Stuart**
 
 - [Songs of the Silent World and Other Poems](../../books/P/Phelps%2C%20Elizabeth%20Stuart/Songs%20of%20the%20Silent%20World%20and%20Other%20Poems.epub) (1885)
@@ -1128,6 +1206,10 @@
 **Phillips, Stephen**
 
 - [Primavera: Poems by Four Authors](../../books/P/Phillips%2C%20Stephen/Primavera%20-%20Poems%20by%20Four%20Authors.epub) (1890) — with Laurence Binyon, Manmohan Ghose and Arthur Cripps
+
+**Pindar**
+
+- [The Extant Odes of Pindar](../../books/P/Pindar/The%20Extant%20Odes%20of%20Pindar.epub) (470 BC) — Prose translation.
 
 **Poe, Edgar Allan**
 
@@ -1143,14 +1225,14 @@
 - [An Essay on Man, Moral Essays and Satires](../../books/P/Pope%2C%20Alexander/An%20Essay%20on%20Man%2C%20Moral%20Essays%20and%20Satires.epub) (1734) ★
 - [Poetical Works, vol. 2](../../books/P/Pope%2C%20Alexander/Poetical%20Works%20-%20Vol%202.epub) (1743) ★ — complete original poems, Gilfillan edition; includes The Dunciad
 
-**Praed, Winthrop Mackworth**
-
-- [Poems](../../books/P/Praed%2C%20Winthrop%20Mackworth/Poems.epub) (1864) — selected by Frederick Cooper
-
 **Procter, Adelaide Anne**
 
 - [Legends and Lyrics, vol. 1](../../books/P/Procter%2C%20Adelaide%20Anne/Legends%20and%20Lyrics%20-%20Vol%201.epub) (1858) — introduction by Charles Dickens
 - [Legends and Lyrics, vol. 2](../../books/P/Procter%2C%20Adelaide%20Anne/Legends%20and%20Lyrics%20-%20Vol%202.epub) (1861)
+
+**Pushkin, Alexander**
+
+- [Poems](../../books/P/Pushkin%2C%20Alexander/Poems.epub) (1830)
 
 **Quiller-Couch, Arthur**
 
@@ -1170,7 +1252,6 @@
 
 - [Neghborly Poems and Dialect Sketches](../../books/R/Riley%2C%20James%20Whitcomb/Neghborly%20Poems%20and%20Dialect%20Sketches.epub) (1883) — includes The Old Swimmin'-Hole
 - [Riley Farm-Rhymes](../../books/R/Riley%2C%20James%20Whitcomb/Riley%20Farm-Rhymes.epub) (1883)
-- [Little Orphant Annie and Billy Miller's Circus-Show](../../books/R/Riley%2C%20James%20Whitcomb/Little%20Orphant%20Annie%20and%20Billy%20Miller%27s%20Circus-Show.epub) (1885) — illustrated by Ethel Franklin Betts
 - [Afterwhiles](../../books/R/Riley%2C%20James%20Whitcomb/Afterwhiles.epub) (1887)
 - [Pipes o' Pan at Zekesbury](../../books/R/Riley%2C%20James%20Whitcomb/Pipes%20o%27%20Pan%20at%20Zekesbury.epub) (1888)
 - [Riley Child-Rhymes](../../books/R/Riley%2C%20James%20Whitcomb/Riley%20Child-Rhymes.epub) (1890) ★
@@ -1188,7 +1269,6 @@
 
 **Roberts, Elizabeth Madox**
 
-- [In the Great Steep's Garden](../../books/R/Roberts%2C%20Elizabeth%20Madox/In%20the%20Great%20Steep%27s%20Garden.epub) (1915)
 - [Under the Tree](../../books/R/Roberts%2C%20Elizabeth%20Madox/Under%20the%20Tree.epub) (1922)
 
 **Robinson, A. Mary F.**
@@ -1239,6 +1319,10 @@
 - [The Blessed Damozel](../../books/R/Rossetti%2C%20Dante%20Gabriel/The%20Blessed%20Damozel.epub) (1850)
 - [The House of Life](../../books/R/Rossetti%2C%20Dante%20Gabriel/The%20House%20of%20Life.epub) (1870) ★
 
+**Rumi**
+
+- [The Mesnevi](../../books/R/Rumi/The%20Mesnevi.epub) (1270) ★ — Book 1 only, with Aflaki's anecdotes.
+
 **Sangster, Charles**
 
 - [Hesperus, and Other Poems and Lyrics](../../books/S/Sangster%2C%20Charles/Hesperus%2C%20and%20Other%20Poems%20and%20Lyrics.epub) (1860)
@@ -1247,6 +1331,10 @@
 
 - [A Hermit of Carmel and Other Poems](../../books/S/Santayana%2C%20George/A%20Hermit%20of%20Carmel%20and%20Other%20Poems.epub) (1901)
 - [Poems](../../books/S/Santayana%2C%20George/Poems.epub) (1922)
+
+**Scheffel, Joseph Victor von**
+
+- [The Trumpeter of Säkkingen](../../books/S/Scheffel%2C%20Joseph%20Victor%20von/The%20Trumpeter%20of%20Sakkingen.epub) (1854)
 
 **Scott, Duncan Campbell**
 
@@ -1287,7 +1375,10 @@
 **Shelley, Percy Bysshe**
 
 - [Adonais](../../books/S/Shelley%2C%20Percy%20Bysshe/Adonais.epub) (1821) — annotated by W. M. Rossetti
-- [Complete Poetical Works](../../books/S/Shelley%2C%20Percy%20Bysshe/Complete%20Poetical%20Works.epub) (1839) ★ — Hutchinson edition, with Mary Shelley's notes; single ebook
+
+**Shevchenko, Taras**
+
+- [The Kobzar of the Ukraine: Select Poems (Hunter)](../../books/S/Shevchenko%2C%20Taras/The%20Kobzar%20of%20the%20Ukraine%20-%20Select%20Poems%20%28Hunter%29.epub) (1840)
 
 **Shorter, Dora Sigerson**
 
@@ -1373,11 +1464,6 @@
 
 - [Poems](../../books/S/Stoddard%2C%20Elizabeth/Poems.epub) (1895)
 
-**Swift, Jonathan**
-
-- [The Poems of Jonathan Swift, vol. 1](../../books/S/Swift%2C%20Jonathan/The%20Poems%20of%20Jonathan%20Swift%20-%20Vol%201.epub) (1745) ★
-- [The Poems of Jonathan Swift, vol. 2](../../books/S/Swift%2C%20Jonathan/The%20Poems%20of%20Jonathan%20Swift%20-%20Vol%202.epub) (1745) ★
-
 **Swinburne, Algernon Charles**
 
 - [Poems and Ballads, First Series](../../books/S/Swinburne%2C%20Algernon%20Charles/Poems%20and%20Ballads%2C%20First%20Series.epub) (1866) ★
@@ -1417,6 +1503,10 @@
 - [Stray Birds](../../books/T/Tagore%2C%20Rabindranath/Stray%20Birds.epub) (1916) ★ — author's own English version
 - [The Fugitive](../../books/T/Tagore%2C%20Rabindranath/The%20Fugitive.epub) (1921) — author's own English version
 
+**Tasso, Torquato**
+
+- [Jerusalem Delivered](../../books/T/Tasso%2C%20Torquato/Jerusalem%20Delivered.epub) (1581) ★ — The Elizabethan verse translation, 1600.
+
 **Taylor, Ann and Jane**
 
 - [Little Ann and Other Poems](../../books/T/Taylor%2C%20Ann%20and%20Jane/Little%20Ann%20and%20Other%20Poems.epub) (1883) — selection from the Original Poems; illustrated by Kate Greenaway
@@ -1443,6 +1533,10 @@
 
 - [Ballads](../../books/T/Thackeray%2C%20William%20Makepeace/Ballads.epub) (1855)
 
+**Theocritus**
+
+- [Idylls (Calverley)](../../books/T/Theocritus/Idylls%20%28Calverley%29.epub) (270 BC) — Verse translation.
+
 **Thomas, Edward**
 
 - [Poems](../../books/T/Thomas%2C%20Edward/Poems.epub) (1917) ★
@@ -1451,7 +1545,6 @@
 **Thompson, Francis**
 
 - [Poems](../../books/T/Thompson%2C%20Francis/Poems.epub) (1893)
-- [The Hound of Heaven](../../books/T/Thompson%2C%20Francis/The%20Hound%20of%20Heaven.epub) (1893) ★ — illustrated by Stella Langdale
 - [Sister Songs](../../books/T/Thompson%2C%20Francis/Sister%20Songs.epub) (1895)
 - [New Poems](../../books/T/Thompson%2C%20Francis/New%20Poems.epub) (1897)
 
@@ -1462,6 +1555,10 @@
 **Thoreau, Henry David**
 
 - [Poems of Nature](../../books/T/Thoreau%2C%20Henry%20David/Poems%20of%20Nature.epub) (1895)
+
+**Tibullus**
+
+- [The Elegies of Tibullus](../../books/T/Tibullus/The%20Elegies%20of%20Tibullus.epub) (19 BC) — Verse translation.
 
 **Tickell, Richard**
 
@@ -1483,10 +1580,6 @@
 
 - [Deirdre Wed and Other Poems](../../books/T/Trench%2C%20Herbert/Deirdre%20Wed%20and%20Other%20Poems.epub) (1901)
 
-**Tusser, Thomas**
-
-- [Five Hundred Points of Good Husbandry](../../books/T/Tusser%2C%20Thomas/Five%20Hundred%20Points%20of%20Good%20Husbandry.epub) (1573)
-
 **van Dyke, Henry**
 
 - [Poems](../../books/V/van%20Dyke%2C%20Henry/Poems.epub) (1911)
@@ -1494,6 +1587,21 @@
 **Vaughan, Henry**
 
 - [Poems, Volume 2](../../books/V/Vaughan%2C%20Henry/Poems%2C%20Volume%202.epub) (1651) — secular poems, Olor Iscanus and Thalia Rediviva; volume 1, with Silex Scintillans, is not on PG
+
+**Verhaeren, Émile**
+
+- [Poems](../../books/V/Verhaeren%2C%20Emile/Poems.epub) (1895) — Belgian. A selection.
+
+**Vidyapati**
+
+- [Songs of the Love of Radha and Krishna](../../books/V/Vidyapati/Songs%20of%20the%20Love%20of%20Radha%20and%20Krishna.epub) (1400)
+
+**Virgil**
+
+- [The Georgics](../../books/V/Virgil/The%20Georgics.epub) (29 BC) ★ — Verse translation.
+- [The Aeneid (Dryden)](../../books/V/Virgil/The%20Aeneid%20%28Dryden%29.epub) (19 BC) ★ — Verse translation, 1697.
+- [The Aeneid (Mackail)](../../books/V/Virgil/The%20Aeneid%20%28Mackail%29.epub) (19 BC) ★ — Prose translation.
+- [The Aeneid (Morris)](../../books/V/Virgil/The%20Aeneid%20%28Morris%29.epub) (19 BC) — Verse translation.
 
 **Waller, Edmund**
 
@@ -1573,6 +1681,11 @@
 - [Shylock Reasons with Mr. Chesterton and Other Poems](../../books/W/Wolfe%2C%20Humbert/Shylock%20Reasons%20with%20Mr.%20Chesterton%20and%20Other%20Poems.epub) (1920)
 - [The Silver Cat and Other Poems](../../books/W/Wolfe%2C%20Humbert/The%20Silver%20Cat%20and%20Other%20Poems.epub) (1928)
 
+**Wolfram von Eschenbach**
+
+- [Parzival, vol. 1](../../books/W/Wolfram%20von%20Eschenbach/Parzival%20-%20Vol%201.epub) (1210) ★ — Verse translation.
+- [Parzival, vol. 2](../../books/W/Wolfram%20von%20Eschenbach/Parzival%20-%20Vol%202.epub) (1210) ★ — Verse translation.
+
 **Woolson, Constance Fenimore**
 
 - [Two Women](../../books/W/Woolson%2C%20Constance%20Fenimore/Two%20Women.epub) (1877)
@@ -1599,7 +1712,6 @@
 
 **Yeats, W. B.**
 
-- [Mosada: A Dramatic Poem](../../books/Y/Yeats%2C%20W.%20B/Mosada%20-%20A%20Dramatic%20Poem.epub) (1886)
 - [Poems](../../books/Y/Yeats%2C%20W.%20B/Poems.epub) (1895) ★ — The Rose, Crossways, The Wanderings of Usheen, The Countess Cathleen, The Land of Heart's Desire; revised text with notes
 - [The Wind Among the Reeds](../../books/Y/Yeats%2C%20W.%20B/The%20Wind%20Among%20the%20Reeds.epub) (1899) ★
 - [In the Seven Woods](../../books/Y/Yeats%2C%20W.%20B/In%20the%20Seven%20Woods.epub) (1903)

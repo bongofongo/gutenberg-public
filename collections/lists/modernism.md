@@ -1,8 +1,8 @@
 # Modernism, 1909 to 1930
 
-The British, Irish and American books that remade fiction and poetry around the First World War, listed together because their authors read and argued with one another. (17 of the 40 titles on the full list are not in this edition.)
+The British, Irish and American books that remade fiction and poetry around the First World War, listed together because their authors read and argued with one another. (18 of the 40 titles on the full list are not in this edition.)
 
-23 books, 8 MB. Fetch just these with `./library get modernism`.
+22 books, 7 MB. Fetch just these with `./library get modernism`.
 
 - Gertrude Stein — [Three Lives](../../books/S/Stein%2C%20Gertrude/Three%20Lives.epub) (1909) — Three portraits of working women, in prose that loops and repeats like speech.
 - Gertrude Stein — [Tender Buttons](../../books/S/Stein%2C%20Gertrude/Tender%20Buttons.epub) (1914) — Objects, food and rooms described as if words had been reshuffled; best read aloud.
@@ -25,5 +25,4 @@ The British, Irish and American books that remade fiction and poetry around the 
 - Ford Madox Ford — [Some Do Not...](../../books/F/Ford%2C%20Ford%20Madox/Some%20Do%20Not.epub) (1924) — A decent Tory is ruined by gossip as war arrives; the first part of Parade's End.
 - Virginia Woolf — [Mrs. Dalloway](../../books/W/Woolf%2C%20Virginia/Mrs.%20Dalloway.epub) (1925) — One June day in London, moving between a hostess and a shell-shocked veteran.
 - F. Scott Fitzgerald — [The Great Gatsby](../../books/F/Fitzgerald%2C%20F.%20Scott/The%20Great%20Gatsby.epub) (1925) — A mysterious host throws parties to win back a lost love; short and exact.
-- Hart Crane — [White Buildings](../../books/C/Crane%2C%20Hart/White%20Buildings.epub) (1926) — Dense, musical lyrics; Crane's first book, with the Voyages sequence.
 - W. B. Yeats — [The Tower](../../books/Y/Yeats%2C%20W.%20B/The%20Tower.epub) (1928) — Late Yeats at full power: Sailing to Byzantium, Leda and the Swan, Among School Children.

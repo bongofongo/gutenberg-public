@@ -1,10 +1,9 @@
 # Nathaniel Hawthorne: the essentials
 
-The four major romances and the three story collections, plus one book for children and the notebooks. Alternate novels and tales as you like.
+The four major romances and the three story collections, plus one book for children and the notebooks. Alternate novels and tales as you like. (1 of the 9 titles on the full list are not in this edition.)
 
-11 books, 12 MB. Fetch just these with `./library get hawthorne-essentials`.
+10 books, 8 MB. Fetch just these with `./library get hawthorne-essentials`.
 
-- Nathaniel Hawthorne — [The Scarlet Letter](../../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) — Start here: a woman in Puritan Boston wears the badge of her adultery while the father of her child keeps silent.
 - Nathaniel Hawthorne — [Mosses from an Old Manse](../../books/H/Hawthorne%2C%20Nathaniel/Mosses%20from%20an%20Old%20Manse.epub) (1846) — Stories including 'Young Goodman Brown', 'Rappaccini's Daughter' and 'The Birthmark'; read those three first.
 - Nathaniel Hawthorne — [The House of the Seven Gables](../../books/H/Hawthorne%2C%20Nathaniel/The%20House%20of%20the%20Seven%20Gables.epub) (1851) — An old Salem family lives under a curse and a stolen inheritance; gloomy, comic and in the end forgiving.
 - Nathaniel Hawthorne — [Twice-Told Tales](../../books/H/Hawthorne%2C%20Nathaniel/Twice-Told%20Tales.epub) (1837) — His first collection, with 'The Minister's Black Veil', 'Wakefield' and 'Dr. Heidegger's Experiment'.

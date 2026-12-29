@@ -1,8 +1,8 @@
 # Essays and ideas
 
-Non-fiction that changed how people think: essays, philosophy, politics, science and criticism from Thomas More to 1930. In chronological order. (8 of the 60 titles on the full list are not in this edition.)
+Non-fiction that changed how people think: essays, philosophy, politics, science and criticism from Thomas More to 1930. In chronological order. (9 of the 60 titles on the full list are not in this edition.)
 
-52 books, 27 MB. Fetch just these with `./library get essays-and-ideas`.
+51 books, 26 MB. Fetch just these with `./library get essays-and-ideas`.
 
 - Thomas More — [Utopia](../../books/M/More%2C%20Thomas/Utopia.epub) (1516) — A traveller describes an island without private property; the book that coined 'utopia' (translated from Latin).
 - Robert Burton — [The Anatomy of Melancholy](../../books/B/Burton%2C%20Robert/The%20Anatomy%20of%20Melancholy.epub) (1621) — A vast, digressive treatise on sadness and its cures; made for dipping into.
@@ -33,7 +33,6 @@ Non-fiction that changed how people think: essays, philosophy, politics, science
 - Charles Darwin — [On the Origin of Species](../../books/D/Darwin%2C%20Charles/On%20the%20Origin%20of%20Species.epub) (1859) — The first edition: natural selection argued patiently from pigeons, islands and fossils.
 - John Stuart Mill — [On Liberty](../../books/M/Mill%2C%20John%20Stuart/On%20Liberty.epub) (1859) — How far society may interfere with a person, and why eccentricity is useful.
 - John Ruskin — [Unto This Last](../../books/R/Ruskin%2C%20John/Unto%20This%20Last.epub) (1860) — An attack on economics that leaves out human beings; it changed Gandhi's life.
-- Abraham Lincoln — [Speeches and Letters](../../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) — Speeches and letters in Lincoln's own words, including Gettysburg and the Second Inaugural.
 - John Stuart Mill — [The Subjection of Women](../../books/M/Mill%2C%20John%20Stuart/The%20Subjection%20of%20Women.epub) (1869) — A direct argument that the legal inequality of the sexes is wrong.
 - Matthew Arnold — [Culture and Anarchy](../../books/A/Arnold%2C%20Matthew/Culture%20and%20Anarchy.epub) (1869) — Culture as the pursuit of perfection, against a society that prizes doing as one likes.
 - Walter Pater — [The Renaissance](../../books/P/Pater%2C%20Walter/The%20Renaissance.epub) (1873) — Essays on Italian art whose conclusion, about burning with a gem-like flame, alarmed Oxford.

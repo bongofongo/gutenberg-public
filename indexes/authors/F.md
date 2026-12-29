@@ -2,10 +2,29 @@
 
 ★ marks the core canon (tier 1). Years are first publication.
 
+## Fabre, Jean-Henri (1823–1915)
+
+- [The Story-Book of Science](../../books/F/Fabre%2C%20Jean-Henri/The%20Story-Book%20of%20Science.epub) (1869)
+- [Bramble-Bees and Others](../../books/F/Fabre%2C%20Jean-Henri/Bramble-Bees%20and%20Others.epub) (1879)
+- [More Beetles](../../books/F/Fabre%2C%20Jean-Henri/More%20Beetles.epub) (1879)
+- [More Hunting Wasps](../../books/F/Fabre%2C%20Jean-Henri/More%20Hunting%20Wasps.epub) (1879)
+- [Social Life in the Insect World](../../books/F/Fabre%2C%20Jean-Henri/Social%20Life%20in%20the%20Insect%20World.epub) (1879)
+- [The Glow-Worm and Other Beetles](../../books/F/Fabre%2C%20Jean-Henri/The%20Glow-Worm%20and%20Other%20Beetles.epub) (1879)
+- [The Hunting Wasps](../../books/F/Fabre%2C%20Jean-Henri/The%20Hunting%20Wasps.epub) (1879)
+- [The Life and Love of the Insect](../../books/F/Fabre%2C%20Jean-Henri/The%20Life%20and%20Love%20of%20the%20Insect.epub) (1879)
+- [The Life of the Caterpillar](../../books/F/Fabre%2C%20Jean-Henri/The%20Life%20of%20the%20Caterpillar.epub) (1879)
+- [The Life of the Fly](../../books/F/Fabre%2C%20Jean-Henri/The%20Life%20of%20the%20Fly.epub) (1879)
+- [The Life of the Grasshopper](../../books/F/Fabre%2C%20Jean-Henri/The%20Life%20of%20the%20Grasshopper.epub) (1879)
+- [The Life of the Scorpion](../../books/F/Fabre%2C%20Jean-Henri/The%20Life%20of%20the%20Scorpion.epub) (1879)
+- [The Life of the Spider](../../books/F/Fabre%2C%20Jean-Henri/The%20Life%20of%20the%20Spider.epub) (1879)
+- [The Mason-Bees](../../books/F/Fabre%2C%20Jean-Henri/The%20Mason-Bees.epub) (1879)
+- [The Mason-Wasps](../../books/F/Fabre%2C%20Jean-Henri/The%20Mason-Wasps.epub) (1879)
+- [The Sacred Beetle, and Others](../../books/F/Fabre%2C%20Jean-Henri/The%20Sacred%20Beetle%2C%20and%20Others.epub) (1879)
+- [The Wonders of Instinct](../../books/F/Fabre%2C%20Jean-Henri/The%20Wonders%20of%20Instinct.epub) (1879)
+
 ## Fairless, Michael (1869–1901)
 
 - [The Gathering of Brother Hilarius](../../books/F/Fairless%2C%20Michael/The%20Gathering%20of%20Brother%20Hilarius.epub) (1901)
-- [The Roadmender](../../books/F/Fairless%2C%20Michael/The%20Roadmender.epub) (1902) — illustrated by Will F. Taylor
 
 ## Falconer, Lanoe (1848–1908)
 
@@ -69,6 +88,13 @@
 - [Women's Suffrage](../../books/F/Fawcett%2C%20Millicent%20Garrett/Women%27s%20Suffrage.epub) (1912)
 - [The Women's Victory—and After](../../books/F/Fawcett%2C%20Millicent%20Garrett/The%20Women%27s%20Victory%20-%20and%20After.epub) (1920)
 
+## Feijoo, Benito Jerónimo (1676–1764)
+
+- [Essays, or Discourses, vol. 1](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%201.epub) (1730) — Selected from the Teatro crítico universal.
+- [Essays, or Discourses, vol. 2](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%202.epub) (1730) — Selected from the Teatro crítico universal.
+- [Essays, or Discourses, vol. 3](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%203.epub) (1730) — Selected from the Teatro crítico universal.
+- [Essays, or Discourses, vol. 4](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%204.epub) (1730) — Selected from the Teatro crítico universal.
+
 ## Fenwick, Eliza (1766–1840)
 
 - [Secresy; or, The Ruin on the Rock](../../books/F/Fenwick%2C%20Eliza/Secresy%3B%20or%2C%20The%20Ruin%20on%20the%20Rock.epub) (1795)
@@ -83,16 +109,31 @@
 
 ## Fern, Fanny (1811–1872)
 
-- [Fern Leaves from Fanny's Port-Folio, Second Series](../../books/F/Fern%2C%20Fanny/Fern%20Leaves%20from%20Fanny%27s%20Port-Folio%2C%20Second%20Series.epub) (1854)
 - [Ruth Hall](../../books/F/Fern%2C%20Fanny/Ruth%20Hall.epub) (1855) ★
 - [Rose Clark](../../books/F/Fern%2C%20Fanny/Rose%20Clark.epub) (1856)
 - [Fresh Leaves](../../books/F/Fern%2C%20Fanny/Fresh%20Leaves.epub) (1857)
 - [Folly as It Flies](../../books/F/Fern%2C%20Fanny/Folly%20as%20It%20Flies.epub) (1868)
 - [Ginger-Snaps](../../books/F/Fern%2C%20Fanny/Ginger-Snaps.epub) (1870)
 
+## Fernández Guardia, Ricardo (1867–1950)
+
+- [Costa Rican Tales](../../books/F/Fernandez%20Guardia%2C%20Ricardo/Costa%20Rican%20Tales.epub) (1901)
+
+## Ferrer, Francisco (1859–1909)
+
+- [The Origin and Ideals of the Modern School](../../books/F/Ferrer%2C%20Francisco/The%20Origin%20and%20Ideals%20of%20the%20Modern%20School.epub) (1912)
+
+## Ferrero, Guglielmo (1871–1942)
+
+- [The Women of the Caesars](../../books/F/Ferrero%2C%20Guglielmo/The%20Women%20of%20the%20Caesars.epub) (1911)
+
 ## Ferrier, Susan (1782–1854)
 
 - [Marriage](../../books/F/Ferrier%2C%20Susan/Marriage.epub) (1818)
+
+## Feuerbach, Ludwig (1804–1872)
+
+- [The Essence of Christianity](../../books/F/Feuerbach%2C%20Ludwig/The%20Essence%20of%20Christianity.epub) (1841)
 
 ## Field, Eugene (1850–1895)
 
@@ -103,7 +144,6 @@
 - [With Trumpet and Drum](../../books/F/Field%2C%20Eugene/With%20Trumpet%20and%20Drum.epub) (1892)
 - [Love-Songs of Childhood](../../books/F/Field%2C%20Eugene/Love-Songs%20of%20Childhood.epub) (1894)
 - [The Love Affairs of a Bibliomaniac](../../books/F/Field%2C%20Eugene/The%20Love%20Affairs%20of%20a%20Bibliomaniac.epub) (1896)
-- [Poems of Childhood](../../books/F/Field%2C%20Eugene/Poems%20of%20Childhood.epub) (1904) ★ — illustrated by Maxfield Parrish; includes Wynken, Blynken, and Nod
 
 ## Fielding, Henry (1707–1754)
 
@@ -123,18 +163,10 @@
 - [Remarks on Clarissa](../../books/F/Fielding%2C%20Sarah/Remarks%20on%20Clarissa.epub) (1749)
 - [The Governess; or, The Little Female Academy](../../books/F/Fielding%2C%20Sarah/The%20Governess%3B%20or%2C%20The%20Little%20Female%20Academy.epub) (1749)
 
-## Fiennes, Celia (1662–1741)
-
-- [Through England on a Side Saddle in the Time of William and Mary](../../books/F/Fiennes%2C%20Celia/Through%20England%20on%20a%20Side%20Saddle%20in%20the%20Time%20of%20William%20and%20Mary.epub) (1702)
-
 ## Figgis, Darrell (1882–1925)
 
 - [A Vision of Life](../../books/F/Figgis%2C%20Darrell/A%20Vision%20of%20Life.epub) (1909) — introduction by G. K. Chesterton
 - [A Chronicle of Jails](../../books/F/Figgis%2C%20Darrell/A%20Chronicle%20of%20Jails.epub) (1917)
-
-## Finger, Charles J. (1869–1941)
-
-- [Tales from Silver Lands](../../books/F/Finger%2C%20Charles%20J/Tales%20from%20Silver%20Lands.epub) (1924) — Newbery Medal 1925
 
 ## Finley, Martha (1828–1909)
 
@@ -142,9 +174,6 @@
 
 ## Firbank, Ronald (1886–1926)
 
-- [Odette](../../books/F/Firbank%2C%20Ronald/Odette.epub) (1916) — illustrated
-- [Caprice](../../books/F/Firbank%2C%20Ronald/Caprice.epub) (1917)
-- [The Flower Beneath the Foot](../../books/F/Firbank%2C%20Ronald/The%20Flower%20Beneath%20the%20Foot.epub) (1923)
 - [Sorrow in Sunlight](../../books/F/Firbank%2C%20Ronald/Sorrow%20in%20Sunlight.epub) (1924) — US title: Prancing Nigger
 
 ## Fish, Simon (-1531)
@@ -191,6 +220,15 @@
 - [The Transvaal from Within](../../books/F/FitzPatrick%2C%20Percy/The%20Transvaal%20from%20Within.epub) (1899)
 - [Jock of the Bushveld](../../books/F/FitzPatrick%2C%20Percy/Jock%20of%20the%20Bushveld.epub) (1907) ★ — illustrated by Edmund Caldwell
 
+## Flammarion, Camille (1842–1925)
+
+- [Astronomy for Amateurs](../../books/F/Flammarion%2C%20Camille/Astronomy%20for%20Amateurs.epub) (1880)
+
+## Flaubert, Gustave (1821–1880)
+
+- [Madame Bovary](../../books/F/Flaubert%2C%20Gustave/Madame%20Bovary.epub) (1857) ★
+- [The Temptation of St. Anthony](../../books/F/Flaubert%2C%20Gustave/The%20Temptation%20of%20St.%20Anthony.epub) (1874) — Illustrated by Odilon Redon.
+
 ## Flecker, James Elroy (1884–1915)
 
 - [The Last Generation: A Story of the Future](../../books/F/Flecker%2C%20James%20Elroy/The%20Last%20Generation%20-%20A%20Story%20of%20the%20Future.epub) (1908)
@@ -233,7 +271,6 @@
 
 - [Irradiations; Sand and Spray](../../books/F/Fletcher%2C%20John%20Gould/Irradiations%3B%20Sand%20and%20Spray.epub) (1915)
 - [Goblins and Pagodas](../../books/F/Fletcher%2C%20John%20Gould/Goblins%20and%20Pagodas.epub) (1916)
-- [Japanese Prints](../../books/F/Fletcher%2C%20John%20Gould/Japanese%20Prints.epub) (1918) — illustrated by Dorothy Pulis Lathrop
 - [Paul Gauguin: His Life and Art](../../books/F/Fletcher%2C%20John%20Gould/Paul%20Gauguin%20-%20His%20Life%20and%20Art.epub) (1921)
 - [The Two Frontiers](../../books/F/Fletcher%2C%20John%20Gould/The%20Two%20Frontiers.epub) (1930)
 
@@ -245,6 +282,15 @@
 ## Flint, Homer Eon (1888–1924)
 
 - [The Blind Spot](../../books/F/Flint%2C%20Homer%20Eon/The%20Blind%20Spot.epub) (1921) — with Austin Hall
+
+## Fogazzaro, Antonio (1842–1911)
+
+- [The Patriot (Piccolo Mondo Antico)](../../books/F/Fogazzaro%2C%20Antonio/The%20Patriot%20%28Piccolo%20Mondo%20Antico%29.epub) (1895)
+- [Leila](../../books/F/Fogazzaro%2C%20Antonio/Leila.epub) (1910)
+
+## Fontenelle, Bernard de (1657–1757)
+
+- [Conversations on the Plurality of Worlds](../../books/F/Fontenelle%2C%20Bernard%20de/Conversations%20on%20the%20Plurality%20of%20Worlds.epub) (1686)
 
 ## Foote, Mary Hallock (1847–1938)
 
@@ -306,6 +352,12 @@
 
 - [The First Violin](../../books/F/Fothergill%2C%20Jessie/The%20First%20Violin.epub) (1877)
 
+## Fouqué, Friedrich de la Motte
+
+- [The Magic Ring, vol. 1](../../books/F/Fouque%2C%20Friedrich%20de%20la%20Motte/The%20Magic%20Ring%20-%20Vol%201.epub) (1813)
+- [The Magic Ring, vol. 2](../../books/F/Fouque%2C%20Friedrich%20de%20la%20Motte/The%20Magic%20Ring%20-%20Vol%202.epub) (1813)
+- [The Magic Ring, vol. 3](../../books/F/Fouque%2C%20Friedrich%20de%20la%20Motte/The%20Magic%20Ring%20-%20Vol%203.epub) (1813)
+
 ## Fowler, H. W. (1858–1933)
 
 - [The King's English](../../books/F/Fowler%2C%20H.%20W/The%20King%27s%20English.epub) (1906) ★ — with F. G. Fowler
@@ -325,6 +377,20 @@
 
 - [Foxe's Book of Martyrs](../../books/F/Foxe%2C%20John/Foxe%27s%20Book%20of%20Martyrs.epub) (1563) ★ — the popular nineteenth-century abridgement with later additions; PG has no complete Acts and Monuments
 
+## France, Anatole (1844–1924)
+
+- [The Aspirations of Jean Servien](../../books/F/France%2C%20Anatole/The%20Aspirations%20of%20Jean%20Servien.epub) (1882)
+- [Child Life in Town and Country](../../books/F/France%2C%20Anatole/Child%20Life%20in%20Town%20and%20Country.epub) (1887)
+- [Thaïs](../../books/F/France%2C%20Anatole/Thais.epub) (1890)
+- [Mother of Pearl](../../books/F/France%2C%20Anatole/Mother%20of%20Pearl.epub) (1892)
+- [The Well of Saint Clare](../../books/F/France%2C%20Anatole/The%20Well%20of%20Saint%20Clare.epub) (1895)
+- [The Elm-Tree on the Mall](../../books/F/France%2C%20Anatole/The%20Elm-Tree%20on%20the%20Mall.epub) (1897) — A Chronicle of Our Own Times 1.
+- [The Wicker Work Woman](../../books/F/France%2C%20Anatole/The%20Wicker%20Work%20Woman.epub) (1897) — A Chronicle of Our Own Times 2.
+- [Clio](../../books/F/France%2C%20Anatole/Clio.epub) (1900)
+- [A Mummer's Tale](../../books/F/France%2C%20Anatole/A%20Mummer%27s%20Tale.epub) (1903)
+- [The White Stone](../../books/F/France%2C%20Anatole/The%20White%20Stone.epub) (1905)
+- [The Merrie Tales of Jacques Tournebroche](../../books/F/France%2C%20Anatole/The%20Merrie%20Tales%20of%20Jacques%20Tournebroche.epub) (1908)
+
 ## Frankau, Gilbert (1884–1952)
 
 - [A Song of the Guns](../../books/F/Frankau%2C%20Gilbert/A%20Song%20of%20the%20Guns.epub) (1916)
@@ -333,11 +399,9 @@
 
 - [Experiments and Observations on Electricity](../../books/F/Franklin%2C%20Benjamin/Experiments%20and%20Observations%20on%20Electricity.epub) (1751)
 - [The Way to Wealth](../../books/F/Franklin%2C%20Benjamin/The%20Way%20to%20Wealth.epub) (1758)
-- [The Autobiography of Benjamin Franklin](../../books/F/Franklin%2C%20Benjamin/The%20Autobiography%20of%20Benjamin%20Franklin.epub) (1791) ★ — ed. F. W. Pine; illustrated by E. Boyd Smith
 - [Complete Works in Philosophy, Politics, and Morals, vol. 1](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%201.epub) (1806)
 - [Complete Works in Philosophy, Politics, and Morals, vol. 2](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%202.epub) (1806)
 - [Complete Works in Philosophy, Politics, and Morals, vol. 3](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%203.epub) (1806)
-- [Selected Writings](../../books/F/Franklin%2C%20Benjamin/Selected%20Writings.epub) (1936) — Representative Selections, with introduction and notes; includes Poor Richard, bagatelles, letters
 
 ## Franklin, John (1786–1847)
 
@@ -416,15 +480,12 @@
 - [By the Light of the Soul](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/By%20the%20Light%20of%20the%20Soul.epub) (1906)
 - ["Doc." Gordon](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/Doc.%20Gordon.epub) (1906)
 - [The Shoulders of Atlas](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/The%20Shoulders%20of%20Atlas.epub) (1908)
-- [The Butterfly House](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/The%20Butterfly%20House.epub) (1912)
 - [The Yates Pride](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/The%20Yates%20Pride.epub) (1912)
 - [The Copy-Cat and Other Stories](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/The%20Copy-Cat%20and%20Other%20Stories.epub) (1914)
-- [An Alabaster Box](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/An%20Alabaster%20Box.epub) (1917) — with Florence Morse Kingsley
 
 ## Freeman, R. Austin (1862–1943)
 
 - [The Red Thumb Mark](../../books/F/Freeman%2C%20R.%20Austin/The%20Red%20Thumb%20Mark.epub) (1907) ★
-- [John Thorndyke's Cases](../../books/F/Freeman%2C%20R.%20Austin/John%20Thorndyke%27s%20Cases.epub) (1909) ★ — illustrated by H. M. Brock
 - [The Eye of Osiris](../../books/F/Freeman%2C%20R.%20Austin/The%20Eye%20of%20Osiris.epub) (1911)
 - [The Mystery of 31 New Inn](../../books/F/Freeman%2C%20R.%20Austin/The%20Mystery%20of%2031%20New%20Inn.epub) (1912)
 - [The Singing Bone](../../books/F/Freeman%2C%20R.%20Austin/The%20Singing%20Bone.epub) (1912) ★ — first inverted detective stories
@@ -447,6 +508,20 @@
 - [The Poems of Philip Freneau, vol. 1](../../books/F/Freneau%2C%20Philip/The%20Poems%20of%20Philip%20Freneau%20-%20Vol%201.epub) (1786)
 - [The Poems of Philip Freneau, vol. 2](../../books/F/Freneau%2C%20Philip/The%20Poems%20of%20Philip%20Freneau%20-%20Vol%202.epub) (1786)
 - [The Poems of Philip Freneau, vol. 3](../../books/F/Freneau%2C%20Philip/The%20Poems%20of%20Philip%20Freneau%20-%20Vol%203.epub) (1786)
+
+## Freud, Sigmund (1856–1939)
+
+- [Selected Papers on Hysteria and Other Psychoneuroses](../../books/F/Freud%2C%20Sigmund/Selected%20Papers%20on%20Hysteria%20and%20Other%20Psychoneuroses.epub) (1895)
+- [The Interpretation of Dreams](../../books/F/Freud%2C%20Sigmund/The%20Interpretation%20of%20Dreams.epub) (1899) ★
+- [On Dreams](../../books/F/Freud%2C%20Sigmund/On%20Dreams.epub) (1901)
+- [Psychopathology of Everyday Life](../../books/F/Freud%2C%20Sigmund/Psychopathology%20of%20Everyday%20Life.epub) (1901) ★
+- [Three Contributions to the Theory of Sex](../../books/F/Freud%2C%20Sigmund/Three%20Contributions%20to%20the%20Theory%20of%20Sex.epub) (1905) ★
+- [Wit and Its Relation to the Unconscious](../../books/F/Freud%2C%20Sigmund/Wit%20and%20Its%20Relation%20to%20the%20Unconscious.epub) (1905)
+- [Leonardo da Vinci: A Psychosexual Study of an Infantile Reminiscence](../../books/F/Freud%2C%20Sigmund/Leonardo%20da%20Vinci%20-%20A%20Psychosexual%20Study%20of%20an%20Infantile%20Reminiscence.epub) (1910)
+- [Totem and Taboo](../../books/F/Freud%2C%20Sigmund/Totem%20and%20Taboo.epub) (1913) ★
+- [The History of the Psychoanalytic Movement](../../books/F/Freud%2C%20Sigmund/The%20History%20of%20the%20Psychoanalytic%20Movement.epub) (1914)
+- [A General Introduction to Psychoanalysis (Hall)](../../books/F/Freud%2C%20Sigmund/A%20General%20Introduction%20to%20Psychoanalysis%20%28Hall%29.epub) (1917) ★ — The Introductory Lectures in the first American translation.
+- [Inhibition, Symptom and Anxiety](../../books/F/Freud%2C%20Sigmund/Inhibition%2C%20Symptom%20and%20Anxiety.epub) (1926)
 
 ## Froude, J. A. (1818–1894)
 
@@ -497,7 +572,6 @@
 
 ## Futrelle, Jacques (1875–1912)
 
-- [The Chase of the Golden Plate](../../books/F/Futrelle%2C%20Jacques/The%20Chase%20of%20the%20Golden%20Plate.epub) (1906) — introduces the Thinking Machine
 - [The Problem of Cell 13](../../books/F/Futrelle%2C%20Jacques/The%20Problem%20of%20Cell%2013.epub) (1907) ★ — collection originally titled The Thinking Machine
 - [Elusive Isabel](../../books/F/Futrelle%2C%20Jacques/Elusive%20Isabel.epub) (1909)
 

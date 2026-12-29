@@ -1,11 +1,10 @@
 # War and empire
 
-Soldiers, colonies and their critics, outside the First World War, which has its own list. Some of these defend empire and others attack it. (5 of the 30 titles on the full list are not in this edition.)
+Soldiers, colonies and their critics, outside the First World War, which has its own list. Some of these defend empire and others attack it. (6 of the 30 titles on the full list are not in this edition.)
 
-25 books, 16 MB. Fetch just these with `./library get war-and-empire`.
+24 books, 15 MB. Fetch just these with `./library get war-and-empire`.
 
 - Philip Meadows Taylor — [Confessions of a Thug](../../books/T/Taylor%2C%20Philip%20Meadows/Confessions%20of%20a%20Thug.epub) (1839) — A member of an Indian murder cult confesses to an English officer, by a man who had policed them.
-- Mary Seacole — [Wonderful Adventures of Mrs. Seacole in Many Lands](../../books/S/Seacole%2C%20Mary/Wonderful%20Adventures%20of%20Mrs.%20Seacole%20in%20Many%20Lands.epub) (1857) — A Jamaican nurse runs a hotel and a sickroom in the Crimean War, at her own expense.
 - John William De Forest — [Miss Ravenel's Conversion from Secession to Loyalty](../../books/D/De%20Forest%2C%20John%20William/Miss%20Ravenel%27s%20Conversion%20from%20Secession%20to%20Loyalty.epub) (1867) — A Union novel of the Civil War, written by a captain who had fought. Its battles are unromantic.
 - Thomas Wentworth Higginson — [Army Life in a Black Regiment](../../books/H/Higginson%2C%20Thomas%20Wentworth/Army%20Life%20in%20a%20Black%20Regiment.epub) (1870) — A white Bostonian commands freed slaves in one of the first Black regiments.
 - Olive Schreiner — [The Story of an African Farm](../../books/S/Schreiner%2C%20Olive/The%20Story%20of%20an%20African%20Farm.epub) (1883) — Two orphan girls and a dreaming boy on a farm in the Karoo. A starting point of South African fiction.

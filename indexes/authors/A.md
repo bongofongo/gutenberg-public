@@ -13,10 +13,18 @@
 - [Onesimus](../../books/A/Abbott%2C%20Edwin%20A/Onesimus.epub) (1882)
 - [Flatland](../../books/A/Abbott%2C%20Edwin%20A/Flatland.epub) (1884) ★ — revised second edition with the author's illustrations
 
+## Abelard, Peter (1079–1142)
+
+- [Letters of Abelard and Heloise](../../books/A/Abelard%2C%20Peter/Letters%20of%20Abelard%20and%20Heloise.epub) (1135) ★ — The free 1713 version made from a French paraphrase.
+
 ## Abercrombie, Lascelles (1881–1938)
 
 - [Emblems of Love](../../books/A/Abercrombie%2C%20Lascelles/Emblems%20of%20Love.epub) (1912)
 - [The Epic: An Essay](../../books/A/Abercrombie%2C%20Lascelles/The%20Epic%20-%20An%20Essay.epub) (1914)
+
+## About, Edmond (1828–1885)
+
+- [The Man with the Broken Ear](../../books/A/About%2C%20Edmond/The%20Man%20with%20the%20Broken%20Ear.epub) (1862)
 
 ## Acton, Lord (1834–1902)
 
@@ -85,7 +93,6 @@
 
 ## Ade, George (1866–1944)
 
-- [Fables in Slang](../../books/A/Ade%2C%20George/Fables%20in%20Slang.epub) (1899) ★ — illustrated
 - [More Fables](../../books/A/Ade%2C%20George/More%20Fables.epub) (1900)
 - [People You Know](../../books/A/Ade%2C%20George/People%20You%20Know.epub) (1903)
 - [In Pastures New](../../books/A/Ade%2C%20George/In%20Pastures%20New.epub) (1906)
@@ -98,13 +105,22 @@
 - [The Nuts of Knowledge](../../books/A/AE/The%20Nuts%20of%20Knowledge.epub) (1903) — George William Russell
 - [The Divine Vision and Other Poems](../../books/A/AE/The%20Divine%20Vision%20and%20Other%20Poems.epub) (1904) — George William Russell
 - [By Still Waters](../../books/A/AE/By%20Still%20Waters.epub) (1906) — George William Russell
-- [The Hero in Man](../../books/A/AE/The%20Hero%20in%20Man.epub) (1909) — George William Russell
 - [Imaginations and Reveries](../../books/A/AE/Imaginations%20and%20Reveries.epub) (1915) — George William Russell
 - [The National Being](../../books/A/AE/The%20National%20Being.epub) (1916) — George William Russell
 
 ## Ælfric of Eynsham
 
 - [The Homilies of the Anglo-Saxon Church](../../books/A/AElfric%20of%20Eynsham/The%20Homilies%20of%20the%20Anglo-Saxon%20Church.epub) (995) — Old English with facing English version by Benjamin Thorpe; first volume only on PG
+
+## Aeschylus (-525--456)
+
+- [Four Plays of Aeschylus (Morshead)](../../books/A/Aeschylus/Four%20Plays%20of%20Aeschylus%20%28Morshead%29.epub) (470 BC) ★ — The Suppliant Maidens, The Persians, The Seven Against Thebes, Prometheus Bound.
+- [Tragedies and Fragments (Plumptre)](../../books/A/Aeschylus/Tragedies%20and%20Fragments%20%28Plumptre%29.epub) (460 BC) — All seven plays in one volume.
+- [The House of Atreus (Morshead)](../../books/A/Aeschylus/The%20House%20of%20Atreus%20%28Morshead%29.epub) (458 BC) ★ — The Oresteia: Agamemnon, The Libation-Bearers, The Furies.
+
+## Afanasyev, Alexander
+
+- [Russian Folk-Tales](../../books/A/Afanasyev%2C%20Alexander/Russian%20Folk-Tales.epub) (1863)
 
 ## Aguilar, Grace (1816–1847)
 
@@ -115,6 +131,11 @@
 
 - [Miscellaneous Pieces in Prose](../../books/A/Aikin%2C%20John/Miscellaneous%20Pieces%20in%20Prose.epub) (1773) — with Anna Laetitia Barbauld; includes Sir Bertrand
 - [Evenings at Home](../../books/A/Aikin%2C%20John/Evenings%20at%20Home.epub) (1792) — with Anna Laetitia Barbauld
+
+## Aimard, Gustave (1818–1883)
+
+- [The Trappers of Arkansas](../../books/A/Aimard%2C%20Gustave/The%20Trappers%20of%20Arkansas.epub) (1858)
+- [The Tiger-Slayer](../../books/A/Aimard%2C%20Gustave/The%20Tiger-Slayer.epub) (1860)
 
 ## Ainsworth, William Harrison (1805–1882)
 
@@ -136,6 +157,14 @@
 ## Akenside, Mark (1721–1770)
 
 - [Poetical Works](../../books/A/Akenside%2C%20Mark/Poetical%20Works.epub) (1744) — includes The Pleasures of Imagination
+
+## Aksakov, Sergei (1791–1859)
+
+- [A Russian Gentleman](../../books/A/Aksakov%2C%20Sergei/A%20Russian%20Gentleman.epub) (1856) — The Family Chronicle.
+
+## Alarcón, Pedro Antonio de (1833–1891)
+
+- [The Strange Friend of Tito Gil](../../books/A/Alarcon%2C%20Pedro%20Antonio%20de/The%20Strange%20Friend%20of%20Tito%20Gil.epub) (1852) — El amigo de la muerte.
 
 ## Alcott, Bronson (1799–1888)
 
@@ -190,10 +219,6 @@
 - [An Old Town by the Sea](../../books/A/Aldrich%2C%20Thomas%20Bailey/An%20Old%20Town%20by%20the%20Sea.epub) (1893)
 - [Ponkapog Papers](../../books/A/Aldrich%2C%20Thomas%20Bailey/Ponkapog%20Papers.epub) (1903)
 
-## Alfred, King
-
-- [King Alfred's Version of St. Augustine's Soliloquies](../../books/A/Alfred%2C%20King/King%20Alfred%27s%20Version%20of%20St.%20Augustine%27s%20Soliloquies.epub) (890) — Old English adaptation turned into modern English by H. L. Hargrove
-
 ## Alger, Horatio (1832–1899)
 
 - [Fame and Fortune](../../books/A/Alger%2C%20Horatio/Fame%20and%20Fortune.epub) (1868) — sequel to Ragged Dick
@@ -233,13 +258,26 @@
 
 ## Allingham, William (1824–1889)
 
-- [Rhymes for the Young Folk](../../books/A/Allingham%2C%20William/Rhymes%20for%20the%20Young%20Folk.epub) (1887) — illustrated by Helen Allingham and others
 - [Sixteen Poems](../../books/A/Allingham%2C%20William/Sixteen%20Poems.epub) (1905) — selected by W. B. Yeats
 
 ## Allston, Washington (1779–1843)
 
 - [The Sylphs of the Seasons, with Other Poems](../../books/A/Allston%2C%20Washington/The%20Sylphs%20of%20the%20Seasons%2C%20with%20Other%20Poems.epub) (1813)
 - [Lectures on Art, and Poems](../../books/A/Allston%2C%20Washington/Lectures%20on%20Art%2C%20and%20Poems.epub) (1850)
+
+## Amiel, Henri-Frédéric (1821–1881)
+
+- [Amiel's Journal](../../books/A/Amiel%2C%20Henri-Frederic/Amiel%27s%20Journal.epub) (1882) — Swiss.
+
+## Amundsen, Roald (1872–1928)
+
+- [The South Pole](../../books/A/Amundsen%2C%20Roald/The%20South%20Pole.epub) (1912)
+
+## Andersen, Hans Christian (1805–1875)
+
+- [What the Moon Saw, and Other Tales](../../books/A/Andersen%2C%20Hans%20Christian/What%20the%20Moon%20Saw%2C%20and%20Other%20Tales.epub) (1840)
+- [The True Story of My Life](../../books/A/Andersen%2C%20Hans%20Christian/The%20True%20Story%20of%20My%20Life.epub) (1847)
+- [The Sand-Hills of Jutland](../../books/A/Andersen%2C%20Hans%20Christian/The%20Sand-Hills%20of%20Jutland.epub) (1860)
 
 ## Anderson, Sherwood (1876–1941)
 
@@ -254,9 +292,19 @@
 - [The Modern Writer](../../books/A/Anderson%2C%20Sherwood/The%20Modern%20Writer.epub) (1925)
 - [Tar: A Midwest Childhood](../../books/A/Anderson%2C%20Sherwood/Tar%20-%20A%20Midwest%20Childhood.epub) (1926)
 
-## Anson, George (1697–1762)
+## Andreyev, Leonid (1871–1919)
 
-- [A Voyage Round the World](../../books/A/Anson%2C%20George/A%20Voyage%20Round%20the%20World.epub) (1748) — compiled by Richard Walter; introduction by John Masefield
+- [Savva and The Life of Man](../../books/A/Andreyev%2C%20Leonid/Savva%20and%20The%20Life%20of%20Man.epub) (1906)
+- [The Crushed Flower and Other Stories](../../books/A/Andreyev%2C%20Leonid/The%20Crushed%20Flower%20and%20Other%20Stories.epub) (1908)
+- [The Seven Who Were Hanged](../../books/A/Andreyev%2C%20Leonid/The%20Seven%20Who%20Were%20Hanged.epub) (1908) ★
+- [Anathema](../../books/A/Andreyev%2C%20Leonid/Anathema.epub) (1909)
+- [The Sorrows of Belgium](../../books/A/Andreyev%2C%20Leonid/The%20Sorrows%20of%20Belgium.epub) (1914)
+- [The Waltz of the Dogs](../../books/A/Andreyev%2C%20Leonid/The%20Waltz%20of%20the%20Dogs.epub) (1916)
+- [Satan's Diary](../../books/A/Andreyev%2C%20Leonid/Satan%27s%20Diary.epub) (1919)
+
+## Anonymous
+
+- [The Elder Edda and the Younger Edda (Thorpe and Blackwell)](../../books/A/Anonymous/The%20Elder%20Edda%20and%20the%20Younger%20Edda%20%28Thorpe%20and%20Blackwell%29.epub) (1270) — Thorpe's Poetic Edda with Blackwell's Prose Edda.
 
 ## Anstey, F. (1856–1934)
 
@@ -292,6 +340,17 @@
 - [Play-Making: A Manual of Craftsmanship](../../books/A/Archer%2C%20William/Play-Making%20-%20A%20Manual%20of%20Craftsmanship.epub) (1912)
 - [God and Mr. Wells](../../books/A/Archer%2C%20William/God%20and%20Mr.%20Wells.epub) (1917)
 
+## Ariosto, Ludovico (1474–1533)
+
+- [Orlando Furioso](../../books/A/Ariosto%2C%20Ludovico/Orlando%20Furioso.epub) (1532) ★
+
+## Aristotle (-384--322)
+
+- [History of Animals](../../books/A/Aristotle/History%20of%20Animals.epub) (343 BC)
+- [Poetics (Butcher)](../../books/A/Aristotle/Poetics%20%28Butcher%29.epub) (335 BC) ★
+- [Politics](../../books/A/Aristotle/Politics.epub) (330 BC) ★
+- [The Athenian Constitution](../../books/A/Aristotle/The%20Athenian%20Constitution.epub) (325 BC)
+
 ## Armstrong, John (1709–1779)
 
 - [The Art of Preserving Health](../../books/A/Armstrong%2C%20John/The%20Art%20of%20Preserving%20Health.epub) (1744)
@@ -315,9 +374,22 @@
 - [Discourses in America](../../books/A/Arnold%2C%20Matthew/Discourses%20in%20America.epub) (1885)
 - [Poetical Works](../../books/A/Arnold%2C%20Matthew/Poetical%20Works.epub) (1890) ★ — first complete edition
 
+## Arrian (85–175)
+
+- [On Coursing](../../books/A/Arrian/On%20Coursing.epub) (145) — The Cynegeticus.
+- [The Anabasis of Alexander](../../books/A/Arrian/The%20Anabasis%20of%20Alexander.epub) (145)
+
 ## Arthur, T. S. (1809–1885)
 
 - [Ten Nights in a Bar-Room](../../books/A/Arthur%2C%20T.%20S/Ten%20Nights%20in%20a%20Bar-Room.epub) (1854)
+
+## Artsybashev, Mikhail (1878–1927)
+
+- [Sanine](../../books/A/Artsybashev%2C%20Mikhail/Sanine.epub) (1907)
+
+## Asbjørnsen, Peter Christen (1812–1885)
+
+- [Tales from the Fjeld](../../books/A/Asbjornsen%2C%20Peter%20Christen/Tales%20from%20the%20Fjeld.epub) (1871)
 
 ## Ascham, Roger (1515–1568)
 
@@ -326,6 +398,10 @@
 ## Asquith, Margot (1864–1945)
 
 - [Margot Asquith, an Autobiography](../../books/A/Asquith%2C%20Margot/Margot%20Asquith%2C%20an%20Autobiography.epub) (1920) — two volumes in one
+
+## Asser (-909)
+
+- [Life of King Alfred](../../books/A/Asser/Life%20of%20King%20Alfred.epub) (893)
 
 ## Astell, Mary (1666–1731)
 
@@ -341,6 +417,10 @@
 - [The Bell in the Fog and Other Stories](../../books/A/Atherton%2C%20Gertrude/The%20Bell%20in%20the%20Fog%20and%20Other%20Stories.epub) (1905)
 - [Black Oxen](../../books/A/Atherton%2C%20Gertrude/Black%20Oxen.epub) (1923)
 
+## Aubert de Gaspé, Philippe (1786–1871)
+
+- [Cameron of Lochiel (The Canadians of Old)](../../books/A/Aubert%20de%20Gaspe%2C%20Philippe/Cameron%20of%20Lochiel%20%28The%20Canadians%20of%20Old%29.epub) (1863) — French-Canadian.
+
 ## Aubrey, John (1626–1697)
 
 - [The Natural History of Wiltshire](../../books/A/Aubrey%2C%20John/The%20Natural%20History%20of%20Wiltshire.epub) (1691) — John Britton's edition
@@ -348,10 +428,28 @@
 - [Brief Lives, vol. 2](../../books/A/Aubrey%2C%20John/Brief%20Lives%20-%20Vol%202.epub) (1696) ★ — Andrew Clark's edition, 1898
 - [Miscellanies upon Various Subjects](../../books/A/Aubrey%2C%20John/Miscellanies%20upon%20Various%20Subjects.epub) (1696)
 
+## Audoux, Marguerite (1863–1937)
+
+- [Marie Claire](../../books/A/Audoux%2C%20Marguerite/Marie%20Claire.epub) (1910)
+
 ## Audubon, John James (1785–1851)
 
 - [Audubon and His Journals, vol. 1](../../books/A/Audubon%2C%20John%20James/Audubon%20and%20His%20Journals%20-%20Vol%201.epub) (1897)
 - [Audubon and His Journals, vol. 2](../../books/A/Audubon%2C%20John%20James/Audubon%20and%20His%20Journals%20-%20Vol%202.epub) (1897)
+
+## Auerbach, Berthold (1812–1882)
+
+- [Black Forest Village Stories](../../books/A/Auerbach%2C%20Berthold/Black%20Forest%20Village%20Stories.epub) (1843)
+- [On the Heights](../../books/A/Auerbach%2C%20Berthold/On%20the%20Heights.epub) (1865)
+
+## Augustine, Saint (354–430)
+
+- [The Confessions](../../books/A/Augustine%2C%20Saint/The%20Confessions.epub) (400) ★
+- [Writings in Connection with the Donatist Controversy](../../books/A/Augustine%2C%20Saint/Writings%20in%20Connection%20with%20the%20Donatist%20Controversy.epub) (405)
+
+## Augustus (-63-14)
+
+- [The Deeds of Augustus (Latin, Greek and English)](../../books/A/Augustus/The%20Deeds%20of%20Augustus%20%28Latin%2C%20Greek%20and%20English%29.epub) (14) — The Monumentum Ancyranum: the Latin text, its ancient Greek version, and an English translation.
 
 ## Aumonier, Stacy (1887–1928)
 
@@ -370,7 +468,6 @@
 - [Lady Susan](../../books/A/Austen%2C%20Jane/Lady%20Susan.epub) (1871) — written c. 1794
 - [Letters](../../books/A/Austen%2C%20Jane/Letters.epub) (1884) — selected from the Brabourne edition
 - [Love and Freindship and Other Early Works](../../books/A/Austen%2C%20Jane/Love%20and%20Freindship%20and%20Other%20Early%20Works.epub) (1922) — juvenilia, written 1790-93
-- [Sanditon](../../books/A/Austen%2C%20Jane/Sanditon.epub) (1925) — unfinished last novel, ed. R. W. Chapman, printed as Fragment of a Novel
 
 ## Austen-Leigh, James Edward (1798–1874)
 
@@ -382,9 +479,7 @@
 - [The Basket Woman](../../books/A/Austin%2C%20Mary/The%20Basket%20Woman.epub) (1904)
 - [The Arrow-Maker](../../books/A/Austin%2C%20Mary/The%20Arrow-Maker.epub) (1911)
 - [A Woman of Genius](../../books/A/Austin%2C%20Mary/A%20Woman%20of%20Genius.epub) (1912)
-- [The Lovely Lady](../../books/A/Austin%2C%20Mary/The%20Lovely%20Lady.epub) (1913)
 - [California: The Land of the Sun](../../books/A/Austin%2C%20Mary/California%20-%20The%20Land%20of%20the%20Sun.epub) (1914) — illustrated by Sutton Palmer
-- [The Trail Book](../../books/A/Austin%2C%20Mary/The%20Trail%20Book.epub) (1918)
 - [Outland](../../books/A/Austin%2C%20Mary/Outland.epub) (1919)
 
 ## Aytoun, W. E. (1813–1865)

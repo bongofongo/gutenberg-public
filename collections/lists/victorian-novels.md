@@ -1,8 +1,8 @@
 # Victorian novels
 
-The Victorian fiction a reader today is most likely to enjoy, from Dickens and the Brontës to Wells, with ghosts, detectives and comedy alongside the big social novels.
+The Victorian fiction a reader today is most likely to enjoy, from Dickens and the Brontës to Wells, with ghosts, detectives and comedy alongside the big social novels. (1 of the 48 titles on the full list are not in this edition.)
 
-48 books, 90 MB. Fetch just these with `./library get victorian-novels`.
+47 books, 89 MB. Fetch just these with `./library get victorian-novels`.
 
 - William Makepeace Thackeray — [Barry Lyndon](../../books/T/Thackeray%2C%20William%20Makepeace/Barry%20Lyndon.epub) (1844) — An Irish adventurer brags his way through Europe and exposes himself as he goes.
 - Charlotte Brontë — [Jane Eyre](../../books/B/Bronte%2C%20Charlotte/Jane%20Eyre.epub) (1847) — A governess with a will of her own falls for an employer with a secret.
@@ -34,7 +34,6 @@ The Victorian fiction a reader today is most likely to enjoy, from Dickens and t
 - Anthony Trollope — [The Way We Live Now](../../books/T/Trollope%2C%20Anthony/The%20Way%20We%20Live%20Now.epub) (1875) — A swindling financier takes in fashionable London; Trollope's angriest novel.
 - George Eliot — [Daniel Deronda](../../books/E/Eliot%2C%20George/Daniel%20Deronda.epub) (1876) — A spoiled beauty makes a cruel marriage while a young man discovers he is Jewish.
 - Thomas Hardy — [The Return of the Native](../../books/H/Hardy%2C%20Thomas/The%20Return%20of%20the%20Native.epub) (1878) — Restless lovers on a wild heath want lives that the place will not give them.
-- Robert Louis Stevenson — [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) — Jim Hawkins, Long John Silver and a map; quick, dangerous and well made.
 - Edwin A. Abbott — [Flatland](../../books/A/Abbott%2C%20Edwin%20A/Flatland.epub) (1884) — A square living in a flat world meets a sphere; geometry as satire.
 - Thomas Hardy — [The Mayor of Casterbridge](../../books/H/Hardy%2C%20Thomas/The%20Mayor%20of%20Casterbridge.epub) (1886) — A drunken labourer sells his wife at a fair, rises to be mayor, and pays for it.
 - Robert Louis Stevenson — [Kidnapped](../../books/S/Stevenson%2C%20Robert%20Louis/Kidnapped.epub) (1886) — A cheated heir and a Jacobite rebel run for their lives across the Highlands.

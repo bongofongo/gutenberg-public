@@ -1,16 +1,14 @@
 # The essentials
 
-One shelf to keep if you could keep only one: about a hundred works of fiction, poetry, drama and ideas from Beowulf to 1930. In order of date of writing. (11 of the 102 titles on the full list are not in this edition.)
+One shelf to keep if you could keep only one: about a hundred works of fiction, poetry, drama and ideas from Beowulf to 1930. In order of date of writing. (19 of the 102 titles on the full list are not in this edition.)
 
-98 books, 95 MB. Fetch just these with `./library get essentials`.
+90 books, 73 MB. Fetch just these with `./library get essentials`.
 
-- Pearl Poet — [Sir Gawain and the Green Knight](../../books/P/Pearl%20Poet/Sir%20Gawain%20and%20the%20Green%20Knight.epub) (1390) — A knight accepts a beheading game at Christmas; a short medieval romance in modern prose.
 - Geoffrey Chaucer — [The Canterbury Tales and Other Poems](../../books/C/Chaucer%2C%20Geoffrey/The%20Canterbury%20Tales%20and%20Other%20Poems.epub) (1400) — Pilgrims on the road trade tales, comic and grave; Middle English with light modern spelling and glosses.
 - Thomas Malory — [Le Morte d'Arthur, vol. 1](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%201.epub) (1485) — The source of most later King Arthur stories: Round Table, Grail, Lancelot and Guinevere; modernised spelling.
 - Thomas Malory — [Le Morte d'Arthur, vol. 2](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%202.epub) (1485) — The source of most later King Arthur stories: Round Table, Grail, Lancelot and Guinevere; modernised spelling.
 - William Shakespeare — [Complete Works](../../books/S/Shakespeare%2C%20William/Complete%20Works.epub) (1623) — All the plays and poems in one modern-spelling volume.
 - Francis Bacon — [Essays](../../books/B/Bacon%2C%20Francis/Essays.epub) (1625) — Short, blunt, quotable essays on power, money, friendship, study and death.
-- John Donne — [Poems, vol. 1](../../books/D/Donne%2C%20John/Poems%20-%20Vol%201.epub) (1633) — Argumentative love poems and hard-wrestled religious ones, in the original spelling.
 - John Milton — [Paradise Lost](../../books/M/Milton%2C%20John/Paradise%20Lost.epub) (1667) — Satan's rebellion and the fall of Adam and Eve, in twelve books of blank verse; read it aloud.
 - Samuel Pepys — [The Diary of Samuel Pepys](../../books/P/Pepys%2C%20Samuel/The%20Diary%20of%20Samuel%20Pepys.epub) (1669) — A London official's private record of plague, fire, theatre and his own misbehaviour; complete, so dip.
 - John Bunyan — [The Pilgrim's Progress](../../books/B/Bunyan%2C%20John/The%20Pilgrim%27s%20Progress.epub) (1678) — Christian walks from the City of Destruction to the Celestial City; plain, vivid allegory.
@@ -30,7 +28,6 @@ One shelf to keep if you could keep only one: about a hundred works of fiction, 
 - James Boswell — [The Life of Samuel Johnson, vol. 4](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%204.epub) (1791) — A biography built from remembered talk; six volumes including notes, so dip into the conversations.
 - James Boswell — [The Life of Samuel Johnson, vol. 5](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%205.epub) (1791) — A biography built from remembered talk; six volumes including notes, so dip into the conversations.
 - James Boswell — [The Life of Samuel Johnson, vol. 6](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%206.epub) (1791) — A biography built from remembered talk; six volumes including notes, so dip into the conversations.
-- Benjamin Franklin — [The Autobiography of Benjamin Franklin](../../books/F/Franklin%2C%20Benjamin/The%20Autobiography%20of%20Benjamin%20Franklin.epub) (1791) — A runaway apprentice makes himself a printer, scientist and statesman, and tells you how.
 - Mary Wollstonecraft — [A Vindication of the Rights of Woman](../../books/W/Wollstonecraft%2C%20Mary/A%20Vindication%20of%20the%20Rights%20of%20Woman.epub) (1792) — The argument that women are made foolish by their education, not by nature.
 - William Blake — [Songs of Innocence and of Experience](../../books/B/Blake%2C%20William/Songs%20of%20Innocence%20and%20of%20Experience.epub) (1794) — Short lyrics in matching pairs, with Blake's coloured plates.
 - William Wordsworth — [Lyrical Ballads (1798)](../../books/W/Wordsworth%2C%20William/Lyrical%20Ballads%20%281798%29.epub) (1798) — The joint volume with Coleridge that began English Romanticism: The Ancient Mariner and Tintern Abbey.
@@ -38,8 +35,6 @@ One shelf to keep if you could keep only one: about a hundred works of fiction, 
 - Jane Austen — [Emma](../../books/A/Austen%2C%20Jane/Emma.epub) (1815) — A clever, rich young woman arranges other people's love lives badly.
 - Mary Shelley — [Frankenstein (1818 text)](../../books/S/Shelley%2C%20Mary/Frankenstein%20%281818%20text%29.epub) (1818) — A student makes a living creature and abandons it; this is the original 1818 text.
 - Lord Byron — [Don Juan](../../books/B/Byron%2C%20Lord/Don%20Juan.epub) (1819) — A long comic epic about an innocent young lover, told by a narrator who cannot resist a joke.
-- John Keats — [Lamia, Isabella, The Eve of St. Agnes, and Other Poems](../../books/K/Keats%2C%20John/Lamia%2C%20Isabella%2C%20The%20Eve%20of%20St.%20Agnes%2C%20and%20Other%20Poems.epub) (1820) — The 1820 volume, with the great odes, The Eve of St. Agnes and Hyperion.
-- Percy Bysshe Shelley — [Complete Poetical Works](../../books/S/Shelley%2C%20Percy%20Bysshe/Complete%20Poetical%20Works.epub) (1839) — Read Ozymandias, Ode to the West Wind, Mont Blanc and Adonais first; the whole is large.
 - Charles Lamb — [Essays of Elia, and Last Essays of Elia](../../books/L/Lamb%2C%20Charles/Essays%20of%20Elia%2C%20and%20Last%20Essays%20of%20Elia.epub) (1823) — Affectionate comic essays on roast pig, old friends, schooldays and work.
 - James Hogg — [The Private Memoirs and Confessions of a Justified Sinner](../../books/H/Hogg%2C%20James/The%20Private%20Memoirs%20and%20Confessions%20of%20a%20Justified%20Sinner.epub) (1824) — A young fanatic is led to murder by a stranger who may be the Devil.
 - Ralph Waldo Emerson — [Essays: First Series](../../books/E/Emerson%2C%20Ralph%20Waldo/Essays%20-%20First%20Series.epub) (1841) — Includes Self-Reliance, Circles and The Over-Soul; quotable sentence by sentence.
@@ -50,7 +45,6 @@ One shelf to keep if you could keep only one: about a hundred works of fiction, 
 - Emily Brontë — [Wuthering Heights](../../books/B/Bronte%2C%20Emily/Wuthering%20Heights.epub) (1847) — A foundling's love for Catherine Earnshaw wrecks two families on the Yorkshire moors.
 - Charlotte Brontë — [Jane Eyre](../../books/B/Bronte%2C%20Charlotte/Jane%20Eyre.epub) (1847) — An orphaned governess insists on her own worth in a house with a secret.
 - William Makepeace Thackeray — [Vanity Fair](../../books/T/Thackeray%2C%20William%20Makepeace/Vanity%20Fair.epub) (1848) — Becky Sharp climbs through Regency society with no money and few scruples.
-- Nathaniel Hawthorne — [The Scarlet Letter](../../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) — A woman in Puritan Boston wears the letter A and will not name the father.
 - Herman Melville — [Moby-Dick](../../books/M/Melville%2C%20Herman/Moby-Dick.epub) (1851) — A captain hunts one white whale; part adventure, part encyclopedia, part sermon, often funny.
 - Charles Dickens — [Bleak House](../../books/D/Dickens%2C%20Charles/Bleak%20House.epub) (1853) — A lawsuit that never ends touches everyone from the slums to the aristocracy; also a detective story.
 - Henry David Thoreau — [Walden, and On the Duty of Civil Disobedience](../../books/T/Thoreau%2C%20Henry%20David/Walden%2C%20and%20On%20the%20Duty%20of%20Civil%20Disobedience.epub) (1854) — Two years in a cabin by a pond, thinking about how to live; Civil Disobedience is included.
@@ -68,7 +62,6 @@ One shelf to keep if you could keep only one: about a hundred works of fiction, 
 - George Eliot — [Middlemarch](../../books/E/Eliot%2C%20George/Middlemarch.epub) (1871) — Marriages, money and reform in a provincial town, seen with great sympathy.
 - Henry James — [The Portrait of a Lady, vol. 1](../../books/J/James%2C%20Henry/The%20Portrait%20of%20a%20Lady%20-%20Vol%201.epub) (1881) — A young American inherits a fortune and makes a bad choice in Italy; two volumes.
 - Henry James — [The Portrait of a Lady, vol. 2](../../books/J/James%2C%20Henry/The%20Portrait%20of%20a%20Lady%20-%20Vol%202.epub) (1881) — A young American inherits a fortune and makes a bad choice in Italy; two volumes.
-- Robert Louis Stevenson — [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) — A map, a mutiny and Long John Silver.
 - Mark Twain — [Adventures of Huckleberry Finn](../../books/T/Twain%2C%20Mark/Adventures%20of%20Huckleberry%20Finn.epub) (1884) — A boy and a runaway slave go down the Mississippi on a raft.
 - Gerard Manley Hopkins — [Poems](../../books/H/Hopkins%2C%20Gerard%20Manley/Poems.epub) (1918) — Religious and nature poems in a rhythm of his own: The Windhover, Pied Beauty, the terrible sonnets.
 - Robert Louis Stevenson — [The Strange Case of Dr. Jekyll and Mr. Hyde](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Strange%20Case%20of%20Dr.%20Jekyll%20and%20Mr.%20Hyde.epub) (1886) — A respectable doctor has found a way to be someone else.
@@ -94,7 +87,6 @@ One shelf to keep if you could keep only one: about a hundred works of fiction, 
 - Willa Cather — [My Ántonia](../../books/C/Cather%2C%20Willa/My%20Antonia.epub) (1918) — A lawyer remembers the Bohemian girl he grew up with on the Nebraska prairie.
 - Sherwood Anderson — [Winesburg, Ohio](../../books/A/Anderson%2C%20Sherwood/Winesburg%2C%20Ohio.epub) (1919) — Linked stories of lonely people in an Ohio town.
 - Edith Wharton — [The Age of Innocence](../../books/W/Wharton%2C%20Edith/The%20Age%20of%20Innocence.epub) (1920) — A New York lawyer of the 1870s is engaged to one woman and in love with her cousin.
-- Wilfred Owen — [Poems](../../books/O/Owen%2C%20Wilfred/Poems.epub) (1920) — Poems from the trenches, including Strange Meeting and Dulce et Decorum Est.
 - James Joyce — [Ulysses](../../books/J/Joyce%2C%20James/Ulysses.epub) (1922) — One day in Dublin, 1904; read it with a guide and do not worry about missing things.
 - Katherine Mansfield — [The Garden Party, and Other Stories](../../books/M/Mansfield%2C%20Katherine/The%20Garden%20Party%2C%20and%20Other%20Stories.epub) (1922) — Includes the title story and The Daughters of the Late Colonel.
 - Wallace Stevens — [Harmonium](../../books/S/Stevens%2C%20Wallace/Harmonium.epub) (1923) — Playful, philosophical poems, including Sunday Morning and The Emperor of Ice-Cream.

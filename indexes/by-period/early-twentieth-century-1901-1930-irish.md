@@ -1,6 +1,6 @@
 # Early Twentieth Century (1901–1930) — Irish
 
-208 books. ★ marks the core canon (tier 1). Years are first publication.
+200 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Lawless, Emily**
 
@@ -51,7 +51,6 @@
 - [Heartbreak House](../../books/S/Shaw%2C%20Bernard/Heartbreak%20House.epub) (1919) ★
 - [Back to Methuselah](../../books/S/Shaw%2C%20Bernard/Back%20to%20Methuselah.epub) (1921) ★
 - [Saint Joan](../../books/S/Shaw%2C%20Bernard/Saint%20Joan.epub) (1923) ★
-- [The Intelligent Woman's Guide to Socialism and Capitalism](../../books/S/Shaw%2C%20Bernard/The%20Intelligent%20Woman%27s%20Guide%20to%20Socialism%20and%20Capitalism.epub) (1928)
 
 **Trench, Herbert**
 
@@ -107,7 +106,6 @@
 - [The Nuts of Knowledge](../../books/A/AE/The%20Nuts%20of%20Knowledge.epub) (1903) — George William Russell
 - [The Divine Vision and Other Poems](../../books/A/AE/The%20Divine%20Vision%20and%20Other%20Poems.epub) (1904) — George William Russell
 - [By Still Waters](../../books/A/AE/By%20Still%20Waters.epub) (1906) — George William Russell
-- [The Hero in Man](../../books/A/AE/The%20Hero%20in%20Man.epub) (1909) — George William Russell
 - [Imaginations and Reveries](../../books/A/AE/Imaginations%20and%20Reveries.epub) (1915) — George William Russell
 - [The National Being](../../books/A/AE/The%20National%20Being.epub) (1916) — George William Russell
 
@@ -122,7 +120,6 @@
 - [Gods and Fighting Men](../../books/G/Gregory%2C%20Lady/Gods%20and%20Fighting%20Men.epub) (1904) ★ — preface by W. B. Yeats
 - [Seven Short Plays](../../books/G/Gregory%2C%20Lady/Seven%20Short%20Plays.epub) (1909) ★ — includes Spreading the News, The Rising of the Moon, The Workhouse Ward
 - [The Kiltartan History Book](../../books/G/Gregory%2C%20Lady/The%20Kiltartan%20History%20Book.epub) (1909)
-- [The Kiltartan Wonder Book](../../books/G/Gregory%2C%20Lady/The%20Kiltartan%20Wonder%20Book.epub) (1910)
 - [New Comedies](../../books/G/Gregory%2C%20Lady/New%20Comedies.epub) (1913)
 - [Our Irish Theatre](../../books/G/Gregory%2C%20Lady/Our%20Irish%20Theatre.epub) (1913) ★
 - [The Kiltartan Poetry Book](../../books/G/Gregory%2C%20Lady/The%20Kiltartan%20Poetry%20Book.epub) (1918) — prose translations from the Irish
@@ -170,10 +167,6 @@
 **Allingham, William**
 
 - [Sixteen Poems](../../books/A/Allingham%2C%20William/Sixteen%20Poems.epub) (1905) — selected by W. B. Yeats
-
-**Barlow, Jane**
-
-- [By Beach and Bog-Land](../../books/B/Barlow%2C%20Jane/By%20Beach%20and%20Bog-Land.epub) (1905)
 
 **Bury, J. B.**
 
@@ -296,11 +289,9 @@
 
 - [The Open Secret of Ireland](../../books/K/Kettle%2C%20Tom/The%20Open%20Secret%20of%20Ireland.epub) (1912)
 - [Poems and Parodies](../../books/K/Kettle%2C%20Tom/Poems%20and%20Parodies.epub) (1916)
-- [The Ways of War](../../books/K/Kettle%2C%20Tom/The%20Ways%20of%20War.epub) (1917)
 
 **Stephens, James**
 
-- [The Charwoman's Daughter](../../books/S/Stephens%2C%20James/The%20Charwoman%27s%20Daughter.epub) (1912) — published in the US as Mary, Mary; introduction by Padraic Colum
 - [The Crock of Gold](../../books/S/Stephens%2C%20James/The%20Crock%20of%20Gold.epub) (1912) ★
 - [Here Are Ladies](../../books/S/Stephens%2C%20James/Here%20Are%20Ladies.epub) (1913)
 - [The Demi-Gods](../../books/S/Stephens%2C%20James/The%20Demi-Gods.epub) (1914)
@@ -342,19 +333,10 @@
 
 - [Waysiders: Stories of Connacht](../../books/O/O%27Kelly%2C%20Seumas/Waysiders%20-%20Stories%20of%20Connacht.epub) (1917)
 
-**Pearse, Padraic**
-
-- [Collected Works: Plays, Stories, Poems](../../books/P/Pearse%2C%20Padraic/Collected%20Works%20-%20Plays%2C%20Stories%2C%20Poems.epub) (1917) ★ — partly translated from Pearse's Irish by Joseph Campbell
-- [Collected Works: Political Writings and Speeches](../../books/P/Pearse%2C%20Padraic/Collected%20Works%20-%20Political%20Writings%20and%20Speeches.epub) (1922)
-
 **Yeats, John Butler**
 
 - [Essays Irish and American](../../books/Y/Yeats%2C%20John%20Butler/Essays%20Irish%20and%20American.epub) (1918)
 - [Early Memories: Some Chapters of Autobiography](../../books/Y/Yeats%2C%20John%20Butler/Early%20Memories%20-%20Some%20Chapters%20of%20Autobiography.epub) (1923) — preface by W. B. Yeats
-
-**Ledwidge, Francis**
-
-- [Complete Poems](../../books/L/Ledwidge%2C%20Francis/Complete%20Poems.epub) (1919) ★ — introductions by Lord Dunsany
 
 **MacNeill, Eoin**
 
@@ -365,4 +347,8 @@
 - [Messer Marco Polo](../../books/B/Byrne%2C%20Donn/Messer%20Marco%20Polo.epub) (1921)
 - [The Wind Bloweth](../../books/B/Byrne%2C%20Donn/The%20Wind%20Bloweth.epub) (1922)
 - [Changeling and Other Stories](../../books/B/Byrne%2C%20Donn/Changeling%20and%20Other%20Stories.epub) (1923)
+
+**Pearse, Padraic**
+
+- [Collected Works: Political Writings and Speeches](../../books/P/Pearse%2C%20Padraic/Collected%20Works%20-%20Political%20Writings%20and%20Speeches.epub) (1922)
 

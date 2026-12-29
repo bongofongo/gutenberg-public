@@ -1,14 +1,27 @@
 # Drama
 
-360 books. ★ marks the core canon (tier 1). Years are first publication.
+443 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Addison, Joseph**
 
 - [Cato](../../books/A/Addison%2C%20Joseph/Cato.epub) (1713) ★
 
+**Aeschylus**
+
+- [Four Plays of Aeschylus (Morshead)](../../books/A/Aeschylus/Four%20Plays%20of%20Aeschylus%20%28Morshead%29.epub) (470 BC) ★ — The Suppliant Maidens, The Persians, The Seven Against Thebes, Prometheus Bound.
+- [Tragedies and Fragments (Plumptre)](../../books/A/Aeschylus/Tragedies%20and%20Fragments%20%28Plumptre%29.epub) (460 BC) — All seven plays in one volume.
+- [The House of Atreus (Morshead)](../../books/A/Aeschylus/The%20House%20of%20Atreus%20%28Morshead%29.epub) (458 BC) ★ — The Oresteia: Agamemnon, The Libation-Bearers, The Furies.
+
 **Alcott, Louisa May**
 
 - [Comic Tragedies](../../books/A/Alcott%2C%20Louisa%20May/Comic%20Tragedies.epub) (1893) — with Anna Alcott Pratt; the plays of the "Little Women"
+
+**Andreyev, Leonid**
+
+- [Savva and The Life of Man](../../books/A/Andreyev%2C%20Leonid/Savva%20and%20The%20Life%20of%20Man.epub) (1906)
+- [Anathema](../../books/A/Andreyev%2C%20Leonid/Anathema.epub) (1909)
+- [The Sorrows of Belgium](../../books/A/Andreyev%2C%20Leonid/The%20Sorrows%20of%20Belgium.epub) (1914)
+- [The Waltz of the Dogs](../../books/A/Andreyev%2C%20Leonid/The%20Waltz%20of%20the%20Dogs.epub) (1916)
 
 **Anstey, F.**
 
@@ -39,6 +52,10 @@
 - [Echoes of the War](../../books/B/Barrie%2C%20J.%20M/Echoes%20of%20the%20War.epub) (1918) — includes The Old Lady Shows Her Medals
 - [Mary Rose](../../books/B/Barrie%2C%20J.%20M/Mary%20Rose.epub) (1920)
 
+**Beaumarchais, Pierre**
+
+- [The Marriage of Figaro (The Follies of a Day)](../../books/B/Beaumarchais%2C%20Pierre/The%20Marriage%20of%20Figaro%20%28The%20Follies%20of%20a%20Day%29.epub) (1784) — Holcroft's 1785 stage adaptation, not a full translation.
+
 **Belasco, David**
 
 - [The Return of Peter Grimm](../../books/B/Belasco%2C%20David/The%20Return%20of%20Peter%20Grimm.epub) (1911)
@@ -61,6 +78,11 @@
 **Binyon, Laurence**
 
 - [Arthur: A Tragedy](../../books/B/Binyon%2C%20Laurence/Arthur%20-%20A%20Tragedy.epub) (1923)
+
+**Bjørnson, Bjørnstjerne**
+
+- [Three Dramas: The Editor, The Bankrupt, The King](../../books/B/Bjornson%2C%20Bjornstjerne/Three%20Dramas%20-%20The%20Editor%2C%20The%20Bankrupt%2C%20The%20King.epub) (1875)
+- [Three Comedies: The Newly-Married Couple, Leonarda, A Gauntlet](../../books/B/Bjornson%2C%20Bjornstjerne/Three%20Comedies%20-%20The%20Newly-Married%20Couple%2C%20Leonarda%2C%20A%20Gauntlet.epub) (1879)
 
 **Boker, George Henry**
 
@@ -86,6 +108,10 @@
 - [Poetical Works: The Dramas, vol. 5](../../books/B/Bridges%2C%20Robert/Poetical%20Works%20-%20The%20Dramas%20-%20Vol%205.epub) (1898)
 - [Poetical Works: The Dramas, vol. 6](../../books/B/Bridges%2C%20Robert/Poetical%20Works%20-%20The%20Dramas%20-%20Vol%206.epub) (1898)
 
+**Brieux, Eugène**
+
+- [Woman on Her Own, False Gods and The Red Robe](../../books/B/Brieux%2C%20Eugene/Woman%20on%20Her%20Own%2C%20False%20Gods%20and%20The%20Red%20Robe.epub) (1900)
+
 **Brown, William Wells**
 
 - [The Escape; or, A Leap for Freedom](../../books/B/Brown%2C%20William%20Wells/The%20Escape%3B%20or%2C%20A%20Leap%20for%20Freedom.epub) (1858) — first published play by an African American
@@ -98,6 +124,14 @@
 
 - [The Heiress](../../books/B/Burgoyne%2C%20John/The%20Heiress.epub) (1786) — by the general of Saratoga
 
+**Calderón de la Barca, Pedro**
+
+- [The Purgatory of St. Patrick](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/The%20Purgatory%20of%20St.%20Patrick.epub) (1628)
+- [Life Is a Dream](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/Life%20Is%20a%20Dream.epub) (1635) ★
+- [The Wonder-Working Magician](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/The%20Wonder-Working%20Magician.epub) (1637)
+- [The Two Lovers of Heaven: Chrysanthus and Daria](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/The%20Two%20Lovers%20of%20Heaven%20-%20Chrysanthus%20and%20Daria.epub) (1640)
+- [Eight Dramas of Calderón](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/Eight%20Dramas%20of%20Calderon.epub) (1650) ★ — FitzGerald's free versions, including The Mayor of Zalamea and Such Stuff as Dreams Are Made Of.
+
 **Carton, R. C.**
 
 - [Lady Huntworth's Experiment](../../books/C/Carton%2C%20R.%20C/Lady%20Huntworth%27s%20Experiment.epub) (1900)
@@ -106,19 +140,27 @@
 
 - [The Perjur'd Husband](../../books/C/Centlivre%2C%20Susanna/The%20Perjur%27d%20Husband.epub) (1700)
 - [The Stolen Heiress](../../books/C/Centlivre%2C%20Susanna/The%20Stolen%20Heiress.epub) (1702)
-- [The Busie Body](../../books/C/Centlivre%2C%20Susanna/The%20Busie%20Body.epub) (1709)
+
+**Cervantes, Miguel de**
+
+- [Numantia](../../books/C/Cervantes%2C%20Miguel%20de/Numantia.epub) (1582)
 
 **Chambers, C. Haddon**
 
 - [The Tyranny of Tears](../../books/C/Chambers%2C%20C.%20Haddon/The%20Tyranny%20of%20Tears.epub) (1899) — Australian-born London dramatist
 
-**Chapman, George**
+**Chekhov, Anton**
 
-- [Bussy D'Ambois and The Revenge of Bussy D'Ambois](../../books/C/Chapman%2C%20George/Bussy%20D%27Ambois%20and%20The%20Revenge%20of%20Bussy%20D%27Ambois.epub) (1607) — edited by F. S. Boas
+- [Swan Song](../../books/C/Chekhov%2C%20Anton/Swan%20Song.epub) (1887)
+- [Plays, Second Series](../../books/C/Chekhov%2C%20Anton/Plays%2C%20Second%20Series.epub) (1904) ★ — The Three Sisters, The Cherry Orchard and the one-act plays.
 
 **Chesterton, G. K.**
 
 - [Magic](../../books/C/Chesterton%2C%20G.%20K/Magic.epub) (1913)
+
+**Claudel, Paul**
+
+- [Tête-d'Or](../../books/C/Claudel%2C%20Paul/Tete-d%27Or.epub) (1890)
 
 **Colman, George, the Younger**
 
@@ -135,6 +177,10 @@
 **Conrad, Joseph**
 
 - [One Day More](../../books/C/Conrad%2C%20Joseph/One%20Day%20More.epub) (1905) — play from "To-morrow"
+
+**Corneille, Pierre**
+
+- [Polyeucte](../../books/C/Corneille%2C%20Pierre/Polyeucte.epub) (1643)
 
 **Cowley, Hannah**
 
@@ -153,15 +199,10 @@
 **Dekker, Thomas**
 
 - [Plays](../../books/D/Dekker%2C%20Thomas/Plays.epub) (1599) ★ — Mermaid edition: The Shoemaker's Holiday, The Honest Whore parts 1 and 2, Old Fortunatus, The Witch of Edmonton (with Ford and Rowley)
-- [Satiromastix](../../books/D/Dekker%2C%20Thomas/Satiromastix.epub) (1601) — reply to Jonson's Poetaster
 
 **Disraeli, Benjamin**
 
 - [Count Alarcos](../../books/D/Disraeli%2C%20Benjamin/Count%20Alarcos.epub) (1839)
-
-**Dodsley, Robert**
-
-- [The Toy-Shop and The King and the Miller of Mansfield](../../books/D/Dodsley%2C%20Robert/The%20Toy-Shop%20and%20The%20King%20and%20the%20Miller%20of%20Mansfield.epub) (1735)
 
 **Drinkwater, John**
 
@@ -176,6 +217,19 @@
 **Dunlap, William**
 
 - [André](../../books/D/Dunlap%2C%20William/Andre.epub) (1798)
+
+**Echegaray, José**
+
+- [The Great Galeoto; Folly or Saintliness](../../books/E/Echegaray%2C%20Jose/The%20Great%20Galeoto%3B%20Folly%20or%20Saintliness.epub) (1881) — Prose versions of two verse plays.
+
+**Euripides**
+
+- [Hecuba and Other Plays (Wodhull)](../../books/E/Euripides/Hecuba%20and%20Other%20Plays%20%28Wodhull%29.epub) (424 BC) — Eighteenth-century verse translation.
+- [The Tragedies of Euripides, Volume I (Buckley)](../../books/E/Euripides/The%20Tragedies%20of%20Euripides%2C%20Volume%20I%20%28Buckley%29.epub) (420 BC) — Literal prose: Hecuba, Orestes, Phoenissae, Medea, Hippolytus, Alcestis, Bacchae, Heraclidae, both Iphigenias. Volume II is not on PG.
+
+**Ewald, Johannes**
+
+- [The Death of Balder](../../books/E/Ewald%2C%20Johannes/The%20Death%20of%20Balder.epub) (1775)
 
 **Farquhar, George**
 
@@ -247,7 +301,6 @@
 
 **Gay, John**
 
-- [Three Hours after Marriage](../../books/G/Gay%2C%20John/Three%20Hours%20after%20Marriage.epub) (1717) — collaboration with Pope and Arbuthnot
 - [The Beggar's Opera](../../books/G/Gay%2C%20John/The%20Beggar%27s%20Opera.epub) (1728) ★ — with the music to each song
 
 **Gilbert, W. S.**
@@ -265,6 +318,16 @@
 
 - [The Prince of Parthia](../../books/G/Godfrey%2C%20Thomas/The%20Prince%20of%20Parthia.epub) (1765) — the first American tragedy
 
+**Goethe, Johann Wolfgang von**
+
+- [Iphigenia in Tauris](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Iphigenia%20in%20Tauris.epub) (1787)
+- [Egmont](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Egmont.epub) (1788)
+- [Faust, Part One](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Faust%2C%20Part%20One.epub) (1808) ★ — Part One only; verse translation in the original metres.
+
+**Gogol, Nikolai**
+
+- [The Inspector-General](../../books/G/Gogol%2C%20Nikolai/The%20Inspector-General.epub) (1836) ★
+
 **Goldsmith, Oliver**
 
 - [She Stoops to Conquer](../../books/G/Goldsmith%2C%20Oliver/She%20Stoops%20to%20Conquer.epub) (1773) ★
@@ -277,10 +340,6 @@
 
 - [Three Plays: The Marrying of Ann Leete, The Voysey Inheritance, Waste](../../books/G/Granville-Barker%2C%20Harley/Three%20Plays%20-%20The%20Marrying%20of%20Ann%20Leete%2C%20The%20Voysey%20Inheritance%2C%20Waste.epub) (1909) ★
 - [The Harlequinade](../../books/G/Granville-Barker%2C%20Harley/The%20Harlequinade.epub) (1918) — with Dion Clayton Calthrop
-
-**Greene, Robert**
-
-- [Six Plays](../../books/G/Greene%2C%20Robert/Six%20Plays.epub) (1592) — includes Friar Bacon and Friar Bungay and James the Fourth
 
 **Gregory, Lady**
 
@@ -304,6 +363,10 @@
 **Harte, Bret**
 
 - [Two Men of Sandy Bar](../../books/H/Harte%2C%20Bret/Two%20Men%20of%20Sandy%20Bar.epub) (1876)
+
+**Heijermans, Herman**
+
+- [The Ghetto](../../books/H/Heijermans%2C%20Herman/The%20Ghetto.epub) (1898) — Freely adapted by the translator.
 
 **Heywood, Thomas**
 
@@ -330,6 +393,23 @@
 - [Evening Dress](../../books/H/Howells%2C%20William%20Dean/Evening%20Dress.epub) (1893)
 - [Bride Roses](../../books/H/Howells%2C%20William%20Dean/Bride%20Roses.epub) (1900)
 
+**Ibsen, Henrik**
+
+- [Lady Inger of Östråt](../../books/I/Ibsen%2C%20Henrik/Lady%20Inger%20of%20Ostrat.epub) (1855)
+- [The Feast at Solhoug](../../books/I/Ibsen%2C%20Henrik/The%20Feast%20at%20Solhoug.epub) (1856)
+- [Love's Comedy](../../books/I/Ibsen%2C%20Henrik/Love%27s%20Comedy.epub) (1862)
+- [A Doll's House](../../books/I/Ibsen%2C%20Henrik/A%20Doll%27s%20House.epub) (1879) ★
+- [Ghosts](../../books/I/Ibsen%2C%20Henrik/Ghosts.epub) (1881) ★
+- [An Enemy of the People](../../books/I/Ibsen%2C%20Henrik/An%20Enemy%20of%20the%20People.epub) (1882) ★
+- [The Wild Duck](../../books/I/Ibsen%2C%20Henrik/The%20Wild%20Duck.epub) (1884) ★
+- [Rosmersholm](../../books/I/Ibsen%2C%20Henrik/Rosmersholm.epub) (1886) ★
+- [The Lady from the Sea](../../books/I/Ibsen%2C%20Henrik/The%20Lady%20from%20the%20Sea.epub) (1888) ★
+- [Hedda Gabler](../../books/I/Ibsen%2C%20Henrik/Hedda%20Gabler.epub) (1890) ★
+- [The Master Builder](../../books/I/Ibsen%2C%20Henrik/The%20Master%20Builder.epub) (1892) ★
+- [Little Eyolf](../../books/I/Ibsen%2C%20Henrik/Little%20Eyolf.epub) (1894)
+- [John Gabriel Borkman](../../books/I/Ibsen%2C%20Henrik/John%20Gabriel%20Borkman.epub) (1896) ★
+- [When We Dead Awaken](../../books/I/Ibsen%2C%20Henrik/When%20We%20Dead%20Awaken.epub) (1899) ★
+
 **Inchbald, Elizabeth**
 
 - [The Widow's Vow](../../books/I/Inchbald%2C%20Elizabeth/The%20Widow%27s%20Vow.epub) (1786)
@@ -344,7 +424,6 @@
 
 **Jones, Henry Arthur**
 
-- [Michael and His Lost Angel](../../books/J/Jones%2C%20Henry%20Arthur/Michael%20and%20His%20Lost%20Angel.epub) (1896)
 - [Dolly Reforming Herself](../../books/J/Jones%2C%20Henry%20Arthur/Dolly%20Reforming%20Herself.epub) (1908)
 
 **Jonson, Ben**
@@ -374,6 +453,10 @@
 
 - [The Saint's Tragedy](../../books/K/Kingsley%2C%20Charles/The%20Saint%27s%20Tragedy.epub) (1848)
 
+**Kotzebue, August von**
+
+- [The Stranger](../../books/K/Kotzebue%2C%20August%20von/The%20Stranger.epub) (1789)
+
 **Kyd, Thomas**
 
 - [The Spanish Tragedy](../../books/K/Kyd%2C%20Thomas/The%20Spanish%20Tragedy.epub) (1587) ★ — modernised spelling
@@ -383,15 +466,35 @@
 - [The Widowing of Mrs. Holroyd](../../books/L/Lawrence%2C%20D.%20H/The%20Widowing%20of%20Mrs.%20Holroyd.epub) (1914)
 - [Touch and Go](../../books/L/Lawrence%2C%20D.%20H/Touch%20and%20Go.epub) (1920)
 
+**Lessing, Gotthold Ephraim**
+
+- [Minna von Barnhelm](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Minna%20von%20Barnhelm.epub) (1767)
+- [Dramatic Works](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Dramatic%20Works.epub) (1772) — Miss Sara Sampson, Philotas, Emilia Galotti, Nathan the Wise. The tragedies; includes a second translation of Nathan the Wise.
+- [Nathan the Wise (Taylor)](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Nathan%20the%20Wise%20%28Taylor%29.epub) (1779) ★
+
 **London, Jack**
 
 - [Scorn of Women](../../books/L/London%2C%20Jack/Scorn%20of%20Women.epub) (1906)
 - [Theft](../../books/L/London%2C%20Jack/Theft.epub) (1910)
 - [The Acorn-Planter](../../books/L/London%2C%20Jack/The%20Acorn-Planter.epub) (1916)
 
+**Loti, Pierre**
+
+- [The Daughter of Heaven](../../books/L/Loti%2C%20Pierre/The%20Daughter%20of%20Heaven.epub) (1911) — With Judith Gautier.
+
 **Macklin, Charles**
 
 - [The Man of the World](../../books/M/Macklin%2C%20Charles/The%20Man%20of%20the%20World.epub) (1781)
+
+**Maeterlinck, Maurice**
+
+- [Pélléas and Mélisande; Alladine and Palomides; Home](../../books/M/Maeterlinck%2C%20Maurice/Pelleas%20and%20Melisande%3B%20Alladine%20and%20Palomides%3B%20Home.epub) (1892) ★
+- [Joyzelle](../../books/M/Maeterlinck%2C%20Maurice/Joyzelle.epub) (1903)
+- [The Miracle of Saint Anthony](../../books/M/Maeterlinck%2C%20Maurice/The%20Miracle%20of%20Saint%20Anthony.epub) (1904)
+- [The Blue Bird](../../books/M/Maeterlinck%2C%20Maurice/The%20Blue%20Bird.epub) (1908) ★
+- [Mary Magdalene](../../books/M/Maeterlinck%2C%20Maurice/Mary%20Magdalene.epub) (1910)
+- [The Betrothal](../../books/M/Maeterlinck%2C%20Maurice/The%20Betrothal.epub) (1918) — A sequel to The Blue Bird.
+- [The Burgomaster of Stilemonde](../../books/M/Maeterlinck%2C%20Maurice/The%20Burgomaster%20of%20Stilemonde.epub) (1918)
 
 **Mair, Charles**
 
@@ -436,6 +539,15 @@
 
 - [The New York Idea](../../books/M/Mitchell%2C%20Langdon/The%20New%20York%20Idea.epub) (1906)
 
+**Mitra, Dinabandhu**
+
+- [Nil Darpan, or The Indigo Planting Mirror](../../books/M/Mitra%2C%20Dinabandhu/Nil%20Darpan%2C%20or%20The%20Indigo%20Planting%20Mirror.epub) (1860)
+
+**Molière**
+
+- [Tartuffe](../../books/M/Moliere/Tartuffe.epub) (1664) ★
+- [Amphitryon](../../books/M/Moliere/Amphitryon.epub) (1668)
+
 **Monkhouse, Allan**
 
 - [Mary Broome](../../books/M/Monkhouse%2C%20Allan/Mary%20Broome.epub) (1911)
@@ -443,10 +555,6 @@
 **Moody, William Vaughn**
 
 - [The Faith Healer](../../books/M/Moody%2C%20William%20Vaughn/The%20Faith%20Healer.epub) (1909)
-
-**Moore, Edward**
-
-- [The Gamester](../../books/M/Moore%2C%20Edward/The%20Gamester.epub) (1753)
 
 **More, Hannah**
 
@@ -476,13 +584,17 @@
 - [The Hairy Ape](../../books/O/O%27Neill%2C%20Eugene/The%20Hairy%20Ape.epub) (1922) ★
 - [All God's Chillun Got Wings; and Welded](../../books/O/O%27Neill%2C%20Eugene/All%20God%27s%20Chillun%20Got%20Wings%3B%20and%20Welded.epub) (1924)
 
+**Ostrovsky, Alexander**
+
+- [The Storm](../../books/O/Ostrovsky%2C%20Alexander/The%20Storm.epub) (1859)
+
 **Otway, Thomas**
 
 - [The Best Plays of Thomas Otway](../../books/O/Otway%2C%20Thomas/The%20Best%20Plays%20of%20Thomas%20Otway.epub) (1682) ★ — Mermaid edition; Don Carlos, The Orphan, The Soldier's Fortune, Venice Preserved
 
-**Parker, Louis N.**
+**Pailleron, Édouard**
 
-- [Pomander Walk](../../books/P/Parker%2C%20Louis%20N/Pomander%20Walk.epub) (1910)
+- [The Art of Being Bored](../../books/P/Pailleron%2C%20Edouard/The%20Art%20of%20Being%20Bored.epub) (1881)
 
 **Peabody, Josephine Preston**
 
@@ -512,6 +624,18 @@
 - [The "Mind the Paint" Girl](../../books/P/Pinero%2C%20Arthur%20Wing/The%20Mind%20the%20Paint%20Girl.epub) (1912)
 - [The Big Drum](../../books/P/Pinero%2C%20Arthur%20Wing/The%20Big%20Drum.epub) (1915)
 
+**Plautus**
+
+- [The Captivi and the Mostellaria (Riley)](../../books/P/Plautus/The%20Captivi%20and%20the%20Mostellaria%20%28Riley%29.epub) (200 BC) — Literal prose.
+
+**Pushkin, Alexander**
+
+- [Boris Godunov](../../books/P/Pushkin%2C%20Alexander/Boris%20Godunov.epub) (1831)
+
+**Racine, Jean**
+
+- [Phaedra](../../books/R/Racine%2C%20Jean/Phaedra.epub) (1677) ★
+
 **Ramsay, Allan**
 
 - [The Gentle Shepherd](../../books/R/Ramsay%2C%20Allan/The%20Gentle%20Shepherd.epub) (1725)
@@ -532,9 +656,36 @@
 
 - [Ponteach; or, The Savages of America](../../books/R/Rogers%2C%20Robert/Ponteach%3B%20or%2C%20The%20Savages%20of%20America.epub) (1766)
 
+**Rolland, Romain**
+
+- [The Fourteenth of July, and Danton](../../books/R/Rolland%2C%20Romain/The%20Fourteenth%20of%20July%2C%20and%20Danton.epub) (1900)
+
+**Rostand, Edmond**
+
+- [The Romancers](../../books/R/Rostand%2C%20Edmond/The%20Romancers.epub) (1894)
+- [L'Aiglon](../../books/R/Rostand%2C%20Edmond/L%27Aiglon.epub) (1900)
+
 **Rowe, Nicholas**
 
 - [Jane Shore](../../books/R/Rowe%2C%20Nicholas/Jane%20Shore.epub) (1714)
+
+**Schiller, Friedrich**
+
+- [Don Carlos](../../books/S/Schiller%2C%20Friedrich/Don%20Carlos.epub) (1787) ★
+- [The Death of Wallenstein](../../books/S/Schiller%2C%20Friedrich/The%20Death%20of%20Wallenstein.epub) (1799) ★
+- [The Piccolomini](../../books/S/Schiller%2C%20Friedrich/The%20Piccolomini.epub) (1799) ★
+- [Mary Stuart](../../books/S/Schiller%2C%20Friedrich/Mary%20Stuart.epub) (1800) ★
+- [The Maid of Orleans](../../books/S/Schiller%2C%20Friedrich/The%20Maid%20of%20Orleans.epub) (1801) ★
+- [Turandot](../../books/S/Schiller%2C%20Friedrich/Turandot.epub) (1802)
+- [Wilhelm Tell](../../books/S/Schiller%2C%20Friedrich/Wilhelm%20Tell.epub) (1804) ★
+
+**Schnitzler, Arthur**
+
+- [The Lonely Way; Intermezzo; Countess Mizzie](../../books/S/Schnitzler%2C%20Arthur/The%20Lonely%20Way%3B%20Intermezzo%3B%20Countess%20Mizzie.epub) (1904)
+
+**Seneca**
+
+- [The Tragedies of Seneca](../../books/S/Seneca/The%20Tragedies%20of%20Seneca.epub) (55) — Verse translation of all ten plays.
 
 **Shakespeare, William**
 
@@ -629,6 +780,11 @@
 
 - [The Lady of Pleasure](../../books/S/Shirley%2C%20James/The%20Lady%20of%20Pleasure.epub) (1635)
 
+**Sophocles**
+
+- [The Seven Plays in English Verse (Campbell)](../../books/S/Sophocles/The%20Seven%20Plays%20in%20English%20Verse%20%28Campbell%29.epub) (440 BC) ★ — All seven surviving plays.
+- [Oedipus the King; Oedipus at Colonus; Antigone (Storr)](../../books/S/Sophocles/Oedipus%20the%20King%3B%20Oedipus%20at%20Colonus%3B%20Antigone%20%28Storr%29.epub) (429 BC) ★ — The three Theban plays.
+
 **Steele, Richard**
 
 - [The Plays of Richard Steele](../../books/S/Steele%2C%20Richard/The%20Plays%20of%20Richard%20Steele.epub) (1722) — complete plays, including The Conscious Lovers
@@ -636,6 +792,21 @@
 **Stevenson, Robert Louis**
 
 - [The Plays of W. E. Henley and R. L. Stevenson](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Plays%20of%20W.%20E.%20Henley%20and%20R.%20L.%20Stevenson.epub) (1892) — With W. E. Henley: Deacon Brodie, Beau Austin, Admiral Guinea, Macaire
+
+**Strindberg, August**
+
+- [Master Olof](../../books/S/Strindberg%2C%20August/Master%20Olof.epub) (1872)
+- [Lucky Pehr](../../books/S/Strindberg%2C%20August/Lucky%20Pehr.epub) (1882)
+- [Plays, Second Series](../../books/S/Strindberg%2C%20August/Plays%2C%20Second%20Series.epub) (1888) ★ — There Are Crimes and Crimes, Miss Julia, The Stronger, Creditors, Pariah.
+- [Plays, First Series](../../books/S/Strindberg%2C%20August/Plays%2C%20First%20Series.epub) (1901) ★ — The Dream Play, The Link, The Dance of Death.
+- [Plays, Fourth Series](../../books/S/Strindberg%2C%20August/Plays%2C%20Fourth%20Series.epub) (1907) ★ — The Bridal Crown, The Spook Sonata, The First Warning, Gustavus Vasa.
+- [Plays, Third Series](../../books/S/Strindberg%2C%20August/Plays%2C%20Third%20Series.epub) (1907) — Swanwhite, Simoom, Debit and Credit, Advent, The Thunderstorm, After the Fire.
+
+**Sudermann, Hermann**
+
+- [Morituri: Three One-Act Plays](../../books/S/Sudermann%2C%20Hermann/Morituri%20-%20Three%20One-Act%20Plays.epub) (1896)
+- [John the Baptist](../../books/S/Sudermann%2C%20Hermann/John%20the%20Baptist.epub) (1898)
+- [The Joy of Living](../../books/S/Sudermann%2C%20Hermann/The%20Joy%20of%20Living.epub) (1902)
 
 **Sutro, Alfred**
 
@@ -664,16 +835,13 @@
 
 - [Chitra](../../books/T/Tagore%2C%20Rabindranath/Chitra.epub) (1913) ★ — author's own English version
 - [The King of the Dark Chamber](../../books/T/Tagore%2C%20Rabindranath/The%20King%20of%20the%20Dark%20Chamber.epub) (1914) — authorized English version
-- [The Post Office](../../books/T/Tagore%2C%20Rabindranath/The%20Post%20Office.epub) (1914) ★ — English version by Devabrata Mukerjea; preface by W. B. Yeats
 - [The Cycle of Spring](../../books/T/Tagore%2C%20Rabindranath/The%20Cycle%20of%20Spring.epub) (1917) — authorized English version
 - [Red Oleanders](../../books/T/Tagore%2C%20Rabindranath/Red%20Oleanders.epub) (1925) — author's own English version
 
 **Tarkington, Booth**
 
-- [The Man from Home](../../books/T/Tarkington%2C%20Booth/The%20Man%20from%20Home.epub) (1908) — with Harry Leon Wilson
 - [The Gibson Upright](../../books/T/Tarkington%2C%20Booth/The%20Gibson%20Upright.epub) (1919) — with Harry Leon Wilson
 - [The Trysting Place](../../books/T/Tarkington%2C%20Booth/The%20Trysting%20Place.epub) (1923)
-- [Bimbo, the Pirate](../../books/T/Tarkington%2C%20Booth/Bimbo%2C%20the%20Pirate.epub) (1926)
 
 **Taylor, Tom**
 
@@ -688,6 +856,15 @@
 **Thackeray, William Makepeace**
 
 - [The Wolves and the Lamb](../../books/T/Thackeray%2C%20William%20Makepeace/The%20Wolves%20and%20the%20Lamb.epub) (1854)
+
+**Tolstoy, Leo**
+
+- [The First Distiller](../../books/T/Tolstoy%2C%20Leo/The%20First%20Distiller.epub) (1886)
+- [The Power of Darkness](../../books/T/Tolstoy%2C%20Leo/The%20Power%20of%20Darkness.epub) (1886) ★
+- [Fruits of Culture](../../books/T/Tolstoy%2C%20Leo/Fruits%20of%20Culture.epub) (1889)
+- [The Cause of It All](../../books/T/Tolstoy%2C%20Leo/The%20Cause%20of%20It%20All.epub) (1910)
+- [The Light Shines in Darkness](../../books/T/Tolstoy%2C%20Leo/The%20Light%20Shines%20in%20Darkness.epub) (1911)
+- [The Live Corpse](../../books/T/Tolstoy%2C%20Leo/The%20Live%20Corpse.epub) (1911)
 
 **Torrence, Ridgely**
 
@@ -710,6 +887,15 @@
 - [Plays, vol. 1](../../books/V/Vanbrugh%2C%20John/Plays%20-%20Vol%201.epub) (1697) — includes The Relapse and The Provoked Wife
 - [Plays, vol. 2](../../books/V/Vanbrugh%2C%20John/Plays%20-%20Vol%202.epub) (1705)
 
+**Vondel, Joost van den**
+
+- [Lucifer](../../books/V/Vondel%2C%20Joost%20van%20den/Lucifer.epub) (1654) ★
+
+**Wagner, Richard**
+
+- [The Ring of the Niblung, vol. 1](../../books/W/Wagner%2C%20Richard/The%20Ring%20of%20the%20Niblung%20-%20Vol%201.epub) (1853) — The Rhinegold and The Valkyrie; illustrated by Arthur Rackham.
+- [The Ring of the Niblung, vol. 2](../../books/W/Wagner%2C%20Richard/The%20Ring%20of%20the%20Niblung%20-%20Vol%202.epub) (1853) — Siegfried and The Twilight of the Gods; illustrated by Arthur Rackham.
+
 **Walter, Eugene**
 
 - [The Easiest Way](../../books/W/Walter%2C%20Eugene/The%20Easiest%20Way.epub) (1909)
@@ -729,10 +915,6 @@
 - [The Importance of Being Earnest](../../books/W/Wilde%2C%20Oscar/The%20Importance%20of%20Being%20Earnest.epub) (1895) ★
 - [A Florentine Tragedy; La Sainte Courtisane](../../books/W/Wilde%2C%20Oscar/A%20Florentine%20Tragedy%3B%20La%20Sainte%20Courtisane.epub) (1908) — Fragments
 - [For Love of the King](../../books/W/Wilde%2C%20Oscar/For%20Love%20of%20the%20King.epub) (1922) — Attributed to Wilde; authenticity rejected by most scholars
-
-**Wycherley, William**
-
-- [The Plays of William Wycherley](../../books/W/Wycherley%2C%20William/The%20Plays%20of%20William%20Wycherley.epub) (1675) ★ — Mermaid edition; Love in a Wood, The Gentleman Dancing-Master, The Country Wife, The Plain Dealer
 
 **Yeats, W. B.**
 

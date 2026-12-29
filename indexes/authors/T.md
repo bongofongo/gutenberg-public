@@ -6,6 +6,10 @@
 
 - [Child Verse](../../books/T/Tabb%2C%20John%20B/Child%20Verse.epub) (1899)
 
+## Tacitus (56–117)
+
+- [The Reign of Tiberius, Out of the First Six Annals](../../books/T/Tacitus/The%20Reign%20of%20Tiberius%2C%20Out%20of%20the%20First%20Six%20Annals.epub) (116) — Annals books 1-6 only, with the Germany and Agricola; PG has no complete Annals.
+
 ## Tagore, Rabindranath (1861–1941)
 
 - [Gitanjali](../../books/T/Tagore%2C%20Rabindranath/Gitanjali.epub) (1912) ★ — author's own English version; introduction by W. B. Yeats
@@ -13,13 +17,11 @@
 - [Sadhana](../../books/T/Tagore%2C%20Rabindranath/Sadhana.epub) (1913) ★ — lectures written in English
 - [The Gardener](../../books/T/Tagore%2C%20Rabindranath/The%20Gardener.epub) (1913) ★ — author's own English version
 - [The King of the Dark Chamber](../../books/T/Tagore%2C%20Rabindranath/The%20King%20of%20the%20Dark%20Chamber.epub) (1914) — authorized English version
-- [The Post Office](../../books/T/Tagore%2C%20Rabindranath/The%20Post%20Office.epub) (1914) ★ — English version by Devabrata Mukerjea; preface by W. B. Yeats
 - [Fruit-Gathering](../../books/T/Tagore%2C%20Rabindranath/Fruit-Gathering.epub) (1916) — author's own English version
 - [Stray Birds](../../books/T/Tagore%2C%20Rabindranath/Stray%20Birds.epub) (1916) ★ — author's own English version
 - [The Home and the World](../../books/T/Tagore%2C%20Rabindranath/The%20Home%20and%20the%20World.epub) (1916) ★ — English version by Surendranath Tagore, revised by the author
 - [The Hungry Stones, and Other Stories](../../books/T/Tagore%2C%20Rabindranath/The%20Hungry%20Stones%2C%20and%20Other%20Stories.epub) (1916) ★ — English versions by various hands, with the author's help
 - [The Spirit of Japan](../../books/T/Tagore%2C%20Rabindranath/The%20Spirit%20of%20Japan.epub) (1916) — lecture in English
-- [My Reminiscences](../../books/T/Tagore%2C%20Rabindranath/My%20Reminiscences.epub) (1917) — English version by Surendranath Tagore
 - [Nationalism](../../books/T/Tagore%2C%20Rabindranath/Nationalism.epub) (1917) — lectures written in English
 - [The Cycle of Spring](../../books/T/Tagore%2C%20Rabindranath/The%20Cycle%20of%20Spring.epub) (1917) — authorized English version
 - [Mashi, and Other Stories](../../books/T/Tagore%2C%20Rabindranath/Mashi%2C%20and%20Other%20Stories.epub) (1918) — English versions by various hands
@@ -28,9 +30,20 @@
 - [Creative Unity](../../books/T/Tagore%2C%20Rabindranath/Creative%20Unity.epub) (1922) — written in English
 - [Red Oleanders](../../books/T/Tagore%2C%20Rabindranath/Red%20Oleanders.epub) (1925) — author's own English version
 
+## Taine, Hippolyte (1828–1893)
+
+- [History of English Literature, vol. 1](../../books/T/Taine%2C%20Hippolyte/History%20of%20English%20Literature%20-%20Vol%201.epub) (1864)
+- [History of English Literature, vol. 2](../../books/T/Taine%2C%20Hippolyte/History%20of%20English%20Literature%20-%20Vol%202.epub) (1864)
+- [History of English Literature, vol. 3](../../books/T/Taine%2C%20Hippolyte/History%20of%20English%20Literature%20-%20Vol%203.epub) (1864)
+- [The Philosophy of Art](../../books/T/Taine%2C%20Hippolyte/The%20Philosophy%20of%20Art.epub) (1865)
+
 ## Tanner, John (-1847)
 
 - [A Narrative of the Captivity and Adventures of John Tanner](../../books/T/Tanner%2C%20John/A%20Narrative%20of%20the%20Captivity%20and%20Adventures%20of%20John%20Tanner.epub) (1830) — ed. Edwin James
+
+## Tańska-Hoffmanowa, Klementyna (1798–1845)
+
+- [The Journal of Countess Françoise Krasinska](../../books/T/Tanska-Hoffmanowa%2C%20Klementyna/The%20Journal%20of%20Countess%20Francoise%20Krasinska.epub) (1825)
 
 ## Tarbell, Ida (1857–1944)
 
@@ -50,7 +63,6 @@
 - [The Conquest of Canaan](../../books/T/Tarkington%2C%20Booth/The%20Conquest%20of%20Canaan.epub) (1905)
 - [His Own People](../../books/T/Tarkington%2C%20Booth/His%20Own%20People.epub) (1907)
 - [The Guest of Quesnay](../../books/T/Tarkington%2C%20Booth/The%20Guest%20of%20Quesnay.epub) (1908)
-- [The Man from Home](../../books/T/Tarkington%2C%20Booth/The%20Man%20from%20Home.epub) (1908) — with Harry Leon Wilson
 - [Beasley's Christmas Party](../../books/T/Tarkington%2C%20Booth/Beasley%27s%20Christmas%20Party.epub) (1909)
 - [The Flirt](../../books/T/Tarkington%2C%20Booth/The%20Flirt.epub) (1913)
 - [Penrod](../../books/T/Tarkington%2C%20Booth/Penrod.epub) (1914) ★
@@ -62,12 +74,14 @@
 - [Ramsey Milholland](../../books/T/Tarkington%2C%20Booth/Ramsey%20Milholland.epub) (1919)
 - [The Gibson Upright](../../books/T/Tarkington%2C%20Booth/The%20Gibson%20Upright.epub) (1919) — with Harry Leon Wilson
 - [Alice Adams](../../books/T/Tarkington%2C%20Booth/Alice%20Adams.epub) (1921) ★
-- [Gentle Julia](../../books/T/Tarkington%2C%20Booth/Gentle%20Julia.epub) (1922)
 - [The Fascinating Stranger, and Other Stories](../../books/T/Tarkington%2C%20Booth/The%20Fascinating%20Stranger%2C%20and%20Other%20Stories.epub) (1923)
 - [The Trysting Place](../../books/T/Tarkington%2C%20Booth/The%20Trysting%20Place.epub) (1923)
 - [The Midlander](../../books/T/Tarkington%2C%20Booth/The%20Midlander.epub) (1924)
 - [Women](../../books/T/Tarkington%2C%20Booth/Women.epub) (1925)
-- [Bimbo, the Pirate](../../books/T/Tarkington%2C%20Booth/Bimbo%2C%20the%20Pirate.epub) (1926)
+
+## Tasso, Torquato (1544–1595)
+
+- [Jerusalem Delivered](../../books/T/Tasso%2C%20Torquato/Jerusalem%20Delivered.epub) (1581) ★ — The Elizabethan verse translation, 1600.
 
 ## Tautphoeus, Jemima von (1807–1893)
 
@@ -114,6 +128,10 @@
 - [Masks and Faces](../../books/T/Taylor%2C%20Tom/Masks%20and%20Faces.epub) (1852) — with Charles Reade
 - [Our American Cousin](../../books/T/Taylor%2C%20Tom/Our%20American%20Cousin.epub) (1858) — the play Lincoln was watching when shot
 
+## Tchaikovsky, Modest
+
+- [The Life and Letters of Peter Ilich Tchaikovsky](../../books/T/Tchaikovsky%2C%20Modest/The%20Life%20and%20Letters%20of%20Peter%20Ilich%20Tchaikovsky.epub) (1901) — Abridged by the translator.
+
 ## Teasdale, Sara (1884–1933)
 
 - [Helen of Troy, and Other Poems](../../books/T/Teasdale%2C%20Sara/Helen%20of%20Troy%2C%20and%20Other%20Poems.epub) (1911)
@@ -138,6 +156,10 @@
 - [Enoch Arden and Other Poems](../../books/T/Tennyson%2C%20Alfred/Enoch%20Arden%20and%20Other%20Poems.epub) (1864)
 - [Queen Mary and Harold](../../books/T/Tennyson%2C%20Alfred/Queen%20Mary%20and%20Harold.epub) (1875)
 - [Becket and Other Plays](../../books/T/Tennyson%2C%20Alfred/Becket%20and%20Other%20Plays.epub) (1884) — includes The Cup, The Falcon and The Promise of May
+
+## Teresa of Ávila
+
+- [The Life of St. Teresa of Jesus](../../books/T/Teresa%20of%20Avila/The%20Life%20of%20St.%20Teresa%20of%20Jesus.epub) (1565) ★
 
 ## Terhune, Albert Payson (1872–1942)
 
@@ -186,9 +208,21 @@
 - [Among the Isles of Shoals](../../books/T/Thaxter%2C%20Celia/Among%20the%20Isles%20of%20Shoals.epub) (1873)
 - [An Island Garden](../../books/T/Thaxter%2C%20Celia/An%20Island%20Garden.epub) (1894) — illustrated by Childe Hassam
 
-## Theobald, Lewis (1688–1744)
+## Theocritus (-300--260)
 
-- [Preface to the Works of Shakespeare](../../books/T/Theobald%2C%20Lewis/Preface%20to%20the%20Works%20of%20Shakespeare.epub) (1733)
+- [Idylls (Calverley)](../../books/T/Theocritus/Idylls%20%28Calverley%29.epub) (270 BC) — Verse translation.
+
+## Theophrastus (-371--287)
+
+- [The Characters](../../books/T/Theophrastus/The%20Characters.epub) (319 BC)
+
+## Thomas à Kempis
+
+- [The Imitation of Christ](../../books/T/Thomas%20a%20Kempis/The%20Imitation%20of%20Christ.epub) (1420) ★
+
+## Thomas Aquinas
+
+- [On Prayer and the Contemplative Life](../../books/T/Thomas%20Aquinas/On%20Prayer%20and%20the%20Contemplative%20Life.epub) (1274) — Selections from the Summa.
 
 ## Thomas, Edward (1878–1917)
 
@@ -199,7 +233,6 @@
 - [Windsor Castle](../../books/T/Thomas%2C%20Edward/Windsor%20Castle.epub) (1910)
 - [George Borrow: The Man and His Books](../../books/T/Thomas%2C%20Edward/George%20Borrow%20-%20The%20Man%20and%20His%20Books.epub) (1912)
 - [The Happy-Go-Lucky Morgans](../../books/T/Thomas%2C%20Edward/The%20Happy-Go-Lucky%20Morgans.epub) (1913)
-- [The Icknield Way](../../books/T/Thomas%2C%20Edward/The%20Icknield%20Way.epub) (1913)
 - [In Pursuit of Spring](../../books/T/Thomas%2C%20Edward/In%20Pursuit%20of%20Spring.epub) (1914) ★
 - [Poems](../../books/T/Thomas%2C%20Edward/Poems.epub) (1917) ★
 - [Last Poems](../../books/T/Thomas%2C%20Edward/Last%20Poems.epub) (1918) ★
@@ -223,7 +256,6 @@
 ## Thompson, Francis (1859–1907)
 
 - [Poems](../../books/T/Thompson%2C%20Francis/Poems.epub) (1893)
-- [The Hound of Heaven](../../books/T/Thompson%2C%20Francis/The%20Hound%20of%20Heaven.epub) (1893) ★ — illustrated by Stella Langdale
 - [Sister Songs](../../books/T/Thompson%2C%20Francis/Sister%20Songs.epub) (1895)
 - [New Poems](../../books/T/Thompson%2C%20Francis/New%20Poems.epub) (1897)
 - [Shelley: An Essay](../../books/T/Thompson%2C%20Francis/Shelley%20-%20An%20Essay.epub) (1908)
@@ -255,6 +287,10 @@
 - [Poems of Nature](../../books/T/Thoreau%2C%20Henry%20David/Poems%20of%20Nature.epub) (1895)
 - [The Service](../../books/T/Thoreau%2C%20Henry%20David/The%20Service.epub) (1902)
 
+## Thucydides (-460--395)
+
+- [The History of the Peloponnesian War](../../books/T/Thucydides/The%20History%20of%20the%20Peloponnesian%20War.epub) (400 BC) ★
+
 ## Thurman, Wallace (1902–1934)
 
 - [Negro Life in New York's Harlem](../../books/T/Thurman%2C%20Wallace/Negro%20Life%20in%20New%20York%27s%20Harlem.epub) (1928)
@@ -268,6 +304,10 @@
 
 - [The Masquerader](../../books/T/Thurston%2C%20Katherine%20Cecil/The%20Masquerader.epub) (1904)
 
+## Tibullus (-54--19)
+
+- [The Elegies of Tibullus](../../books/T/Tibullus/The%20Elegies%20of%20Tibullus.epub) (19 BC) — Verse translation.
+
 ## Tickell, Richard (1751–1793)
 
 - [The Rolliad](../../books/T/Tickell%2C%20Richard/The%20Rolliad.epub) (1784) — political satire by several Whig wits
@@ -278,6 +318,10 @@
 - [History of Spanish Literature, vol. 2](../../books/T/Ticknor%2C%20George/History%20of%20Spanish%20Literature%20-%20Vol%202.epub) (1849)
 - [History of Spanish Literature, vol. 3](../../books/T/Ticknor%2C%20George/History%20of%20Spanish%20Literature%20-%20Vol%203.epub) (1849)
 
+## Tieck, Ludwig (1773–1853)
+
+- [The Pictures; The Betrothing](../../books/T/Tieck%2C%20Ludwig/The%20Pictures%3B%20The%20Betrothing.epub) (1822)
+
 ## Tietjens, Eunice (1884–1944)
 
 - [Profiles from China](../../books/T/Tietjens%2C%20Eunice/Profiles%20from%20China.epub) (1917)
@@ -285,6 +329,54 @@
 ## Timrod, Henry (1828–1867)
 
 - [Poems](../../books/T/Timrod%2C%20Henry/Poems.epub) (1873)
+
+## Tocqueville, Alexis de (1805–1859)
+
+- [Democracy in America, vol. 1](../../books/T/Tocqueville%2C%20Alexis%20de/Democracy%20in%20America%20-%20Vol%201.epub) (1835) ★
+- [Democracy in America, vol. 2](../../books/T/Tocqueville%2C%20Alexis%20de/Democracy%20in%20America%20-%20Vol%202.epub) (1835) ★
+- [The Old Regime and the Revolution](../../books/T/Tocqueville%2C%20Alexis%20de/The%20Old%20Regime%20and%20the%20Revolution.epub) (1856) ★
+- [Recollections](../../books/T/Tocqueville%2C%20Alexis%20de/Recollections.epub) (1893)
+
+## Tolstoy, Ilya
+
+- [Reminiscences of Tolstoy](../../books/T/Tolstoy%2C%20Ilya/Reminiscences%20of%20Tolstoy.epub) (1914)
+
+## Tolstoy, Leo (1828–1910)
+
+- [Childhood](../../books/T/Tolstoy%2C%20Leo/Childhood.epub) (1852) ★
+- [The Invaders and Other Stories](../../books/T/Tolstoy%2C%20Leo/The%20Invaders%20and%20Other%20Stories.epub) (1853) — The Raid, The Wood-Cutting Expedition, Kholstomer and others.
+- [Boyhood](../../books/T/Tolstoy%2C%20Leo/Boyhood.epub) (1854) ★
+- [Sevastopol](../../books/T/Tolstoy%2C%20Leo/Sevastopol.epub) (1855)
+- [A Russian Proprietor and Other Stories](../../books/T/Tolstoy%2C%20Leo/A%20Russian%20Proprietor%20and%20Other%20Stories.epub) (1856) — With Lucerne, Albert, Two Hussars, A Prisoner in the Caucasus.
+- [Youth](../../books/T/Tolstoy%2C%20Leo/Youth.epub) (1857) ★
+- [The Cossacks](../../books/T/Tolstoy%2C%20Leo/The%20Cossacks.epub) (1863) ★
+- [War and Peace](../../books/T/Tolstoy%2C%20Leo/War%20and%20Peace.epub) (1869) ★
+- [Fables and Stories for Children](../../books/T/Tolstoy%2C%20Leo/Fables%20and%20Stories%20for%20Children.epub) (1872)
+- [Anna Karenina](../../books/T/Tolstoy%2C%20Leo/Anna%20Karenina.epub) (1877) ★
+- [My Religion](../../books/T/Tolstoy%2C%20Leo/My%20Religion.epub) (1884) — Also known as What I Believe; translated from the French version.
+- [What Men Live By and Other Tales](../../books/T/Tolstoy%2C%20Leo/What%20Men%20Live%20By%20and%20Other%20Tales.epub) (1885) ★ — With How Much Land Does a Man Need?
+- [Where Love Is There God Is Also](../../books/T/Tolstoy%2C%20Leo/Where%20Love%20Is%20There%20God%20Is%20Also.epub) (1885)
+- [The Death of Ivan Ilyitch and Other Stories](../../books/T/Tolstoy%2C%20Leo/The%20Death%20of%20Ivan%20Ilyitch%20and%20Other%20Stories.epub) (1886) ★ — With Family Happiness, Polikushka, Two Hussars, The Snowstorm, Three Deaths.
+- [The First Distiller](../../books/T/Tolstoy%2C%20Leo/The%20First%20Distiller.epub) (1886)
+- [The Power of Darkness](../../books/T/Tolstoy%2C%20Leo/The%20Power%20of%20Darkness.epub) (1886) ★
+- [Fruits of Culture](../../books/T/Tolstoy%2C%20Leo/Fruits%20of%20Culture.epub) (1889)
+- [The Kreutzer Sonata and Other Stories](../../books/T/Tolstoy%2C%20Leo/The%20Kreutzer%20Sonata%20and%20Other%20Stories.epub) (1889) ★
+- [The Kingdom of God Is Within You](../../books/T/Tolstoy%2C%20Leo/The%20Kingdom%20of%20God%20Is%20Within%20You.epub) (1894) ★
+- [Master and Man](../../books/T/Tolstoy%2C%20Leo/Master%20and%20Man.epub) (1895) ★
+- [What Is Art?](../../books/T/Tolstoy%2C%20Leo/What%20Is%20Art.epub) (1897) ★
+- [Resurrection](../../books/T/Tolstoy%2C%20Leo/Resurrection.epub) (1899) ★
+- [Bethink Yourselves!](../../books/T/Tolstoy%2C%20Leo/Bethink%20Yourselves%21.epub) (1904)
+- [Tolstoy on Shakespeare](../../books/T/Tolstoy%2C%20Leo/Tolstoy%20on%20Shakespeare.epub) (1906)
+- [The Cause of It All](../../books/T/Tolstoy%2C%20Leo/The%20Cause%20of%20It%20All.epub) (1910)
+- [Three Days in the Village and Other Sketches](../../books/T/Tolstoy%2C%20Leo/Three%20Days%20in%20the%20Village%20and%20Other%20Sketches.epub) (1910)
+- [Father Sergius](../../books/T/Tolstoy%2C%20Leo/Father%20Sergius.epub) (1911)
+- [The Devil](../../books/T/Tolstoy%2C%20Leo/The%20Devil.epub) (1911)
+- [The Light Shines in Darkness](../../books/T/Tolstoy%2C%20Leo/The%20Light%20Shines%20in%20Darkness.epub) (1911)
+- [The Live Corpse](../../books/T/Tolstoy%2C%20Leo/The%20Live%20Corpse.epub) (1911)
+
+## Tormay, Cécile (1876–1937)
+
+- [The Old House](../../books/T/Tormay%2C%20Cecile/The%20Old%20House.epub) (1914)
 
 ## Torrence, Ridgely (1875–1950)
 
@@ -312,7 +404,6 @@
 
 - [On the Study of Words](../../books/T/Trench%2C%20Richard%20Chenevix/On%20the%20Study%20of%20Words.epub) (1851)
 - [Proverbs and Their Lessons](../../books/T/Trench%2C%20Richard%20Chenevix/Proverbs%20and%20Their%20Lessons.epub) (1853)
-- [English Past and Present](../../books/T/Trench%2C%20Richard%20Chenevix/English%20Past%20and%20Present.epub) (1855)
 
 ## Tressell, Robert (1870–1911)
 
@@ -406,9 +497,9 @@
 - [What I Remember, vol. 1](../../books/T/Trollope%2C%20Thomas%20Adolphus/What%20I%20Remember%20-%20Vol%201.epub) (1887) — memoirs of Anthony Trollope's brother; the 1889 third volume is not on PG
 - [What I Remember, vol. 2](../../books/T/Trollope%2C%20Thomas%20Adolphus/What%20I%20Remember%20-%20Vol%202.epub) (1887) — memoirs of Anthony Trollope's brother; the 1889 third volume is not on PG
 
-## Trotter, Catharine (1679–1749)
+## Trotsky, Leon (1879–1940)
 
-- [Olinda's Adventures](../../books/T/Trotter%2C%20Catharine/Olinda%27s%20Adventures.epub) (1693)
+- [Our Revolution](../../books/T/Trotsky%2C%20Leon/Our%20Revolution.epub) (1906) — Full title: Our Revolution: Essays on Working-Class and International Revolution, 1904-1917.
 
 ## Trowbridge, J. T. (1827–1916)
 
@@ -418,22 +509,38 @@
 
 - [A Voyage to the Moon](../../books/T/Tucker%2C%20George/A%20Voyage%20to%20the%20Moon.epub) (1827) — early American science fiction
 
+## Tunisi, Muhammad al- (1790–1857)
+
+- [Travels of an Arab Merchant in Soudan](../../books/T/Tunisi%2C%20Muhammad%20al-/Travels%20of%20an%20Arab%20Merchant%20in%20Soudan.epub) (1845) — Abridged from Perron's French version.
+
+## Turgenev, Ivan (1818–1883)
+
+- [The Jew and Other Stories](../../books/T/Turgenev%2C%20Ivan/The%20Jew%20and%20Other%20Stories.epub) (1847)
+- [The Diary of a Superfluous Man and Other Stories (Garnett)](../../books/T/Turgenev%2C%20Ivan/The%20Diary%20of%20a%20Superfluous%20Man%20and%20Other%20Stories%20%28Garnett%29.epub) (1850)
+- [The Diary of a Superfluous Man and Other Stories (Hapgood)](../../books/T/Turgenev%2C%20Ivan/The%20Diary%20of%20a%20Superfluous%20Man%20and%20Other%20Stories%20%28Hapgood%29.epub) (1850) — Includes Three Meetings and The Inn.
+- [A Sportsman's Sketches, vol. 1](../../books/T/Turgenev%2C%20Ivan/A%20Sportsman%27s%20Sketches%20-%20Vol%201.epub) (1852) ★
+- [A Sportsman's Sketches, vol. 2](../../books/T/Turgenev%2C%20Ivan/A%20Sportsman%27s%20Sketches%20-%20Vol%202.epub) (1852) ★
+- [Rudin](../../books/T/Turgenev%2C%20Ivan/Rudin.epub) (1856)
+- [A House of Gentlefolk](../../books/T/Turgenev%2C%20Ivan/A%20House%20of%20Gentlefolk.epub) (1859) ★ — Also known as Home of the Gentry.
+- [First Love and Other Stories (Hapgood)](../../books/T/Turgenev%2C%20Ivan/First%20Love%20and%20Other%20Stories%20%28Hapgood%29.epub) (1860) — Includes A Quiet Backwater, absent from the Garnett volumes here.
+- [On the Eve](../../books/T/Turgenev%2C%20Ivan/On%20the%20Eve.epub) (1860)
+- [Fathers and Sons](../../books/T/Turgenev%2C%20Ivan/Fathers%20and%20Sons.epub) (1862) ★ — Garnett's "Fathers and Children".
+- [Smoke](../../books/T/Turgenev%2C%20Ivan/Smoke.epub) (1867)
+- [A Lear of the Steppes and Other Stories](../../books/T/Turgenev%2C%20Ivan/A%20Lear%20of%20the%20Steppes%20and%20Other%20Stories.epub) (1870) — With Faust and Acia.
+- [Knock, Knock, Knock and Other Stories](../../books/T/Turgenev%2C%20Ivan/Knock%2C%20Knock%2C%20Knock%20and%20Other%20Stories.epub) (1871)
+- [The Torrents of Spring](../../books/T/Turgenev%2C%20Ivan/The%20Torrents%20of%20Spring.epub) (1872) ★ — With First Love and Mumu.
+- [A Desperate Character and Other Stories](../../books/T/Turgenev%2C%20Ivan/A%20Desperate%20Character%20and%20Other%20Stories.epub) (1882)
+- [A Reckless Character and Other Stories](../../books/T/Turgenev%2C%20Ivan/A%20Reckless%20Character%20and%20Other%20Stories.epub) (1882)
+- [Dream Tales and Prose Poems](../../books/T/Turgenev%2C%20Ivan/Dream%20Tales%20and%20Prose%20Poems.epub) (1883)
+
 ## Turner, Frederick Jackson (1861–1932)
 
 - [The Frontier in American History](../../books/T/Turner%2C%20Frederick%20Jackson/The%20Frontier%20in%20American%20History.epub) (1920) ★ — includes The Significance of the Frontier in American History (1893)
-
-## Turner, Nat (-1831)
-
-- [The Confessions of Nat Turner](../../books/T/Turner%2C%20Nat/The%20Confessions%20of%20Nat%20Turner.epub) (1831) — recorded by Thomas R. Gray
 
 ## Turner, W. J. (1884–1946)
 
 - [The Man Who Ate the Popomack](../../books/T/Turner%2C%20W.%20J/The%20Man%20Who%20Ate%20the%20Popomack.epub) (1922) — Australian-born, wrote in London
 - [Orpheus; or, The Music of the Future](../../books/T/Turner%2C%20W.%20J/Orpheus%3B%20or%2C%20The%20Music%20of%20the%20Future.epub) (1926)
-
-## Tusser, Thomas (-1580)
-
-- [Five Hundred Points of Good Husbandry](../../books/T/Tusser%2C%20Thomas/Five%20Hundred%20Points%20of%20Good%20Husbandry.epub) (1573)
 
 ## Twain, Mark (1835–1910)
 
@@ -477,7 +584,6 @@
 - [Editorial Wild Oats](../../books/T/Twain%2C%20Mark/Editorial%20Wild%20Oats.epub) (1905)
 - [King Leopold's Soliloquy](../../books/T/Twain%2C%20Mark/King%20Leopold%27s%20Soliloquy.epub) (1905)
 - [Chapters from My Autobiography](../../books/T/Twain%2C%20Mark/Chapters%20from%20My%20Autobiography.epub) (1906) ★ — North American Review text
-- [Eve's Diary](../../books/T/Twain%2C%20Mark/Eve%27s%20Diary.epub) (1906) — illustrated by Lester Ralph
 - [The $30,000 Bequest and Other Stories](../../books/T/Twain%2C%20Mark/The%20%2430%2C000%20Bequest%20and%20Other%20Stories.epub) (1906)
 - [What Is Man? and Other Essays](../../books/T/Twain%2C%20Mark/What%20Is%20Man%20and%20Other%20Essays.epub) (1906) ★
 - [A Horse's Tale](../../books/T/Twain%2C%20Mark/A%20Horse%27s%20Tale.epub) (1907)

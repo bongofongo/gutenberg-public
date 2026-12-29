@@ -1,8 +1,8 @@
 # Fantasy and fairy tales
 
-Invented worlds and retold fairy tales, from Ruskin and George MacDonald to the 1930s. A mixture of books for children and for adults. (14 of the 38 titles on the full list are not in this edition.)
+Invented worlds and retold fairy tales, from Ruskin and George MacDonald to the 1930s. A mixture of books for children and for adults. (16 of the 38 titles on the full list are not in this edition.)
 
-24 books, 31 MB. Fetch just these with `./library get fantasy-and-fairy-tale`.
+22 books, 27 MB. Fetch just these with `./library get fantasy-and-fairy-tale`.
 
 - John Ruskin — [The King of the Golden River](../../books/R/Ruskin%2C%20John/The%20King%20of%20the%20Golden%20River.epub) (1851) — Two greedy brothers and one kind one, in an Alpine valley. A short moral fairy tale.
 - William Makepeace Thackeray — [The Rose and the Ring](../../books/T/Thackeray%2C%20William%20Makepeace/The%20Rose%20and%20the%20Ring.epub) (1855) — Thackeray's comic fairy tale of two kingdoms, two princesses and a magic ring.
@@ -22,9 +22,7 @@ Invented worlds and retold fairy tales, from Ruskin and George MacDonald to the 
 - William Morris — [The Well at the World's End](../../books/M/Morris%2C%20William/The%20Well%20at%20the%20World%27s%20End.epub) (1896) — A long quest for a well of life, in an invented medieval world. An ancestor of Tolkien.
 - L. Frank Baum — [The Wonderful Wizard of Oz](../../books/B/Baum%2C%20L.%20Frank/The%20Wonderful%20Wizard%20of%20Oz.epub) (1900) — A cyclone drops Dorothy in Oz. The first of the series, and complete in itself.
 - E. Nesbit — [Five Children and It](../../books/N/Nesbit%2C%20E/Five%20Children%20and%20It.epub) (1902) — Five children find a bad-tempered sand-fairy whose wishes always go wrong.
-- Kenneth Grahame — [The Wind in the Willows](../../books/G/Grahame%2C%20Kenneth/The%20Wind%20in%20the%20Willows.epub) (1908) — Mole, Rat, Badger and Toad on the river bank.
 - J. M. Barrie — [Peter and Wendy](../../books/B/Barrie%2C%20J.%20M/Peter%20and%20Wendy.epub) (1911) — Peter Pan as a novel, sharper and sadder than the pantomime.
 - James Stephens — [The Crock of Gold](../../books/S/Stephens%2C%20James/The%20Crock%20of%20Gold.epub) (1912) — Two philosophers, a leprechaun, the god Pan and the Irish police.
 - James Stephens — [Irish Fairy Tales](../../books/S/Stephens%2C%20James/Irish%20Fairy%20Tales.epub) (1920) — Old tales of Fionn and the Fianna, told with comic energy.
-- E. R. Eddison — [The Worm Ouroboros](../../books/E/Eddison%2C%20E.%20R/The%20Worm%20Ouroboros.epub) (1922) — Warring lords on Mercury, in mock-Jacobean prose. Difficult to enter, hard to forget.
 - Robert E. Howard — [Queen of the Black Coast](../../books/H/Howard%2C%20Robert%20E/Queen%20of%20the%20Black%20Coast.epub) (1934) — A Conan story from the pulp magazines: pirates, a lost city and a doomed romance.

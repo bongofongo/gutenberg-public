@@ -262,7 +262,7 @@ pub fn dress<'r>(book: &Book, epub: Vec<u8>, rec: Option<&'r CoverRecord>, store
 /// A book's bytes with the catalog's title, author, year and series written into it; unchanged (with a reason) when that fails.
 pub fn tidy(book: &Book, epub: Vec<u8>) -> (Vec<u8>, Option<String>) {
     let title = book.full_title();
-    let m = crate::epub::Meta { title_sort: crate::epub::title_sort(&title), title, author: &book.author, author_sort: &book.author_sort, year: book.year,
+    let m = crate::epub::Meta { title_sort: crate::epub::title_sort(&title), title, author: &book.author, author_sort: &book.author_sort, year: book.year, translator: book.translator.as_deref(),
                                 description: &book.note, series: book.volume.map(|v| (book.title.as_str(), v)) };
     match crate::epub::set_metadata(&epub, &m) {
         Ok(out) => (out, None),

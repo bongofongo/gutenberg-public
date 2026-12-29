@@ -2,6 +2,16 @@
 
 ★ marks the core canon (tier 1). Years are first publication.
 
+## Queirós, Eça de (1845–1900)
+
+- [Dragon's Teeth (Cousin Bazilio)](../../books/Q/Queiros%2C%20Eca%20de/Dragon%27s%20Teeth%20%28Cousin%20Bazilio%29.epub) (1878) ★ — Somewhat abridged by the translator.
+- [Our Lady of the Pillar](../../books/Q/Queiros%2C%20Eca%20de/Our%20Lady%20of%20the%20Pillar.epub) (1895)
+- [The Sweet Miracle](../../books/Q/Queiros%2C%20Eca%20de/The%20Sweet%20Miracle.epub) (1898)
+
+## Quevedo, Francisco de (1580–1645)
+
+- [The Visions of Quevedo](../../books/Q/Quevedo%2C%20Francisco%20de/The%20Visions%20of%20Quevedo.epub) (1627) — The free Restoration version, 1667.
+
 ## Quiller-Couch, Arthur (1863–1944)
 
 - [Dead Man's Rock](../../books/Q/Quiller-Couch%2C%20Arthur/Dead%20Man%27s%20Rock.epub) (1887)

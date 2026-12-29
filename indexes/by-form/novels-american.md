@@ -1,6 +1,6 @@
 # Novels — American
 
-763 books. ★ marks the core canon (tier 1). Years are first publication.
+712 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Adams, Andy**
 
@@ -68,7 +68,6 @@
 **Austin, Mary**
 
 - [A Woman of Genius](../../books/A/Austin%2C%20Mary/A%20Woman%20of%20Genius.epub) (1912)
-- [The Lovely Lady](../../books/A/Austin%2C%20Mary/The%20Lovely%20Lady.epub) (1913)
 - [Outland](../../books/A/Austin%2C%20Mary/Outland.epub) (1919)
 
 **Bacheller, Irving**
@@ -82,16 +81,11 @@
 
 **Barr, Amelia E.**
 
-- [The Bow of Orange Ribbon](../../books/B/Barr%2C%20Amelia%20E/The%20Bow%20of%20Orange%20Ribbon.epub) (1886)
 - [Remember the Alamo](../../books/B/Barr%2C%20Amelia%20E/Remember%20the%20Alamo.epub) (1888)
 
 **Beach, Rex**
 
 - [The Spoilers](../../books/B/Beach%2C%20Rex/The%20Spoilers.epub) (1906) — illustrated by Clarence F. Underwood
-
-**Belasco, David**
-
-- [The Girl of the Golden West](../../books/B/Belasco%2C%20David/The%20Girl%20of%20the%20Golden%20West.epub) (1911) — Belasco's own novelization of his 1905 play; illustrated
 
 **Bellamy, Edward**
 
@@ -217,19 +211,11 @@
 - [Tarzan the Terrible](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20the%20Terrible.epub) (1921)
 - [The Chessmen of Mars](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20Chessmen%20of%20Mars.epub) (1922)
 - [The Girl from Hollywood](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20Girl%20from%20Hollywood.epub) (1922)
-- [Tarzan and the Golden Lion](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20and%20the%20Golden%20Lion.epub) (1923)
 - [Tarzan and the Ant Men](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20and%20the%20Ant%20Men.epub) (1924)
-- [The Moon Maid](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20Moon%20Maid.epub) (1926) — illustrated by J. Allen St. John
 - [The Master Mind of Mars](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20Master%20Mind%20of%20Mars.epub) (1927)
 - [The War Chief](../../books/B/Burroughs%2C%20Edgar%20Rice/The%20War%20Chief.epub) (1927)
 - [Apache Devil](../../books/B/Burroughs%2C%20Edgar%20Rice/Apache%20Devil.epub) (1928)
 - [Tarzan, Lord of the Jungle](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%2C%20Lord%20of%20the%20Jungle.epub) (1928)
-- [Tanar of Pellucidar](../../books/B/Burroughs%2C%20Edgar%20Rice/Tanar%20of%20Pellucidar.epub) (1929)
-- [Tarzan and the Lost Empire](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20and%20the%20Lost%20Empire.epub) (1929)
-- [A Fighting Man of Mars](../../books/B/Burroughs%2C%20Edgar%20Rice/A%20Fighting%20Man%20of%20Mars.epub) (1930)
-- [Tarzan at the Earth's Core](../../books/B/Burroughs%2C%20Edgar%20Rice/Tarzan%20at%20the%20Earth%27s%20Core.epub) (1930)
-- [Pirates of Venus](../../books/B/Burroughs%2C%20Edgar%20Rice/Pirates%20of%20Venus.epub) (1932)
-- [Lost on Venus](../../books/B/Burroughs%2C%20Edgar%20Rice/Lost%20on%20Venus.epub) (1933)
 
 **Cable, George Washington**
 
@@ -259,7 +245,6 @@
 - [One of Ours](../../books/C/Cather%2C%20Willa/One%20of%20Ours.epub) (1922) ★
 - [A Lost Lady](../../books/C/Cather%2C%20Willa/A%20Lost%20Lady.epub) (1923) ★
 - [The Professor's House](../../books/C/Cather%2C%20Willa/The%20Professor%27s%20House.epub) (1925) ★
-- [My Mortal Enemy](../../books/C/Cather%2C%20Willa/My%20Mortal%20Enemy.epub) (1926)
 - [Death Comes for the Archbishop](../../books/C/Cather%2C%20Willa/Death%20Comes%20for%20the%20Archbishop.epub) (1927) ★
 
 **Catherwood, Mary Hartwell**
@@ -370,8 +355,6 @@
 
 **Curwood, James Oliver**
 
-- [Kazan](../../books/C/Curwood%2C%20James%20Oliver/Kazan.epub) (1914)
-- [The Grizzly King](../../books/C/Curwood%2C%20James%20Oliver/The%20Grizzly%20King.epub) (1916)
 - [Baree, Son of Kazan](../../books/C/Curwood%2C%20James%20Oliver/Baree%2C%20Son%20of%20Kazan.epub) (1917)
 - [The River's End](../../books/C/Curwood%2C%20James%20Oliver/The%20River%27s%20End.epub) (1919)
 
@@ -427,7 +410,6 @@
 
 **Eggleston, Edward**
 
-- [The Hoosier Schoolmaster](../../books/E/Eggleston%2C%20Edward/The%20Hoosier%20Schoolmaster.epub) (1871) ★ — illustrated
 - [The End of the World](../../books/E/Eggleston%2C%20Edward/The%20End%20of%20the%20World.epub) (1872)
 - [The Mystery of Metropolisville](../../books/E/Eggleston%2C%20Edward/The%20Mystery%20of%20Metropolisville.epub) (1873)
 - [The Circuit Rider](../../books/E/Eggleston%2C%20Edward/The%20Circuit%20Rider.epub) (1874)
@@ -503,8 +485,6 @@
 - [By the Light of the Soul](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/By%20the%20Light%20of%20the%20Soul.epub) (1906)
 - ["Doc." Gordon](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/Doc.%20Gordon.epub) (1906)
 - [The Shoulders of Atlas](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/The%20Shoulders%20of%20Atlas.epub) (1908)
-- [The Butterfly House](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/The%20Butterfly%20House.epub) (1912)
-- [An Alabaster Box](../../books/F/Freeman%2C%20Mary%20E.%20Wilkins/An%20Alabaster%20Box.epub) (1917) — with Florence Morse Kingsley
 
 **Fuller, Henry Blake**
 
@@ -515,16 +495,13 @@
 
 **Futrelle, Jacques**
 
-- [The Chase of the Golden Plate](../../books/F/Futrelle%2C%20Jacques/The%20Chase%20of%20the%20Golden%20Plate.epub) (1906) — introduces the Thinking Machine
 - [Elusive Isabel](../../books/F/Futrelle%2C%20Jacques/Elusive%20Isabel.epub) (1909)
 
 **Gale, Zona**
 
 - [Romance Island](../../books/G/Gale%2C%20Zona/Romance%20Island.epub) (1906)
 - [Mothers to Men](../../books/G/Gale%2C%20Zona/Mothers%20to%20Men.epub) (1911)
-- [Christmas](../../books/G/Gale%2C%20Zona/Christmas.epub) (1912)
 - [Heart's Kindred](../../books/G/Gale%2C%20Zona/Heart%27s%20Kindred.epub) (1915)
-- [A Daughter of the Morning](../../books/G/Gale%2C%20Zona/A%20Daughter%20of%20the%20Morning.epub) (1917)
 - [Miss Lulu Bett](../../books/G/Gale%2C%20Zona/Miss%20Lulu%20Bett.epub) (1920) ★
 
 **Garland, Hamlin**
@@ -599,7 +576,6 @@
 - [Imperium in Imperio](../../books/G/Griggs%2C%20Sutton%20E/Imperium%20in%20Imperio.epub) (1899) ★
 - [Overshadowed](../../books/G/Griggs%2C%20Sutton%20E/Overshadowed.epub) (1901)
 - [Unfettered](../../books/G/Griggs%2C%20Sutton%20E/Unfettered.epub) (1902)
-- [The Hindered Hand](../../books/G/Griggs%2C%20Sutton%20E/The%20Hindered%20Hand.epub) (1905)
 
 **Habberton, John**
 
@@ -622,9 +598,6 @@
 
 **Harper, Frances E. W.**
 
-- [Minnie's Sacrifice](../../books/H/Harper%2C%20Frances%20E.%20W/Minnie%27s%20Sacrifice.epub) (1869)
-- [Sowing and Reaping](../../books/H/Harper%2C%20Frances%20E.%20W/Sowing%20and%20Reaping.epub) (1876)
-- [Trial and Triumph](../../books/H/Harper%2C%20Frances%20E.%20W/Trial%20and%20Triumph.epub) (1888)
 - [Iola Leroy](../../books/H/Harper%2C%20Frances%20E.%20W/Iola%20Leroy.epub) (1892) ★
 
 **Harris, Joel Chandler**
@@ -655,7 +628,6 @@
 **Hawthorne, Nathaniel**
 
 - [Fanshawe](../../books/H/Hawthorne%2C%20Nathaniel/Fanshawe.epub) (1828)
-- [The Scarlet Letter](../../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) ★ — illustrated
 - [The House of the Seven Gables](../../books/H/Hawthorne%2C%20Nathaniel/The%20House%20of%20the%20Seven%20Gables.epub) (1851) ★
 - [The Blithedale Romance](../../books/H/Hawthorne%2C%20Nathaniel/The%20Blithedale%20Romance.epub) (1852) ★
 - [The Marble Faun, vol. 1](../../books/H/Hawthorne%2C%20Nathaniel/The%20Marble%20Faun%20-%20Vol%201.epub) (1860) ★
@@ -695,7 +667,6 @@
 
 **Heyward, DuBose**
 
-- [Porgy](../../books/H/Heyward%2C%20DuBose/Porgy.epub) (1925) ★ — source of Porgy and Bess
 - [Mamba's Daughters](../../books/H/Heyward%2C%20DuBose/Mamba%27s%20Daughters.epub) (1929)
 
 **Holland, J. G.**
@@ -704,7 +675,6 @@
 
 **Holley, Marietta**
 
-- [My Opinions and Betsey Bobbet's](../../books/H/Holley%2C%20Marietta/My%20Opinions%20and%20Betsey%20Bobbet%27s.epub) (1873)
 - [Samantha at Saratoga](../../books/H/Holley%2C%20Marietta/Samantha%20at%20Saratoga.epub) (1887)
 - [Samantha Among the Brethren](../../books/H/Holley%2C%20Marietta/Samantha%20Among%20the%20Brethren.epub) (1890)
 
@@ -726,7 +696,6 @@
 
 **Howard, Robert E.**
 
-- [Skull-Face](../../books/H/Howard%2C%20Robert%20E/Skull-Face.epub) (1929)
 - [The Hour of the Dragon](../../books/H/Howard%2C%20Robert%20E/The%20Hour%20of%20the%20Dragon.epub) (1935) — the only Conan novel
 
 **Howe, E. W.**
@@ -738,7 +707,6 @@
 - [Their Wedding Journey](../../books/H/Howells%2C%20William%20Dean/Their%20Wedding%20Journey.epub) (1872)
 - [A Chance Acquaintance](../../books/H/Howells%2C%20William%20Dean/A%20Chance%20Acquaintance.epub) (1873)
 - [A Foregone Conclusion](../../books/H/Howells%2C%20William%20Dean/A%20Foregone%20Conclusion.epub) (1875)
-- [Mrs. Farrell](../../books/H/Howells%2C%20William%20Dean/Mrs.%20Farrell.epub) (1875)
 - [The Lady of the Aroostook](../../books/H/Howells%2C%20William%20Dean/The%20Lady%20of%20the%20Aroostook.epub) (1879)
 - [Dr. Breen's Practice](../../books/H/Howells%2C%20William%20Dean/Dr.%20Breen%27s%20Practice.epub) (1881)
 - [A Modern Instance](../../books/H/Howells%2C%20William%20Dean/A%20Modern%20Instance.epub) (1882) ★
@@ -804,8 +772,6 @@
 - [The Ambassadors](../../books/J/James%2C%20Henry/The%20Ambassadors.epub) (1903) ★ — New York Edition (1909) text with preface
 - [The Golden Bowl](../../books/J/James%2C%20Henry/The%20Golden%20Bowl.epub) (1904) ★
 - [The Outcry](../../books/J/James%2C%20Henry/The%20Outcry.epub) (1911)
-- [The Ivory Tower](../../books/J/James%2C%20Henry/The%20Ivory%20Tower.epub) (1917) — unfinished; with James's notes
-- [The Sense of the Past](../../books/J/James%2C%20Henry/The%20Sense%20of%20the%20Past.epub) (1917) — unfinished; with James's notes
 
 **Jewett, Sarah Orne**
 
@@ -880,8 +846,6 @@
 - [Martin Eden](../../books/L/London%2C%20Jack/Martin%20Eden.epub) (1909) ★
 - [Burning Daylight](../../books/L/London%2C%20Jack/Burning%20Daylight.epub) (1910)
 - [Adventure](../../books/L/London%2C%20Jack/Adventure.epub) (1911)
-- [The Scarlet Plague](../../books/L/London%2C%20Jack/The%20Scarlet%20Plague.epub) (1912) — illustrated
-- [The Abysmal Brute](../../books/L/London%2C%20Jack/The%20Abysmal%20Brute.epub) (1913)
 - [The Valley of the Moon](../../books/L/London%2C%20Jack/The%20Valley%20of%20the%20Moon.epub) (1913)
 - [The Mutiny of the Elsinore](../../books/L/London%2C%20Jack/The%20Mutiny%20of%20the%20Elsinore.epub) (1914)
 - [The Star Rover](../../books/L/London%2C%20Jack/The%20Star%20Rover.epub) (1915) — British title: The Jacket
@@ -901,7 +865,6 @@
 **Lovecraft, H. P.**
 
 - [At the Mountains of Madness](../../books/L/Lovecraft%2C%20H.%20P/At%20the%20Mountains%20of%20Madness.epub) (1936) ★
-- [The Case of Charles Dexter Ward](../../books/L/Lovecraft%2C%20H.%20P/The%20Case%20of%20Charles%20Dexter%20Ward.epub) (1941) ★
 
 **Major, Charles**
 
@@ -939,8 +902,6 @@
 
 - [The Moon Pool](../../books/M/Merritt%2C%20A/The%20Moon%20Pool.epub) (1919)
 - [The Metal Monster](../../books/M/Merritt%2C%20A/The%20Metal%20Monster.epub) (1920)
-- [The Ship of Ishtar](../../books/M/Merritt%2C%20A/The%20Ship%20of%20Ishtar.epub) (1924)
-- [The Face in the Abyss](../../books/M/Merritt%2C%20A/The%20Face%20in%20the%20Abyss.epub) (1931)
 
 **Merwin, Samuel**
 
@@ -949,8 +910,6 @@
 **Micheaux, Oscar**
 
 - [The Conquest](../../books/M/Micheaux%2C%20Oscar/The%20Conquest.epub) (1913)
-- [The Forged Note](../../books/M/Micheaux%2C%20Oscar/The%20Forged%20Note.epub) (1915)
-- [The Homesteader](../../books/M/Micheaux%2C%20Oscar/The%20Homesteader.epub) (1917)
 
 **Miller, Joaquin**
 
@@ -959,7 +918,6 @@
 
 **Mitchell, John Ames**
 
-- [The Last American](../../books/M/Mitchell%2C%20John%20Ames/The%20Last%20American.epub) (1889) — illustrated
 - [Amos Judd](../../books/M/Mitchell%2C%20John%20Ames/Amos%20Judd.epub) (1895)
 
 **Mitchell, S. Weir**
@@ -1166,7 +1124,6 @@
 - [The Magnificent Ambersons](../../books/T/Tarkington%2C%20Booth/The%20Magnificent%20Ambersons.epub) (1918) ★
 - [Ramsey Milholland](../../books/T/Tarkington%2C%20Booth/Ramsey%20Milholland.epub) (1919)
 - [Alice Adams](../../books/T/Tarkington%2C%20Booth/Alice%20Adams.epub) (1921) ★
-- [Gentle Julia](../../books/T/Tarkington%2C%20Booth/Gentle%20Julia.epub) (1922)
 - [The Midlander](../../books/T/Tarkington%2C%20Booth/The%20Midlander.epub) (1924)
 - [Women](../../books/T/Tarkington%2C%20Booth/Women.epub) (1925)
 
@@ -1249,18 +1206,11 @@
 
 - [Miss Numè of Japan](../../books/W/Watanna%2C%20Onoto/Miss%20Nume%20of%20Japan.epub) (1899) — pen name of Winnifred Eaton
 - [A Japanese Nightingale](../../books/W/Watanna%2C%20Onoto/A%20Japanese%20Nightingale.epub) (1901) — illustrated by Genjiro Yeto
-- [The Heart of Hyacinth](../../books/W/Watanna%2C%20Onoto/The%20Heart%20of%20Hyacinth.epub) (1903) — illustrated by Kiyokichi Sano
 - [Marion: The Story of an Artist's Model](../../books/W/Watanna%2C%20Onoto/Marion%20-%20The%20Story%20of%20an%20Artist%27s%20Model.epub) (1916)
-- [Cattle](../../books/W/Watanna%2C%20Onoto/Cattle.epub) (1923)
 
 **Webb, Frank J.**
 
 - [The Garies and Their Friends](../../books/W/Webb%2C%20Frank%20J/The%20Garies%20and%20Their%20Friends.epub) (1857)
-
-**Wells, Carolyn**
-
-- [The Clue](../../books/W/Wells%2C%20Carolyn/The%20Clue.epub) (1909) — first Fleming Stone novel
-- [A Chain of Evidence](../../books/W/Wells%2C%20Carolyn/A%20Chain%20of%20Evidence.epub) (1912)
 
 **Westcott, Edward Noyes**
 
@@ -1283,10 +1233,6 @@
 - [The Age of Innocence](../../books/W/Wharton%2C%20Edith/The%20Age%20of%20Innocence.epub) (1920) ★
 - [The Glimpses of the Moon](../../books/W/Wharton%2C%20Edith/The%20Glimpses%20of%20the%20Moon.epub) (1922)
 - [A Son at the Front](../../books/W/Wharton%2C%20Edith/A%20Son%20at%20the%20Front.epub) (1923)
-- [False Dawn (Old New York)](../../books/W/Wharton%2C%20Edith/False%20Dawn%20%28Old%20New%20York%29.epub) (1924) — Old New York: the 'Forties
-- [New Year's Day (Old New York)](../../books/W/Wharton%2C%20Edith/New%20Year%27s%20Day%20%28Old%20New%20York%29.epub) (1924) — Old New York: the 'Seventies
-- [The Old Maid (Old New York)](../../books/W/Wharton%2C%20Edith/The%20Old%20Maid%20%28Old%20New%20York%29.epub) (1924) ★ — Old New York: the 'Fifties
-- [The Spark (Old New York)](../../books/W/Wharton%2C%20Edith/The%20Spark%20%28Old%20New%20York%29.epub) (1924) — Old New York: the 'Sixties
 - [The Mother's Recompense](../../books/W/Wharton%2C%20Edith/The%20Mother%27s%20Recompense.epub) (1925)
 - [Twilight Sleep](../../books/W/Wharton%2C%20Edith/Twilight%20Sleep.epub) (1927)
 - [The Children](../../books/W/Wharton%2C%20Edith/The%20Children.epub) (1928)
@@ -1295,10 +1241,6 @@
 
 - [The Blazed Trail](../../books/W/White%2C%20Stewart%20Edward/The%20Blazed%20Trail.epub) (1902)
 - [The Riverman](../../books/W/White%2C%20Stewart%20Edward/The%20Riverman.epub) (1908)
-
-**White, Walter**
-
-- [The Fire in the Flint](../../books/W/White%2C%20Walter/The%20Fire%20in%20the%20Flint.epub) (1924)
 
 **White, William Allen**
 
@@ -1326,11 +1268,9 @@
 **Winthrop, Theodore**
 
 - [John Brent](../../books/W/Winthrop%2C%20Theodore/John%20Brent.epub) (1862)
-- [Mr. Waddy's Return](../../books/W/Winthrop%2C%20Theodore/Mr.%20Waddy%27s%20Return.epub) (1904)
 
 **Wister, Owen**
 
-- [The Dragon of Wantley](../../books/W/Wister%2C%20Owen/The%20Dragon%20of%20Wantley.epub) (1892)
 - [Lin McLean](../../books/W/Wister%2C%20Owen/Lin%20McLean.epub) (1897)
 - [The Virginian](../../books/W/Wister%2C%20Owen/The%20Virginian.epub) (1902) ★
 - [Philosophy 4](../../books/W/Wister%2C%20Owen/Philosophy%204.epub) (1903)

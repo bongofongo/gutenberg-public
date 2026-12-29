@@ -1,8 +1,8 @@
 # Comedy and satire
 
-The books in the library most likely to make you laugh, from Pope and Swift to Wodehouse and Waugh. (14 of the 47 titles on the full list are not in this edition.)
+The books in the library most likely to make you laugh, from Pope and Swift to Wodehouse and Waugh. (15 of the 47 titles on the full list are not in this edition.)
 
-33 books, 60 MB. Fetch just these with `./library get comedy-and-satire`.
+32 books, 59 MB. Fetch just these with `./library get comedy-and-satire`.
 
 - Alexander Pope — [The Rape of the Lock, and Other Poems](../../books/P/Pope%2C%20Alexander/The%20Rape%20of%20the%20Lock%2C%20and%20Other%20Poems.epub) (1714) — A stolen lock of hair described as if it were the fall of Troy. A short poem, printed here with others.
 - Jonathan Swift — [Gulliver's Travels](../../books/S/Swift%2C%20Jonathan/Gulliver%27s%20Travels.epub) (1726) — Four voyages that make human beings look small, gross, foolish and finally bestial.
@@ -30,7 +30,6 @@ The books in the library most likely to make you laugh, from Pope and Swift to W
 - Hilaire Belloc — [Cautionary Tales for Children](../../books/B/Belloc%2C%20Hilaire/Cautionary%20Tales%20for%20Children.epub) (1907) — Children who tell lies, slam doors and are eaten by lions, in mock-solemn verse.
 - Arnold Bennett — [The Card](../../books/B/Bennett%2C%20Arnold/The%20Card.epub) (1911) — A bright young man in the Potteries gets on in the world by sheer cheek.
 - Ambrose Bierce — [The Devil's Dictionary](../../books/B/Bierce%2C%20Ambrose/The%20Devil%27s%20Dictionary.epub) (1911) — Definitions by a pessimist. For dipping into.
-- Saki — [The Chronicles of Clovis](../../books/S/Saki/The%20Chronicles%20of%20Clovis.epub) (1911) — Short, malicious stories of Edwardian society, with a talking cat and a killer ferret.
 - Stephen Leacock — [Nonsense Novels](../../books/L/Leacock%2C%20Stephen/Nonsense%20Novels.epub) (1911) — Parodies of ten kinds of popular fiction, among them the detective story and the ghost story.
 - Stephen Leacock — [Sunshine Sketches of a Little Town](../../books/L/Leacock%2C%20Stephen/Sunshine%20Sketches%20of%20a%20Little%20Town.epub) (1912) — Small-town Ontario, its sinking steamer and its election. Affectionate, with a sting at the end.
 - Bernard Shaw — [Pygmalion](../../books/S/Shaw%2C%20Bernard/Pygmalion.epub) (1913) — A phonetics professor bets he can pass off a flower-seller as a duchess.

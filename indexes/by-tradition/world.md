@@ -1,0 +1,361 @@
+# World literature: translations into English, and Greek texts authors
+
+336 authors, 1062 books, in order of each author's earliest book. ★ counts are core-canon titles.
+
+
+## Antiquity (before 500)
+
+- [Homer](../../books/H/Homer) (-750--650) — 6 books, 4 ★
+- [Aeschylus](../../books/A/Aeschylus) (-525--456) — 3 books, 2 ★
+- [Pindar](../../books/P/Pindar) (-522--446) — 1 book
+- [Confucius](../../books/C/Confucius) (-551--479) — 1 book, 1 ★
+- [Sophocles](../../books/S/Sophocles) (-496--406) — 2 books, 2 ★
+- [Herodotus](../../books/H/Herodotus) (-484--430) — 2 books, 2 ★
+- [Euripides](../../books/E/Euripides) (--406) — 2 books
+- [Thucydides](../../books/T/Thucydides) (-460--395) — 1 book, 1 ★
+- [Plato](../../books/P/Plato) (-428--348) — 25 books, 11 ★
+- [Xenophon](../../books/X/Xenophon) (-431--355) — 14 books, 2 ★
+- [Demosthenes](../../books/D/Demosthenes) (-384--322) — 3 books
+- [Aristotle](../../books/A/Aristotle) (-384--322) — 4 books, 2 ★
+- [Theophrastus](../../books/T/Theophrastus) (-371--287) — 1 book
+- [Theocritus](../../books/T/Theocritus) (-300--260) — 1 book
+- [Plautus](../../books/P/Plautus) (-254--184) — 1 book
+- [Cato the Elder](../../books/C/Cato%20the%20Elder) — 1 book
+- [Catullus](../../books/C/Catullus) (-84--53) — 2 books, 1 ★
+- [Lucretius](../../books/L/Lucretius) (-95--55) — 1 book, 1 ★
+- [Cicero](../../books/C/Cicero) (-106--43) — 9 books, 3 ★
+- [Sallust](../../books/S/Sallust) (-86--34) — 1 book
+- [Virgil](../../books/V/Virgil) (-70--19) — 4 books, 3 ★
+- [Horace](../../books/H/Horace) (-65--8) — 2 books, 1 ★
+- [Tibullus](../../books/T/Tibullus) (-54--19) — 1 book
+- [Ovid](../../books/O/Ovid) (-43-17) — 5 books, 3 ★
+- [Livy](../../books/L/Livy) (-58-16) — 3 books, 3 ★
+- [Augustus](../../books/A/Augustus) (-63-14) — 1 book
+- [Seneca](../../books/S/Seneca) (-65) — 5 books, 1 ★
+- [Petronius](../../books/P/Petronius) (20–66) — 2 books, 1 ★
+- [Pliny the Elder](../../books/P/Pliny%20the%20Elder) — 6 books
+- [Plutarch](../../books/P/Plutarch) (46–119) — 6 books
+- [Epictetus](../../books/E/Epictetus) (55–135) — 3 books, 2 ★
+- [Tacitus](../../books/T/Tacitus) (56–117) — 1 book
+- [Arrian](../../books/A/Arrian) (85–175) — 2 books
+- [Lucian](../../books/L/Lucian) (120–180) — 6 books, 4 ★
+- [Marcus Aurelius](../../books/M/Marcus%20Aurelius) (121–180) — 2 books, 1 ★
+- [Origen](../../books/O/Origen) (184–253) — 1 book
+- [Plotinus](../../books/P/Plotinus) (204–270) — 4 books
+- [Julian](../../books/J/Julian) (331–363) — 2 books
+- [Augustine, Saint](../../books/A/Augustine%2C%20Saint) (354–430) — 2 books, 1 ★
+- [Proclus](../../books/P/Proclus) (412–485) — 2 books
+
+## Medieval (before 1500)
+
+- [Boethius](../../books/B/Boethius) (480–524) — 2 books, 1 ★
+- [Cassiodorus](../../books/C/Cassiodorus) (484–580) — 1 book
+- [Gregory of Tours](../../books/G/Gregory%20of%20Tours) — 1 book
+- [Einhard](../../books/E/Einhard) (-840) — 1 book
+- [Asser](../../books/A/Asser) (-909) — 1 book
+- [Maarri, Abu al-Ala al-](../../books/M/Maarri%2C%20Abu%20al-Ala%20al-) — 1 book
+- [Ghazali, al-](../../books/G/Ghazali%2C%20al-) — 1 book
+- [William of Malmesbury](../../books/W/William%20of%20Malmesbury) — 1 book
+- [Abelard, Peter](../../books/A/Abelard%2C%20Peter) (1079–1142) — 1 book, 1 ★
+- [Maimonides](../../books/M/Maimonides) (1135–1204) — 1 book, 1 ★
+- [Wolfram von Eschenbach](../../books/W/Wolfram%20von%20Eschenbach) — 2 books, 2 ★
+- [Snorri Sturluson](../../books/S/Snorri%20Sturluson) (-1241) — 1 book, 1 ★
+- [Sturla Þórðarson](../../books/S/Sturla%20Thordarson) (1214–1284) — 1 book
+- [Anonymous](../../books/A/Anonymous) — 1 book
+- [Rumi](../../books/R/Rumi) — 1 book, 1 ★
+- [Thomas Aquinas](../../books/T/Thomas%20Aquinas) — 1 book
+- [Llull, Ramon](../../books/L/Llull%2C%20Ramon) (-1316) — 1 book
+- [Dante Alighieri](../../books/D/Dante%20Alighieri) (1265–1321) — 6 books, 6 ★
+- [Bury, Richard de](../../books/B/Bury%2C%20Richard%20de) (1287–1345) — 1 book
+- [Boccaccio, Giovanni](../../books/B/Boccaccio%2C%20Giovanni) (1313–1375) — 5 books, 5 ★
+- [Petrarch](../../books/P/Petrarch) — 2 books
+- [Catherine of Siena](../../books/C/Catherine%20of%20Siena) — 1 book
+- [Vidyapati](../../books/V/Vidyapati) (-1448) — 1 book
+- [Thomas à Kempis](../../books/T/Thomas%20a%20Kempis) — 1 book, 1 ★
+- [Valla, Lorenzo](../../books/V/Valla%2C%20Lorenzo) (1407–1457) — 1 book
+- [Zurara, Gomes Eanes de](../../books/Z/Zurara%2C%20Gomes%20Eanes%20de) (1409–1473) — 2 books
+- [Columbus, Christopher](../../books/C/Columbus%2C%20Christopher) (1451–1506) — 1 book, 1 ★
+- [Boiardo, Matteo Maria](../../books/B/Boiardo%2C%20Matteo%20Maria) (1440–1494) — 1 book
+- [Colonna, Francesco](../../books/C/Colonna%2C%20Francesco) (-1527) — 1 book
+
+## Renaissance (1500–1659)
+
+- [Kabir](../../books/K/Kabir) (-1518) — 1 book, 1 ★
+- [Vespucci, Amerigo](../../books/V/Vespucci%2C%20Amerigo) (1451–1512) — 1 book
+- [Erasmus](../../books/E/Erasmus) (1469–1536) — 1 book, 1 ★
+- [Leonardo da Vinci](../../books/L/Leonardo%20da%20Vinci) — 2 books, 1 ★
+- [Luther, Martin](../../books/L/Luther%2C%20Martin) (1483–1546) — 4 books
+- [Dürer, Albrecht](../../books/D/Durer%2C%20Albrecht) (1471–1528) — 1 book
+- [Castiglione, Baldassare](../../books/C/Castiglione%2C%20Baldassare) (1478–1529) — 1 book, 1 ★
+- [Machiavelli, Niccolò](../../books/M/Machiavelli%2C%20Niccolo) (1469–1527) — 2 books, 2 ★
+- [Ariosto, Ludovico](../../books/A/Ariosto%2C%20Ludovico) (1474–1533) — 1 book, 1 ★
+- [Calvin, John](../../books/C/Calvin%2C%20John) (1509–1564) — 2 books
+- [Vives, Juan Luis](../../books/V/Vives%2C%20Juan%20Luis) (1492–1540) — 1 book
+- [Garcilaso de la Vega](../../books/G/Garcilaso%20de%20la%20Vega) — 1 book
+- [Cieza de León, Pedro de](../../books/C/Cieza%20de%20Leon%2C%20Pedro%20de) (1518–1554) — 2 books
+- [Marguerite de Navarre](../../books/M/Marguerite%20de%20Navarre) — 5 books, 5 ★
+- [Cellini, Benvenuto](../../books/C/Cellini%2C%20Benvenuto) (1500–1571) — 2 books, 1 ★
+- [Michelangelo Buonarroti](../../books/M/Michelangelo%20Buonarroti) (1475–1564) — 1 book
+- [Teresa of Ávila](../../books/T/Teresa%20of%20Avila) — 1 book, 1 ★
+- [Vasari, Giorgio](../../books/V/Vasari%2C%20Giorgio) (1511–1574) — 10 books, 10 ★
+- [Camões, Luís de](../../books/C/Camoes%2C%20Luis%20de) (-1580) — 3 books, 3 ★
+- [Montaigne, Michel de](../../books/M/Montaigne%2C%20Michel%20de) (1533–1592) — 4 books, 1 ★
+- [Tasso, Torquato](../../books/T/Tasso%2C%20Torquato) (1544–1595) — 1 book, 1 ★
+- [Cervantes, Miguel de](../../books/C/Cervantes%2C%20Miguel%20de) (1547–1616) — 5 books, 3 ★
+- [Grotius, Hugo](../../books/G/Grotius%2C%20Hugo) (1583–1645) — 1 book
+- [Galilei, Galileo](../../books/G/Galilei%2C%20Galileo) (1564–1642) — 1 book, 1 ★
+- [Champlain, Samuel de](../../books/C/Champlain%2C%20Samuel%20de) (1574–1635) — 3 books
+- [Quevedo, Francisco de](../../books/Q/Quevedo%2C%20Francisco%20de) (1580–1645) — 1 book
+- [Calderón de la Barca, Pedro](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro) (1600–1681) — 5 books, 2 ★
+- [Descartes, René](../../books/D/Descartes%2C%20Rene) (1596–1650) — 3 books, 2 ★
+- [Corneille, Pierre](../../books/C/Corneille%2C%20Pierre) (1606–1684) — 1 book
+- [Vondel, Joost van den](../../books/V/Vondel%2C%20Joost%20van%20den) (1587–1679) — 1 book, 1 ★
+- [Pascal, Blaise](../../books/P/Pascal%2C%20Blaise) (1623–1662) — 2 books, 1 ★
+- [Comenius, John Amos](../../books/C/Comenius%2C%20John%20Amos) (1592–1670) — 1 book
+
+## Restoration & Eighteenth Century (1660–1789)
+
+- [Molière](../../books/M/Moliere) (1622–1673) — 2 books, 1 ★
+- [La Rochefoucauld, François de](../../books/L/La%20Rochefoucauld%2C%20Francois%20de) (1613–1680) — 1 book, 1 ★
+- [Brantôme, Pierre de](../../books/B/Brantome%2C%20Pierre%20de) (-1614) — 2 books
+- [Spinoza, Baruch](../../books/S/Spinoza%2C%20Baruch) (1632–1677) — 6 books, 5 ★
+- [Racine, Jean](../../books/R/Racine%2C%20Jean) (1639–1699) — 1 book, 1 ★
+- [Fontenelle, Bernard de](../../books/F/Fontenelle%2C%20Bernard%20de) (1657–1757) — 1 book
+- [La Bruyère, Jean de](../../books/L/La%20Bruyere%2C%20Jean%20de) (1645–1696) — 1 book
+- [Huygens, Christiaan](../../books/H/Huygens%2C%20Christiaan) (1629–1695) — 1 book
+- [Im Bang](../../books/I/Im%20Bang) — 1 book
+- [Wynne, Ellis](../../books/W/Wynne%2C%20Ellis) (1671–1734) — 1 book
+- [Lesage, Alain-René](../../books/L/Lesage%2C%20Alain-Rene) — 3 books, 3 ★
+- [Feijoo, Benito Jerónimo](../../books/F/Feijoo%2C%20Benito%20Jeronimo) (1676–1764) — 4 books
+- [Pu Songling](../../books/P/Pu%20Songling) — 2 books, 1 ★
+- [Winckelmann, Johann Joachim](../../books/W/Winckelmann%2C%20Johann%20Joachim) (1717–1768) — 1 book
+- [Swedenborg, Emanuel](../../books/S/Swedenborg%2C%20Emanuel) (1688–1772) — 2 books, 1 ★
+- [Voltaire](../../books/V/Voltaire) (1694–1778) — 2 books
+- [Rousseau, Jean-Jacques](../../books/R/Rousseau%2C%20Jean-Jacques) (1712–1778) — 1 book
+- [Holbach, Baron d'](../../books/H/Holbach%2C%20Baron%20d%27) (1723–1789) — 1 book
+- [Lessing, Gotthold Ephraim](../../books/L/Lessing%2C%20Gotthold%20Ephraim) (1729–1781) — 4 books, 2 ★
+- [Goethe, Johann Wolfgang von](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von) (1749–1832) — 14 books, 6 ★
+- [Ewald, Johannes](../../books/E/Ewald%2C%20Johannes) (1743–1781) — 1 book
+- [Kant, Immanuel](../../books/K/Kant%2C%20Immanuel) (1724–1804) — 5 books, 4 ★
+- [Iriarte, Tomás de](../../books/I/Iriarte%2C%20Tomas%20de) (1750–1791) — 1 book
+- [Laclos, Choderlos de](../../books/L/Laclos%2C%20Choderlos%20de) (1741–1803) — 2 books, 2 ★
+- [Beaumarchais, Pierre](../../books/B/Beaumarchais%2C%20Pierre) (1732–1799) — 1 book
+- [Schiller, Friedrich](../../books/S/Schiller%2C%20Friedrich) (1759–1805) — 9 books, 6 ★
+- [Kotzebue, August von](../../books/K/Kotzebue%2C%20August%20von) (1761–1819) — 1 book
+- [Lavoisier, Antoine](../../books/L/Lavoisier%2C%20Antoine) (1743–1794) — 1 book
+
+## Romantic Era (1790–1836)
+
+- [Condorcet, Marquis de](../../books/C/Condorcet%2C%20Marquis%20de) (1743–1794) — 1 book
+- [Cao Xueqin](../../books/C/Cao%20Xueqin) — 2 books, 2 ★
+- [Klinger, Friedrich Maximilian](../../books/K/Klinger%2C%20Friedrich%20Maximilian) (1752–1831) — 1 book
+- [Jean Paul](../../books/J/Jean%20Paul) (1763–1825) — 6 books
+- [Maistre, Xavier de](../../books/M/Maistre%2C%20Xavier%20de) (1763–1852) — 1 book
+- [Zschokke, Heinrich](../../books/Z/Zschokke%2C%20Heinrich) (1771–1848) — 1 book
+- [Chamfort, Nicolas](../../books/C/Chamfort%2C%20Nicolas) (-1794) — 1 book
+- [Gozzi, Carlo](../../books/G/Gozzi%2C%20Carlo) (1720–1806) — 2 books
+- [Casanova, Giacomo](../../books/C/Casanova%2C%20Giacomo) (1725–1798) — 1 book, 1 ★
+- [Novalis](../../books/N/Novalis) (1772–1801) — 1 book, 1 ★
+- [Staël, Madame de](../../books/S/Stael%2C%20Madame%20de) (1766–1817) — 1 book
+- [Humboldt, Alexander von](../../books/H/Humboldt%2C%20Alexander%20von) (1769–1859) — 1 book
+- [Schlegel, August Wilhelm von](../../books/S/Schlegel%2C%20August%20Wilhelm%20von) (1767–1845) — 1 book
+- [Grimm, Jacob and Wilhelm](../../books/G/Grimm%2C%20Jacob%20and%20Wilhelm) (1785–1863) — 2 books, 1 ★
+- [Wyss, Johann David](../../books/W/Wyss%2C%20Johann%20David) (1743–1818) — 1 book, 1 ★
+- [Fouqué, Friedrich de la Motte](../../books/F/Fouque%2C%20Friedrich%20de%20la%20Motte) — 3 books
+- [Chamisso, Adelbert von](../../books/C/Chamisso%2C%20Adelbert%20von) (1781–1838) — 1 book, 1 ★
+- [Hoffmann, E. T. A.](../../books/H/Hoffmann%2C%20E.%20T.%20A) (1776–1822) — 6 books, 4 ★
+- [Hegel, Georg Wilhelm Friedrich](../../books/H/Hegel%2C%20Georg%20Wilhelm%20Friedrich) (1770–1831) — 10 books, 2 ★
+- [Oehlenschläger, Adam](../../books/O/Oehlenschlager%2C%20Adam) (1779–1850) — 1 book
+- [Tieck, Ludwig](../../books/T/Tieck%2C%20Ludwig) (1773–1853) — 1 book
+- [Brillat-Savarin, Jean Anthelme](../../books/B/Brillat-Savarin%2C%20Jean%20Anthelme) (1755–1826) — 1 book
+- [Tańska-Hoffmanowa, Klementyna](../../books/T/Tanska-Hoffmanowa%2C%20Klementyna) (1798–1845) — 1 book
+- [Beethoven, Ludwig van](../../books/B/Beethoven%2C%20Ludwig%20van) (1770–1827) — 2 books
+- [Heine, Heinrich](../../books/H/Heine%2C%20Heinrich) (1797–1856) — 3 books, 1 ★
+- [Napoleon](../../books/N/Napoleon) (1769–1821) — 1 book
+- [Mickiewicz, Adam](../../books/M/Mickiewicz%2C%20Adam) (1798–1855) — 2 books, 1 ★
+- [Balzac, Honoré de](../../books/B/Balzac%2C%20Honore%20de) (1799–1850) — 80 books, 6 ★
+- [Hugo, Victor](../../books/H/Hugo%2C%20Victor) (1802–1885) — 5 books, 2 ★
+- [Pushkin, Alexander](../../books/P/Pushkin%2C%20Alexander) (1799–1837) — 3 books
+- [Stendhal](../../books/S/Stendhal) (1783–1842) — 4 books, 4 ★
+- [Said, Omar ibn](../../books/S/Said%2C%20Omar%20ibn) (-1863) — 1 book
+- [Gogol, Nikolai](../../books/G/Gogol%2C%20Nikolai) (1809–1852) — 3 books, 1 ★
+- [Pellico, Silvio](../../books/P/Pellico%2C%20Silvio) (1789–1854) — 1 book
+- [Sand, George](../../books/S/Sand%2C%20George) (1804–1876) — 11 books
+- [Mérimée, Prosper](../../books/M/Merimee%2C%20Prosper) (1803–1870) — 3 books, 1 ★
+- [Leopardi, Giacomo](../../books/L/Leopardi%2C%20Giacomo) (1798–1837) — 1 book, 1 ★
+- [Strauss, David Friedrich](../../books/S/Strauss%2C%20David%20Friedrich) (1808–1874) — 1 book
+- [Tocqueville, Alexis de](../../books/T/Tocqueville%2C%20Alexis%20de) (1805–1859) — 4 books, 3 ★
+- [Vigée Le Brun, Élisabeth](../../books/V/Vigee%20Le%20Brun%2C%20Elisabeth) — 1 book
+
+## Victorian Era & Later Nineteenth Century (1837–1900)
+
+- [Gautier, Théophile](../../books/G/Gautier%2C%20Theophile) (1811–1872) — 5 books
+- [Bremer, Fredrika](../../books/B/Bremer%2C%20Fredrika) (1801–1865) — 2 books
+- [Andersen, Hans Christian](../../books/A/Andersen%2C%20Hans%20Christian) (1805–1875) — 3 books
+- [Shevchenko, Taras](../../books/S/Shevchenko%2C%20Taras) (1814–1861) — 1 book
+- [Feuerbach, Ludwig](../../books/F/Feuerbach%2C%20Ludwig) (1804–1872) — 1 book
+- [Auerbach, Berthold](../../books/A/Auerbach%2C%20Berthold) (1812–1882) — 2 books
+- [Meinhold, Wilhelm](../../books/M/Meinhold%2C%20Wilhelm) (1797–1851) — 1 book
+- [Guerrazzi, Francesco Domenico](../../books/G/Guerrazzi%2C%20Francesco%20Domenico) (1804–1873) — 1 book
+- [Bastiat, Frédéric](../../books/B/Bastiat%2C%20Frederic) (1801–1850) — 2 books
+- [Engels, Friedrich](../../books/E/Engels%2C%20Friedrich) (1820–1895) — 3 books, 1 ★
+- [Eötvös, József](../../books/E/Eotvos%2C%20Jozsef) (1813–1871) — 1 book
+- [Tunisi, Muhammad al-](../../books/T/Tunisi%2C%20Muhammad%20al-) (1790–1857) — 1 book
+- [Balmes, Jaime](../../books/B/Balmes%2C%20Jaime) (1810–1848) — 2 books
+- [Dostoevsky, Fyodor](../../books/D/Dostoevsky%2C%20Fyodor) — 9 books, 5 ★
+- [Turgenev, Ivan](../../books/T/Turgenev%2C%20Ivan) (1818–1883) — 17 books, 5 ★
+- [Comte, Auguste](../../books/C/Comte%2C%20Auguste) (1798–1857) — 1 book
+- [Chateaubriand, François-René de](../../books/C/Chateaubriand%2C%20Francois-Rene%20de) (1768–1848) — 6 books, 6 ★
+- [Sue, Eugène](../../books/S/Sue%2C%20Eugene) (1804–1857) — 16 books
+- [Huc, Évariste](../../books/H/Huc%2C%20Evariste) (1813–1860) — 2 books
+- [Schopenhauer, Arthur](../../books/S/Schopenhauer%2C%20Arthur) (1788–1860) — 7 books, 3 ★
+- [Alarcón, Pedro Antonio de](../../books/A/Alarcon%2C%20Pedro%20Antonio%20de) (1833–1891) — 1 book
+- [Jókai, Mór](../../books/J/Jokai%2C%20Mor) (1825–1904) — 13 books
+- [Marx, Karl](../../books/M/Marx%2C%20Karl) (1818–1883) — 1 book, 1 ★
+- [Tolstoy, Leo](../../books/T/Tolstoy%2C%20Leo) (1828–1910) — 30 books, 14 ★
+- [Wagner, Richard](../../books/W/Wagner%2C%20Richard) (1813–1883) — 5 books
+- [Mommsen, Theodor](../../books/M/Mommsen%2C%20Theodor) (1817–1903) — 3 books, 1 ★
+- [Scheffel, Joseph Victor von](../../books/S/Scheffel%2C%20Joseph%20Victor%20von) (1826–1886) — 3 books
+- [Ibsen, Henrik](../../books/I/Ibsen%2C%20Henrik) (1828–1906) — 14 books, 10 ★
+- [Aksakov, Sergei](../../books/A/Aksakov%2C%20Sergei) (1791–1859) — 1 book
+- [Keller, Gottfried](../../books/K/Keller%2C%20Gottfried) (1819–1890) — 1 book, 1 ★
+- [Dumas, Alexandre](../../books/D/Dumas%2C%20Alexandre) (1802–1870) — 2 books
+- [Flaubert, Gustave](../../books/F/Flaubert%2C%20Gustave) (1821–1880) — 2 books, 1 ★
+- [Mitra, Peary Chand](../../books/M/Mitra%2C%20Peary%20Chand) (1814–1883) — 1 book
+- [Aimard, Gustave](../../books/A/Aimard%2C%20Gustave) (1818–1883) — 2 books
+- [Bjørnson, Bjørnstjerne](../../books/B/Bjornson%2C%20Bjornstjerne) (1832–1910) — 7 books, 2 ★
+- [Garibaldi, Giuseppe](../../books/G/Garibaldi%2C%20Giuseppe) (1807–1882) — 1 book
+- [Goncharov, Ivan](../../books/G/Goncharov%2C%20Ivan) (1812–1891) — 1 book, 1 ★
+- [Hálek, Vítězslav](../../books/H/Halek%2C%20Vitezslav) (1835–1874) — 1 book
+- [Mistral, Frédéric](../../books/M/Mistral%2C%20Frederic) (1830–1914) — 2 books
+- [Ostrovsky, Alexander](../../books/O/Ostrovsky%2C%20Alexander) (1823–1886) — 1 book
+- [Reuter, Fritz](../../books/R/Reuter%2C%20Fritz) (1810–1874) — 1 book
+- [Mitra, Dinabandhu](../../books/M/Mitra%2C%20Dinabandhu) (1829–1874) — 1 book
+- [Spielhagen, Friedrich](../../books/S/Spielhagen%2C%20Friedrich) (1829–1911) — 2 books
+- [About, Edmond](../../books/A/About%2C%20Edmond) (1828–1885) — 1 book
+- [Multatuli](../../books/M/Multatuli) (1820–1887) — 1 book
+- [Afanasyev, Alexander](../../books/A/Afanasyev%2C%20Alexander) — 1 book
+- [Aubert de Gaspé, Philippe](../../books/A/Aubert%20de%20Gaspe%2C%20Philippe) (1786–1871) — 1 book
+- [Laboulaye, Édouard](../../books/L/Laboulaye%2C%20Edouard) (1811–1883) — 1 book
+- [Taine, Hippolyte](../../books/T/Taine%2C%20Hippolyte) (1828–1893) — 4 books
+- [Verne, Jules](../../books/V/Verne%2C%20Jules) (1828–1905) — 9 books, 3 ★
+- [Busch, Wilhelm](../../books/B/Busch%2C%20Wilhelm) (1832–1908) — 2 books
+- [Rydberg, Viktor](../../books/R/Rydberg%2C%20Viktor) (1828–1895) — 4 books
+- [Marlitt, E.](../../books/M/Marlitt%2C%20E) (1825–1887) — 1 book
+- [Zola, Émile](../../books/Z/Zola%2C%20Emile) (1840–1902) — 18 books, 4 ★
+- [Herzen, Alexander](../../books/H/Herzen%2C%20Alexander) (1812–1870) — 6 books, 6 ★
+- [Fabre, Jean-Henri](../../books/F/Fabre%2C%20Jean-Henri) (1823–1915) — 17 books
+- [Asbjørnsen, Peter Christen](../../books/A/Asbjornsen%2C%20Peter%20Christen) (1812–1885) — 1 book
+- [Bécquer, Gustavo Adolfo](../../books/B/Becquer%2C%20Gustavo%20Adolfo) (1836–1870) — 1 book, 1 ★
+- [Guizot, François](../../books/G/Guizot%2C%20Francois) (1787–1874) — 6 books
+- [Sienkiewicz, Henryk](../../books/S/Sienkiewicz%2C%20Henryk) (1846–1916) — 15 books, 5 ★
+- [Strindberg, August](../../books/S/Strindberg%2C%20August) (1849–1912) — 12 books, 5 ★
+- [Daudet, Alphonse](../../books/D/Daudet%2C%20Alphonse) (1840–1897) — 5 books
+- [Pérez Galdós, Benito](../../books/P/Perez%20Galdos%2C%20Benito) (1843–1920) — 5 books, 2 ★
+- [Gautier, Judith](../../books/G/Gautier%2C%20Judith) (1845–1917) — 1 book
+- [Jacobsen, Jens Peter](../../books/J/Jacobsen%2C%20Jens%20Peter) (1847–1885) — 2 books, 2 ★
+- [Ebers, Georg](../../books/E/Ebers%2C%20Georg) (1837–1898) — 2 books
+- [Malot, Hector](../../books/M/Malot%2C%20Hector) (1830–1907) — 1 book
+- [Queirós, Eça de](../../books/Q/Queiros%2C%20Eca%20de) (1845–1900) — 3 books, 1 ★
+- [Spyri, Johanna](../../books/S/Spyri%2C%20Johanna) (1827–1901) — 2 books
+- [Bebel, August](../../books/B/Bebel%2C%20August) (1840–1913) — 1 book
+- [Kielland, Alexander](../../books/K/Kielland%2C%20Alexander) (1849–1906) — 3 books
+- [Flammarion, Camille](../../books/F/Flammarion%2C%20Camille) (1842–1925) — 1 book
+- [Rémusat, Madame de](../../books/R/Remusat%2C%20Madame%20de) (1780–1824) — 2 books
+- [Verga, Giovanni](../../books/V/Verga%2C%20Giovanni) (1840–1922) — 1 book
+- [Echegaray, José](../../books/E/Echegaray%2C%20Jose) (1832–1916) — 1 book
+- [Leskov, Nikolai](../../books/L/Leskov%2C%20Nikolai) (1831–1895) — 1 book
+- [Pailleron, Édouard](../../books/P/Pailleron%2C%20Edouard) (1834–1899) — 1 book
+- [Pardo Bazán, Emilia](../../books/P/Pardo%20Bazan%2C%20Emilia) (1852–1921) — 3 books
+- [Amiel, Henri-Frédéric](../../books/A/Amiel%2C%20Henri-Frederic) (1821–1881) — 1 book
+- [Coppée, François](../../books/C/Coppee%2C%20Francois) (1842–1908) — 1 book
+- [France, Anatole](../../books/F/France%2C%20Anatole) (1844–1924) — 11 books
+- [Brandes, Georg](../../books/B/Brandes%2C%20Georg) (1842–1927) — 2 books
+- [Loti, Pierre](../../books/L/Loti%2C%20Pierre) (1850–1923) — 4 books, 1 ★
+- [Nietzsche, Friedrich](../../books/N/Nietzsche%2C%20Friedrich) (1844–1900) — 2 books, 2 ★
+- [Palacio Valdés, Armando](../../books/P/Palacio%20Valdes%2C%20Armando) (1853–1938) — 5 books
+- [Veselitskaya, Lydia](../../books/V/Veselitskaya%2C%20Lydia) — 1 book
+- [Chekhov, Anton](../../books/C/Chekhov%2C%20Anton) (1860–1904) — 16 books, 7 ★
+- [Korolenko, Vladimir](../../books/K/Korolenko%2C%20Vladimir) (1853–1921) — 2 books
+- [De Amicis, Edmondo](../../books/D/De%20Amicis%2C%20Edmondo) (1846–1908) — 1 book, 1 ★
+- [Krafft-Ebing, Richard von](../../books/K/Krafft-Ebing%2C%20Richard%20von) (1840–1902) — 1 book
+- [Rizal, José](../../books/R/Rizal%2C%20Jose) (1861–1896) — 4 books, 2 ★
+- [Maupassant, Guy de](../../books/M/Maupassant%2C%20Guy%20de) (1850–1893) — 2 books, 1 ★
+- [Bergson, Henri](../../books/B/Bergson%2C%20Henri) (1859–1941) — 4 books, 1 ★
+- [Couperus, Louis](../../books/C/Couperus%2C%20Louis) (1863–1923) — 12 books, 4 ★
+- [Maeterlinck, Maurice](../../books/M/Maeterlinck%2C%20Maurice) (1862–1949) — 21 books, 3 ★
+- [Sudermann, Hermann](../../books/S/Sudermann%2C%20Hermann) (1857–1928) — 8 books
+- [Claudel, Paul](../../books/C/Claudel%2C%20Paul) (1868–1955) — 2 books
+- [Hamsun, Knut](../../books/H/Hamsun%2C%20Knut) (1859–1952) — 6 books, 4 ★
+- [Peretz, I. L.](../../books/P/Peretz%2C%20I.%20L) (1851–1915) — 1 book
+- [Moltke, Helmuth von](../../books/M/Moltke%2C%20Helmuth%20von) (1800–1891) — 1 book
+- [Nansen, Fridtjof](../../books/N/Nansen%2C%20Fridtjof) (1861–1930) — 1 book
+- [D'Annunzio, Gabriele](../../books/D/D%27Annunzio%2C%20Gabriele) (1863–1938) — 3 books
+- [Villari, Pasquale](../../books/V/Villari%2C%20Pasquale) (1827–1917) — 1 book
+- [Plekhanov, Georgi](../../books/P/Plekhanov%2C%20Georgi) (1856–1918) — 1 book
+- [Rostand, Edmond](../../books/R/Rostand%2C%20Edmond) (1868–1918) — 2 books
+- [Blasco Ibáñez, Vicente](../../books/B/Blasco%20Ibanez%2C%20Vicente) (1867–1928) — 4 books
+- [Fogazzaro, Antonio](../../books/F/Fogazzaro%2C%20Antonio) (1842–1911) — 2 books
+- [Freud, Sigmund](../../books/F/Freud%2C%20Sigmund) (1856–1939) — 11 books, 5 ★
+- [Mach, Ernst](../../books/M/Mach%2C%20Ernst) (1838–1916) — 1 book
+- [Merezhkovsky, Dmitry](../../books/M/Merezhkovsky%2C%20Dmitry) (1865–1941) — 2 books
+- [Prus, Bolesław](../../books/P/Prus%2C%20Boleslaw) (1847–1912) — 1 book
+- [Verhaeren, Émile](../../books/V/Verhaeren%2C%20Emile) (1855–1916) — 1 book
+- [Labriola, Antonio](../../books/L/Labriola%2C%20Antonio) (1843–1904) — 1 book
+- [Gorky, Maxim](../../books/G/Gorky%2C%20Maxim) (1868–1936) — 5 books
+- [Heijermans, Herman](../../books/H/Heijermans%2C%20Herman) (1864–1924) — 1 book
+- [Huysmans, Joris-Karl](../../books/H/Huysmans%2C%20Joris-Karl) (1848–1907) — 1 book
+- [Ewald, Carl](../../books/E/Ewald%2C%20Carl) (1856–1908) — 3 books
+- [Gide, André](../../books/G/Gide%2C%20Andre) (1869–1951) — 1 book
+- [Haeckel, Ernst](../../books/H/Haeckel%2C%20Ernst) (1834–1919) — 1 book
+- [Kropotkin, Peter](../../books/K/Kropotkin%2C%20Peter) (1842–1921) — 4 books, 2 ★
+- [Bédier, Joseph](../../books/B/Bedier%2C%20Joseph) (1864–1938) — 1 book
+- [Brieux, Eugène](../../books/B/Brieux%2C%20Eugene) (1858–1932) — 1 book
+- [Gourmont, Remy de](../../books/G/Gourmont%2C%20Remy%20de) (1858–1915) — 2 books
+- [Key, Ellen](../../books/K/Key%2C%20Ellen) (1849–1926) — 2 books
+- [Mirbeau, Octave](../../books/M/Mirbeau%2C%20Octave) (1848–1917) — 1 book
+- [Orzeszkowa, Eliza](../../books/O/Orzeszkowa%2C%20Eliza) (1842–1910) — 1 book
+- [Rolland, Romain](../../books/R/Rolland%2C%20Romain) (1866–1944) — 7 books, 3 ★
+- [Sholem Aleichem](../../books/S/Sholem%20Aleichem) (1859–1916) — 1 book
+
+## Early Twentieth Century (1901–1930)
+
+- [Fernández Guardia, Ricardo](../../books/F/Fernandez%20Guardia%2C%20Ricardo) (1867–1950) — 1 book
+- [Lagerlöf, Selma](../../books/L/Lagerlof%2C%20Selma) (1858–1940) — 7 books, 2 ★
+- [Tchaikovsky, Modest](../../books/T/Tchaikovsky%2C%20Modest) — 1 book
+- [Croce, Benedetto](../../books/C/Croce%2C%20Benedetto) (1866–1952) — 6 books, 1 ★
+- [Poincaré, Henri](../../books/P/Poincare%2C%20Henri) (1854–1912) — 1 book
+- [Coloma, Luis](../../books/C/Coloma%2C%20Luis) (1851–1915) — 1 book
+- [Leroux, Gaston](../../books/L/Leroux%2C%20Gaston) (1868–1927) — 2 books
+- [Deledda, Grazia](../../books/D/Deledda%2C%20Grazia) (1871–1936) — 2 books
+- [Reymont, Władysław](../../books/R/Reymont%2C%20Wladyslaw) (1867–1925) — 4 books, 4 ★
+- [Schnitzler, Arthur](../../books/S/Schnitzler%2C%20Arthur) (1862–1931) — 2 books
+- [Steiner, Rudolf](../../books/S/Steiner%2C%20Rudolf) (1861–1925) — 1 book
+- [Shestov, Lev](../../books/S/Shestov%2C%20Lev) (1866–1938) — 1 book
+- [Andreyev, Leonid](../../books/A/Andreyev%2C%20Leonid) (1871–1919) — 7 books, 1 ★
+- [Natsume Soseki](../../books/N/Natsume%20Soseki) — 1 book
+- [Trotsky, Leon](../../books/T/Trotsky%2C%20Leon) (1879–1940) — 1 book
+- [Artsybashev, Mikhail](../../books/A/Artsybashev%2C%20Mikhail) (1878–1927) — 1 book
+- [Barbusse, Henri](../../books/B/Barbusse%2C%20Henri) (1873–1935) — 3 books, 1 ★
+- [Ginzberg, Louis](../../books/G/Ginzberg%2C%20Louis) (1873–1953) — 2 books
+- [Leblanc, Maurice](../../books/L/Leblanc%2C%20Maurice) (1864–1941) — 6 books
+- [Audoux, Marguerite](../../books/A/Audoux%2C%20Marguerite) (1863–1937) — 1 book
+- [Bunin, Ivan](../../books/B/Bunin%2C%20Ivan) (1870–1953) — 1 book
+- [Ferrero, Guglielmo](../../books/F/Ferrero%2C%20Guglielmo) (1871–1942) — 1 book
+- [Rodin, Auguste](../../books/R/Rodin%2C%20Auguste) (1840–1917) — 1 book
+- [Amundsen, Roald](../../books/A/Amundsen%2C%20Roald) (1872–1928) — 1 book
+- [Ferrer, Francisco](../../books/F/Ferrer%2C%20Francisco) (1859–1909) — 1 book
+- [Hauptmann, Gerhart](../../books/H/Hauptmann%2C%20Gerhart) (1862–1946) — 1 book
+- [Hémon, Louis](../../books/H/Hemon%2C%20Louis) (1880–1913) — 1 book
+- [Proust, Marcel](../../books/P/Proust%2C%20Marcel) (1871–1922) — 3 books, 3 ★
+- [Unamuno, Miguel de](../../books/U/Unamuno%2C%20Miguel%20de) (1864–1936) — 2 books, 1 ★
+- [Tolstoy, Ilya](../../books/T/Tolstoy%2C%20Ilya) — 1 book
+- [Tormay, Cécile](../../books/T/Tormay%2C%20Cecile) (1876–1937) — 1 book
+- [Iqbal, Muhammad](../../books/I/Iqbal%2C%20Muhammad) (1877–1938) — 1 book
+- [Wassermann, Jakob](../../books/W/Wassermann%2C%20Jakob) (1873–1934) — 3 books
+- [Dubnow, Simon](../../books/D/Dubnow%2C%20Simon) (1860–1941) — 3 books
+- [Richthofen, Manfred von](../../books/R/Richthofen%2C%20Manfred%20von) (1892–1918) — 1 book
+- [Duun, Olav](../../books/D/Duun%2C%20Olav) (1876–1939) — 1 book
+- [Mann, Thomas](../../books/M/Mann%2C%20Thomas) (1875–1955) — 1 book
+- [Goldberg, Isaac](../../books/G/Goldberg%2C%20Isaac) — 1 book
+- [Rølvaag, O. E.](../../books/R/Rolvaag%2C%20O.%20E) (1876–1931) — 1 book

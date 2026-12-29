@@ -25,11 +25,12 @@ pub const FORM_NAMES: [(&str, &str); 11] = [
 ];
 
 /// National traditions, in the order the indexes list them, with their headings.
-pub const TRADITION_NAMES: [(&str, &str); 4] = [
+pub const TRADITION_NAMES: [(&str, &str); 5] = [
     ("British", "British"),
     ("American", "American"),
     ("Irish", "Irish"),
     ("Other", "Other Anglophone (Canada, Australia, NZ, India, Africa, Caribbean)"),
+    ("World", "World literature: translations into English, and Greek texts"),
 ];
 
 const LEGEND: &str = "★ marks the core canon (tier 1). Years are first publication.";
@@ -46,7 +47,7 @@ fn item(b: &Book, up: &str, with_author: bool) -> String {
     let star = if b.tier == 1 { " ★" } else { "" };
     let author = if with_author { format!("{} — ", b.author) } else { String::new() };
     let note = if b.note.is_empty() { String::new() } else { format!(" — {}", b.note) };
-    format!("- {author}[{title}]({up}{}) ({}){star}{note}", quote(&b.path), b.year)
+    format!("- {author}[{title}]({up}{}) ({}){star}{note}", quote(&b.path), b.when())
 }
 
 /// A list in reading order: by year, then title, then volume.

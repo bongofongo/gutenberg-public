@@ -1,8 +1,8 @@
 # American poetry
 
-About thirty volumes, from Wheatley to Hart Crane. Most poets get one book; collected editions are placed by when the poet first became known. (13 of the 34 titles on the full list are not in this edition.)
+About thirty volumes, from Wheatley to Hart Crane. Most poets get one book; collected editions are placed by when the poet first became known. (15 of the 34 titles on the full list are not in this edition.)
 
-22 books, 8 MB. Fetch just these with `./library get american-poetry`.
+20 books, 8 MB. Fetch just these with `./library get american-poetry`.
 
 - Phillis Wheatley — [Poems on Various Subjects, Religious and Moral](../../books/W/Wheatley%2C%20Phillis/Poems%20on%20Various%20Subjects%2C%20Religious%20and%20Moral.epub) (1773) — The first book of poems by an African American, written while its young author was enslaved in Boston.
 - William Cullen Bryant — [Poetical Works](../../books/B/Bryant%2C%20William%20Cullen/Poetical%20Works.epub) (1878) — An early American poet of nature and death; see 'Thanatopsis' and 'To a Waterfowl'.
@@ -21,8 +21,6 @@ About thirty volumes, from Wheatley to Hart Crane. Most poets get one book; coll
 - Edgar Lee Masters — [Spoon River Anthology](../../books/M/Masters%2C%20Edgar%20Lee/Spoon%20River%20Anthology.epub) (1915) — The dead of an Illinois town speak from their graves and tell the truth.
 - Amy Lowell — [Men, Women and Ghosts](../../books/L/Lowell%2C%20Amy/Men%2C%20Women%20and%20Ghosts.epub) (1916) — Narrative and Imagist poems by Boston's cigar-smoking modernist, including 'Patterns'.
 - Sara Teasdale — [Love Songs](../../books/T/Teasdale%2C%20Sara/Love%20Songs.epub) (1917) — Short, clear, musical love poems that were very popular in their day.
-- Claude McKay — [Harlem Shadows](../../books/M/McKay%2C%20Claude/Harlem%20Shadows.epub) (1922) — McKay's sonnets and lyrics, including 'If We Must Die'.
 - Wallace Stevens — [Harmonium](../../books/S/Stevens%2C%20Wallace/Harmonium.epub) (1923) — Stevens's first book, with 'Sunday Morning' and 'Thirteen Ways of Looking at a Blackbird'.
 - Edna St. Vincent Millay — [The Harp-Weaver, and Other Poems](../../books/M/Millay%2C%20Edna%20St.%20Vincent/The%20Harp-Weaver%2C%20and%20Other%20Poems.epub) (1923) — From the year of Millay's Pulitzer Prize; read the frank sonnets about love ending.
 - Countee Cullen — [Color](../../books/C/Cullen%2C%20Countee/Color.epub) (1925) — Cullen's first book: polished traditional verse about race, faith and desire.
-- Hart Crane — [White Buildings](../../books/C/Crane%2C%20Hart/White%20Buildings.epub) (1926) — Crane's first book, with 'Chaplinesque', 'At Melville's Tomb' and the 'Voyages' sequence. Difficult and musical.

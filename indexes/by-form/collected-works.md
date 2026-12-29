@@ -1,6 +1,6 @@
 # Collected Works
 
-112 books. ★ marks the core canon (tier 1). Years are first publication.
+113 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Allston, Washington**
 
@@ -66,10 +66,6 @@
 
 - [Selections from Previous Works](../../books/B/Butler%2C%20Samuel/Selections%20from%20Previous%20Works.epub) (1884) — Butler's own selection; includes A Psalm of Montreal and the remarks on Romanes
 
-**Carroll, Lewis**
-
-- [Further Nonsense Verse and Prose](../../books/C/Carroll%2C%20Lewis/Further%20Nonsense%20Verse%20and%20Prose.epub) (1926) — posthumous collection edited by Langford Reed
-
 **Chaucer, Geoffrey**
 
 - [Chaucer's Complete Works (Skeat), vol. 1](../../books/C/Chaucer%2C%20Geoffrey/Chaucer%27s%20Complete%20Works%20%28Skeat%29%20-%20Vol%201.epub) (1400) — Romaunt of the Rose; Minor Poems
@@ -113,7 +109,6 @@
 - [Complete Works in Philosophy, Politics, and Morals, vol. 1](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%201.epub) (1806)
 - [Complete Works in Philosophy, Politics, and Morals, vol. 2](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%202.epub) (1806)
 - [Complete Works in Philosophy, Politics, and Morals, vol. 3](../../books/F/Franklin%2C%20Benjamin/Complete%20Works%20in%20Philosophy%2C%20Politics%2C%20and%20Morals%20-%20Vol%203.epub) (1806)
-- [Selected Writings](../../books/F/Franklin%2C%20Benjamin/Selected%20Writings.epub) (1936) — Representative Selections, with introduction and notes; includes Poor Richard, bagatelles, letters
 
 **Goldsmith, Oliver**
 
@@ -155,6 +150,11 @@
 - [Poems, Tales, and Irene](../../books/J/Johnson%2C%20Samuel/Poems%2C%20Tales%2C%20and%20Irene.epub) (1749) ★ — Works (Oxford 1825), vol. 1; includes London, The Vanity of Human Wishes, and Murphy's essay on Johnson
 - [Prayers, Sermons, and Journey to the Hebrides](../../books/J/Johnson%2C%20Samuel/Prayers%2C%20Sermons%2C%20and%20Journey%20to%20the%20Hebrides.epub) (1785) — Works (Oxford 1825), vol. 9
 
+**Julian**
+
+- [The Works of the Emperor Julian, vol. 1](../../books/J/Julian/The%20Works%20of%20the%20Emperor%20Julian%20-%20Vol%201.epub) (362) — PG has volumes 1 and 2 of the three Loeb volumes.
+- [The Works of the Emperor Julian, vol. 2](../../books/J/Julian/The%20Works%20of%20the%20Emperor%20Julian%20-%20Vol%202.epub) (362)
+
 **Kilmer, Joyce**
 
 - [Poems, Essays and Letters, vol. 1](../../books/K/Kilmer%2C%20Joyce/Poems%2C%20Essays%20and%20Letters%20-%20Vol%201.epub) (1918) — edited by Robert Cortes Holliday
@@ -164,10 +164,12 @@
 
 - [Imaginary Conversations and Poems](../../books/L/Landor%2C%20Walter%20Savage/Imaginary%20Conversations%20and%20Poems.epub) (1824) ★ — substantial selection
 
-**Lincoln, Abraham**
+**Lucian**
 
-- [Speeches and Letters](../../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) ★ — one-volume selection, 1832-1865, ed. Merwin Roe
-- [The Papers and Writings of Abraham Lincoln](../../books/L/Lincoln%2C%20Abraham/The%20Papers%20and%20Writings%20of%20Abraham%20Lincoln.epub) (1906) — all seven volumes in one ebook; includes the Lincoln-Douglas debates
+- [The Works of Lucian of Samosata, vol. 1](../../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%201.epub) (170) ★
+- [The Works of Lucian of Samosata, vol. 2](../../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%202.epub) (170) ★
+- [The Works of Lucian of Samosata, vol. 3](../../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%203.epub) (170) ★
+- [The Works of Lucian of Samosata, vol. 4](../../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%204.epub) (170) ★
 
 **Meredith, George**
 
@@ -176,10 +178,6 @@
 **Milton, John**
 
 - [Samson Agonistes, Comus, Lycidas, and Autobiographical Prose](../../books/M/Milton%2C%20John/Samson%20Agonistes%2C%20Comus%2C%20Lycidas%2C%20and%20Autobiographical%20Prose.epub) (1671) ★ — Hiram Corson's annotated Introduction to Milton: extracts from the prose works and letters, with the three poems complete
-
-**Pearse, Padraic**
-
-- [Collected Works: Plays, Stories, Poems](../../books/P/Pearse%2C%20Padraic/Collected%20Works%20-%20Plays%2C%20Stories%2C%20Poems.epub) (1917) ★ — partly translated from Pearse's Irish by Joseph Campbell
 
 **Poe, Edgar Allan**
 

@@ -1,6 +1,6 @@
 # Victorian Era & Later Nineteenth Century (1837–1900) — Other Anglophone (Canada, Australia, NZ, India, Africa, Caribbean)
 
-161 books. ★ marks the core canon (tier 1). Years are first publication.
+157 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Mitchell, Thomas**
 
@@ -46,10 +46,6 @@
 
 - [Emmanuel Appadocca, vol. 1](../../books/P/Philip%2C%20Michel%20Maxwell/Emmanuel%20Appadocca%20-%20Vol%201.epub) (1854)
 - [Emmanuel Appadocca, vol. 2](../../books/P/Philip%2C%20Michel%20Maxwell/Emmanuel%20Appadocca%20-%20Vol%202.epub) (1854)
-
-**Seacole, Mary**
-
-- [Wonderful Adventures of Mrs. Seacole in Many Lands](../../books/S/Seacole%2C%20Mary/Wonderful%20Adventures%20of%20Mrs.%20Seacole%20in%20Many%20Lands.epub) (1857) ★
 
 **Sangster, Charles**
 
@@ -222,7 +218,6 @@
 **Cambridge, Ada**
 
 - [The Three Miss Kings](../../books/C/Cambridge%2C%20Ada/The%20Three%20Miss%20Kings.epub) (1891)
-- [A Humble Enterprise](../../books/C/Cambridge%2C%20Ada/A%20Humble%20Enterprise.epub) (1896)
 - [Materfamilias](../../books/C/Cambridge%2C%20Ada/Materfamilias.epub) (1898)
 
 **Duncan, Sara Jeannette**
@@ -323,18 +318,10 @@
 - [The Outspan: Tales of South Africa](../../books/F/FitzPatrick%2C%20Percy/The%20Outspan%20-%20Tales%20of%20South%20Africa.epub) (1897)
 - [The Transvaal from Within](../../books/F/FitzPatrick%2C%20Percy/The%20Transvaal%20from%20Within.epub) (1899)
 
-**Glanville, Ernest**
-
-- [Tales from the Veld](../../books/G/Glanville%2C%20Ernest/Tales%20from%20the%20Veld.epub) (1897)
-
 **Connor, Ralph**
 
 - [Black Rock](../../books/C/Connor%2C%20Ralph/Black%20Rock.epub) (1898)
 - [The Sky Pilot](../../books/C/Connor%2C%20Ralph/The%20Sky%20Pilot.epub) (1899)
-
-**Dunderdale, George**
-
-- [The Book of the Bush](../../books/D/Dunderdale%2C%20George/The%20Book%20of%20the%20Bush.epub) (1898)
 
 **Morris, Edward Ellis**
 

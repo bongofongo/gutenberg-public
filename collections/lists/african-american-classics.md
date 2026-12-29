@@ -1,13 +1,12 @@
 # African American classics
 
-Black American writing from Phillis Wheatley and the slave narratives to the Harlem Renaissance. (13 of the 38 titles on the full list are not in this edition.)
+Black American writing from Phillis Wheatley and the slave narratives to the Harlem Renaissance. (15 of the 38 titles on the full list are not in this edition.)
 
-25 books, 7 MB. Fetch just these with `./library get african-american-classics`.
+23 books, 7 MB. Fetch just these with `./library get african-american-classics`.
 
 - Phillis Wheatley — [Poems on Various Subjects, Religious and Moral](../../books/W/Wheatley%2C%20Phillis/Poems%20on%20Various%20Subjects%2C%20Religious%20and%20Moral.epub) (1773) — The first book of poems by an African American, written while its young author was enslaved in Boston.
 - Olaudah Equiano — [The Interesting Narrative of the Life of Olaudah Equiano](../../books/E/Equiano%2C%20Olaudah/The%20Interesting%20Narrative%20of%20the%20Life%20of%20Olaudah%20Equiano.epub) (1789) — An African-born sailor's life in and out of slavery. Published in London, but a model for American slave narratives.
 - David Walker — [Walker's Appeal](../../books/W/Walker%2C%20David/Walker%27s%20Appeal.epub) (1829) — A free Black Bostonian's 1829 call for resistance to slavery, which Southern states tried to suppress.
-- Nat Turner — [The Confessions of Nat Turner](../../books/T/Turner%2C%20Nat/The%20Confessions%20of%20Nat%20Turner.epub) (1831) — The rebel leader's jailhouse statement, taken down by a white lawyer days before the execution. Very short.
 - Frederick Douglass — [Narrative of the Life of Frederick Douglass](../../books/D/Douglass%2C%20Frederick/Narrative%20of%20the%20Life%20of%20Frederick%20Douglass.epub) (1845) — His life in slavery, how he taught himself to read, and his escape; about a hundred pages.
 - William Wells Brown — [Clotel; or, The President's Daughter](../../books/B/Brown%2C%20William%20Wells/Clotel%3B%20or%2C%20The%20President%27s%20Daughter.epub) (1853) — The first published novel by an African American, about the enslaved daughters of Thomas Jefferson.
 - Frederick Douglass — [My Bondage and My Freedom](../../books/D/Douglass%2C%20Frederick/My%20Bondage%20and%20My%20Freedom.epub) (1855) — The fuller second autobiography, with more on his childhood and on Northern racism; read the short Narrative first.
@@ -26,6 +25,5 @@ Black American writing from Phillis Wheatley and the slave narratives to the Har
 - Paul Laurence Dunbar — [The Sport of the Gods](../../books/D/Dunbar%2C%20Paul%20Laurence/The%20Sport%20of%20the%20Gods.epub) (1902) — A Black family is driven from the South and undone by New York.
 - Pauline Hopkins — [Of One Blood](../../books/H/Hopkins%2C%20Pauline/Of%20One%20Blood.epub) (1903) — A Black medical student finds a hidden African city; a strange, early fantasy novel.
 - James Weldon Johnson — [The Autobiography of an Ex-Colored Man](../../books/J/Johnson%2C%20James%20Weldon/The%20Autobiography%20of%20an%20Ex-Colored%20Man.epub) (1912) — A light-skinned musician moves between Black and white America; a novel first published as if it were a memoir.
-- Claude McKay — [Harlem Shadows](../../books/M/McKay%2C%20Claude/Harlem%20Shadows.epub) (1922) — McKay's sonnets and lyrics, including 'If We Must Die'.
 - Countee Cullen — [Color](../../books/C/Cullen%2C%20Countee/Color.epub) (1925) — Cullen's first book: polished traditional verse about race, faith and desire.
 - Wallace Thurman — [The Blacker the Berry](../../books/T/Thurman%2C%20Wallace/The%20Blacker%20the%20Berry.epub) (1929) — A dark-skinned young woman faces colour prejudice among Black people in Los Angeles and Harlem.

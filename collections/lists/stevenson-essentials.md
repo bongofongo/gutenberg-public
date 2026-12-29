@@ -1,10 +1,9 @@
 # Robert Louis Stevenson: the essentials
 
-The adventure novels, the best stories, and samples of his travel writing, essays and poems.
+The adventure novels, the best stories, and samples of his travel writing, essays and poems. (1 of the 11 titles on the full list are not in this edition.)
 
-11 books, 4 MB. Fetch just these with `./library get stevenson-essentials`.
+10 books, 3 MB. Fetch just these with `./library get stevenson-essentials`.
 
-- Robert Louis Stevenson — [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) — Start here: a boy, a map, a one-legged cook and a mutiny; an adventure story that adults enjoy too.
 - Robert Louis Stevenson — [The Strange Case of Dr. Jekyll and Mr. Hyde](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Strange%20Case%20of%20Dr.%20Jekyll%20and%20Mr.%20Hyde.epub) (1886) — A London doctor finds a way to separate his worse self; short enough for one evening.
 - Robert Louis Stevenson — [Kidnapped](../../books/S/Stevenson%2C%20Robert%20Louis/Kidnapped.epub) (1886) — An orphan cheated of his inheritance escapes across the Highlands with a Jacobite outlaw.
 - Robert Louis Stevenson — [The Master of Ballantrae](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Master%20of%20Ballantrae.epub) (1889) — Two Scottish brothers and a lifelong hatred, told by a steward who takes sides.

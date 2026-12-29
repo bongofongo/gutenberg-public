@@ -1,14 +1,17 @@
 # Short Stories & Tales
 
-948 books. ★ marks the core canon (tier 1). Years are first publication.
+1034 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Ade, George**
 
-- [Fables in Slang](../../books/A/Ade%2C%20George/Fables%20in%20Slang.epub) (1899) ★ — illustrated
 - [More Fables](../../books/A/Ade%2C%20George/More%20Fables.epub) (1900)
 - [People You Know](../../books/A/Ade%2C%20George/People%20You%20Know.epub) (1903)
 - [Knocking the Neighbors](../../books/A/Ade%2C%20George/Knocking%20the%20Neighbors.epub) (1912)
 - [Ade's Fables](../../books/A/Ade%2C%20George/Ade%27s%20Fables.epub) (1914) — illustrated by John T. McCutcheon
+
+**Afanasyev, Alexander**
+
+- [Russian Folk-Tales](../../books/A/Afanasyev%2C%20Alexander/Russian%20Folk-Tales.epub) (1863)
 
 **Alcott, Louisa May**
 
@@ -34,11 +37,20 @@
 
 - [Flute and Violin](../../books/A/Allen%2C%20James%20Lane/Flute%20and%20Violin.epub) (1891)
 
+**Andersen, Hans Christian**
+
+- [What the Moon Saw, and Other Tales](../../books/A/Andersen%2C%20Hans%20Christian/What%20the%20Moon%20Saw%2C%20and%20Other%20Tales.epub) (1840)
+- [The Sand-Hills of Jutland](../../books/A/Andersen%2C%20Hans%20Christian/The%20Sand-Hills%20of%20Jutland.epub) (1860)
+
 **Anderson, Sherwood**
 
 - [Winesburg, Ohio](../../books/A/Anderson%2C%20Sherwood/Winesburg%2C%20Ohio.epub) (1919) ★
 - [The Triumph of the Egg](../../books/A/Anderson%2C%20Sherwood/The%20Triumph%20of%20the%20Egg.epub) (1921)
 - [Horses and Men](../../books/A/Anderson%2C%20Sherwood/Horses%20and%20Men.epub) (1923)
+
+**Andreyev, Leonid**
+
+- [The Crushed Flower and Other Stories](../../books/A/Andreyev%2C%20Leonid/The%20Crushed%20Flower%20and%20Other%20Stories.epub) (1908)
 
 **Anstey, F.**
 
@@ -46,10 +58,18 @@
 - [Voces Populi](../../books/A/Anstey%2C%20F/Voces%20Populi.epub) (1890)
 - [The Talking Horse, and Other Tales](../../books/A/Anstey%2C%20F/The%20Talking%20Horse%2C%20and%20Other%20Tales.epub) (1892)
 
+**Asbjørnsen, Peter Christen**
+
+- [Tales from the Fjeld](../../books/A/Asbjornsen%2C%20Peter%20Christen/Tales%20from%20the%20Fjeld.epub) (1871)
+
 **Atherton, Gertrude**
 
 - [The Splendid Idle Forties](../../books/A/Atherton%2C%20Gertrude/The%20Splendid%20Idle%20Forties.epub) (1902)
 - [The Bell in the Fog and Other Stories](../../books/A/Atherton%2C%20Gertrude/The%20Bell%20in%20the%20Fog%20and%20Other%20Stories.epub) (1905)
+
+**Auerbach, Berthold**
+
+- [Black Forest Village Stories](../../books/A/Auerbach%2C%20Berthold/Black%20Forest%20Village%20Stories.epub) (1843)
 
 **Aumonier, Stacy**
 
@@ -64,6 +84,50 @@
 **Bain, F. W.**
 
 - [A Digit of the Moon](../../books/B/Bain%2C%20F.%20W/A%20Digit%20of%20the%20Moon.epub) (1899) — presented as a Sanskrit translation but Bain's own invention
+
+**Balzac, Honoré de**
+
+- [A Passion in the Desert](../../books/B/Balzac%2C%20Honore%20de/A%20Passion%20in%20the%20Desert.epub) (1830)
+- [A Second Home](../../books/B/Balzac%2C%20Honore%20de/A%20Second%20Home.epub) (1830)
+- [Adieu](../../books/B/Balzac%2C%20Honore%20de/Adieu.epub) (1830)
+- [An Episode under the Terror](../../books/B/Balzac%2C%20Honore%20de/An%20Episode%20under%20the%20Terror.epub) (1830)
+- [At the Sign of the Cat and Racket](../../books/B/Balzac%2C%20Honore%20de/At%20the%20Sign%20of%20the%20Cat%20and%20Racket.epub) (1830)
+- [Domestic Peace](../../books/B/Balzac%2C%20Honore%20de/Domestic%20Peace.epub) (1830)
+- [El Verdugo](../../books/B/Balzac%2C%20Honore%20de/El%20Verdugo.epub) (1830)
+- [Gobseck](../../books/B/Balzac%2C%20Honore%20de/Gobseck.epub) (1830)
+- [Sarrasine](../../books/B/Balzac%2C%20Honore%20de/Sarrasine.epub) (1830)
+- [Study of a Woman](../../books/B/Balzac%2C%20Honore%20de/Study%20of%20a%20Woman.epub) (1830)
+- [The Ball at Sceaux](../../books/B/Balzac%2C%20Honore%20de/The%20Ball%20at%20Sceaux.epub) (1830)
+- [Vendetta](../../books/B/Balzac%2C%20Honore%20de/Vendetta.epub) (1830)
+- [Christ in Flanders](../../books/B/Balzac%2C%20Honore%20de/Christ%20in%20Flanders.epub) (1831)
+- [Maître Cornélius](../../books/B/Balzac%2C%20Honore%20de/Maitre%20Cornelius.epub) (1831)
+- [The Hated Son](../../books/B/Balzac%2C%20Honore%20de/The%20Hated%20Son.epub) (1831)
+- [The Hidden Masterpiece](../../books/B/Balzac%2C%20Honore%20de/The%20Hidden%20Masterpiece.epub) (1831) — Le Chef-d'œuvre inconnu (The Unknown Masterpiece).
+- [The Recruit](../../books/B/Balzac%2C%20Honore%20de/The%20Recruit.epub) (1831)
+- [The Red Inn](../../books/B/Balzac%2C%20Honore%20de/The%20Red%20Inn.epub) (1831)
+- [La Grande Bretèche](../../books/B/Balzac%2C%20Honore%20de/La%20Grande%20Breteche.epub) (1832)
+- [La Grenadière](../../books/B/Balzac%2C%20Honore%20de/La%20Grenadiere.epub) (1832)
+- [Madame Firmiani](../../books/B/Balzac%2C%20Honore%20de/Madame%20Firmiani.epub) (1832)
+- [The Deserted Woman](../../books/B/Balzac%2C%20Honore%20de/The%20Deserted%20Woman.epub) (1832)
+- [The Message](../../books/B/Balzac%2C%20Honore%20de/The%20Message.epub) (1832)
+- [The Purse](../../books/B/Balzac%2C%20Honore%20de/The%20Purse.epub) (1832)
+- [The Illustrious Gaudissart](../../books/B/Balzac%2C%20Honore%20de/The%20Illustrious%20Gaudissart.epub) (1833)
+- [A Drama on the Seashore](../../books/B/Balzac%2C%20Honore%20de/A%20Drama%20on%20the%20Seashore.epub) (1834)
+- [Juana](../../books/B/Balzac%2C%20Honore%20de/Juana.epub) (1834) — Les Marana.
+- [Melmoth Reconciled](../../books/B/Balzac%2C%20Honore%20de/Melmoth%20Reconciled.epub) (1835)
+- [Facino Cane](../../books/B/Balzac%2C%20Honore%20de/Facino%20Cane.epub) (1836)
+- [The Atheist's Mass](../../books/B/Balzac%2C%20Honore%20de/The%20Atheist%27s%20Mass.epub) (1836)
+- [The Commission in Lunacy](../../books/B/Balzac%2C%20Honore%20de/The%20Commission%20in%20Lunacy.epub) (1836)
+- [Pierre Grassou](../../books/B/Balzac%2C%20Honore%20de/Pierre%20Grassou.epub) (1839)
+- [The Secrets of the Princesse de Cadignan](../../books/B/Balzac%2C%20Honore%20de/The%20Secrets%20of%20the%20Princesse%20de%20Cadignan.epub) (1839)
+- [A Prince of Bohemia](../../books/B/Balzac%2C%20Honore%20de/A%20Prince%20of%20Bohemia.epub) (1840)
+- [Z. Marcas](../../books/B/Balzac%2C%20Honore%20de/Z.%20Marcas.epub) (1840)
+- [Paz (La Fausse Maîtresse)](../../books/B/Balzac%2C%20Honore%20de/Paz%20%28La%20Fausse%20Maitresse%29.epub) (1841)
+- [Another Study of Woman](../../books/B/Balzac%2C%20Honore%20de/Another%20Study%20of%20Woman.epub) (1842)
+- [Gaudissart II](../../books/B/Balzac%2C%20Honore%20de/Gaudissart%20II.epub) (1844)
+- [A Man of Business](../../books/B/Balzac%2C%20Honore%20de/A%20Man%20of%20Business.epub) (1845)
+- [A Street of Paris and Its Inhabitant](../../books/B/Balzac%2C%20Honore%20de/A%20Street%20of%20Paris%20and%20Its%20Inhabitant.epub) (1845)
+- [Unconscious Comedians](../../books/B/Balzac%2C%20Honore%20de/Unconscious%20Comedians.epub) (1846)
 
 **Bangs, John Kendrick**
 
@@ -83,7 +147,6 @@
 
 - [Strangers at Lisconnel](../../books/B/Barlow%2C%20Jane/Strangers%20at%20Lisconnel.epub) (1895) — second series of Irish Idylls
 - [A Creel of Irish Stories](../../books/B/Barlow%2C%20Jane/A%20Creel%20of%20Irish%20Stories.epub) (1897)
-- [By Beach and Bog-Land](../../books/B/Barlow%2C%20Jane/By%20Beach%20and%20Bog-Land.epub) (1905)
 
 **Barr, Robert**
 
@@ -105,6 +168,10 @@
 - [Rodman the Boatsteerer, and Other Stories](../../books/B/Becke%2C%20Louis/Rodman%20the%20Boatsteerer%2C%20and%20Other%20Stories.epub) (1898)
 - [Rídan the Devil, and Other Stories](../../books/B/Becke%2C%20Louis/Ridan%20the%20Devil%2C%20and%20Other%20Stories.epub) (1899)
 - [By Rock and Pool on an Austral Shore](../../books/B/Becke%2C%20Louis/By%20Rock%20and%20Pool%20on%20an%20Austral%20Shore.epub) (1901)
+
+**Bécquer, Gustavo Adolfo**
+
+- [Romantic Legends of Spain](../../books/B/Becquer%2C%20Gustavo%20Adolfo/Romantic%20Legends%20of%20Spain.epub) (1871) ★
 
 **Bellamy, Edward**
 
@@ -154,6 +221,12 @@
 
 - [Our Casualty and Other Stories](../../books/B/Birmingham%2C%20George%20A/Our%20Casualty%20and%20Other%20Stories.epub) (1918)
 
+**Bjørnson, Bjørnstjerne**
+
+- [Arne; Early Tales and Sketches](../../books/B/Bjornson%2C%20Bjornstjerne/Arne%3B%20Early%20Tales%20and%20Sketches.epub) (1859) ★
+- [The Bridal March; One Day](../../books/B/Bjornson%2C%20Bjornstjerne/The%20Bridal%20March%3B%20One%20Day.epub) (1872)
+- [Magnhild; Dust](../../books/B/Bjornson%2C%20Bjornstjerne/Magnhild%3B%20Dust.epub) (1877)
+
 **Blackmore, R. D.**
 
 - [Tales from the Telling-House](../../books/B/Blackmore%2C%20R.%20D/Tales%20from%20the%20Telling-House.epub) (1896) — includes "Slain by the Doones"
@@ -169,6 +242,18 @@
 - [Ten Minute Stories](../../books/B/Blackwood%2C%20Algernon/Ten%20Minute%20Stories.epub) (1914)
 - [Day and Night Stories](../../books/B/Blackwood%2C%20Algernon/Day%20and%20Night%20Stories.epub) (1917)
 - [Four Weird Tales](../../books/B/Blackwood%2C%20Algernon/Four%20Weird%20Tales.epub) (1927)
+
+**Blasco Ibáñez, Vicente**
+
+- [Luna Benamor](../../books/B/Blasco%20Ibanez%2C%20Vicente/Luna%20Benamor.epub) (1909)
+
+**Boccaccio, Giovanni**
+
+- [The Decameron (Florio), vol. 1](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Florio%29%20-%20Vol%201.epub) (1353) ★ — The first English translation, 1620. Days 1-5.
+- [The Decameron (Florio), vol. 2](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Florio%29%20-%20Vol%202.epub) (1353) ★ — The first English translation, 1620. Days 6-10.
+- [The Decameron (Payne)](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Payne%29.epub) (1353) ★
+- [The Decameron (Rigg), vol. 1](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Rigg%29%20-%20Vol%201.epub) (1353) ★
+- [The Decameron (Rigg), vol. 2](../../books/B/Boccaccio%2C%20Giovanni/The%20Decameron%20%28Rigg%29%20-%20Vol%202.epub) (1353) ★
 
 **Bramah, Ernest**
 
@@ -207,10 +292,6 @@
 - [Zicci](../../books/B/Bulwer-Lytton%2C%20Edward/Zicci.epub) (1838) — first sketch of Zanoni
 - [The Haunted and the Haunters](../../books/B/Bulwer-Lytton%2C%20Edward/The%20Haunted%20and%20the%20Haunters.epub) (1859) ★
 
-**Bunner, H. C.**
-
-- [Short Sixes](../../books/B/Bunner%2C%20H.%20C/Short%20Sixes.epub) (1891) — illustrated
-
 **Burke, Thomas**
 
 - [Limehouse Nights](../../books/B/Burke%2C%20Thomas/Limehouse%20Nights.epub) (1916)
@@ -230,7 +311,6 @@
 **Butler, Ellis Parker**
 
 - [Pigs Is Pigs](../../books/B/Butler%2C%20Ellis%20Parker/Pigs%20Is%20Pigs.epub) (1905)
-- [Philo Gubb, Correspondence-School Detective](../../books/B/Butler%2C%20Ellis%20Parker/Philo%20Gubb%2C%20Correspondence-School%20Detective.epub) (1918)
 
 **Byrne, Donn**
 
@@ -250,20 +330,6 @@
 
 - [Windmills](../../books/C/Cannan%2C%20Gilbert/Windmills.epub) (1915)
 
-**Carleton, William**
-
-- [Traits and Stories of the Irish Peasantry, vol. 1](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%201.epub) (1830) ★ — Ned M'Keown and the fireside stories
-- [Traits and Stories of the Irish Peasantry, vol. 2](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%202.epub) (1830) ★ — The Station; The Party Fight and Funeral; The Lough Derg Pilgrim
-- [Traits and Stories of the Irish Peasantry, vol. 3](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%203.epub) (1830) ★ — The Hedge School; The Midnight Mass; The Donagh
-- [Traits and Stories of the Irish Peasantry, vol. 4](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%204.epub) (1830) ★ — Phil Purcel, the Pig-Driver; The Geography of an Irish Oath; The Lianhan Shee
-- [Traits and Stories of the Irish Peasantry, vol. 5](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%205.epub) (1830) ★ — Going to Maynooth
-- [Traits and Stories of the Irish Peasantry, vol. 6](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%206.epub) (1830) ★ — The Poor Scholar and other stories
-- [Traits and Stories of the Irish Peasantry, vol. 7](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%207.epub) (1830) ★ — Phelim O'Toole's Courtship and other stories
-- [The Dead Boxer](../../books/C/Carleton%2C%20William/The%20Dead%20Boxer.epub) (1833)
-- [Lha Dhu; or, The Dark Day](../../books/C/Carleton%2C%20William/Lha%20Dhu%3B%20or%2C%20The%20Dark%20Day.epub) (1834)
-- [Ellen Duncan; and The Proctor's Daughter](../../books/C/Carleton%2C%20William/Ellen%20Duncan%3B%20and%20The%20Proctor%27s%20Daughter.epub) (1839)
-- [Jane Sinclair; or, The Fawn of Springvale](../../books/C/Carleton%2C%20William/Jane%20Sinclair%3B%20or%2C%20The%20Fawn%20of%20Springvale.epub) (1841)
-
 **Carroll, Lewis**
 
 - [A Tangled Tale](../../books/C/Carroll%2C%20Lewis/A%20Tangled%20Tale.epub) (1885) — illustrated by A. B. Frost
@@ -278,6 +344,10 @@
 
 - [Mackinac and Lake Stories](../../books/C/Catherwood%2C%20Mary%20Hartwell/Mackinac%20and%20Lake%20Stories.epub) (1899)
 
+**Cervantes, Miguel de**
+
+- [The Exemplary Novels](../../books/C/Cervantes%2C%20Miguel%20de/The%20Exemplary%20Novels.epub) (1613) ★
+
 **Chambers, Robert W.**
 
 - [The King in Yellow](../../books/C/Chambers%2C%20Robert%20W/The%20King%20in%20Yellow.epub) (1895) ★
@@ -285,6 +355,21 @@
 - [In Search of the Unknown](../../books/C/Chambers%2C%20Robert%20W/In%20Search%20of%20the%20Unknown.epub) (1904)
 - [The Tracer of Lost Persons](../../books/C/Chambers%2C%20Robert%20W/The%20Tracer%20of%20Lost%20Persons.epub) (1906)
 - [Police!!!](../../books/C/Chambers%2C%20Robert%20W/Police%21%21%21.epub) (1915)
+
+**Chekhov, Anton**
+
+- [The Cook's Wedding and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Cook%27s%20Wedding%20and%20Other%20Stories.epub) (1885)
+- [Love and Other Stories](../../books/C/Chekhov%2C%20Anton/Love%20and%20Other%20Stories.epub) (1886)
+- [The Chorus Girl and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Chorus%20Girl%20and%20Other%20Stories.epub) (1886)
+- [The Schoolmaster and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Schoolmaster%20and%20Other%20Stories.epub) (1886)
+- [The Party and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Party%20and%20Other%20Stories.epub) (1888) ★
+- [The Horse-Stealers and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Horse-Stealers%20and%20Other%20Stories.epub) (1890)
+- [The Duel and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Duel%20and%20Other%20Stories.epub) (1891) ★
+- [The Wife and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Wife%20and%20Other%20Stories.epub) (1892) ★
+- [The Schoolmistress and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Schoolmistress%20and%20Other%20Stories.epub) (1897)
+- [The Darling and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Darling%20and%20Other%20Stories.epub) (1899) ★
+- [The Lady with the Dog and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Lady%20with%20the%20Dog%20and%20Other%20Stories.epub) (1899) ★
+- [The Bishop and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Bishop%20and%20Other%20Stories.epub) (1902) ★
 
 **Chesnutt, Charles W.**
 
@@ -341,7 +426,6 @@
 
 **Cooper, James Fenimore**
 
-- [Tales for Fifteen](../../books/C/Cooper%2C%20James%20Fenimore/Tales%20for%20Fifteen.epub) (1823)
 - [Autobiography of a Pocket-Handkerchief](../../books/C/Cooper%2C%20James%20Fenimore/Autobiography%20of%20a%20Pocket-Handkerchief.epub) (1843)
 - [The Lake Gun](../../books/C/Cooper%2C%20James%20Fenimore/The%20Lake%20Gun.epub) (1850)
 
@@ -349,6 +433,10 @@
 
 - [Wise Saws and Modern Instances, vol. 1](../../books/C/Cooper%2C%20Thomas/Wise%20Saws%20and%20Modern%20Instances%20-%20Vol%201.epub) (1845) — Chartist stories
 - [Wise Saws and Modern Instances, vol. 2](../../books/C/Cooper%2C%20Thomas/Wise%20Saws%20and%20Modern%20Instances%20-%20Vol%202.epub) (1845) — Chartist stories
+
+**Coppée, François**
+
+- [Ten Tales](../../books/C/Coppee%2C%20Francois/Ten%20Tales.epub) (1882)
 
 **Crane, Stephen**
 
@@ -358,7 +446,6 @@
 - [Whilomville Stories](../../books/C/Crane%2C%20Stephen/Whilomville%20Stories.epub) (1900) — illustrated by Peter Newell
 - [Wounds in the Rain](../../books/C/Crane%2C%20Stephen/Wounds%20in%20the%20Rain.epub) (1900)
 - [Last Words](../../books/C/Crane%2C%20Stephen/Last%20Words.epub) (1902)
-- [Men, Women, and Boats](../../books/C/Crane%2C%20Stephen/Men%2C%20Women%2C%20and%20Boats.epub) (1921) — ed. Vincent Starrett
 
 **Crawford, F. Marion**
 
@@ -398,6 +485,10 @@
 
 - [The Potiphar Papers](../../books/C/Curtis%2C%20George%20William/The%20Potiphar%20Papers.epub) (1853)
 - [Prue and I](../../books/C/Curtis%2C%20George%20William/Prue%20and%20I.epub) (1856)
+
+**Daudet, Alphonse**
+
+- [Artists' Wives](../../books/D/Daudet%2C%20Alphonse/Artists%27%20Wives.epub) (1874)
 
 **Davis, Rebecca Harding**
 
@@ -463,6 +554,10 @@
 - [Sketches](../../books/D/Disraeli%2C%20Benjamin/Sketches.epub) (1833) — short pieces and travel sketches
 - [The Rise of Iskander](../../books/D/Disraeli%2C%20Benjamin/The%20Rise%20of%20Iskander.epub) (1833)
 - [The Infernal Marriage](../../books/D/Disraeli%2C%20Benjamin/The%20Infernal%20Marriage.epub) (1834)
+
+**Dostoevsky, Fyodor**
+
+- [White Nights and Other Stories](../../books/D/Dostoevsky%2C%20Fyodor/White%20Nights%20and%20Other%20Stories.epub) (1848) ★ — Also contains Notes from Underground.
 
 **Doyle, Arthur Conan**
 
@@ -548,17 +643,22 @@
 - [The Lifted Veil](../../books/E/Eliot%2C%20George/The%20Lifted%20Veil.epub) (1859)
 - [Brother Jacob](../../books/E/Eliot%2C%20George/Brother%20Jacob.epub) (1864)
 
+**Ewald, Carl**
+
+- [My Little Boy](../../books/E/Ewald%2C%20Carl/My%20Little%20Boy.epub) (1899)
+- [The Spider, and Other Tales](../../books/E/Ewald%2C%20Carl/The%20Spider%2C%20and%20Other%20Tales.epub) (1907)
+
 **Ferguson, Samuel**
 
 - [Father Tom and the Pope](../../books/F/Ferguson%2C%20Samuel/Father%20Tom%20and%20the%20Pope.epub) (1838)
 
+**Fernández Guardia, Ricardo**
+
+- [Costa Rican Tales](../../books/F/Fernandez%20Guardia%2C%20Ricardo/Costa%20Rican%20Tales.epub) (1901)
+
 **Field, Eugene**
 
 - [A Little Book of Profitable Tales](../../books/F/Field%2C%20Eugene/A%20Little%20Book%20of%20Profitable%20Tales.epub) (1889)
-
-**Firbank, Ronald**
-
-- [Odette](../../books/F/Firbank%2C%20Ronald/Odette.epub) (1916) — illustrated
 
 **Fitzgerald, F. Scott**
 
@@ -583,6 +683,13 @@
 
 - [Hell-fer-Sartain and Other Stories](../../books/F/Fox%2C%20John%2C%20Jr/Hell-fer-Sartain%20and%20Other%20Stories.epub) (1897)
 
+**France, Anatole**
+
+- [Mother of Pearl](../../books/F/France%2C%20Anatole/Mother%20of%20Pearl.epub) (1892)
+- [The Well of Saint Clare](../../books/F/France%2C%20Anatole/The%20Well%20of%20Saint%20Clare.epub) (1895)
+- [Clio](../../books/F/France%2C%20Anatole/Clio.epub) (1900)
+- [The Merrie Tales of Jacques Tournebroche](../../books/F/France%2C%20Anatole/The%20Merrie%20Tales%20of%20Jacques%20Tournebroche.epub) (1908)
+
 **Fraser, William Alexander**
 
 - [Mooswa and Others of the Boundaries](../../books/F/Fraser%2C%20William%20Alexander/Mooswa%20and%20Others%20of%20the%20Boundaries.epub) (1900)
@@ -604,7 +711,6 @@
 
 **Freeman, R. Austin**
 
-- [John Thorndyke's Cases](../../books/F/Freeman%2C%20R.%20Austin/John%20Thorndyke%27s%20Cases.epub) (1909) ★ — illustrated by H. M. Brock
 - [The Singing Bone](../../books/F/Freeman%2C%20R.%20Austin/The%20Singing%20Bone.epub) (1912) ★ — first inverted detective stories
 - [Dr. Thorndyke's Case-Book](../../books/F/Freeman%2C%20R.%20Austin/Dr.%20Thorndyke%27s%20Case-Book.epub) (1923) — US title The Blue Scarab
 - [The Magic Casket](../../books/F/Freeman%2C%20R.%20Austin/The%20Magic%20Casket.epub) (1927)
@@ -653,6 +759,10 @@
 - [Cousin Phillis](../../books/G/Gaskell%2C%20Elizabeth/Cousin%20Phillis.epub) (1864) ★
 - [The Grey Woman and Other Tales](../../books/G/Gaskell%2C%20Elizabeth/The%20Grey%20Woman%20and%20Other%20Tales.epub) (1865) — also Six Weeks at Heppenheim, Libbie Marsh's Three Eras, etc.
 
+**Gautier, Théophile**
+
+- [One of Cleopatra's Nights and Other Fantastic Romances](../../books/G/Gautier%2C%20Theophile/One%20of%20Cleopatra%27s%20Nights%20and%20Other%20Fantastic%20Romances.epub) (1838) — Includes Clarimonde, The Mummy's Foot and King Candaules.
+
 **Gerould, Katharine Fullerton**
 
 - [Vain Oblations](../../books/G/Gerould%2C%20Katharine%20Fullerton/Vain%20Oblations.epub) (1914)
@@ -666,10 +776,6 @@
 
 - [The House of Cobwebs, and Other Stories](../../books/G/Gissing%2C%20George/The%20House%20of%20Cobwebs%2C%20and%20Other%20Stories.epub) (1906) — Introductory survey by Thomas Seccombe
 
-**Glanville, Ernest**
-
-- [Tales from the Veld](../../books/G/Glanville%2C%20Ernest/Tales%20from%20the%20Veld.epub) (1897)
-
 **Glasgow, Ellen**
 
 - [The Shadowy Third, and Other Stories](../../books/G/Glasgow%2C%20Ellen/The%20Shadowy%20Third%2C%20and%20Other%20Stories.epub) (1923)
@@ -678,13 +784,24 @@
 
 - [Lifted Masks](../../books/G/Glaspell%2C%20Susan/Lifted%20Masks.epub) (1912)
 
+**Goethe, Johann Wolfgang von**
+
+- [The Princess and the Tiger (Novelle)](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/The%20Princess%20and%20the%20Tiger%20%28Novelle%29.epub) (1828)
+
+**Gogol, Nikolai**
+
+- [Cossack Tales](../../books/G/Gogol%2C%20Nikolai/Cossack%20Tales.epub) (1832) — The Night of Christmas Eve and Taras Bulba, 1860 translation.
+- [The Mantle and Other Stories](../../books/G/Gogol%2C%20Nikolai/The%20Mantle%20and%20Other%20Stories.epub) (1842) — The Overcoat, The Nose, Memoirs of a Madman, A May Night, The Viy.
+
 **Gore, Catherine**
 
 - [Theresa Marchmont, or The Maid of Honour](../../books/G/Gore%2C%20Catherine/Theresa%20Marchmont%2C%20or%20The%20Maid%20of%20Honour.epub) (1824) — the only Gore fiction on PG
 
-**Grahame, Kenneth**
+**Gorky, Maxim**
 
-- [The Headswoman](../../books/G/Grahame%2C%20Kenneth/The%20Headswoman.epub) (1898)
+- [Orlóff and His Wife: Tales of the Barefoot Brigade](../../books/G/Gorky%2C%20Maxim/Orloff%20and%20His%20Wife%20-%20Tales%20of%20the%20Barefoot%20Brigade.epub) (1897)
+- [Tales from Gorky](../../books/G/Gorky%2C%20Maxim/Tales%20from%20Gorky.epub) (1898)
+- [Through Russia](../../books/G/Gorky%2C%20Maxim/Through%20Russia.epub) (1915)
 
 **Green, Anna Katharine**
 
@@ -693,11 +810,15 @@
 **Gregory, Lady**
 
 - [Gods and Fighting Men](../../books/G/Gregory%2C%20Lady/Gods%20and%20Fighting%20Men.epub) (1904) ★ — preface by W. B. Yeats
-- [The Kiltartan Wonder Book](../../books/G/Gregory%2C%20Lady/The%20Kiltartan%20Wonder%20Book.epub) (1910)
 
 **Grey, Zane**
 
 - [The Redheaded Outfield and Other Baseball Stories](../../books/G/Grey%2C%20Zane/The%20Redheaded%20Outfield%20and%20Other%20Baseball%20Stories.epub) (1920)
+
+**Grimm, Jacob and Wilhelm**
+
+- [Household Stories (Crane)](../../books/G/Grimm%2C%20Jacob%20and%20Wilhelm/Household%20Stories%20%28Crane%29.epub) (1812) — A selection, illustrated by Walter Crane.
+- [Household Tales (Hunt)](../../books/G/Grimm%2C%20Jacob%20and%20Wilhelm/Household%20Tales%20%28Hunt%29.epub) (1812) ★ — The complete collection.
 
 **Grinnell, George Bird**
 
@@ -756,7 +877,6 @@
 - [Free Joe and Other Georgian Sketches](../../books/H/Harris%2C%20Joel%20Chandler/Free%20Joe%20and%20Other%20Georgian%20Sketches.epub) (1887)
 - [Balaam and His Master](../../books/H/Harris%2C%20Joel%20Chandler/Balaam%20and%20His%20Master.epub) (1891)
 - [The Chronicles of Aunt Minervy Ann](../../books/H/Harris%2C%20Joel%20Chandler/The%20Chronicles%20of%20Aunt%20Minervy%20Ann.epub) (1899)
-- [Told by Uncle Remus](../../books/H/Harris%2C%20Joel%20Chandler/Told%20by%20Uncle%20Remus.epub) (1905)
 
 **Harte, Bret**
 
@@ -807,7 +927,6 @@
 - [The Four Million](../../books/H/Henry%2C%20O/The%20Four%20Million.epub) (1906) ★ — includes The Gift of the Magi
 - [Heart of the West](../../books/H/Henry%2C%20O/Heart%20of%20the%20West.epub) (1907)
 - [The Trimmed Lamp](../../books/H/Henry%2C%20O/The%20Trimmed%20Lamp.epub) (1907) ★ — includes The Last Leaf
-- [The Gentle Grafter](../../books/H/Henry%2C%20O/The%20Gentle%20Grafter.epub) (1908) — illustrated
 - [The Voice of the City](../../books/H/Henry%2C%20O/The%20Voice%20of%20the%20City.epub) (1908)
 - [Options](../../books/H/Henry%2C%20O/Options.epub) (1909)
 - [Roads of Destiny](../../books/H/Henry%2C%20O/Roads%20of%20Destiny.epub) (1909)
@@ -818,7 +937,6 @@
 - [Waifs and Strays](../../books/H/Henry%2C%20O/Waifs%20and%20Strays.epub) (1917) — the stories (part 1)
 - [O. Henryana](../../books/H/Henry%2C%20O/O.%20Henryana.epub) (1920)
 - [Postscripts](../../books/H/Henry%2C%20O/Postscripts.epub) (1923)
-- [O. Henry Encore](../../books/H/Henry%2C%20O/O.%20Henry%20Encore.epub) (1939) — early Houston Post pieces
 
 **Hergesheimer, Joseph**
 
@@ -840,6 +958,13 @@
 
 - [Carnacki, the Ghost-Finder](../../books/H/Hodgson%2C%20William%20Hope/Carnacki%2C%20the%20Ghost-Finder.epub) (1913)
 
+**Hoffmann, E. T. A.**
+
+- [Weird Tales, vol. 1](../../books/H/Hoffmann%2C%20E.%20T.%20A/Weird%20Tales%20-%20Vol%201.epub) (1817) ★
+- [Weird Tales, vol. 2](../../books/H/Hoffmann%2C%20E.%20T.%20A/Weird%20Tales%20-%20Vol%202.epub) (1817) ★
+- [The Serapion Brethren, vol. 1](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Serapion%20Brethren%20-%20Vol%201.epub) (1819) ★
+- [The Serapion Brethren, vol. 2](../../books/H/Hoffmann%2C%20E.%20T.%20A/The%20Serapion%20Brethren%20-%20Vol%202.epub) (1819) ★
+
 **Hogg, James**
 
 - [The Brownie of Bodsbeck, and Other Tales, vol. 1](../../books/H/Hogg%2C%20James/The%20Brownie%20of%20Bodsbeck%2C%20and%20Other%20Tales%20-%20Vol%201.epub) (1818)
@@ -860,10 +985,6 @@
 
 **Howard, Robert E.**
 
-- [Red Shadows](../../books/H/Howard%2C%20Robert%20E/Red%20Shadows.epub) (1928) — first Solomon Kane story
-- [The Shadow Kingdom](../../books/H/Howard%2C%20Robert%20E/The%20Shadow%20Kingdom.epub) (1929) — first King Kull story
-- [Kings of the Night](../../books/H/Howard%2C%20Robert%20E/Kings%20of%20the%20Night.epub) (1930) — Bran Mak Morn and Kull
-- [The Moon of Skulls](../../books/H/Howard%2C%20Robert%20E/The%20Moon%20of%20Skulls.epub) (1930) — Solomon Kane
 - [Queen of the Black Coast](../../books/H/Howard%2C%20Robert%20E/Queen%20of%20the%20Black%20Coast.epub) (1934) — Conan
 - [The People of the Black Circle](../../books/H/Howard%2C%20Robert%20E/The%20People%20of%20the%20Black%20Circle.epub) (1934) — Conan
 - [Beyond the Black River](../../books/H/Howard%2C%20Robert%20E/Beyond%20the%20Black%20River.epub) (1935) — Conan
@@ -899,6 +1020,10 @@
 
 - [A Master of Fortune](../../books/H/Hyne%2C%20C.%20J.%20Cutcliffe/A%20Master%20of%20Fortune.epub) (1899) — Captain Kettle stories
 
+**Im Bang**
+
+- [Korean Folk Tales: Imps, Ghosts and Fairies](../../books/I/Im%20Bang/Korean%20Folk%20Tales%20-%20Imps%2C%20Ghosts%20and%20Fairies.epub) (1700)
+
 **Irving, Washington**
 
 - [Old Christmas](../../books/I/Irving%2C%20Washington/Old%20Christmas.epub) (1819) — the Christmas chapters of The Sketch-Book, illustrated by Randolph Caldecott
@@ -919,20 +1044,9 @@
 - [More Cargoes](../../books/J/Jacobs%2C%20W.%20W/More%20Cargoes.epub) (1897)
 - [The Skipper's Wooing and The Brown Man's Servant](../../books/J/Jacobs%2C%20W.%20W/The%20Skipper%27s%20Wooing%20and%20The%20Brown%20Man%27s%20Servant.epub) (1897)
 - [Sea Urchins](../../books/J/Jacobs%2C%20W.%20W/Sea%20Urchins.epub) (1898)
-- [Light Freights](../../books/J/Jacobs%2C%20W.%20W/Light%20Freights.epub) (1901)
-- [The Lady of the Barge](../../books/J/Jacobs%2C%20W.%20W/The%20Lady%20of%20the%20Barge.epub) (1902) ★ — includes The Monkey's Paw
-- [Odd Craft](../../books/J/Jacobs%2C%20W.%20W/Odd%20Craft.epub) (1903)
-- [Captains All](../../books/J/Jacobs%2C%20W.%20W/Captains%20All.epub) (1905)
-- [Short Cruises](../../books/J/Jacobs%2C%20W.%20W/Short%20Cruises.epub) (1907)
-- [Sailors' Knots](../../books/J/Jacobs%2C%20W.%20W/Sailors%27%20Knots.epub) (1909) — includes The Toll-House
-- [Ship's Company](../../books/J/Jacobs%2C%20W.%20W/Ship%27s%20Company.epub) (1911)
-- [Night Watches](../../books/J/Jacobs%2C%20W.%20W/Night%20Watches.epub) (1914)
-- [Deep Waters](../../books/J/Jacobs%2C%20W.%20W/Deep%20Waters.epub) (1919)
-- [Sea Whispers](../../books/J/Jacobs%2C%20W.%20W/Sea%20Whispers.epub) (1926)
 
 **James, Henry**
 
-- [A Landscape Painter and Other Tales](../../books/J/James%2C%20Henry/A%20Landscape%20Painter%20and%20Other%20Tales.epub) (1866) — early tales
 - [Gabrielle de Bergerac](../../books/J/James%2C%20Henry/Gabrielle%20de%20Bergerac.epub) (1869)
 - [A Passionate Pilgrim](../../books/J/James%2C%20Henry/A%20Passionate%20Pilgrim.epub) (1871)
 - [The Madonna of the Future](../../books/J/James%2C%20Henry/The%20Madonna%20of%20the%20Future.epub) (1873)
@@ -1011,9 +1125,24 @@
 - [The Moccasin Maker](../../books/J/Johnson%2C%20Pauline/The%20Moccasin%20Maker.epub) (1913)
 - [The Shagganappi](../../books/J/Johnson%2C%20Pauline/The%20Shagganappi.epub) (1913)
 
+**Jókai, Mór**
+
+- [Tales from Jókai](../../books/J/Jokai%2C%20Mor/Tales%20from%20Jokai.epub) (1890)
+- [In Love with the Czarina and Other Stories](../../books/J/Jokai%2C%20Mor/In%20Love%20with%20the%20Czarina%20and%20Other%20Stories.epub) (1893)
+
 **Joyce, James**
 
 - [Dubliners](../../books/J/Joyce%2C%20James/Dubliners.epub) (1914) ★
+
+**Keller, Gottfried**
+
+- [Seldwyla Folks: Three Singular Tales](../../books/K/Keller%2C%20Gottfried/Seldwyla%20Folks%20-%20Three%20Singular%20Tales.epub) (1856) ★
+
+**Kielland, Alexander**
+
+- [Tales of Two Countries](../../books/K/Kielland%2C%20Alexander/Tales%20of%20Two%20Countries.epub) (1879)
+- [Norse Tales and Sketches](../../books/K/Kielland%2C%20Alexander/Norse%20Tales%20and%20Sketches.epub) (1880)
+- [Elsie: A Christmas Story](../../books/K/Kielland%2C%20Alexander/Elsie%20-%20A%20Christmas%20Story.epub) (1881)
 
 **King, Grace**
 
@@ -1039,6 +1168,15 @@
 - [The Eyes of Asia](../../books/K/Kipling%2C%20Rudyard/The%20Eyes%20of%20Asia.epub) (1918)
 - [Debits and Credits](../../books/K/Kipling%2C%20Rudyard/Debits%20and%20Credits.epub) (1926) ★ — Includes The Wish House and The Gardener
 
+**Korolenko, Vladimir**
+
+- [Makar's Dream and Other Stories](../../books/K/Korolenko%2C%20Vladimir/Makar%27s%20Dream%20and%20Other%20Stories.epub) (1885)
+
+**Lagerlöf, Selma**
+
+- [Christ Legends](../../books/L/Lagerlof%2C%20Selma/Christ%20Legends.epub) (1904)
+- [The Girl from the Marsh Croft](../../books/L/Lagerlof%2C%20Selma/The%20Girl%20from%20the%20Marsh%20Croft.epub) (1908)
+
 **Lang, Andrew**
 
 - [In the Wrong Paradise, and Other Stories](../../books/L/Lang%2C%20Andrew/In%20the%20Wrong%20Paradise%2C%20and%20Other%20Stories.epub) (1886)
@@ -1046,7 +1184,6 @@
 **Lardner, Ring**
 
 - [Gullible's Travels, Etc.](../../books/L/Lardner%2C%20Ring/Gullible%27s%20Travels%2C%20Etc.epub) (1917)
-- [Treat 'Em Rough](../../books/L/Lardner%2C%20Ring/Treat%20%27Em%20Rough.epub) (1918)
 - [The Real Dope](../../books/L/Lardner%2C%20Ring/The%20Real%20Dope.epub) (1919)
 - [The Young Immigrunts](../../books/L/Lardner%2C%20Ring/The%20Young%20Immigrunts.epub) (1920)
 - [The Big Town](../../books/L/Lardner%2C%20Ring/The%20Big%20Town.epub) (1921)
@@ -1109,13 +1246,13 @@
 
 - [Wall Street Stories](../../books/L/Lefevre%2C%20Edwin/Wall%20Street%20Stories.epub) (1901)
 
+**Leskov, Nikolai**
+
+- [The Steel Flea](../../books/L/Leskov%2C%20Nikolai/The%20Steel%20Flea.epub) (1881) — Also known as Lefty.
+
 **Lewis, Alfred Henry**
 
 - [Wolfville](../../books/L/Lewis%2C%20Alfred%20Henry/Wolfville.epub) (1897)
-
-**Locke, William J.**
-
-- [The Joyous Adventures of Aristide Pujol](../../books/L/Locke%2C%20William%20J/The%20Joyous%20Adventures%20of%20Aristide%20Pujol.epub) (1912) — illustrated
 
 **London, Jack**
 
@@ -1141,28 +1278,22 @@
 
 **Lovecraft, H. P.**
 
-- [The Picture in the House](../../books/L/Lovecraft%2C%20H.%20P/The%20Picture%20in%20the%20House.epub) (1921)
-- [The Lurking Fear](../../books/L/Lovecraft%2C%20H.%20P/The%20Lurking%20Fear.epub) (1923)
-- [The Festival](../../books/L/Lovecraft%2C%20H.%20P/The%20Festival.epub) (1925)
-- [The Temple](../../books/L/Lovecraft%2C%20H.%20P/The%20Temple.epub) (1925)
-- [He](../../books/L/Lovecraft%2C%20H.%20P/He.epub) (1926)
-- [Pickman's Model](../../books/L/Lovecraft%2C%20H.%20P/Pickman%27s%20Model.epub) (1927)
-- [The Colour Out of Space](../../books/L/Lovecraft%2C%20H.%20P/The%20Colour%20Out%20of%20Space.epub) (1927) ★
 - [The Horror at Red Hook](../../books/L/Lovecraft%2C%20H.%20P/The%20Horror%20at%20Red%20Hook.epub) (1927)
-- [Cool Air](../../books/L/Lovecraft%2C%20H.%20P/Cool%20Air.epub) (1928)
 - [The Call of Cthulhu](../../books/L/Lovecraft%2C%20H.%20P/The%20Call%20of%20Cthulhu.epub) (1928) ★
 - [The Dunwich Horror](../../books/L/Lovecraft%2C%20H.%20P/The%20Dunwich%20Horror.epub) (1929) ★
 - [The Silver Key](../../books/L/Lovecraft%2C%20H.%20P/The%20Silver%20Key.epub) (1929)
 - [The Trap](../../books/L/Lovecraft%2C%20H.%20P/The%20Trap.epub) (1932) — with Henry S. Whitehead
-- [The Quest of Iranon](../../books/L/Lovecraft%2C%20H.%20P/The%20Quest%20of%20Iranon.epub) (1935)
 - [The Haunter of the Dark](../../books/L/Lovecraft%2C%20H.%20P/The%20Haunter%20of%20the%20Dark.epub) (1936)
-- [The Shadow over Innsmouth](../../books/L/Lovecraft%2C%20H.%20P/The%20Shadow%20over%20Innsmouth.epub) (1936) ★
 - [The Shunned House](../../books/L/Lovecraft%2C%20H.%20P/The%20Shunned%20House.epub) (1937)
-- [The Thing on the Doorstep](../../books/L/Lovecraft%2C%20H.%20P/The%20Thing%20on%20the%20Doorstep.epub) (1937)
 
 **Lowndes, Marie Belloc**
 
 - [Studies in Love and in Terror](../../books/L/Lowndes%2C%20Marie%20Belloc/Studies%20in%20Love%20and%20in%20Terror.epub) (1913)
+
+**Lucian**
+
+- [Dialogues (Greek text)](../../books/L/Lucian/Dialogues%20%28Greek%20text%29.epub) (170) — Ancient Greek text of selected dialogues, edited for schools by W. H. D. Rouse, with notes in Greek.
+- [Lucian's True History (Hickes)](../../books/L/Lucian/Lucian%27s%20True%20History%20%28Hickes%29.epub) (170) — The 1634 translation, illustrated by Aubrey Beardsley and others.
 
 **Lummis, Charles F.**
 
@@ -1204,13 +1335,19 @@
 - [In a German Pension](../../books/M/Mansfield%2C%20Katherine/In%20a%20German%20Pension.epub) (1911)
 - [Bliss, and Other Stories](../../books/M/Mansfield%2C%20Katherine/Bliss%2C%20and%20Other%20Stories.epub) (1920) ★ — includes Prelude and Je ne parle pas français
 - [The Garden Party, and Other Stories](../../books/M/Mansfield%2C%20Katherine/The%20Garden%20Party%2C%20and%20Other%20Stories.epub) (1922) ★
-- [The Doves' Nest, and Other Stories](../../books/M/Mansfield%2C%20Katherine/The%20Doves%27%20Nest%2C%20and%20Other%20Stories.epub) (1923)
+
+**Marguerite de Navarre**
+
+- [The Heptameron, vol. 1](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%201.epub) (1558) ★
+- [The Heptameron, vol. 2](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%202.epub) (1558) ★
+- [The Heptameron, vol. 3](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%203.epub) (1558) ★
+- [The Heptameron, vol. 4](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%204.epub) (1558) ★
+- [The Heptameron, vol. 5](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%205.epub) (1558) ★
 
 **Marquis, Don**
 
 - [Hermione and Her Little Group of Serious Thinkers](../../books/M/Marquis%2C%20Don/Hermione%20and%20Her%20Little%20Group%20of%20Serious%20Thinkers.epub) (1916)
 - [Carter, and Other People](../../books/M/Marquis%2C%20Don/Carter%2C%20and%20Other%20People.epub) (1921)
-- [The Old Soak, and Hail and Farewell](../../books/M/Marquis%2C%20Don/The%20Old%20Soak%2C%20and%20Hail%20and%20Farewell.epub) (1921)
 - [The Revolt of the Oyster](../../books/M/Marquis%2C%20Don/The%20Revolt%20of%20the%20Oyster.epub) (1922)
 
 **Marryat, Frederick**
@@ -1242,15 +1379,14 @@
 
 - [The Black Creek Stopping-House](../../books/M/McClung%2C%20Nellie%20L/The%20Black%20Creek%20Stopping-House.epub) (1912)
 
-**Meade, L. T.**
-
-- [A Master of Mysteries](../../books/M/Meade%2C%20L.%20T/A%20Master%20of%20Mysteries.epub) (1898) — with Robert Eustace
-
 **Melville, Herman**
 
 - [The Piazza Tales](../../books/M/Melville%2C%20Herman/The%20Piazza%20Tales.epub) (1856) ★ — includes Bartleby, the Scrivener and Benito Cereno
-- [The Apple-Tree Table, and Other Sketches](../../books/M/Melville%2C%20Herman/The%20Apple-Tree%20Table%2C%20and%20Other%20Sketches.epub) (1922) — magazine pieces of 1850-56, includes I and My Chimney
 - [Billy Budd, and Other Prose Pieces](../../books/M/Melville%2C%20Herman/Billy%20Budd%2C%20and%20Other%20Prose%20Pieces.epub) (1924) ★ — the 1924 first-publication text, ed. Raymond Weaver
+
+**Mérimée, Prosper**
+
+- [Short Stories](../../books/M/Merimee%2C%20Prosper/Short%20Stories.epub) (1833)
 
 **Merrick, Leonard**
 
@@ -1309,7 +1445,6 @@
 - [Martin Hewitt, Investigator](../../books/M/Morrison%2C%20Arthur/Martin%20Hewitt%2C%20Investigator.epub) (1894)
 - [Tales of Mean Streets](../../books/M/Morrison%2C%20Arthur/Tales%20of%20Mean%20Streets.epub) (1894) ★
 - [Chronicles of Martin Hewitt](../../books/M/Morrison%2C%20Arthur/Chronicles%20of%20Martin%20Hewitt.epub) (1895)
-- [Adventures of Martin Hewitt](../../books/M/Morrison%2C%20Arthur/Adventures%20of%20Martin%20Hewitt.epub) (1896)
 - [The Dorrington Deed-Box](../../books/M/Morrison%2C%20Arthur/The%20Dorrington%20Deed-Box.epub) (1897)
 - [The Red Triangle](../../books/M/Morrison%2C%20Arthur/The%20Red%20Triangle.epub) (1903)
 
@@ -1336,11 +1471,6 @@
 - [A Deal in Wheat and Other Stories](../../books/N/Norris%2C%20Frank/A%20Deal%20in%20Wheat%20and%20Other%20Stories.epub) (1903)
 - [The Third Circle](../../books/N/Norris%2C%20Frank/The%20Third%20Circle.epub) (1909)
 
-**Nowlan, Philip Francis**
-
-- [Armageddon 2419 A.D.](../../books/N/Nowlan%2C%20Philip%20Francis/Armageddon%202419%20A.D.epub) (1928) — first Buck Rogers story
-- [The Airlords of Han](../../books/N/Nowlan%2C%20Philip%20Francis/The%20Airlords%20of%20Han.epub) (1929) — Buck Rogers sequel
-
 **O'Kelly, Seumas**
 
 - [Waysiders: Stories of Connacht](../../books/O/O%27Kelly%2C%20Seumas/Waysiders%20-%20Stories%20of%20Connacht.epub) (1917)
@@ -1364,7 +1494,6 @@
 
 **Orczy, Baroness**
 
-- [The Case of Miss Elliott](../../books/O/Orczy%2C%20Baroness/The%20Case%20of%20Miss%20Elliott.epub) (1905) — Old Man in the Corner stories
 - [The Old Man in the Corner](../../books/O/Orczy%2C%20Baroness/The%20Old%20Man%20in%20the%20Corner.epub) (1909) ★
 - [Lady Molly of Scotland Yard](../../books/O/Orczy%2C%20Baroness/Lady%20Molly%20of%20Scotland%20Yard.epub) (1910)
 - [The League of the Scarlet Pimpernel](../../books/O/Orczy%2C%20Baroness/The%20League%20of%20the%20Scarlet%20Pimpernel.epub) (1919)
@@ -1413,13 +1542,13 @@
 
 - [The Book of Saint Nicholas](../../books/P/Paulding%2C%20James%20Kirke/The%20Book%20of%20Saint%20Nicholas.epub) (1836)
 
-**Pearl Poet**
-
-- [Sir Gawain and the Green Knight](../../books/P/Pearl%20Poet/Sir%20Gawain%20and%20the%20Green%20Knight.epub) (1390) ★ — modern prose translation by Jessie L. Weston
-
 **Peck, George W.**
 
 - [Peck's Bad Boy and His Pa](../../books/P/Peck%2C%20George%20W/Peck%27s%20Bad%20Boy%20and%20His%20Pa.epub) (1883)
+
+**Peretz, I. L.**
+
+- [Stories and Pictures](../../books/P/Peretz%2C%20I.%20L/Stories%20and%20Pictures.epub) (1890)
 
 **Phelps, Elizabeth Stuart**
 
@@ -1439,13 +1568,31 @@
 - [The Man of Last Resort](../../books/P/Post%2C%20Melville%20Davisson/The%20Man%20of%20Last%20Resort.epub) (1897)
 - [The Sleuth of St. James's Square](../../books/P/Post%2C%20Melville%20Davisson/The%20Sleuth%20of%20St.%20James%27s%20Square.epub) (1920)
 
+**Pu Songling**
+
+- [Strange Stories from a Chinese Studio](../../books/P/Pu%20Songling/Strange%20Stories%20from%20a%20Chinese%20Studio.epub) (1740) ★
+- [Strange Stories from the Lodge of Leisures](../../books/P/Pu%20Songling/Strange%20Stories%20from%20the%20Lodge%20of%20Leisures.epub) (1740) — A different selection.
+
 **Purdon, K. F.**
 
 - [The Folk of Furry Farm](../../books/P/Purdon%2C%20K.%20F/The%20Folk%20of%20Furry%20Farm.epub) (1914)
 
+**Pushkin, Alexander**
+
+- [The Queen of Spades and Other Stories (Edwards)](../../books/P/Pushkin%2C%20Alexander/The%20Queen%20of%20Spades%20and%20Other%20Stories%20%28Edwards%29.epub) (1834)
+
 **Pyle, Howard**
 
 - [Stolen Treasure](../../books/P/Pyle%2C%20Howard/Stolen%20Treasure.epub) (1907)
+
+**Queirós, Eça de**
+
+- [Our Lady of the Pillar](../../books/Q/Queiros%2C%20Eca%20de/Our%20Lady%20of%20the%20Pillar.epub) (1895)
+- [The Sweet Miracle](../../books/Q/Queiros%2C%20Eca%20de/The%20Sweet%20Miracle.epub) (1898)
+
+**Quevedo, Francisco de**
+
+- [The Visions of Quevedo](../../books/Q/Quevedo%2C%20Francisco%20de/The%20Visions%20of%20Quevedo.epub) (1627) — The free Restoration version, 1667.
 
 **Quiller-Couch, Arthur**
 
@@ -1477,7 +1624,6 @@
 - [The Kindred of the Wild](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20Kindred%20of%20the%20Wild.epub) (1902) ★ — illustrated by Charles Livingston Bull
 - [The Watchers of the Trails](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20Watchers%20of%20the%20Trails.epub) (1904) — illustrated by Charles Livingston Bull
 - [The Haunters of the Silences](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20Haunters%20of%20the%20Silences.epub) (1907) — illustrated by Charles Livingston Bull
-- [The House in the Water](../../books/R/Roberts%2C%20Charles%20G.%20D/The%20House%20in%20the%20Water.epub) (1908)
 - [Kings in Exile](../../books/R/Roberts%2C%20Charles%20G.%20D/Kings%20in%20Exile.epub) (1910)
 
 **Robertson, Morgan**
@@ -1515,7 +1661,6 @@
 - [The Westminster Alice](../../books/S/Saki/The%20Westminster%20Alice.epub) (1902) — illustrated by F. Carruthers Gould
 - [Reginald](../../books/S/Saki/Reginald.epub) (1904)
 - [Reginald in Russia, and Other Sketches](../../books/S/Saki/Reginald%20in%20Russia%2C%20and%20Other%20Sketches.epub) (1910)
-- [The Chronicles of Clovis](../../books/S/Saki/The%20Chronicles%20of%20Clovis.epub) (1911) ★ — includes Tobermory and Sredni Vashtar
 - [Beasts and Super-Beasts](../../books/S/Saki/Beasts%20and%20Super-Beasts.epub) (1914) ★ — includes The Open Window
 - [The Toys of Peace, and Other Papers](../../books/S/Saki/The%20Toys%20of%20Peace%2C%20and%20Other%20Papers.epub) (1919)
 
@@ -1540,6 +1685,10 @@
 
 - [Kafir Stories](../../books/S/Scully%2C%20W.%20C/Kafir%20Stories.epub) (1895)
 
+**Seneca**
+
+- [Apocolocyntosis](../../books/S/Seneca/Apocolocyntosis.epub) (54)
+
 **Sharp, Evelyn**
 
 - [Rebel Women](../../books/S/Sharp%2C%20Evelyn/Rebel%20Women.epub) (1910)
@@ -1556,6 +1705,17 @@
 **Shiel, M. P.**
 
 - [Prince Zaleski](../../books/S/Shiel%2C%20M.%20P/Prince%20Zaleski.epub) (1895)
+
+**Sholem Aleichem**
+
+- [Jewish Children](../../books/S/Sholem%20Aleichem/Jewish%20Children.epub) (1900)
+
+**Sienkiewicz, Henryk**
+
+- [Hania](../../books/S/Sienkiewicz%2C%20Henryk/Hania.epub) (1876)
+- [Let Us Follow Him](../../books/S/Sienkiewicz%2C%20Henryk/Let%20Us%20Follow%20Him.epub) (1893)
+- [Lillian Morris and Other Stories](../../books/S/Sienkiewicz%2C%20Henryk/Lillian%20Morris%20and%20Other%20Stories.epub) (1894)
+- [Life and Death and Other Legends and Stories](../../books/S/Sienkiewicz%2C%20Henryk/Life%20and%20Death%20and%20Other%20Legends%20and%20Stories.epub) (1904)
 
 **Sinclair, May**
 
@@ -1636,9 +1796,15 @@
 - [Sam Lawson's Oldtown Fireside Stories](../../books/S/Stowe%2C%20Harriet%20Beecher/Sam%20Lawson%27s%20Oldtown%20Fireside%20Stories.epub) (1872) — illustrated
 - [Betty's Bright Idea, and Other Tales](../../books/S/Stowe%2C%20Harriet%20Beecher/Betty%27s%20Bright%20Idea%2C%20and%20Other%20Tales.epub) (1876)
 
-**Stuart, Ruth McEnery**
+**Strindberg, August**
 
-- [Sonny: A Christmas Guest](../../books/S/Stuart%2C%20Ruth%20McEnery/Sonny%20-%20A%20Christmas%20Guest.epub) (1896)
+- [The German Lieutenant, and Other Stories](../../books/S/Strindberg%2C%20August/The%20German%20Lieutenant%2C%20and%20Other%20Stories.epub) (1890)
+- [Historical Miniatures](../../books/S/Strindberg%2C%20August/Historical%20Miniatures.epub) (1905)
+
+**Sudermann, Hermann**
+
+- [Iolanthe's Wedding](../../books/S/Sudermann%2C%20Hermann/Iolanthe%27s%20Wedding.epub) (1892)
+- [The Indian Lily and Other Stories](../../books/S/Sudermann%2C%20Hermann/The%20Indian%20Lily%20and%20Other%20Stories.epub) (1911)
 
 **Sui Sin Far**
 
@@ -1689,12 +1855,44 @@
 
 - [Old Man Savarin Stories](../../books/T/Thomson%2C%20Edward%20William/Old%20Man%20Savarin%20Stories.epub) (1917) — enlarged edition
 
+**Tieck, Ludwig**
+
+- [The Pictures; The Betrothing](../../books/T/Tieck%2C%20Ludwig/The%20Pictures%3B%20The%20Betrothing.epub) (1822)
+
+**Tolstoy, Leo**
+
+- [The Invaders and Other Stories](../../books/T/Tolstoy%2C%20Leo/The%20Invaders%20and%20Other%20Stories.epub) (1853) — The Raid, The Wood-Cutting Expedition, Kholstomer and others.
+- [Sevastopol](../../books/T/Tolstoy%2C%20Leo/Sevastopol.epub) (1855)
+- [A Russian Proprietor and Other Stories](../../books/T/Tolstoy%2C%20Leo/A%20Russian%20Proprietor%20and%20Other%20Stories.epub) (1856) — With Lucerne, Albert, Two Hussars, A Prisoner in the Caucasus.
+- [What Men Live By and Other Tales](../../books/T/Tolstoy%2C%20Leo/What%20Men%20Live%20By%20and%20Other%20Tales.epub) (1885) ★ — With How Much Land Does a Man Need?
+- [Where Love Is There God Is Also](../../books/T/Tolstoy%2C%20Leo/Where%20Love%20Is%20There%20God%20Is%20Also.epub) (1885)
+- [The Death of Ivan Ilyitch and Other Stories](../../books/T/Tolstoy%2C%20Leo/The%20Death%20of%20Ivan%20Ilyitch%20and%20Other%20Stories.epub) (1886) ★ — With Family Happiness, Polikushka, Two Hussars, The Snowstorm, Three Deaths.
+- [The Kreutzer Sonata and Other Stories](../../books/T/Tolstoy%2C%20Leo/The%20Kreutzer%20Sonata%20and%20Other%20Stories.epub) (1889) ★
+- [Master and Man](../../books/T/Tolstoy%2C%20Leo/Master%20and%20Man.epub) (1895) ★
+- [Father Sergius](../../books/T/Tolstoy%2C%20Leo/Father%20Sergius.epub) (1911)
+- [The Devil](../../books/T/Tolstoy%2C%20Leo/The%20Devil.epub) (1911)
+
 **Trollope, Anthony**
 
 - [Tales of All Countries](../../books/T/Trollope%2C%20Anthony/Tales%20of%20All%20Countries.epub) (1861) — both series (1861 and 1863)
 - [Lotta Schmidt, and Other Stories](../../books/T/Trollope%2C%20Anthony/Lotta%20Schmidt%2C%20and%20Other%20Stories.epub) (1867)
 - [Mary Gresley, and An Editor's Tales](../../books/T/Trollope%2C%20Anthony/Mary%20Gresley%2C%20and%20An%20Editor%27s%20Tales.epub) (1870)
 - [Why Frau Frohmann Raised Her Prices, and Other Stories](../../books/T/Trollope%2C%20Anthony/Why%20Frau%20Frohmann%20Raised%20Her%20Prices%2C%20and%20Other%20Stories.epub) (1882)
+
+**Turgenev, Ivan**
+
+- [The Jew and Other Stories](../../books/T/Turgenev%2C%20Ivan/The%20Jew%20and%20Other%20Stories.epub) (1847)
+- [The Diary of a Superfluous Man and Other Stories (Garnett)](../../books/T/Turgenev%2C%20Ivan/The%20Diary%20of%20a%20Superfluous%20Man%20and%20Other%20Stories%20%28Garnett%29.epub) (1850)
+- [The Diary of a Superfluous Man and Other Stories (Hapgood)](../../books/T/Turgenev%2C%20Ivan/The%20Diary%20of%20a%20Superfluous%20Man%20and%20Other%20Stories%20%28Hapgood%29.epub) (1850) — Includes Three Meetings and The Inn.
+- [A Sportsman's Sketches, vol. 1](../../books/T/Turgenev%2C%20Ivan/A%20Sportsman%27s%20Sketches%20-%20Vol%201.epub) (1852) ★
+- [A Sportsman's Sketches, vol. 2](../../books/T/Turgenev%2C%20Ivan/A%20Sportsman%27s%20Sketches%20-%20Vol%202.epub) (1852) ★
+- [First Love and Other Stories (Hapgood)](../../books/T/Turgenev%2C%20Ivan/First%20Love%20and%20Other%20Stories%20%28Hapgood%29.epub) (1860) — Includes A Quiet Backwater, absent from the Garnett volumes here.
+- [A Lear of the Steppes and Other Stories](../../books/T/Turgenev%2C%20Ivan/A%20Lear%20of%20the%20Steppes%20and%20Other%20Stories.epub) (1870) — With Faust and Acia.
+- [Knock, Knock, Knock and Other Stories](../../books/T/Turgenev%2C%20Ivan/Knock%2C%20Knock%2C%20Knock%20and%20Other%20Stories.epub) (1871)
+- [The Torrents of Spring](../../books/T/Turgenev%2C%20Ivan/The%20Torrents%20of%20Spring.epub) (1872) ★ — With First Love and Mumu.
+- [A Desperate Character and Other Stories](../../books/T/Turgenev%2C%20Ivan/A%20Desperate%20Character%20and%20Other%20Stories.epub) (1882)
+- [A Reckless Character and Other Stories](../../books/T/Turgenev%2C%20Ivan/A%20Reckless%20Character%20and%20Other%20Stories.epub) (1882)
+- [Dream Tales and Prose Poems](../../books/T/Turgenev%2C%20Ivan/Dream%20Tales%20and%20Prose%20Poems.epub) (1883)
 
 **Twain, Mark**
 
@@ -1714,7 +1912,6 @@
 - [A Dog's Tale](../../books/T/Twain%2C%20Mark/A%20Dog%27s%20Tale.epub) (1903)
 - [Extracts from Adam's Diary](../../books/T/Twain%2C%20Mark/Extracts%20from%20Adam%27s%20Diary.epub) (1904)
 - [Editorial Wild Oats](../../books/T/Twain%2C%20Mark/Editorial%20Wild%20Oats.epub) (1905)
-- [Eve's Diary](../../books/T/Twain%2C%20Mark/Eve%27s%20Diary.epub) (1906) — illustrated by Lester Ralph
 - [The $30,000 Bequest and Other Stories](../../books/T/Twain%2C%20Mark/The%20%2430%2C000%20Bequest%20and%20Other%20Stories.epub) (1906)
 - [A Horse's Tale](../../books/T/Twain%2C%20Mark/A%20Horse%27s%20Tale.epub) (1907)
 - [Captain Stormfield's Visit to Heaven](../../books/T/Twain%2C%20Mark/Captain%20Stormfield%27s%20Visit%20to%20Heaven.epub) (1909)
@@ -1727,6 +1924,10 @@
 **van Dyke, Henry**
 
 - [The Story of the Other Wise Man](../../books/V/van%20Dyke%2C%20Henry/The%20Story%20of%20the%20Other%20Wise%20Man.epub) (1895)
+
+**Verga, Giovanni**
+
+- [Under the Shadow of Etna: Sicilian Stories](../../books/V/Verga%2C%20Giovanni/Under%20the%20Shadow%20of%20Etna%20-%20Sicilian%20Stories.epub) (1880)
 
 **Wallace, Edgar**
 
@@ -1771,7 +1972,6 @@
 - [The Triumph of Night](../../books/W/Wharton%2C%20Edith/The%20Triumph%20of%20Night.epub) (1914)
 - [Coming Home](../../books/W/Wharton%2C%20Edith/Coming%20Home.epub) (1915)
 - [Kerfol](../../books/W/Wharton%2C%20Edith/Kerfol.epub) (1916)
-- [Here and Beyond](../../books/W/Wharton%2C%20Edith/Here%20and%20Beyond.epub) (1926)
 
 **White, Edward Lucas**
 

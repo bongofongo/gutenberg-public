@@ -1,8 +1,8 @@
 # Religion and the spirit
 
-Scripture, prayer, confession and argument in English, mostly Christian but not only. (3 of the 25 titles on the full list are not in this edition.)
+Scripture, prayer, confession and argument in English, mostly Christian but not only. (4 of the 25 titles on the full list are not in this edition.)
 
-23 books, 14 MB. Fetch just these with `./library get religion-and-the-spirit`.
+22 books, 13 MB. Fetch just these with `./library get religion-and-the-spirit`.
 
 - John Foxe — [Foxe's Book of Martyrs](../../books/F/Foxe%2C%20John/Foxe%27s%20Book%20of%20Martyrs.epub) (1563) — Protestant deaths told in detail; for centuries it stood beside the Bible in English homes. Not for the squeamish.
 - John Donne — [Devotions upon Emergent Occasions](../../books/D/Donne%2C%20John/Devotions%20upon%20Emergent%20Occasions.epub) (1624) — Meditations from a sickbed, with 'no man is an island' and 'for whom the bell tolls'.
@@ -18,7 +18,6 @@ Scripture, prayer, confession and argument in English, mostly Christian but not 
 - Thomas Paine — [The Age of Reason](../../books/P/Paine%2C%20Thomas/The%20Age%20of%20Reason.epub) (1794) — Paine's attack on the Bible and churches, by a man who believed in God.
 - John Henry Newman — [Apologia Pro Vita Sua](../../books/N/Newman%2C%20John%20Henry/Apologia%20Pro%20Vita%20Sua.epub) (1864) — Newman explains why he left the Church of England for Rome.
 - George MacDonald — [Unspoken Sermons](../../books/M/MacDonald%2C%20George/Unspoken%20Sermons.epub) (1867) — Addresses George MacDonald never preached. C. S. Lewis took much from them.
-- Francis Thompson — [The Hound of Heaven](../../books/T/Thompson%2C%20Francis/The%20Hound%20of%20Heaven.epub) (1893) — A poem about running away from God, and being caught.
 - William James — [The Varieties of Religious Experience](../../books/J/James%2C%20William/The%20Varieties%20of%20Religious%20Experience.epub) (1902) — A psychologist's sympathetic study of conversion, prayer and mystical states.
 - G. K. Chesterton — [Orthodoxy](../../books/C/Chesterton%2C%20G.%20K/Orthodoxy.epub) (1908) — Chesterton explains, by way of paradox, how he arrived at Christian belief.
 - Charles Eastman — [The Soul of the Indian](../../books/E/Eastman%2C%20Charles/The%20Soul%20of%20the%20Indian.epub) (1911) — A Dakota physician describes the religion he was raised in.

@@ -52,6 +52,14 @@
 - [A Frog He Would A-Wooing Go](../../books/C/Caldecott%2C%20Randolph/A%20Frog%20He%20Would%20A-Wooing%20Go.epub) (1883) — illustrated by Caldecott
 - [The Great Panjandrum Himself](../../books/C/Caldecott%2C%20Randolph/The%20Great%20Panjandrum%20Himself.epub) (1885) — Samuel Foote's nonsense, illustrated by Caldecott
 
+## Calderón de la Barca, Pedro (1600–1681)
+
+- [The Purgatory of St. Patrick](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/The%20Purgatory%20of%20St.%20Patrick.epub) (1628)
+- [Life Is a Dream](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/Life%20Is%20a%20Dream.epub) (1635) ★
+- [The Wonder-Working Magician](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/The%20Wonder-Working%20Magician.epub) (1637)
+- [The Two Lovers of Heaven: Chrysanthus and Daria](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/The%20Two%20Lovers%20of%20Heaven%20-%20Chrysanthus%20and%20Daria.epub) (1640)
+- [Eight Dramas of Calderón](../../books/C/Calderon%20de%20la%20Barca%2C%20Pedro/Eight%20Dramas%20of%20Calderon.epub) (1650) ★ — FitzGerald's free versions, including The Mayor of Zalamea and Such Stuff as Dreams Are Made Of.
+
 ## Calef, Robert (1648–1719)
 
 - [The Witchcraft Delusion in New England, vol. 1](../../books/C/Calef%2C%20Robert/The%20Witchcraft%20Delusion%20in%20New%20England%20-%20Vol%201.epub) (1700) — ed. Samuel G. Drake; Mather's Wonders with Calef's reply
@@ -63,10 +71,14 @@
 - [Verses and Translations](../../books/C/Calverley%2C%20C.%20S/Verses%20and%20Translations.epub) (1862)
 - [Fly Leaves](../../books/C/Calverley%2C%20C.%20S/Fly%20Leaves.epub) (1872)
 
+## Calvin, John (1509–1564)
+
+- [Institutes of the Christian Religion, vol. 1](../../books/C/Calvin%2C%20John/Institutes%20of%20the%20Christian%20Religion%20-%20Vol%201.epub) (1536)
+- [Institutes of the Christian Religion, vol. 2](../../books/C/Calvin%2C%20John/Institutes%20of%20the%20Christian%20Religion%20-%20Vol%202.epub) (1536)
+
 ## Cambridge, Ada (1844–1926)
 
 - [The Three Miss Kings](../../books/C/Cambridge%2C%20Ada/The%20Three%20Miss%20Kings.epub) (1891)
-- [A Humble Enterprise](../../books/C/Cambridge%2C%20Ada/A%20Humble%20Enterprise.epub) (1896)
 - [Materfamilias](../../books/C/Cambridge%2C%20Ada/Materfamilias.epub) (1898)
 - [Thirty Years in Australia](../../books/C/Cambridge%2C%20Ada/Thirty%20Years%20in%20Australia.epub) (1903)
 - [Sisters](../../books/C/Cambridge%2C%20Ada/Sisters.epub) (1904)
@@ -74,6 +86,12 @@
 ## Cameron, Agnes Deans (1863–1912)
 
 - [The New North](../../books/C/Cameron%2C%20Agnes%20Deans/The%20New%20North.epub) (1909)
+
+## Camões, Luís de (-1580)
+
+- [The Lusiads (Burton), vol. 1](../../books/C/Camoes%2C%20Luis%20de/The%20Lusiads%20%28Burton%29%20-%20Vol%201.epub) (1572) ★
+- [The Lusiads (Burton), vol. 2](../../books/C/Camoes%2C%20Luis%20de/The%20Lusiads%20%28Burton%29%20-%20Vol%202.epub) (1572) ★
+- [The Lusiads (Mickle)](../../books/C/Camoes%2C%20Luis%20de/The%20Lusiads%20%28Mickle%29.epub) (1572) ★ — The free heroic-couplet version of 1776.
 
 ## Campbell, John Gregorson (1836–1891)
 
@@ -102,31 +120,14 @@
 - [Mendel](../../books/C/Cannan%2C%20Gilbert/Mendel.epub) (1916) — roman à clef about the painter Mark Gertler
 - [Mummery](../../books/C/Cannan%2C%20Gilbert/Mummery.epub) (1918)
 
+## Cao Xueqin
+
+- [Hung Lou Meng, or The Dream of the Red Chamber, vol. 1](../../books/C/Cao%20Xueqin/Hung%20Lou%20Meng%2C%20or%20The%20Dream%20of%20the%20Red%20Chamber%20-%20Vol%201.epub) (1791) ★ — Chapters 1-56; all that Joly translated.
+- [Hung Lou Meng, or The Dream of the Red Chamber, vol. 2](../../books/C/Cao%20Xueqin/Hung%20Lou%20Meng%2C%20or%20The%20Dream%20of%20the%20Red%20Chamber%20-%20Vol%202.epub) (1791) ★ — Chapters 1-56; all that Joly translated.
+
 ## Carew, Richard (1555–1620)
 
 - [The Survey of Cornwall](../../books/C/Carew%2C%20Richard/The%20Survey%20of%20Cornwall.epub) (1602) — with the Epistle on the Excellency of the English Tongue
-
-## Carleton, William (1794–1869)
-
-- [Traits and Stories of the Irish Peasantry, vol. 1](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%201.epub) (1830) ★ — Ned M'Keown and the fireside stories
-- [Traits and Stories of the Irish Peasantry, vol. 2](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%202.epub) (1830) ★ — The Station; The Party Fight and Funeral; The Lough Derg Pilgrim
-- [Traits and Stories of the Irish Peasantry, vol. 3](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%203.epub) (1830) ★ — The Hedge School; The Midnight Mass; The Donagh
-- [Traits and Stories of the Irish Peasantry, vol. 4](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%204.epub) (1830) ★ — Phil Purcel, the Pig-Driver; The Geography of an Irish Oath; The Lianhan Shee
-- [Traits and Stories of the Irish Peasantry, vol. 5](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%205.epub) (1830) ★ — Going to Maynooth
-- [Traits and Stories of the Irish Peasantry, vol. 6](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%206.epub) (1830) ★ — The Poor Scholar and other stories
-- [Traits and Stories of the Irish Peasantry, vol. 7](../../books/C/Carleton%2C%20William/Traits%20and%20Stories%20of%20the%20Irish%20Peasantry%20-%20Vol%207.epub) (1830) ★ — Phelim O'Toole's Courtship and other stories
-- [The Dead Boxer](../../books/C/Carleton%2C%20William/The%20Dead%20Boxer.epub) (1833)
-- [Lha Dhu; or, The Dark Day](../../books/C/Carleton%2C%20William/Lha%20Dhu%3B%20or%2C%20The%20Dark%20Day.epub) (1834)
-- [Ellen Duncan; and The Proctor's Daughter](../../books/C/Carleton%2C%20William/Ellen%20Duncan%3B%20and%20The%20Proctor%27s%20Daughter.epub) (1839)
-- [Fardorougha the Miser](../../books/C/Carleton%2C%20William/Fardorougha%20the%20Miser.epub) (1839)
-- [Jane Sinclair; or, The Fawn of Springvale](../../books/C/Carleton%2C%20William/Jane%20Sinclair%3B%20or%2C%20The%20Fawn%20of%20Springvale.epub) (1841)
-- [Valentine M'Clutchy, the Irish Agent](../../books/C/Carleton%2C%20William/Valentine%20M%27Clutchy%2C%20the%20Irish%20Agent.epub) (1845)
-- [The Black Prophet](../../books/C/Carleton%2C%20William/The%20Black%20Prophet.epub) (1847) ★
-- [The Emigrants of Ahadarra](../../books/C/Carleton%2C%20William/The%20Emigrants%20of%20Ahadarra.epub) (1848)
-- [The Tithe-Proctor](../../books/C/Carleton%2C%20William/The%20Tithe-Proctor.epub) (1849)
-- [Willy Reilly](../../books/C/Carleton%2C%20William/Willy%20Reilly.epub) (1855)
-- [The Black Baronet](../../books/C/Carleton%2C%20William/The%20Black%20Baronet.epub) (1858)
-- [The Evil Eye; or, The Black Spectre](../../books/C/Carleton%2C%20William/The%20Evil%20Eye%3B%20or%2C%20The%20Black%20Spectre.epub) (1860)
 
 ## Carlyle, Thomas (1795–1881)
 
@@ -206,13 +207,10 @@
 - [The Game of Logic](../../books/C/Carroll%2C%20Lewis/The%20Game%20of%20Logic.epub) (1886)
 - [Sylvie and Bruno](../../books/C/Carroll%2C%20Lewis/Sylvie%20and%20Bruno.epub) (1889) — illustrated by Harry Furniss
 - [Eight or Nine Wise Words about Letter-Writing](../../books/C/Carroll%2C%20Lewis/Eight%20or%20Nine%20Wise%20Words%20about%20Letter-Writing.epub) (1890)
-- [The Nursery "Alice"](../../books/C/Carroll%2C%20Lewis/The%20Nursery%20Alice.epub) (1890) — with Tenniel's coloured illustrations
 - [Curiosa Mathematica, Part II: Pillow-Problems](../../books/C/Carroll%2C%20Lewis/Curiosa%20Mathematica%2C%20Part%20II%20-%20Pillow-Problems.epub) (1893)
 - [Sylvie and Bruno Concluded](../../books/C/Carroll%2C%20Lewis/Sylvie%20and%20Bruno%20Concluded.epub) (1893) — illustrated by Harry Furniss
 - [Symbolic Logic](../../books/C/Carroll%2C%20Lewis/Symbolic%20Logic.epub) (1896)
-- [Three Sunsets and Other Poems](../../books/C/Carroll%2C%20Lewis/Three%20Sunsets%20and%20Other%20Poems.epub) (1898)
 - [Feeding the Mind](../../books/C/Carroll%2C%20Lewis/Feeding%20the%20Mind.epub) (1907)
-- [Further Nonsense Verse and Prose](../../books/C/Carroll%2C%20Lewis/Further%20Nonsense%20Verse%20and%20Prose.epub) (1926) — posthumous collection edited by Langford Reed
 
 ## Carryl, Charles E. (1841–1920)
 
@@ -228,11 +226,23 @@
 
 - [Lady Huntworth's Experiment](../../books/C/Carton%2C%20R.%20C/Lady%20Huntworth%27s%20Experiment.epub) (1900)
 
+## Casanova, Giacomo (1725–1798)
+
+- [The Memoirs of Jacques Casanova de Seingalt](../../books/C/Casanova%2C%20Giacomo/The%20Memoirs%20of%20Jacques%20Casanova%20de%20Seingalt.epub) (1798) ★ — Complete; written in French.
+
 ## Casement, Roger (1864–1916)
 
 - [The Congo Report](../../books/C/Casement%2C%20Roger/The%20Congo%20Report.epub) (1904) — Correspondence and Report Respecting the Administration of the Congo
 - [The Crime Against Europe](../../books/C/Casement%2C%20Roger/The%20Crime%20Against%20Europe.epub) (1914)
 - [Some Poems of Roger Casement](../../books/C/Casement%2C%20Roger/Some%20Poems%20of%20Roger%20Casement.epub) (1918)
+
+## Cassiodorus (484–580)
+
+- [The Letters of Cassiodorus (Variae)](../../books/C/Cassiodorus/The%20Letters%20of%20Cassiodorus%20%28Variae%29.epub) (538) — Condensed translation.
+
+## Castiglione, Baldassare (1478–1529)
+
+- [The Book of the Courtier](../../books/C/Castiglione%2C%20Baldassare/The%20Book%20of%20the%20Courtier.epub) (1528) ★
 
 ## Cather, Willa (1873–1947)
 
@@ -247,8 +257,11 @@
 - [One of Ours](../../books/C/Cather%2C%20Willa/One%20of%20Ours.epub) (1922) ★
 - [A Lost Lady](../../books/C/Cather%2C%20Willa/A%20Lost%20Lady.epub) (1923) ★
 - [The Professor's House](../../books/C/Cather%2C%20Willa/The%20Professor%27s%20House.epub) (1925) ★
-- [My Mortal Enemy](../../books/C/Cather%2C%20Willa/My%20Mortal%20Enemy.epub) (1926)
 - [Death Comes for the Archbishop](../../books/C/Cather%2C%20Willa/Death%20Comes%20for%20the%20Archbishop.epub) (1927) ★
+
+## Catherine of Siena
+
+- [Letters of Saint Catherine of Siena](../../books/C/Catherine%20of%20Siena/Letters%20of%20Saint%20Catherine%20of%20Siena.epub) (1380) — Selection.
 
 ## Catherwood, Mary Hartwell (1847–1902)
 
@@ -259,6 +272,15 @@
 
 - [Illustrations of the Manners, Customs, and Condition of the North American Indians, vol. 1](../../books/C/Catlin%2C%20George/Illustrations%20of%20the%20Manners%2C%20Customs%2C%20and%20Condition%20of%20the%20North%20American%20Indians%20-%20Vol%201.epub) (1841) — illustrated
 - [Illustrations of the Manners, Customs, and Condition of the North American Indians, vol. 2](../../books/C/Catlin%2C%20George/Illustrations%20of%20the%20Manners%2C%20Customs%2C%20and%20Condition%20of%20the%20North%20American%20Indians%20-%20Vol%202.epub) (1841) — illustrated
+
+## Cato the Elder
+
+- [Roman Farm Management: The Treatises of Cato and Varro](../../books/C/Cato%20the%20Elder/Roman%20Farm%20Management%20-%20The%20Treatises%20of%20Cato%20and%20Varro.epub) (160 BC)
+
+## Catullus (-84--53)
+
+- [The Carmina of Catullus (Burton and Smithers)](../../books/C/Catullus/The%20Carmina%20of%20Catullus%20%28Burton%20and%20Smithers%29.epub) (55 BC) ★ — Burton's verse with Smithers's prose.
+- [The Poems and Fragments of Catullus (Ellis)](../../books/C/Catullus/The%20Poems%20and%20Fragments%20of%20Catullus%20%28Ellis%29.epub) (55 BC) — In the metres of the original.
 
 ## Cavendish, Margaret
 
@@ -271,11 +293,23 @@
 - [Kentucky Poems](../../books/C/Cawein%2C%20Madison/Kentucky%20Poems.epub) (1902) — introduction by Edmund Gosse
 - [Poems](../../books/C/Cawein%2C%20Madison/Poems.epub) (1911) — selected by the author; foreword by W. D. Howells
 
+## Cellini, Benvenuto (1500–1571)
+
+- [The Autobiography of Benvenuto Cellini](../../books/C/Cellini%2C%20Benvenuto/The%20Autobiography%20of%20Benvenuto%20Cellini.epub) (1563) ★
+- [The Treatises on Goldsmithing and Sculpture](../../books/C/Cellini%2C%20Benvenuto/The%20Treatises%20on%20Goldsmithing%20and%20Sculpture.epub) (1568)
+
 ## Centlivre, Susanna (1666–1723)
 
 - [The Perjur'd Husband](../../books/C/Centlivre%2C%20Susanna/The%20Perjur%27d%20Husband.epub) (1700)
 - [The Stolen Heiress](../../books/C/Centlivre%2C%20Susanna/The%20Stolen%20Heiress.epub) (1702)
-- [The Busie Body](../../books/C/Centlivre%2C%20Susanna/The%20Busie%20Body.epub) (1709)
+
+## Cervantes, Miguel de (1547–1616)
+
+- [Numantia](../../books/C/Cervantes%2C%20Miguel%20de/Numantia.epub) (1582)
+- [Don Quixote (Ormsby)](../../books/C/Cervantes%2C%20Miguel%20de/Don%20Quixote%20%28Ormsby%29.epub) (1605) ★ — Illustrated by Gustave Doré; a 46 MB file with images.
+- [Don Quixote (Smollett)](../../books/C/Cervantes%2C%20Miguel%20de/Don%20Quixote%20%28Smollett%29.epub) (1605) ★ — The 1755 translation.
+- [The Exemplary Novels](../../books/C/Cervantes%2C%20Miguel%20de/The%20Exemplary%20Novels.epub) (1613) ★
+- [The Wanderings of Persiles and Sigismunda](../../books/C/Cervantes%2C%20Miguel%20de/The%20Wanderings%20of%20Persiles%20and%20Sigismunda.epub) (1617)
 
 ## Chambers, C. Haddon (1860–1921)
 
@@ -297,13 +331,23 @@
 - [Police!!!](../../books/C/Chambers%2C%20Robert%20W/Police%21%21%21.epub) (1915)
 - [The Slayer of Souls](../../books/C/Chambers%2C%20Robert%20W/The%20Slayer%20of%20Souls.epub) (1920)
 
+## Chamfort, Nicolas (-1794)
+
+- [The Cynic's Breviary: Maxims and Anecdotes](../../books/C/Chamfort%2C%20Nicolas/The%20Cynic%27s%20Breviary%20-%20Maxims%20and%20Anecdotes.epub) (1795) — A selection.
+
+## Chamisso, Adelbert von (1781–1838)
+
+- [Peter Schlemihl](../../books/C/Chamisso%2C%20Adelbert%20von/Peter%20Schlemihl.epub) (1814) ★
+
+## Champlain, Samuel de (1574–1635)
+
+- [Voyages of Samuel de Champlain, vol. 1](../../books/C/Champlain%2C%20Samuel%20de/Voyages%20of%20Samuel%20de%20Champlain%20-%20Vol%201.epub) (1613)
+- [Voyages of Samuel de Champlain, vol. 2](../../books/C/Champlain%2C%20Samuel%20de/Voyages%20of%20Samuel%20de%20Champlain%20-%20Vol%202.epub) (1613)
+- [Voyages of Samuel de Champlain, vol. 3](../../books/C/Champlain%2C%20Samuel%20de/Voyages%20of%20Samuel%20de%20Champlain%20-%20Vol%203.epub) (1613)
+
 ## Channing, William Ellery (1780–1842)
 
 - [Slavery](../../books/C/Channing%2C%20William%20Ellery/Slavery.epub) (1835)
-
-## Chapman, George (-1634)
-
-- [Bussy D'Ambois and The Revenge of Bussy D'Ambois](../../books/C/Chapman%2C%20George/Bussy%20D%27Ambois%20and%20The%20Revenge%20of%20Bussy%20D%27Ambois.epub) (1607) — edited by F. S. Boas
 
 ## Chapman, John Jay (1862–1933)
 
@@ -322,6 +366,15 @@
 
 - [Narrative of the Shipwreck of the Whale-Ship Essex](../../books/C/Chase%2C%20Owen/Narrative%20of%20the%20Shipwreck%20of%20the%20Whale-Ship%20Essex.epub) (1821) — a source for Moby-Dick
 
+## Chateaubriand, François-René de (1768–1848)
+
+- [Memoirs from Beyond the Grave, vol. 1](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%201.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 2](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%202.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 3](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%203.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 4](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%204.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 5](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%205.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 6](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%206.epub) (1849) ★
+
 ## Chatterton, Thomas (1752–1770)
 
 - [The Rowley Poems](../../books/C/Chatterton%2C%20Thomas/The%20Rowley%20Poems.epub) (1777) ★
@@ -335,12 +388,26 @@
 - [Chaucer's Complete Works (Skeat), vol. 4](../../books/C/Chaucer%2C%20Geoffrey/Chaucer%27s%20Complete%20Works%20%28Skeat%29%20-%20Vol%204.epub) (1400) ★ — The Canterbury Tales, complete Middle English text; PG language tag is enm
 - [Chaucer's Complete Works (Skeat), vol. 5](../../books/C/Chaucer%2C%20Geoffrey/Chaucer%27s%20Complete%20Works%20%28Skeat%29%20-%20Vol%205.epub) (1400) — notes to the Canterbury Tales
 - [Chaucer's Complete Works (Skeat), vol. 6](../../books/C/Chaucer%2C%20Geoffrey/Chaucer%27s%20Complete%20Works%20%28Skeat%29%20-%20Vol%206.epub) (1400) — introduction, glossary and indexes
-- [Complete Poetical Works in Modern English](../../books/C/Chaucer%2C%20Geoffrey/Complete%20Poetical%20Works%20in%20Modern%20English.epub) (1400) ★ — The Modern Reader's Chaucer, prose translation by Tatlock and MacKaye (1912); illustrated by Warwick Goble
 - [The Canterbury Tales and Other Poems](../../books/C/Chaucer%2C%20Geoffrey/The%20Canterbury%20Tales%20and%20Other%20Poems.epub) (1400) ★ — Purves edition: lightly modernised spelling with glosses; verse tales complete, but the two prose tales and Troilus are abridged; see Skeat volume 4 for the full text
 
-## Chesnut, Mary Boykin (1823–1886)
+## Chekhov, Anton (1860–1904)
 
-- [A Diary from Dixie](../../books/C/Chesnut%2C%20Mary%20Boykin/A%20Diary%20from%20Dixie.epub) (1905) ★
+- [The Shooting Party](../../books/C/Chekhov%2C%20Anton/The%20Shooting%20Party.epub) (1884)
+- [The Cook's Wedding and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Cook%27s%20Wedding%20and%20Other%20Stories.epub) (1885)
+- [Love and Other Stories](../../books/C/Chekhov%2C%20Anton/Love%20and%20Other%20Stories.epub) (1886)
+- [The Chorus Girl and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Chorus%20Girl%20and%20Other%20Stories.epub) (1886)
+- [The Schoolmaster and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Schoolmaster%20and%20Other%20Stories.epub) (1886)
+- [Swan Song](../../books/C/Chekhov%2C%20Anton/Swan%20Song.epub) (1887)
+- [The Party and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Party%20and%20Other%20Stories.epub) (1888) ★
+- [The Horse-Stealers and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Horse-Stealers%20and%20Other%20Stories.epub) (1890)
+- [The Duel and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Duel%20and%20Other%20Stories.epub) (1891) ★
+- [The Wife and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Wife%20and%20Other%20Stories.epub) (1892) ★
+- [The Schoolmistress and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Schoolmistress%20and%20Other%20Stories.epub) (1897)
+- [The Darling and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Darling%20and%20Other%20Stories.epub) (1899) ★
+- [The Lady with the Dog and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Lady%20with%20the%20Dog%20and%20Other%20Stories.epub) (1899) ★
+- [The Bishop and Other Stories](../../books/C/Chekhov%2C%20Anton/The%20Bishop%20and%20Other%20Stories.epub) (1902) ★
+- [Letters of Anton Chekhov to His Family and Friends](../../books/C/Chekhov%2C%20Anton/Letters%20of%20Anton%20Chekhov%20to%20His%20Family%20and%20Friends.epub) (1904)
+- [Plays, Second Series](../../books/C/Chekhov%2C%20Anton/Plays%2C%20Second%20Series.epub) (1904) ★ — The Three Sisters, The Cherry Orchard and the one-act plays.
 
 ## Chesnutt, Charles W. (1858–1932)
 
@@ -393,7 +460,6 @@
 - [Manalive](../../books/C/Chesterton%2C%20G.%20K/Manalive.epub) (1912)
 - [Magic](../../books/C/Chesterton%2C%20G.%20K/Magic.epub) (1913)
 - [The Victorian Age in Literature](../../books/C/Chesterton%2C%20G.%20K/The%20Victorian%20Age%20in%20Literature.epub) (1913)
-- [London](../../books/C/Chesterton%2C%20G.%20K/London.epub) (1914) — photographs by Alvin Langdon Coburn
 - [The Flying Inn](../../books/C/Chesterton%2C%20G.%20K/The%20Flying%20Inn.epub) (1914)
 - [The Wisdom of Father Brown](../../books/C/Chesterton%2C%20G.%20K/The%20Wisdom%20of%20Father%20Brown.epub) (1914) ★
 - [Poems](../../books/C/Chesterton%2C%20G.%20K/Poems.epub) (1915) — includes Lepanto
@@ -454,10 +520,6 @@
 - [A Night in Acadie](../../books/C/Chopin%2C%20Kate/A%20Night%20in%20Acadie.epub) (1897) ★
 - [The Awakening and Selected Short Stories](../../books/C/Chopin%2C%20Kate/The%20Awakening%20and%20Selected%20Short%20Stories.epub) (1899) ★
 
-## Chrisman, Arthur Bowie (1889–1953)
-
-- [Shen of the Sea](../../books/C/Chrisman%2C%20Arthur%20Bowie/Shen%20of%20the%20Sea.epub) (1925) — Newbery Medal 1926
-
 ## Church, R. W. (1815–1890)
 
 - [Dante: An Essay](../../books/C/Church%2C%20R.%20W/Dante%20-%20An%20Essay.epub) (1850)
@@ -483,7 +545,6 @@
 
 - [An Apology for the Life of Mr. Colley Cibber, vol. 1](../../books/C/Cibber%2C%20Colley/An%20Apology%20for%20the%20Life%20of%20Mr.%20Colley%20Cibber%20-%20Vol%201.epub) (1740)
 - [An Apology for the Life of Mr. Colley Cibber, vol. 2](../../books/C/Cibber%2C%20Colley/An%20Apology%20for%20the%20Life%20of%20Mr.%20Colley%20Cibber%20-%20Vol%202.epub) (1740)
-- [A Letter from Mr. Cibber to Mr. Pope](../../books/C/Cibber%2C%20Colley/A%20Letter%20from%20Mr.%20Cibber%20to%20Mr.%20Pope.epub) (1742)
 
 ## Cibber, Theophilus (1703–1758)
 
@@ -493,9 +554,25 @@
 - [The Lives of the Poets of Great Britain and Ireland, vol. 4](../../books/C/Cibber%2C%20Theophilus/The%20Lives%20of%20the%20Poets%20of%20Great%20Britain%20and%20Ireland%20-%20Vol%204.epub) (1753)
 - [The Lives of the Poets of Great Britain and Ireland, vol. 5](../../books/C/Cibber%2C%20Theophilus/The%20Lives%20of%20the%20Poets%20of%20Great%20Britain%20and%20Ireland%20-%20Vol%205.epub) (1753)
 
+## Cicero (-106--43)
+
+- [Letters of Marcus Tullius Cicero](../../books/C/Cicero/Letters%20of%20Marcus%20Tullius%20Cicero.epub) (50 BC) — A selection.
+- [Letters to Atticus, vol. 1](../../books/C/Cicero/Letters%20to%20Atticus%20-%20Vol%201.epub) (50 BC)
+- [Letters to Atticus, vol. 2](../../books/C/Cicero/Letters%20to%20Atticus%20-%20Vol%202.epub) (50 BC)
+- [Letters to Atticus, vol. 3](../../books/C/Cicero/Letters%20to%20Atticus%20-%20Vol%203.epub) (50 BC)
+- [The Academic Questions, De Finibus, and Tusculan Disputations](../../books/C/Cicero/The%20Academic%20Questions%2C%20De%20Finibus%2C%20and%20Tusculan%20Disputations.epub) (45 BC)
+- [Tusculan Disputations; On the Nature of the Gods; On the Commonwealth](../../books/C/Cicero/Tusculan%20Disputations%3B%20On%20the%20Nature%20of%20the%20Gods%3B%20On%20the%20Commonwealth.epub) (45 BC) ★
+- [De Officiis](../../books/C/Cicero/De%20Officiis.epub) (44 BC) ★ — Parallel Latin and English.
+- [Treatises on Friendship and Old Age](../../books/C/Cicero/Treatises%20on%20Friendship%20and%20Old%20Age.epub) (44 BC) ★
+- [The Philippics and Rhetorical Treatises](../../books/C/Cicero/The%20Philippics%20and%20Rhetorical%20Treatises.epub) (43 BC) — Volume 4 of Yonge's Orations, the only one on PG: the fourteen Philippics, On Invention, The Orator, Topics.
+
+## Cieza de León, Pedro de (1518–1554)
+
+- [The Travels of Pedro de Cieza de León (Chronicle of Peru), vol. 1](../../books/C/Cieza%20de%20Leon%2C%20Pedro%20de/The%20Travels%20of%20Pedro%20de%20Cieza%20de%20Leon%20%28Chronicle%20of%20Peru%29%20-%20Vol%201.epub) (1553)
+- [The Travels of Pedro de Cieza de León (Chronicle of Peru), vol. 2](../../books/C/Cieza%20de%20Leon%2C%20Pedro%20de/The%20Travels%20of%20Pedro%20de%20Cieza%20de%20Leon%20%28Chronicle%20of%20Peru%29%20-%20Vol%202.epub) (1553)
+
 ## Clare, John (1793–1864)
 
-- [Life and Remains of John Clare](../../books/C/Clare%2C%20John/Life%20and%20Remains%20of%20John%20Clare.epub) (1873) — ed. J. L. Cherry; letters, journal and asylum poems
 - [Poems](../../books/C/Clare%2C%20John/Poems.epub) (1901) — selected by Norman Gale
 - [Poems Chiefly from Manuscript](../../books/C/Clare%2C%20John/Poems%20Chiefly%20from%20Manuscript.epub) (1920) ★ — ed. Edmund Blunden and Alan Porter
 
@@ -506,6 +583,11 @@
 ## Clarkson, Thomas (1760–1846)
 
 - [The History of the Abolition of the African Slave-Trade](../../books/C/Clarkson%2C%20Thomas/The%20History%20of%20the%20Abolition%20of%20the%20African%20Slave-Trade.epub) (1808) — 1839 one-volume edition
+
+## Claudel, Paul (1868–1955)
+
+- [Tête-d'Or](../../books/C/Claudel%2C%20Paul/Tete-d%27Or.epub) (1890)
+- [The East I Know](../../books/C/Claudel%2C%20Paul/The%20East%20I%20Know.epub) (1900)
 
 ## Cleland, John (1709–1789)
 
@@ -544,11 +626,6 @@
 - [Advice to Young Men](../../books/C/Cobbett%2C%20William/Advice%20to%20Young%20Men.epub) (1829)
 - [Rural Rides](../../books/C/Cobbett%2C%20William/Rural%20Rides.epub) (1830) ★
 
-## Cochrane, Thomas
-
-- [The Autobiography of a Seaman, vol. 1](../../books/C/Cochrane%2C%20Thomas/The%20Autobiography%20of%20a%20Seaman%20-%20Vol%201.epub) (1860) — Earl of Dundonald; a model for Hornblower and Aubrey
-- [The Autobiography of a Seaman, vol. 2](../../books/C/Cochrane%2C%20Thomas/The%20Autobiography%20of%20a%20Seaman%20-%20Vol%202.epub) (1860) — Earl of Dundonald; a model for Hornblower and Aubrey
-
 ## Coleridge, Samuel Taylor (1772–1834)
 
 - [The Rime of the Ancient Mariner](../../books/C/Coleridge%2C%20Samuel%20Taylor/The%20Rime%20of%20the%20Ancient%20Mariner.epub) (1798) ★
@@ -564,8 +641,6 @@
 - [Anima Poetae](../../books/C/Coleridge%2C%20Samuel%20Taylor/Anima%20Poetae.epub) (1895) — from the unpublished notebooks
 - [Letters, vol. 1](../../books/C/Coleridge%2C%20Samuel%20Taylor/Letters%20-%20Vol%201.epub) (1895) — E. H. Coleridge edition
 - [Letters, vol. 2](../../books/C/Coleridge%2C%20Samuel%20Taylor/Letters%20-%20Vol%202.epub) (1895) — E. H. Coleridge edition
-- [Biographia Epistolaris, vol. 1](../../books/C/Coleridge%2C%20Samuel%20Taylor/Biographia%20Epistolaris%20-%20Vol%201.epub) (1911) — letters with biographical supplement, ed. Turnbull
-- [Biographia Epistolaris, vol. 2](../../books/C/Coleridge%2C%20Samuel%20Taylor/Biographia%20Epistolaris%20-%20Vol%202.epub) (1911) — letters with biographical supplement, ed. Turnbull
 - [Complete Poetical Works, vol. 1](../../books/C/Coleridge%2C%20Samuel%20Taylor/Complete%20Poetical%20Works%20-%20Vol%201.epub) (1912) ★ — E. H. Coleridge edition; poems
 - [Complete Poetical Works, vol. 2](../../books/C/Coleridge%2C%20Samuel%20Taylor/Complete%20Poetical%20Works%20-%20Vol%202.epub) (1912) ★ — E. H. Coleridge edition; dramatic works and appendices
 
@@ -633,9 +708,37 @@
 - [Inkle and Yarico](../../books/C/Colman%2C%20George%2C%20the%20Younger/Inkle%20and%20Yarico.epub) (1787)
 - [John Bull; or, The Englishman's Fireside](../../books/C/Colman%2C%20George%2C%20the%20Younger/John%20Bull%3B%20or%2C%20The%20Englishman%27s%20Fireside.epub) (1803)
 
+## Coloma, Luis (1851–1915)
+
+- [The Story of Don John of Austria](../../books/C/Coloma%2C%20Luis/The%20Story%20of%20Don%20John%20of%20Austria.epub) (1903)
+
+## Colonna, Francesco (-1527)
+
+- [Hypnerotomachia: The Strife of Love in a Dream](../../books/C/Colonna%2C%20Francesco/Hypnerotomachia%20-%20The%20Strife%20of%20Love%20in%20a%20Dream.epub) (1499) — Elizabethan translation of the first book only.
+
+## Columbus, Christopher (1451–1506)
+
+- [Select Letters of Christopher Columbus](../../books/C/Columbus%2C%20Christopher/Select%20Letters%20of%20Christopher%20Columbus.epub) (1493) ★ — The letters on his four voyages, with other original documents.
+
 ## Colvin, Sidney (1845–1927)
 
 - [John Keats: His Life and Poetry](../../books/C/Colvin%2C%20Sidney/John%20Keats%20-%20His%20Life%20and%20Poetry.epub) (1917)
+
+## Comenius, John Amos (1592–1670)
+
+- [The Orbis Pictus](../../books/C/Comenius%2C%20John%20Amos/The%20Orbis%20Pictus.epub) (1658)
+
+## Comte, Auguste (1798–1857)
+
+- [A General View of Positivism](../../books/C/Comte%2C%20Auguste/A%20General%20View%20of%20Positivism.epub) (1848)
+
+## Condorcet, Marquis de (1743–1794)
+
+- [On the Admission of Women to the Rights of Citizenship](../../books/C/Condorcet%2C%20Marquis%20de/On%20the%20Admission%20of%20Women%20to%20the%20Rights%20of%20Citizenship.epub) (1790)
+
+## Confucius (-551--479)
+
+- [The Analects](../../books/C/Confucius/The%20Analects.epub) (450 BC) ★
 
 ## Congreve, William (1670–1729)
 
@@ -723,7 +826,6 @@
 
 - [Precaution](../../books/C/Cooper%2C%20James%20Fenimore/Precaution.epub) (1820)
 - [The Spy](../../books/C/Cooper%2C%20James%20Fenimore/The%20Spy.epub) (1821) ★
-- [Tales for Fifteen](../../books/C/Cooper%2C%20James%20Fenimore/Tales%20for%20Fifteen.epub) (1823)
 - [The Pioneers](../../books/C/Cooper%2C%20James%20Fenimore/The%20Pioneers.epub) (1823) ★ — Leatherstocking Tales 4 in story order
 - [The Pilot](../../books/C/Cooper%2C%20James%20Fenimore/The%20Pilot.epub) (1824)
 - [The Last of the Mohicans](../../books/C/Cooper%2C%20James%20Fenimore/The%20Last%20of%20the%20Mohicans.epub) (1826) ★ — Leatherstocking Tales 2 in story order
@@ -769,6 +871,10 @@
 - [Wise Saws and Modern Instances, vol. 1](../../books/C/Cooper%2C%20Thomas/Wise%20Saws%20and%20Modern%20Instances%20-%20Vol%201.epub) (1845) — Chartist stories
 - [Wise Saws and Modern Instances, vol. 2](../../books/C/Cooper%2C%20Thomas/Wise%20Saws%20and%20Modern%20Instances%20-%20Vol%202.epub) (1845) — Chartist stories
 
+## Coppée, François (1842–1908)
+
+- [Ten Tales](../../books/C/Coppee%2C%20Francois/Ten%20Tales.epub) (1882)
+
 ## Corbet, Richard (1582–1635)
 
 - [Poems](../../books/C/Corbet%2C%20Richard/Poems.epub) (1647)
@@ -793,6 +899,10 @@
 - [The Life Everlasting](../../books/C/Corelli%2C%20Marie/The%20Life%20Everlasting.epub) (1911)
 - [The Secret Power](../../books/C/Corelli%2C%20Marie/The%20Secret%20Power.epub) (1921)
 
+## Corneille, Pierre (1606–1684)
+
+- [Polyeucte](../../books/C/Corneille%2C%20Pierre/Polyeucte.epub) (1643)
+
 ## Cornwall, Barry (1787–1874)
 
 - [Charles Lamb: A Memoir](../../books/C/Cornwall%2C%20Barry/Charles%20Lamb%20-%20A%20Memoir.epub) (1866) — Barry Cornwall was Bryan Waller Procter
@@ -804,6 +914,21 @@
 ## Cottle, Joseph (1770–1853)
 
 - [Reminiscences of Samuel Taylor Coleridge and Robert Southey](../../books/C/Cottle%2C%20Joseph/Reminiscences%20of%20Samuel%20Taylor%20Coleridge%20and%20Robert%20Southey.epub) (1847)
+
+## Couperus, Louis (1863–1923)
+
+- [Eline Vere](../../books/C/Couperus%2C%20Louis/Eline%20Vere.epub) (1889) ★
+- [Footsteps of Fate](../../books/C/Couperus%2C%20Louis/Footsteps%20of%20Fate.epub) (1890)
+- [Ecstasy](../../books/C/Couperus%2C%20Louis/Ecstasy.epub) (1892)
+- [Psyche](../../books/C/Couperus%2C%20Louis/Psyche.epub) (1898)
+- [The Hidden Force](../../books/C/Couperus%2C%20Louis/The%20Hidden%20Force.epub) (1900) ★
+- [The Inevitable](../../books/C/Couperus%2C%20Louis/The%20Inevitable.epub) (1900)
+- [Small Souls](../../books/C/Couperus%2C%20Louis/Small%20Souls.epub) (1901) ★
+- [The Later Life](../../books/C/Couperus%2C%20Louis/The%20Later%20Life.epub) (1902)
+- [The Twilight of the Souls](../../books/C/Couperus%2C%20Louis/The%20Twilight%20of%20the%20Souls.epub) (1902)
+- [Dr. Adriaan](../../books/C/Couperus%2C%20Louis/Dr.%20Adriaan.epub) (1903)
+- [Old People and the Things That Pass](../../books/C/Couperus%2C%20Louis/Old%20People%20and%20the%20Things%20That%20Pass.epub) (1906) ★
+- [The Tour](../../books/C/Couperus%2C%20Louis/The%20Tour.epub) (1911)
 
 ## Cowan, James (1870–1943)
 
@@ -857,13 +982,7 @@
 - [Christian's Mistake](../../books/C/Craik%2C%20Dinah/Christian%27s%20Mistake.epub) (1865)
 - [A Noble Life](../../books/C/Craik%2C%20Dinah/A%20Noble%20Life.epub) (1866)
 - [The Adventures of a Brownie](../../books/C/Craik%2C%20Dinah/The%20Adventures%20of%20a%20Brownie.epub) (1872)
-- [The Little Lame Prince](../../books/C/Craik%2C%20Dinah/The%20Little%20Lame%20Prince.epub) (1875) — illustrated by Hope Dunlap
 - [An Unsentimental Journey through Cornwall](../../books/C/Craik%2C%20Dinah/An%20Unsentimental%20Journey%20through%20Cornwall.epub) (1884)
-
-## Crane, Hart (1899–1932)
-
-- [White Buildings](../../books/C/Crane%2C%20Hart/White%20Buildings.epub) (1926) ★
-- [The Letters of Hart Crane, 1916-1932](../../books/C/Crane%2C%20Hart/The%20Letters%20of%20Hart%20Crane%2C%201916-1932.epub) (1952) — edited by Brom Weber
 
 ## Crane, Stephen (1871–1900)
 
@@ -880,7 +999,6 @@
 - [Wounds in the Rain](../../books/C/Crane%2C%20Stephen/Wounds%20in%20the%20Rain.epub) (1900)
 - [Last Words](../../books/C/Crane%2C%20Stephen/Last%20Words.epub) (1902)
 - [The O'Ruddy](../../books/C/Crane%2C%20Stephen/The%20O%27Ruddy.epub) (1903) — completed by Robert Barr
-- [Men, Women, and Boats](../../books/C/Crane%2C%20Stephen/Men%2C%20Women%2C%20and%20Boats.epub) (1921) — ed. Vincent Starrett
 
 ## Crane, Walter (1845–1915)
 
@@ -926,6 +1044,15 @@
 ## Crèvecoeur, J. Hector St. John de
 
 - [Letters from an American Farmer](../../books/C/Crevecoeur%2C%20J.%20Hector%20St.%20John%20de/Letters%20from%20an%20American%20Farmer.epub) (1782) ★
+
+## Croce, Benedetto (1866–1952)
+
+- [Aesthetic as Science of Expression and General Linguistic](../../books/C/Croce%2C%20Benedetto/Aesthetic%20as%20Science%20of%20Expression%20and%20General%20Linguistic.epub) (1902) ★
+- [Logic as the Science of the Pure Concept](../../books/C/Croce%2C%20Benedetto/Logic%20as%20the%20Science%20of%20the%20Pure%20Concept.epub) (1909)
+- [The Philosophy of the Practical: Economic and Ethic](../../books/C/Croce%2C%20Benedetto/The%20Philosophy%20of%20the%20Practical%20-%20Economic%20and%20Ethic.epub) (1909)
+- [The Philosophy of Giambattista Vico](../../books/C/Croce%2C%20Benedetto/The%20Philosophy%20of%20Giambattista%20Vico.epub) (1911)
+- [Theory and History of Historiography](../../books/C/Croce%2C%20Benedetto/Theory%20and%20History%20of%20Historiography.epub) (1917)
+- [Ariosto, Shakespeare and Corneille](../../books/C/Croce%2C%20Benedetto/Ariosto%2C%20Shakespeare%20and%20Corneille.epub) (1920)
 
 ## Crockett, Davy (1786–1836)
 
@@ -1020,8 +1147,6 @@
 
 ## Curwood, James Oliver (1878–1927)
 
-- [Kazan](../../books/C/Curwood%2C%20James%20Oliver/Kazan.epub) (1914)
-- [The Grizzly King](../../books/C/Curwood%2C%20James%20Oliver/The%20Grizzly%20King.epub) (1916)
 - [Baree, Son of Kazan](../../books/C/Curwood%2C%20James%20Oliver/Baree%2C%20Son%20of%20Kazan.epub) (1917)
 - [The River's End](../../books/C/Curwood%2C%20James%20Oliver/The%20River%27s%20End.epub) (1919)
 

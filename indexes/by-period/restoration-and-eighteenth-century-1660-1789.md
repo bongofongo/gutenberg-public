@@ -1,6 +1,6 @@
 # Restoration & Eighteenth Century (1660–1789)
 
-434 books. ★ marks the core canon (tier 1). Years are first publication.
+463 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Boyle, Robert**
 
@@ -10,10 +10,6 @@
 **Wigglesworth, Michael**
 
 - [The Day of Doom](../../books/W/Wigglesworth%2C%20Michael/The%20Day%20of%20Doom.epub) (1662)
-
-**Butler, Samuel (1612–1680)**
-
-- [Hudibras](../../books/B/Butler%2C%20Samuel%20%281612-1680%29/Hudibras.epub) (1663) ★ — all three parts, 1663-78
 
 **Cavendish, Margaret**
 
@@ -27,6 +23,11 @@
 - [Acetaria: A Discourse of Sallets](../../books/E/Evelyn%2C%20John/Acetaria%20-%20A%20Discourse%20of%20Sallets.epub) (1699)
 - [The Diary of John Evelyn, vol. 1](../../books/E/Evelyn%2C%20John/The%20Diary%20of%20John%20Evelyn%20-%20Vol%201.epub) (1706) ★ — written 1640-1706, first published 1818
 - [The Diary of John Evelyn, vol. 2](../../books/E/Evelyn%2C%20John/The%20Diary%20of%20John%20Evelyn%20-%20Vol%202.epub) (1706) ★ — written 1640-1706, first published 1818
+
+**Molière**
+
+- [Tartuffe](../../books/M/Moliere/Tartuffe.epub) (1664) ★
+- [Amphitryon](../../books/M/Moliere/Amphitryon.epub) (1668)
 
 **Rutherford, Samuel**
 
@@ -57,6 +58,15 @@
 
 - [Micrographia](../../books/H/Hooke%2C%20Robert/Micrographia.epub) (1665) ★ — with Hooke's plates
 
+**La Rochefoucauld, François de**
+
+- [Maxims](../../books/L/La%20Rochefoucauld%2C%20Francois%20de/Maxims.epub) (1665) ★
+
+**Brantôme, Pierre de**
+
+- [Lives of Fair and Gallant Ladies, vol. 1](../../books/B/Brantome%2C%20Pierre%20de/Lives%20of%20Fair%20and%20Gallant%20Ladies%20-%20Vol%201.epub) (1666)
+- [Lives of Fair and Gallant Ladies, vol. 2](../../books/B/Brantome%2C%20Pierre%20de/Lives%20of%20Fair%20and%20Gallant%20Ladies%20-%20Vol%202.epub) (1666)
+
 **Bunyan, John**
 
 - [Grace Abounding to the Chief of Sinners](../../books/B/Bunyan%2C%20John/Grace%20Abounding%20to%20the%20Chief%20of%20Sinners.epub) (1666) ★ — illustrated by Harold Copping
@@ -85,10 +95,6 @@
 
 - [The Isle of Pines](../../books/N/Neville%2C%20Henry/The%20Isle%20of%20Pines.epub) (1668) — with W. C. Ford's bibliographical essay
 
-**Digby, Kenelm**
-
-- [The Closet of Sir Kenelm Digby Opened](../../books/D/Digby%2C%20Kenelm/The%20Closet%20of%20Sir%20Kenelm%20Digby%20Opened.epub) (1669) — recipe book
-
 **Penn, William**
 
 - [No Cross, No Crown](../../books/P/Penn%2C%20William/No%20Cross%2C%20No%20Crown.epub) (1669)
@@ -96,6 +102,19 @@
 **Pepys, Samuel**
 
 - [The Diary of Samuel Pepys](../../books/P/Pepys%2C%20Samuel/The%20Diary%20of%20Samuel%20Pepys.epub) (1669) ★ — complete, ed. Wheatley; written 1660-69
+
+**Pascal, Blaise**
+
+- [Pensées (Paul)](../../books/P/Pascal%2C%20Blaise/Pensees%20%28Paul%29.epub) (1670) ★ — Follows Molinier's text.
+
+**Spinoza, Baruch**
+
+- [Theologico-Political Treatise, vol. 1](../../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%201.epub) (1670) ★
+- [Theologico-Political Treatise, vol. 2](../../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%202.epub) (1670) ★
+- [Theologico-Political Treatise, vol. 3](../../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%203.epub) (1670) ★
+- [Theologico-Political Treatise, vol. 4](../../books/S/Spinoza%2C%20Baruch/Theologico-Political%20Treatise%20-%20Vol%204.epub) (1670) ★
+- [Ethics](../../books/S/Spinoza%2C%20Baruch/Ethics.epub) (1677) ★
+- [On the Improvement of the Understanding](../../books/S/Spinoza%2C%20Baruch/On%20the%20Improvement%20of%20the%20Understanding.epub) (1677)
 
 **Walton, Izaak**
 
@@ -105,10 +124,6 @@
 **Traherne, Thomas**
 
 - [The Poetical Works of Thomas Traherne](../../books/T/Traherne%2C%20Thomas/The%20Poetical%20Works%20of%20Thomas%20Traherne.epub) (1674) — first published 1903
-
-**Wycherley, William**
-
-- [The Plays of William Wycherley](../../books/W/Wycherley%2C%20William/The%20Plays%20of%20William%20Wycherley.epub) (1675) ★ — Mermaid edition; Love in a Wood, The Gentleman Dancing-Master, The Country Wife, The Plain Dealer
 
 **Fanshawe, Ann**
 
@@ -123,6 +138,10 @@
 - [The Works of Aphra Behn, vol. 3](../../books/B/Behn%2C%20Aphra/The%20Works%20of%20Aphra%20Behn%20-%20Vol%203.epub) (1686) ★ — includes The False Count, The Lucky Chance, The Emperor of the Moon
 - [The Works of Aphra Behn, vol. 5](../../books/B/Behn%2C%20Aphra/The%20Works%20of%20Aphra%20Behn%20-%20Vol%205.epub) (1688) ★ — includes Oroonoko and the other short novels
 - [The Works of Aphra Behn, vol. 4](../../books/B/Behn%2C%20Aphra/The%20Works%20of%20Aphra%20Behn%20-%20Vol%204.epub) (1690) ★ — includes Sir Patient Fancy, The Widow Ranter
+
+**Racine, Jean**
+
+- [Phaedra](../../books/R/Racine%2C%20Jean/Phaedra.epub) (1677) ★
 
 **Barclay, Robert**
 
@@ -149,9 +168,13 @@
 - [The Sacred Theory of the Earth, vol. 1](../../books/B/Burnet%2C%20Thomas/The%20Sacred%20Theory%20of%20the%20Earth%20-%20Vol%201.epub) (1684)
 - [The Sacred Theory of the Earth, vol. 2](../../books/B/Burnet%2C%20Thomas/The%20Sacred%20Theory%20of%20the%20Earth%20-%20Vol%202.epub) (1690)
 
-**Killigrew, Anne**
+**Fontenelle, Bernard de**
 
-- [Poems](../../books/K/Killigrew%2C%20Anne/Poems.epub) (1686) — includes Dryden's ode to her memory
+- [Conversations on the Plurality of Worlds](../../books/F/Fontenelle%2C%20Bernard%20de/Conversations%20on%20the%20Plurality%20of%20Worlds.epub) (1686)
+
+**La Bruyère, Jean de**
+
+- [The Characters](../../books/L/La%20Bruyere%2C%20Jean%20de/The%20Characters.epub) (1688)
 
 **Locke, John**
 
@@ -182,10 +205,6 @@
 
 - [The Wonders of the Invisible World](../../books/M/Mather%2C%20Cotton/The%20Wonders%20of%20the%20Invisible%20World.epub) (1693) ★ — with Increase Mather's Cases of Conscience
 
-**Trotter, Catharine**
-
-- [Olinda's Adventures](../../books/T/Trotter%2C%20Catharine/Olinda%27s%20Adventures.epub) (1693)
-
 **Astell, Mary**
 
 - [A Serious Proposal to the Ladies](../../books/A/Astell%2C%20Mary/A%20Serious%20Proposal%20to%20the%20Ladies.epub) (1694) — both parts, 1694-97
@@ -210,7 +229,6 @@
 - [And What if the Pretender Should Come?](../../books/D/Defoe%2C%20Daniel/And%20What%20if%20the%20Pretender%20Should%20Come.epub) (1713)
 - [Reasons Against the Succession of the House of Hanover](../../books/D/Defoe%2C%20Daniel/Reasons%20Against%20the%20Succession%20of%20the%20House%20of%20Hanover.epub) (1713)
 - [An Appeal to Honour and Justice](../../books/D/Defoe%2C%20Daniel/An%20Appeal%20to%20Honour%20and%20Justice.epub) (1715)
-- [A Vindication of the Press](../../books/D/Defoe%2C%20Daniel/A%20Vindication%20of%20the%20Press.epub) (1718)
 - [Memoirs of Major Alexander Ramkins](../../books/D/Defoe%2C%20Daniel/Memoirs%20of%20Major%20Alexander%20Ramkins.epub) (1718) — attribution to Defoe disputed
 - [Dickory Cronke, the Dumb Philosopher](../../books/D/Defoe%2C%20Daniel/Dickory%20Cronke%2C%20the%20Dumb%20Philosopher.epub) (1719)
 - [Robinson Crusoe](../../books/D/Defoe%2C%20Daniel/Robinson%20Crusoe.epub) (1719) ★
@@ -244,6 +262,10 @@
 
 - [A Short View of the Immorality and Profaneness of the English Stage](../../books/C/Collier%2C%20Jeremy/A%20Short%20View%20of%20the%20Immorality%20and%20Profaneness%20of%20the%20English%20Stage.epub) (1698)
 
+**Huygens, Christiaan**
+
+- [The Celestial Worlds Discover'd](../../books/H/Huygens%2C%20Christiaan/The%20Celestial%20Worlds%20Discover%27d.epub) (1698)
+
 **Farquhar, George**
 
 - [The Constant Couple](../../books/F/Farquhar%2C%20George/The%20Constant%20Couple.epub) (1699) — Inchbald's British Theatre text
@@ -261,24 +283,19 @@
 
 - [The Perjur'd Husband](../../books/C/Centlivre%2C%20Susanna/The%20Perjur%27d%20Husband.epub) (1700)
 - [The Stolen Heiress](../../books/C/Centlivre%2C%20Susanna/The%20Stolen%20Heiress.epub) (1702)
-- [The Busie Body](../../books/C/Centlivre%2C%20Susanna/The%20Busie%20Body.epub) (1709)
 
-**Fiennes, Celia**
+**Im Bang**
 
-- [Through England on a Side Saddle in the Time of William and Mary](../../books/F/Fiennes%2C%20Celia/Through%20England%20on%20a%20Side%20Saddle%20in%20the%20Time%20of%20William%20and%20Mary.epub) (1702)
+- [Korean Folk Tales: Imps, Ghosts and Fairies](../../books/I/Im%20Bang/Korean%20Folk%20Tales%20-%20Imps%2C%20Ghosts%20and%20Fairies.epub) (1700)
 
 **Dampier, William**
 
 - [A Voyage to New Holland](../../books/D/Dampier%2C%20William/A%20Voyage%20to%20New%20Holland.epub) (1703)
 - [A Continuation of a Voyage to New Holland](../../books/D/Dampier%2C%20William/A%20Continuation%20of%20a%20Voyage%20to%20New%20Holland.epub) (1709)
 
-**Mandeville, Bernard**
+**Wynne, Ellis**
 
-- [Aesop Dress'd](../../books/M/Mandeville%2C%20Bernard/Aesop%20Dress%27d.epub) (1704)
-- [The Fable of the Bees](../../books/M/Mandeville%2C%20Bernard/The%20Fable%20of%20the%20Bees.epub) (1714) ★
-- [An Enquiry into the Causes of the Frequent Executions at Tyburn](../../books/M/Mandeville%2C%20Bernard/An%20Enquiry%20into%20the%20Causes%20of%20the%20Frequent%20Executions%20at%20Tyburn.epub) (1725)
-- [A Letter to Dion](../../books/M/Mandeville%2C%20Bernard/A%20Letter%20to%20Dion.epub) (1732) — reply to Berkeley's Alciphron
-- [An Enquiry into the Origin of Honour](../../books/M/Mandeville%2C%20Bernard/An%20Enquiry%20into%20the%20Origin%20of%20Honour.epub) (1732)
+- [The Sleeping Bard](../../books/W/Wynne%2C%20Ellis/The%20Sleeping%20Bard.epub) (1703)
 
 **Newton, Isaac**
 
@@ -300,8 +317,6 @@
 - [A Modest Proposal](../../books/S/Swift%2C%20Jonathan/A%20Modest%20Proposal.epub) (1729) ★
 - [Historical and Political Tracts: Irish](../../books/S/Swift%2C%20Jonathan/Historical%20and%20Political%20Tracts%20-%20Irish.epub) (1729) — Prose Works, vol. 7
 - [Polite Conversation](../../books/S/Swift%2C%20Jonathan/Polite%20Conversation.epub) (1738)
-- [The Poems of Jonathan Swift, vol. 1](../../books/S/Swift%2C%20Jonathan/The%20Poems%20of%20Jonathan%20Swift%20-%20Vol%201.epub) (1745) ★
-- [The Poems of Jonathan Swift, vol. 2](../../books/S/Swift%2C%20Jonathan/The%20Poems%20of%20Jonathan%20Swift%20-%20Vol%202.epub) (1745) ★
 - [Historical Writings](../../books/S/Swift%2C%20Jonathan/Historical%20Writings.epub) (1758) — Prose Works, vol. 10; includes The Four Last Years of the Queen
 
 **Watts, Isaac**
@@ -317,11 +332,6 @@
 - [Three Dialogues between Hylas and Philonous](../../books/B/Berkeley%2C%20George/Three%20Dialogues%20between%20Hylas%20and%20Philonous.epub) (1713) ★
 - [Philosophical Works, 1705-21, vol. 1](../../books/B/Berkeley%2C%20George/Philosophical%20Works%2C%201705-21%20-%20Vol%201.epub) (1721) — vol. 1 of 4, the only one on PG; includes the Commonplace Book and De Motu
 - [The Querist](../../books/B/Berkeley%2C%20George/The%20Querist.epub) (1735)
-
-**Rowe, Nicholas**
-
-- [Some Account of the Life of Mr. William Shakespear](../../books/R/Rowe%2C%20Nicholas/Some%20Account%20of%20the%20Life%20of%20Mr.%20William%20Shakespear.epub) (1709) — the first biography of Shakespeare
-- [Jane Shore](../../books/R/Rowe%2C%20Nicholas/Jane%20Shore.epub) (1714)
 
 **Steele, Richard**
 
@@ -357,10 +367,20 @@
 
 - [The History of Thomas Ellwood](../../books/E/Ellwood%2C%20Thomas/The%20History%20of%20Thomas%20Ellwood.epub) (1714) — Milton's pupil and reader
 
-**Gay, John**
+**Mandeville, Bernard**
 
-- [Three Hours after Marriage](../../books/G/Gay%2C%20John/Three%20Hours%20after%20Marriage.epub) (1717) — collaboration with Pope and Arbuthnot
-- [The Beggar's Opera](../../books/G/Gay%2C%20John/The%20Beggar%27s%20Opera.epub) (1728) ★ — with the music to each song
+- [The Fable of the Bees](../../books/M/Mandeville%2C%20Bernard/The%20Fable%20of%20the%20Bees.epub) (1714) ★
+- [An Enquiry into the Origin of Honour](../../books/M/Mandeville%2C%20Bernard/An%20Enquiry%20into%20the%20Origin%20of%20Honour.epub) (1732)
+
+**Rowe, Nicholas**
+
+- [Jane Shore](../../books/R/Rowe%2C%20Nicholas/Jane%20Shore.epub) (1714)
+
+**Lesage, Alain-René**
+
+- [Gil Blas, vol. 1](../../books/L/Lesage%2C%20Alain-Rene/Gil%20Blas%20-%20Vol%201.epub) (1715) ★
+- [Gil Blas, vol. 2](../../books/L/Lesage%2C%20Alain-Rene/Gil%20Blas%20-%20Vol%202.epub) (1715) ★
+- [Gil Blas, vol. 3](../../books/L/Lesage%2C%20Alain-Rene/Gil%20Blas%20-%20Vol%203.epub) (1715) ★
 
 **Haywood, Eliza**
 
@@ -388,9 +408,20 @@
 - [Human Nature, and Other Sermons](../../books/B/Butler%2C%20Joseph/Human%20Nature%2C%20and%20Other%20Sermons.epub) (1726)
 - [The Analogy of Religion](../../books/B/Butler%2C%20Joseph/The%20Analogy%20of%20Religion.epub) (1736)
 
+**Gay, John**
+
+- [The Beggar's Opera](../../books/G/Gay%2C%20John/The%20Beggar%27s%20Opera.epub) (1728) ★ — with the music to each song
+
 **Drury, Robert**
 
 - [The Pleasant and Surprising Adventures of Robert Drury](../../books/D/Drury%2C%20Robert/The%20Pleasant%20and%20Surprising%20Adventures%20of%20Robert%20Drury.epub) (1729) — captivity in Madagascar; sometimes attributed to Defoe
+
+**Feijoo, Benito Jerónimo**
+
+- [Essays, or Discourses, vol. 1](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%201.epub) (1730) — Selected from the Teatro crítico universal.
+- [Essays, or Discourses, vol. 2](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%202.epub) (1730) — Selected from the Teatro crítico universal.
+- [Essays, or Discourses, vol. 3](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%203.epub) (1730) — Selected from the Teatro crítico universal.
+- [Essays, or Discourses, vol. 4](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%204.epub) (1730) — Selected from the Teatro crítico universal.
 
 **Fielding, Henry**
 
@@ -405,21 +436,12 @@
 - [Amelia](../../books/F/Fielding%2C%20Henry/Amelia.epub) (1751) ★ — complete in one ebook
 - [The Journal of a Voyage to Lisbon](../../books/F/Fielding%2C%20Henry/The%20Journal%20of%20a%20Voyage%20to%20Lisbon.epub) (1755)
 
-**Theobald, Lewis**
-
-- [Preface to the Works of Shakespeare](../../books/T/Theobald%2C%20Lewis/Preface%20to%20the%20Works%20of%20Shakespeare.epub) (1733)
-
-**Dodsley, Robert**
-
-- [The Toy-Shop and The King and the Miller of Mansfield](../../books/D/Dodsley%2C%20Robert/The%20Toy-Shop%20and%20The%20King%20and%20the%20Miller%20of%20Mansfield.epub) (1735)
-
 **Hume, David**
 
 - [A Treatise of Human Nature](../../books/H/Hume%2C%20David/A%20Treatise%20of%20Human%20Nature.epub) (1739) ★
 - [Essays](../../books/H/Hume%2C%20David/Essays.epub) (1741) ★ — selection of the Essays Moral and Political
 - [An Enquiry Concerning Human Understanding](../../books/H/Hume%2C%20David/An%20Enquiry%20Concerning%20Human%20Understanding.epub) (1748) ★
 - [An Enquiry Concerning the Principles of Morals](../../books/H/Hume%2C%20David/An%20Enquiry%20Concerning%20the%20Principles%20of%20Morals.epub) (1751) ★
-- [Political Discourses](../../books/H/Hume%2C%20David/Political%20Discourses.epub) (1752)
 - [The History of England, vol. 1](../../books/H/Hume%2C%20David/The%20History%20of%20England%20-%20Vol%201.epub) (1754) — to King John
 - [The History of England, vol. 2](../../books/H/Hume%2C%20David/The%20History%20of%20England%20-%20Vol%202.epub) (1754) — Henry III to Richard III
 - [The History of England, vol. 3](../../books/H/Hume%2C%20David/The%20History%20of%20England%20-%20Vol%203.epub) (1754) — Henry VII to Mary
@@ -432,7 +454,11 @@
 
 - [An Apology for the Life of Mr. Colley Cibber, vol. 1](../../books/C/Cibber%2C%20Colley/An%20Apology%20for%20the%20Life%20of%20Mr.%20Colley%20Cibber%20-%20Vol%201.epub) (1740)
 - [An Apology for the Life of Mr. Colley Cibber, vol. 2](../../books/C/Cibber%2C%20Colley/An%20Apology%20for%20the%20Life%20of%20Mr.%20Colley%20Cibber%20-%20Vol%202.epub) (1740)
-- [A Letter from Mr. Cibber to Mr. Pope](../../books/C/Cibber%2C%20Colley/A%20Letter%20from%20Mr.%20Cibber%20to%20Mr.%20Pope.epub) (1742)
+
+**Pu Songling**
+
+- [Strange Stories from a Chinese Studio](../../books/P/Pu%20Songling/Strange%20Stories%20from%20a%20Chinese%20Studio.epub) (1740) ★
+- [Strange Stories from the Lodge of Leisures](../../books/P/Pu%20Songling/Strange%20Stories%20from%20the%20Lodge%20of%20Leisures.epub) (1740) — A different selection.
 
 **Richardson, Samuel**
 
@@ -447,7 +473,6 @@
 - [Clarissa, vol. 7](../../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Vol%207.epub) (1748) ★
 - [Clarissa, vol. 8](../../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Vol%208.epub) (1748) ★
 - [Clarissa, vol. 9](../../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Vol%209.epub) (1748) ★
-- [Clarissa: Preface, Hints of Prefaces, and Postscript](../../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Preface%2C%20Hints%20of%20Prefaces%2C%20and%20Postscript.epub) (1751)
 
 **Stukeley, William**
 
@@ -496,10 +521,6 @@
 - [Sermons, vol. 3](../../books/W/Wesley%2C%20John/Sermons%20-%20Vol%203.epub) (1746) — Works (1771), vol. 3
 - [Sermons, vol. 4](../../books/W/Wesley%2C%20John/Sermons%20-%20Vol%204.epub) (1746) — Works (1771), vol. 4; completes the standard sermons, with other tracts
 - [Thoughts upon Slavery](../../books/W/Wesley%2C%20John/Thoughts%20upon%20Slavery.epub) (1774)
-
-**Anson, George**
-
-- [A Voyage Round the World](../../books/A/Anson%2C%20George/A%20Voyage%20Round%20the%20World.epub) (1748) — compiled by Richard Walter; introduction by John Masefield
 
 **Cleland, John**
 
@@ -562,9 +583,9 @@
 
 - [The Analysis of Beauty](../../books/H/Hogarth%2C%20William/The%20Analysis%20of%20Beauty.epub) (1753) ★ — with the plates
 
-**Moore, Edward**
+**Winckelmann, Johann Joachim**
 
-- [The Gamester](../../books/M/Moore%2C%20Edward/The%20Gamester.epub) (1753)
+- [Reflections on the Painting and Sculpture of the Greeks](../../books/W/Winckelmann%2C%20Johann%20Joachim/Reflections%20on%20the%20Painting%20and%20Sculpture%20of%20the%20Greeks.epub) (1755)
 
 **Burke, Edmund**
 
@@ -573,6 +594,11 @@
 - [The Works of Edmund Burke, vol. 8](../../books/B/Burke%2C%20Edmund/The%20Works%20of%20Edmund%20Burke%20-%20Vol%2008.epub) (1783) — reports on the affairs of India
 - [The Works of Edmund Burke, vol. 9](../../books/B/Burke%2C%20Edmund/The%20Works%20of%20Edmund%20Burke%20-%20Vol%2009.epub) (1786) — articles of charge against Warren Hastings
 - [The Works of Edmund Burke, vol. 10](../../books/B/Burke%2C%20Edmund/The%20Works%20of%20Edmund%20Burke%20-%20Vol%2010.epub) (1788) — speeches in the impeachment of Warren Hastings
+
+**Swedenborg, Emanuel**
+
+- [Heaven and Its Wonders and Hell](../../books/S/Swedenborg%2C%20Emanuel/Heaven%20and%20Its%20Wonders%20and%20Hell.epub) (1758) ★
+- [Divine Love and Wisdom](../../books/S/Swedenborg%2C%20Emanuel/Divine%20Love%20and%20Wisdom.epub) (1763)
 
 **Smith, Adam**
 
@@ -586,6 +612,11 @@
 - [The Journal to Eliza and Various Letters](../../books/S/Sterne%2C%20Laurence/The%20Journal%20to%20Eliza%20and%20Various%20Letters.epub) (1767) — with letters by Elizabeth Draper
 - [A Sentimental Journey](../../books/S/Sterne%2C%20Laurence/A%20Sentimental%20Journey.epub) (1768) ★
 
+**Voltaire**
+
+- [The History of Peter the Great](../../books/V/Voltaire/The%20History%20of%20Peter%20the%20Great.epub) (1759)
+- [Toleration and Other Essays](../../books/V/Voltaire/Toleration%20and%20Other%20Essays.epub) (1763)
+
 **Lyttelton, George**
 
 - [Dialogues of the Dead](../../books/L/Lyttelton%2C%20George/Dialogues%20of%20the%20Dead.epub) (1760)
@@ -593,7 +624,6 @@
 **Macpherson, James**
 
 - [Fragments of Ancient Poetry](../../books/M/Macpherson%2C%20James/Fragments%20of%20Ancient%20Poetry.epub) (1760)
-- [The Poems of Ossian](../../books/M/Macpherson%2C%20James/The%20Poems%20of%20Ossian.epub) (1773) ★
 
 **Hawkesworth, John**
 
@@ -602,6 +632,10 @@
 **Montagu, Elizabeth**
 
 - [Elizabeth Montagu, the Queen of the Blue-Stockings: Her Correspondence](../../books/M/Montagu%2C%20Elizabeth/Elizabeth%20Montagu%2C%20the%20Queen%20of%20the%20Blue-Stockings%20-%20Her%20Correspondence.epub) (1761) — both volumes, 1720-61; ed. Climenson
+
+**Rousseau, Jean-Jacques**
+
+- [Julie; or, The New Heloise (Eloisa)](../../books/R/Rousseau%2C%20Jean-Jacques/Julie%3B%20or%2C%20The%20New%20Heloise%20%28Eloisa%29.epub) (1761) — The eighteenth-century translation.
 
 **Sheridan, Frances**
 
@@ -660,6 +694,17 @@
 - [Dalziels' Illustrated Goldsmith](../../books/G/Goldsmith%2C%20Oliver/Dalziels%27%20Illustrated%20Goldsmith.epub) (1768) — taken for The Good-Natur'd Man, not separately on PG; also Vicar, poems and She Stoops
 - [Complete Poetical Works](../../books/G/Goldsmith%2C%20Oliver/Complete%20Poetical%20Works.epub) (1770) ★ — Oxford edition, ed. Austin Dobson; includes The Deserted Village
 - [She Stoops to Conquer](../../books/G/Goldsmith%2C%20Oliver/She%20Stoops%20to%20Conquer.epub) (1773) ★
+
+**Holbach, Baron d'**
+
+- [Christianity Unveiled](../../books/H/Holbach%2C%20Baron%20d%27/Christianity%20Unveiled.epub) (1766)
+
+**Lessing, Gotthold Ephraim**
+
+- [Laocoon](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Laocoon.epub) (1766) ★
+- [Minna von Barnhelm](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Minna%20von%20Barnhelm.epub) (1767)
+- [Dramatic Works](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Dramatic%20Works.epub) (1772) — Miss Sara Sampson, Philotas, Emilia Galotti, Nathan the Wise. The tragedies; includes a second translation of Nathan the Wise.
+- [Nathan the Wise (Taylor)](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Nathan%20the%20Wise%20%28Taylor%29.epub) (1779) ★
 
 **Rogers, Robert**
 
@@ -740,6 +785,12 @@
 
 - [Letters to His Son](../../books/C/Chesterfield%2C%20Philip%20Stanhope%2C%20Earl%20of/Letters%20to%20His%20Son.epub) (1774) ★ — complete
 
+**Goethe, Johann Wolfgang von**
+
+- [The Sorrows of Young Werther](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/The%20Sorrows%20of%20Young%20Werther.epub) (1774) ★
+- [Iphigenia in Tauris](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Iphigenia%20in%20Tauris.epub) (1787)
+- [Egmont](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Egmont.epub) (1788)
+
 **Gregory, John**
 
 - [A Father's Legacy to His Daughters](../../books/G/Gregory%2C%20John/A%20Father%27s%20Legacy%20to%20His%20Daughters.epub) (1774) — answered by Wollstonecraft
@@ -763,6 +814,10 @@
 
 - [Novanglus and Massachusettensis](../../books/A/Adams%2C%20John/Novanglus%20and%20Massachusettensis.epub) (1775) — with Daniel Leonard's opposing essays
 
+**Ewald, Johannes**
+
+- [The Death of Balder](../../books/E/Ewald%2C%20Johannes/The%20Death%20of%20Balder.epub) (1775)
+
 **Howie, John**
 
 - [Scots Worthies](../../books/H/Howie%2C%20John/Scots%20Worthies.epub) (1775) — Biographia Scoticana
@@ -782,10 +837,6 @@
 **Brackenridge, Hugh Henry**
 
 - [The Battle of Bunkers-Hill](../../books/B/Brackenridge%2C%20Hugh%20Henry/The%20Battle%20of%20Bunkers-Hill.epub) (1776)
-
-**Gibbon, Edward**
-
-- [The History of the Decline and Fall of the Roman Empire](../../books/G/Gibbon%2C%20Edward/The%20History%20of%20the%20Decline%20and%20Fall%20of%20the%20Roman%20Empire.epub) (1776) ★ — all six volumes in one ebook, with Milman's notes
 
 **Jefferson, Thomas**
 
@@ -829,6 +880,12 @@
 
 - [A Tour in Ireland](../../books/Y/Young%2C%20Arthur/A%20Tour%20in%20Ireland.epub) (1780)
 
+**Kant, Immanuel**
+
+- [The Critique of Pure Reason](../../books/K/Kant%2C%20Immanuel/The%20Critique%20of%20Pure%20Reason.epub) (1781) ★
+- [Fundamental Principles of the Metaphysic of Morals](../../books/K/Kant%2C%20Immanuel/Fundamental%20Principles%20of%20the%20Metaphysic%20of%20Morals.epub) (1785) ★
+- [The Critique of Practical Reason](../../books/K/Kant%2C%20Immanuel/The%20Critique%20of%20Practical%20Reason.epub) (1788) ★
+
 **Macklin, Charles**
 
 - [The Man of the World](../../books/M/Macklin%2C%20Charles/The%20Man%20of%20the%20World.epub) (1781)
@@ -841,6 +898,15 @@
 **Crèvecoeur, J. Hector St. John de**
 
 - [Letters from an American Farmer](../../books/C/Crevecoeur%2C%20J.%20Hector%20St.%20John%20de/Letters%20from%20an%20American%20Farmer.epub) (1782) ★
+
+**Iriarte, Tomás de**
+
+- [Literary Fables](../../books/I/Iriarte%2C%20Tomas%20de/Literary%20Fables.epub) (1782)
+
+**Laclos, Choderlos de**
+
+- [Les Liaisons dangereuses, vol. 1](../../books/L/Laclos%2C%20Choderlos%20de/Les%20Liaisons%20dangereuses%20-%20Vol%201.epub) (1782) ★
+- [Les Liaisons dangereuses, vol. 2](../../books/L/Laclos%2C%20Choderlos%20de/Les%20Liaisons%20dangereuses%20-%20Vol%202.epub) (1782) ★
 
 **Sancho, Ignatius**
 
@@ -874,6 +940,10 @@
 **Kilner, Dorothy**
 
 - [The Life and Perambulations of a Mouse](../../books/K/Kilner%2C%20Dorothy/The%20Life%20and%20Perambulations%20of%20a%20Mouse.epub) (1783)
+
+**Beaumarchais, Pierre**
+
+- [The Marriage of Figaro (The Follies of a Day)](../../books/B/Beaumarchais%2C%20Pierre/The%20Marriage%20of%20Figaro%20%28The%20Follies%20of%20a%20Day%29.epub) (1784) — Holcroft's 1785 stage adaptation, not a full translation.
 
 **Tickell, Richard**
 
@@ -916,6 +986,11 @@
 
 - [Inkle and Yarico](../../books/C/Colman%2C%20George%2C%20the%20Younger/Inkle%20and%20Yarico.epub) (1787)
 
+**Schiller, Friedrich**
+
+- [Don Carlos](../../books/S/Schiller%2C%20Friedrich/Don%20Carlos.epub) (1787) ★
+- [History of the Revolt of the Netherlands](../../books/S/Schiller%2C%20Friedrich/History%20of%20the%20Revolt%20of%20the%20Netherlands.epub) (1788)
+
 **Tyler, Royall**
 
 - [The Contrast](../../books/T/Tyler%2C%20Royall/The%20Contrast.epub) (1787)
@@ -953,6 +1028,14 @@
 **Equiano, Olaudah**
 
 - [The Interesting Narrative of the Life of Olaudah Equiano](../../books/E/Equiano%2C%20Olaudah/The%20Interesting%20Narrative%20of%20the%20Life%20of%20Olaudah%20Equiano.epub) (1789) ★
+
+**Kotzebue, August von**
+
+- [The Stranger](../../books/K/Kotzebue%2C%20August%20von/The%20Stranger.epub) (1789)
+
+**Lavoisier, Antoine**
+
+- [Elements of Chemistry](../../books/L/Lavoisier%2C%20Antoine/Elements%20of%20Chemistry.epub) (1789)
 
 **Phillip, Arthur**
 

@@ -2,6 +2,12 @@
 
 ★ marks the core canon (tier 1). Years are first publication.
 
+## D'Annunzio, Gabriele (1863–1938)
+
+- [The Intruder](../../books/D/D%27Annunzio%2C%20Gabriele/The%20Intruder.epub) (1892)
+- [The Triumph of Death](../../books/D/D%27Annunzio%2C%20Gabriele/The%20Triumph%20of%20Death.epub) (1894)
+- [The Flame](../../books/D/D%27Annunzio%2C%20Gabriele/The%20Flame.epub) (1900)
+
 ## D'Israeli, Isaac
 
 - [Curiosities of Literature, vol. 1](../../books/D/D%27Israeli%2C%20Isaac/Curiosities%20of%20Literature%20-%20Vol%201.epub) (1791)
@@ -28,6 +34,15 @@
 - [Two Years Before the Mast](../../books/D/Dana%2C%20Richard%20Henry%2C%20Jr/Two%20Years%20Before%20the%20Mast.epub) (1840) ★
 - [The Seaman's Friend](../../books/D/Dana%2C%20Richard%20Henry%2C%20Jr/The%20Seaman%27s%20Friend.epub) (1841)
 - [To Cuba and Back](../../books/D/Dana%2C%20Richard%20Henry%2C%20Jr/To%20Cuba%20and%20Back.epub) (1859)
+
+## Dante Alighieri (1265–1321)
+
+- [The New Life (La Vita Nuova)](../../books/D/Dante%20Alighieri/The%20New%20Life%20%28La%20Vita%20Nuova%29.epub) (1294) ★
+- [The Divine Comedy (Cary)](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Cary%29.epub) (1320) ★ — Blank-verse translation, 1814.
+- [The Divine Comedy (Longfellow)](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Longfellow%29.epub) (1320) ★ — Blank-verse translation.
+- [The Divine Comedy (Norton), vol. 1](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Norton%29%20-%20Vol%201.epub) (1320) ★ — Prose translation. Hell.
+- [The Divine Comedy (Norton), vol. 2](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Norton%29%20-%20Vol%202.epub) (1320) ★ — Prose translation. Purgatory.
+- [The Divine Comedy (Norton), vol. 3](../../books/D/Dante%20Alighieri/The%20Divine%20Comedy%20%28Norton%29%20-%20Vol%203.epub) (1320) ★ — Prose translation. Paradise.
 
 ## Darrow, Clarence (1857–1938)
 
@@ -65,6 +80,14 @@
 - [Zoonomia, vol. 1](../../books/D/Darwin%2C%20Erasmus/Zoonomia%20-%20Vol%201.epub) (1794)
 - [Zoonomia, vol. 2](../../books/D/Darwin%2C%20Erasmus/Zoonomia%20-%20Vol%202.epub) (1796)
 - [The Temple of Nature](../../books/D/Darwin%2C%20Erasmus/The%20Temple%20of%20Nature.epub) (1803)
+
+## Daudet, Alphonse (1840–1897)
+
+- [Artists' Wives](../../books/D/Daudet%2C%20Alphonse/Artists%27%20Wives.epub) (1874)
+- [Robert Helmont: Diary of a Recluse, 1870-1871](../../books/D/Daudet%2C%20Alphonse/Robert%20Helmont%20-%20Diary%20of%20a%20Recluse%2C%201870-1871.epub) (1874)
+- [Numa Roumestan](../../books/D/Daudet%2C%20Alphonse/Numa%20Roumestan.epub) (1881)
+- [Tartarin on the Alps](../../books/D/Daudet%2C%20Alphonse/Tartarin%20on%20the%20Alps.epub) (1885)
+- [The Immortal](../../books/D/Daudet%2C%20Alphonse/The%20Immortal.epub) (1888)
 
 ## Davidson, John (1857–1909)
 
@@ -122,6 +145,10 @@
 ## Day, Thomas (1748–1789)
 
 - [The History of Sandford and Merton](../../books/D/Day%2C%20Thomas/The%20History%20of%20Sandford%20and%20Merton.epub) (1783)
+
+## De Amicis, Edmondo (1846–1908)
+
+- [Cuore (Heart): An Italian Schoolboy's Journal](../../books/D/De%20Amicis%2C%20Edmondo/Cuore%20%28Heart%29%20-%20An%20Italian%20Schoolboy%27s%20Journal.epub) (1886) ★
 
 ## de Cleyre, Voltairine (1866–1912)
 
@@ -188,7 +215,6 @@
 
 ## Debs, Eugene V. (1855–1926)
 
-- [Debs: His Life, Writings and Speeches](../../books/D/Debs%2C%20Eugene%20V/Debs%20-%20His%20Life%2C%20Writings%20and%20Speeches.epub) (1908)
 - [Labor and Freedom](../../books/D/Debs%2C%20Eugene%20V/Labor%20and%20Freedom.epub) (1916)
 
 ## Dee, John (1527–1608)
@@ -210,7 +236,6 @@
 - [And What if the Pretender Should Come?](../../books/D/Defoe%2C%20Daniel/And%20What%20if%20the%20Pretender%20Should%20Come.epub) (1713)
 - [Reasons Against the Succession of the House of Hanover](../../books/D/Defoe%2C%20Daniel/Reasons%20Against%20the%20Succession%20of%20the%20House%20of%20Hanover.epub) (1713)
 - [An Appeal to Honour and Justice](../../books/D/Defoe%2C%20Daniel/An%20Appeal%20to%20Honour%20and%20Justice.epub) (1715)
-- [A Vindication of the Press](../../books/D/Defoe%2C%20Daniel/A%20Vindication%20of%20the%20Press.epub) (1718)
 - [Memoirs of Major Alexander Ramkins](../../books/D/Defoe%2C%20Daniel/Memoirs%20of%20Major%20Alexander%20Ramkins.epub) (1718) — attribution to Defoe disputed
 - [Dickory Cronke, the Dumb Philosopher](../../books/D/Defoe%2C%20Daniel/Dickory%20Cronke%2C%20the%20Dumb%20Philosopher.epub) (1719)
 - [Robinson Crusoe](../../books/D/Defoe%2C%20Daniel/Robinson%20Crusoe.epub) (1719) ★
@@ -238,7 +263,6 @@
 ## Dekker, Thomas (-1632)
 
 - [Plays](../../books/D/Dekker%2C%20Thomas/Plays.epub) (1599) ★ — Mermaid edition: The Shoemaker's Holiday, The Honest Whore parts 1 and 2, Old Fortunatus, The Witch of Edmonton (with Ford and Rowley)
-- [Satiromastix](../../books/D/Dekker%2C%20Thomas/Satiromastix.epub) (1601) — reply to Jonson's Poetaster
 
 ## Delafield, E. M. (1890–1943)
 
@@ -265,16 +289,32 @@
 - [The Condition, Elevation, Emigration, and Destiny of the Colored People](../../books/D/Delany%2C%20Martin%20R/The%20Condition%2C%20Elevation%2C%20Emigration%2C%20and%20Destiny%20of%20the%20Colored%20People.epub) (1852)
 - [Official Report of the Niger Valley Exploring Party](../../books/D/Delany%2C%20Martin%20R/Official%20Report%20of%20the%20Niger%20Valley%20Exploring%20Party.epub) (1861)
 
+## Deledda, Grazia (1871–1936)
+
+- [Ashes (Cenere)](../../books/D/Deledda%2C%20Grazia/Ashes%20%28Cenere%29.epub) (1904)
+- [Nostalgia](../../books/D/Deledda%2C%20Grazia/Nostalgia.epub) (1905)
+
 ## Dell, Ethel M. (1881–1939)
 
 - [The Way of an Eagle](../../books/D/Dell%2C%20Ethel%20M/The%20Way%20of%20an%20Eagle.epub) (1912)
+
+## Demosthenes (-384--322)
+
+- [The Olynthiacs and the Philippics (Kennedy)](../../books/D/Demosthenes/The%20Olynthiacs%20and%20the%20Philippics%20%28Kennedy%29.epub) (345 BC) — Literal translation.
+- [The Public Orations, vol. 1](../../books/D/Demosthenes/The%20Public%20Orations%20-%20Vol%201.epub) (340 BC)
+- [The Public Orations, vol. 2](../../books/D/Demosthenes/The%20Public%20Orations%20-%20Vol%202.epub) (340 BC)
 
 ## Dennis, C. J. (1876–1938)
 
 - [The Songs of a Sentimental Bloke](../../books/D/Dennis%2C%20C.%20J/The%20Songs%20of%20a%20Sentimental%20Bloke.epub) (1915) ★
 - [The Glugs of Gosh](../../books/D/Dennis%2C%20C.%20J/The%20Glugs%20of%20Gosh.epub) (1917)
-- [Digger Smith](../../books/D/Dennis%2C%20C.%20J/Digger%20Smith.epub) (1918)
 - [A Book for Kids](../../books/D/Dennis%2C%20C.%20J/A%20Book%20for%20Kids.epub) (1921)
+
+## Descartes, René (1596–1650)
+
+- [Discourse on Method](../../books/D/Descartes%2C%20Rene/Discourse%20on%20Method.epub) (1637) ★
+- [Meditations on First Philosophy](../../books/D/Descartes%2C%20Rene/Meditations%20on%20First%20Philosophy.epub) (1641) ★ — The 1680 English translation, with Hobbes's objections. Written in Latin.
+- [Selections from the Principles of Philosophy](../../books/D/Descartes%2C%20Rene/Selections%20from%20the%20Principles%20of%20Philosophy.epub) (1644) — Selections. Written in Latin.
 
 ## Dewey, John (1859–1952)
 
@@ -290,7 +330,6 @@
 - [German Philosophy and Politics](../../books/D/Dewey%2C%20John/German%20Philosophy%20and%20Politics.epub) (1915)
 - [Democracy and Education](../../books/D/Dewey%2C%20John/Democracy%20and%20Education.epub) (1916) ★
 - [Essays in Experimental Logic](../../books/D/Dewey%2C%20John/Essays%20in%20Experimental%20Logic.epub) (1916)
-- [Letters from China and Japan](../../books/D/Dewey%2C%20John/Letters%20from%20China%20and%20Japan.epub) (1920) — with Alice Chipman Dewey
 - [Reconstruction in Philosophy](../../books/D/Dewey%2C%20John/Reconstruction%20in%20Philosophy.epub) (1920) ★
 - [Human Nature and Conduct](../../books/D/Dewey%2C%20John/Human%20Nature%20and%20Conduct.epub) (1922) ★
 - [The Public and Its Problems](../../books/D/Dewey%2C%20John/The%20Public%20and%20Its%20Problems.epub) (1927) ★
@@ -382,10 +421,6 @@
 
 - [Letters from a Farmer in Pennsylvania](../../books/D/Dickinson%2C%20John/Letters%20from%20a%20Farmer%20in%20Pennsylvania.epub) (1768)
 
-## Digby, Kenelm (1603–1665)
-
-- [The Closet of Sir Kenelm Digby Opened](../../books/D/Digby%2C%20Kenelm/The%20Closet%20of%20Sir%20Kenelm%20Digby%20Opened.epub) (1669) — recipe book
-
 ## Disraeli, Benjamin (1804–1881)
 
 - [Vivian Grey](../../books/D/Disraeli%2C%20Benjamin/Vivian%20Grey.epub) (1826)
@@ -424,14 +459,6 @@
 - [Fanny Burney](../../books/D/Dobson%2C%20Austin/Fanny%20Burney.epub) (1903)
 - [De Libris: Prose and Verse](../../books/D/Dobson%2C%20Austin/De%20Libris%20-%20Prose%20and%20Verse.epub) (1908)
 
-## Dodge, Mary Mapes (1830–1905)
-
-- [Hans Brinker, or The Silver Skates](../../books/D/Dodge%2C%20Mary%20Mapes/Hans%20Brinker%2C%20or%20The%20Silver%20Skates.epub) (1865) ★ — illustrated edition
-
-## Dodsley, Robert (1703–1764)
-
-- [The Toy-Shop and The King and the Miller of Mansfield](../../books/D/Dodsley%2C%20Robert/The%20Toy-Shop%20and%20The%20King%20and%20the%20Miller%20of%20Mansfield.epub) (1735)
-
 ## Doheny, Michael (1805–1862)
 
 - [The Felon's Track](../../books/D/Doheny%2C%20Michael/The%20Felon%27s%20Track.epub) (1849)
@@ -439,9 +466,6 @@
 ## Donne, John (1572–1631)
 
 - [Devotions upon Emergent Occasions](../../books/D/Donne%2C%20John/Devotions%20upon%20Emergent%20Occasions.epub) (1624) ★ — with Death's Duel and Walton's Life of Donne
-- [Paradoxes and Problems](../../books/D/Donne%2C%20John/Paradoxes%20and%20Problems.epub) (1633) — edited by Geoffrey Keynes
-- [Poems, vol. 1](../../books/D/Donne%2C%20John/Poems%20-%20Vol%201.epub) (1633) ★ — edited by H. J. C. Grierson, original spelling; the text
-- [Poems, vol. 2](../../books/D/Donne%2C%20John/Poems%20-%20Vol%202.epub) (1633) — edited by H. J. C. Grierson; introduction and commentary
 - [Letters to Several Persons of Honour](../../books/D/Donne%2C%20John/Letters%20to%20Several%20Persons%20of%20Honour.epub) (1651)
 
 ## Donnelly, Ignatius (1831–1901)
@@ -450,13 +474,21 @@
 - [Ragnarok: The Age of Fire and Gravel](../../books/D/Donnelly%2C%20Ignatius/Ragnarok%20-%20The%20Age%20of%20Fire%20and%20Gravel.epub) (1883)
 - [Caesar's Column](../../books/D/Donnelly%2C%20Ignatius/Caesar%27s%20Column.epub) (1890)
 
+## Dostoevsky, Fyodor
+
+- [Poor Folk](../../books/D/Dostoevsky%2C%20Fyodor/Poor%20Folk.epub) (1846)
+- [White Nights and Other Stories](../../books/D/Dostoevsky%2C%20Fyodor/White%20Nights%20and%20Other%20Stories.epub) (1848) ★ — Also contains Notes from Underground.
+- [Uncle's Dream; and The Permanent Husband](../../books/D/Dostoevsky%2C%20Fyodor/Uncle%27s%20Dream%3B%20and%20The%20Permanent%20Husband.epub) (1859) — The Permanent Husband is The Eternal Husband.
+- [Notes from Underground](../../books/D/Dostoevsky%2C%20Fyodor/Notes%20from%20Underground.epub) (1864) ★
+- [Crime and Punishment](../../books/D/Dostoevsky%2C%20Fyodor/Crime%20and%20Punishment.epub) (1866) ★
+- [The Gambler](../../books/D/Dostoevsky%2C%20Fyodor/The%20Gambler.epub) (1867)
+- [Stavrogin's Confession and The Plan of The Life of a Great Sinner](../../books/D/Dostoevsky%2C%20Fyodor/Stavrogin%27s%20Confession%20and%20The%20Plan%20of%20The%20Life%20of%20a%20Great%20Sinner.epub) (1872) — The suppressed chapters of The Possessed.
+- [The Possessed](../../books/D/Dostoevsky%2C%20Fyodor/The%20Possessed.epub) (1872) ★ — Also known as Demons or The Devils.
+- [The Brothers Karamazov](../../books/D/Dostoevsky%2C%20Fyodor/The%20Brothers%20Karamazov.epub) (1880) ★
+
 ## Dougall, Lily (1858–1923)
 
 - [What Necessity Knows](../../books/D/Dougall%2C%20Lily/What%20Necessity%20Knows.epub) (1893)
-
-## Douglas, Alfred (1870–1945)
-
-- [The Placid Pug and Other Rhymes](../../books/D/Douglas%2C%20Alfred/The%20Placid%20Pug%20and%20Other%20Rhymes.epub) (1906)
 
 ## Douglas, Norman (1868–1952)
 
@@ -546,7 +578,6 @@
 - [The British Campaign in France and Flanders, vol. 6](../../books/D/Doyle%2C%20Arthur%20Conan/The%20British%20Campaign%20in%20France%20and%20Flanders%20-%20Vol%206.epub) (1920) — July to November 1918
 - [The Wanderings of a Spiritualist](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Wanderings%20of%20a%20Spiritualist.epub) (1921)
 - [Tales of Terror and Mystery](../../books/D/Doyle%2C%20Arthur%20Conan/Tales%20of%20Terror%20and%20Mystery.epub) (1922) — includes The Horror of the Heights
-- [The Case for Spirit Photography](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Case%20for%20Spirit%20Photography.epub) (1922)
 - [The Coming of the Fairies](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Coming%20of%20the%20Fairies.epub) (1922)
 - [Memories and Adventures](../../books/D/Doyle%2C%20Arthur%20Conan/Memories%20and%20Adventures.epub) (1924)
 - [The Dealings of Captain Sharkey and Other Tales of Pirates](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Dealings%20of%20Captain%20Sharkey%20and%20Other%20Tales%20of%20Pirates.epub) (1925)
@@ -575,7 +606,6 @@
 - [Twelve Men](../../books/D/Dreiser%2C%20Theodore/Twelve%20Men.epub) (1919)
 - [Hey Rub-a-Dub-Dub](../../books/D/Dreiser%2C%20Theodore/Hey%20Rub-a-Dub-Dub.epub) (1920)
 - [A Book About Myself](../../books/D/Dreiser%2C%20Theodore/A%20Book%20About%20Myself.epub) (1922) — later titled Newspaper Days
-- [The Color of a Great City](../../books/D/Dreiser%2C%20Theodore/The%20Color%20of%20a%20Great%20City.epub) (1923)
 - [An American Tragedy, vol. 1](../../books/D/Dreiser%2C%20Theodore/An%20American%20Tragedy%20-%20Vol%201.epub) (1925) ★
 - [An American Tragedy, vol. 2](../../books/D/Dreiser%2C%20Theodore/An%20American%20Tragedy%20-%20Vol%202.epub) (1925) ★
 - [Chains](../../books/D/Dreiser%2C%20Theodore/Chains.epub) (1927)
@@ -600,7 +630,6 @@
 ## Drummond, William Henry (1854–1907)
 
 - [The Habitant, and Other French-Canadian Poems](../../books/D/Drummond%2C%20William%20Henry/The%20Habitant%2C%20and%20Other%20French-Canadian%20Poems.epub) (1897) ★
-- [The Voyageur, and Other Poems](../../books/D/Drummond%2C%20William%20Henry/The%20Voyageur%2C%20and%20Other%20Poems.epub) (1905)
 
 ## Drury, Robert (1687–1743)
 
@@ -635,6 +664,12 @@
 - [The Martian](../../books/D/du%20Maurier%2C%20George/The%20Martian.epub) (1897) — Illustrated by the author
 - [Social Pictorial Satire](../../books/D/du%20Maurier%2C%20George/Social%20Pictorial%20Satire.epub) (1898)
 
+## Dubnow, Simon (1860–1941)
+
+- [History of the Jews in Russia and Poland, vol. 1](../../books/D/Dubnow%2C%20Simon/History%20of%20the%20Jews%20in%20Russia%20and%20Poland%20-%20Vol%201.epub) (1916)
+- [History of the Jews in Russia and Poland, vol. 2](../../books/D/Dubnow%2C%20Simon/History%20of%20the%20Jews%20in%20Russia%20and%20Poland%20-%20Vol%202.epub) (1916)
+- [History of the Jews in Russia and Poland, vol. 3](../../books/D/Dubnow%2C%20Simon/History%20of%20the%20Jews%20in%20Russia%20and%20Poland%20-%20Vol%203.epub) (1916)
+
 ## Duff Gordon, Lucie (1821–1869)
 
 - [Letters from the Cape](../../books/D/Duff%20Gordon%2C%20Lucie/Letters%20from%20the%20Cape.epub) (1864)
@@ -643,6 +678,11 @@
 ## Duffy, Charles Gavan (1816–1903)
 
 - [The Revival of Irish Literature](../../books/D/Duffy%2C%20Charles%20Gavan/The%20Revival%20of%20Irish%20Literature.epub) (1894) — addresses by Duffy, George Sigerson and Douglas Hyde (The Necessity for De-Anglicising Ireland)
+
+## Dumas, Alexandre (1802–1870)
+
+- [The Wolf-Leader](../../books/D/Dumas%2C%20Alexandre/The%20Wolf-Leader.epub) (1857)
+- [The Prussian Terror](../../books/D/Dumas%2C%20Alexandre/The%20Prussian%20Terror.epub) (1867)
 
 ## Dunbar, Paul Laurence (1872–1906)
 
@@ -675,10 +715,6 @@
 - [The Pool in the Desert](../../books/D/Duncan%2C%20Sara%20Jeannette/The%20Pool%20in%20the%20Desert.epub) (1903)
 - [The Imperialist](../../books/D/Duncan%2C%20Sara%20Jeannette/The%20Imperialist.epub) (1904) ★
 
-## Dunderdale, George (1822–1903)
-
-- [The Book of the Bush](../../books/D/Dunderdale%2C%20George/The%20Book%20of%20the%20Bush.epub) (1898)
-
 ## Dunlap, William (1766–1839)
 
 - [André](../../books/D/Dunlap%2C%20William/Andre.epub) (1798)
@@ -691,9 +727,17 @@
 - [Observations by Mr. Dooley](../../books/D/Dunne%2C%20Finley%20Peter/Observations%20by%20Mr.%20Dooley.epub) (1902)
 - [Mr. Dooley Says](../../books/D/Dunne%2C%20Finley%20Peter/Mr.%20Dooley%20Says.epub) (1910)
 
+## Dürer, Albrecht (1471–1528)
+
+- [Records of Journeys to Venice and the Low Countries](../../books/D/Durer%2C%20Albrecht/Records%20of%20Journeys%20to%20Venice%20and%20the%20Low%20Countries.epub) (1521)
+
 ## Dutt, Toru (1856–1877)
 
 - [Ancient Ballads and Legends of Hindustan](../../books/D/Dutt%2C%20Toru/Ancient%20Ballads%20and%20Legends%20of%20Hindustan.epub) (1882) ★ — introduction by Edmund Gosse
+
+## Duun, Olav (1876–1939)
+
+- [The Trough of the Wave](../../books/D/Duun%2C%20Olav/The%20Trough%20of%20the%20Wave.epub) (1918) — The first novel of The People of Juvik.
 
 ## Dyson, Edward (1865–1931)
 

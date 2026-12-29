@@ -154,6 +154,7 @@ function drawHome() {
 }
 
 function shown() { return set.books.filter(b => !onlyWorld || b.worldwide); }
+function when(y) { return y < 0 ? `${-y} BC` : y; }
 function zipUrl() { return `/zip?${set.query}${onlyWorld && !set.query.includes('worldwide=1') ? '&worldwide=1' : ''}${style() === 'picked' && !shown().some(b => b.pick) ? '' : '&covers=' + style()}`; }
 
 function drawSet() {
@@ -170,7 +171,7 @@ function drawSet() {
   ${us ? `<label class="note"><input type="checkbox" id="ww" ${onlyWorld ? 'checked' : ''}> Leave out the ${us} still in copyright where terms run 70 years from the author’s death (all are public domain in the USA)</label><br>` : ''}
   <span class="cmd">library export ${esc(set.command)}${onlyWorld ? ' --worldwide' : ''} --to FOLDER --covers ${style()}</span>
   <div class="grid">` + books.map(b => `<div class="book" data-id="${b.id}" title="${esc(b.note || b.about)}"><div class="cover">${coverHtml(b, usedKey(b))}${b.pick ? '<span class="tag">your pick</span>' : ''}${home.partial && b.here ? '<span class="have" title="Already downloaded">✓</span>' : ''}</div>
-    <div class="t">${esc(b.title)}</div><div class="a">${esc(b.author)} · ${b.year}</div></div>`).join('') + '</div>';
+    <div class="t">${esc(b.title)}</div><div class="a">${esc(b.author)} · ${when(b.year)}</div></div>`).join('') + '</div>';
   if (!books.length) h += '<p class="note">No books here.</p>';
   main.innerHTML = h;
   main.querySelectorAll('.book').forEach(el => el.onclick = () => openBook(set.books.find(b => b.id == el.dataset.id)));
@@ -201,7 +202,7 @@ function openBook(b) {
   for (const c of b.covers) cands.push(c);
   const mine = (home.groups.find(g => g.name === 'Mine') || {collections: []}).collections;
   dlg.innerHTML = `<div class="sheet"><button class="x" aria-label="Close">×</button>
-    <h2>${esc(b.title)}</h2><div class="note">${esc(b.author)} · ${b.year} · ${esc(b.form)} · ${mb(b.bytes)} · <a href="${esc(b.page)}" target="_blank" rel="noopener">Project Gutenberg #${b.id}</a>${b.worldwide ? '' : ' · public domain in the USA; check your own country'}</div>
+    <h2>${esc(b.title)}</h2><div class="note">${esc(b.author)} · ${when(b.year)} · ${esc(b.form)} · ${mb(b.bytes)} · <a href="${esc(b.page)}" target="_blank" rel="noopener">Project Gutenberg #${b.id}</a>${b.worldwide ? '' : ' · public domain in the USA; check your own country'}</div>
     ${b.note ? `<p>${esc(b.note)}</p>` : (b.about ? `<p class="note">${esc(b.about)}</p>` : '')}
     <div class="bar"><a class="btn primary" href="/book/${b.id}.epub${used === 'embedded' || used === 'gutenberg' ? '' : '?covers=' + style()}">Download this book</a>
     <span ${home.local ? '' : 'hidden'}><select id="lists"><option value="">Add to a list of yours…</option>${mine.map(c => `<option value="${c.slug}">${esc(c.title)}</option>`).join('')}<option value="+">New list…</option></select>

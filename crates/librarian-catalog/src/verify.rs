@@ -216,7 +216,8 @@ pub fn suspicions(r: &Value) -> Vec<String> {
     if fffd > 10 {
         why.push(format!("{fffd} replacement chars"));
     }
-    if !lang.to_lowercase().starts_with("en") {
+    // English, or the Greek the library also keeps
+    if !["en", "el", "grc"].iter().any(|l| lang.to_lowercase().starts_with(l)) {
         why.push(format!("lang={lang}"));
     }
     why

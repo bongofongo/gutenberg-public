@@ -2,6 +2,14 @@
 
 ★ marks the core canon (tier 1). Years are first publication.
 
+## Wagner, Richard (1813–1883)
+
+- [The Ring of the Niblung, vol. 1](../../books/W/Wagner%2C%20Richard/The%20Ring%20of%20the%20Niblung%20-%20Vol%201.epub) (1853) — The Rhinegold and The Valkyrie; illustrated by Arthur Rackham.
+- [The Ring of the Niblung, vol. 2](../../books/W/Wagner%2C%20Richard/The%20Ring%20of%20the%20Niblung%20-%20Vol%202.epub) (1853) — Siegfried and The Twilight of the Gods; illustrated by Arthur Rackham.
+- [On Conducting](../../books/W/Wagner%2C%20Richard/On%20Conducting.epub) (1869)
+- [Correspondence of Wagner and Liszt, vol. 1](../../books/W/Wagner%2C%20Richard/Correspondence%20of%20Wagner%20and%20Liszt%20-%20Vol%201.epub) (1887)
+- [Correspondence of Wagner and Liszt, vol. 2](../../books/W/Wagner%2C%20Richard/Correspondence%20of%20Wagner%20and%20Liszt%20-%20Vol%202.epub) (1887)
+
 ## Waite, Arthur Edward (1857–1942)
 
 - [The Pictorial Key to the Tarot](../../books/W/Waite%2C%20Arthur%20Edward/The%20Pictorial%20Key%20to%20the%20Tarot.epub) (1910) — PG text is the American printing titled The Illustrated Key to the Tarot
@@ -181,14 +189,18 @@
 
 - [Rules of Civility](../../books/W/Washington%2C%20George/Rules%20of%20Civility.epub) (1748) — ed. Moncure D. Conway
 
+## Wassermann, Jakob (1873–1934)
+
+- [The Goose Man](../../books/W/Wassermann%2C%20Jakob/The%20Goose%20Man.epub) (1915)
+- [The World's Illusion, vol. 1](../../books/W/Wassermann%2C%20Jakob/The%20World%27s%20Illusion%20-%20Vol%201.epub) (1919)
+- [The World's Illusion, vol. 2](../../books/W/Wassermann%2C%20Jakob/The%20World%27s%20Illusion%20-%20Vol%202.epub) (1919)
+
 ## Watanna, Onoto (1875–1954)
 
 - [Miss Numè of Japan](../../books/W/Watanna%2C%20Onoto/Miss%20Nume%20of%20Japan.epub) (1899) — pen name of Winnifred Eaton
 - [A Japanese Nightingale](../../books/W/Watanna%2C%20Onoto/A%20Japanese%20Nightingale.epub) (1901) — illustrated by Genjiro Yeto
-- [The Heart of Hyacinth](../../books/W/Watanna%2C%20Onoto/The%20Heart%20of%20Hyacinth.epub) (1903) — illustrated by Kiyokichi Sano
 - [Me: A Book of Remembrance](../../books/W/Watanna%2C%20Onoto/Me%20-%20A%20Book%20of%20Remembrance.epub) (1915)
 - [Marion: The Story of an Artist's Model](../../books/W/Watanna%2C%20Onoto/Marion%20-%20The%20Story%20of%20an%20Artist%27s%20Model.epub) (1916)
-- [Cattle](../../books/W/Watanna%2C%20Onoto/Cattle.epub) (1923)
 
 ## Waterton, Charles (1782–1865)
 
@@ -247,11 +259,6 @@
 
 - [A Martian Odyssey](../../books/W/Weinbaum%2C%20Stanley%20G/A%20Martian%20Odyssey.epub) (1934)
 
-## Wells, Carolyn (1862–1942)
-
-- [The Clue](../../books/W/Wells%2C%20Carolyn/The%20Clue.epub) (1909) — first Fleming Stone novel
-- [A Chain of Evidence](../../books/W/Wells%2C%20Carolyn/A%20Chain%20of%20Evidence.epub) (1912)
-
 ## Wells, H. G. (1866–1946)
 
 - [Select Conversations with an Uncle](../../books/W/Wells%2C%20H.%20G/Select%20Conversations%20with%20an%20Uncle.epub) (1895)
@@ -270,7 +277,6 @@
 - [Anticipations](../../books/W/Wells%2C%20H.%20G/Anticipations.epub) (1901)
 - [The First Men in the Moon](../../books/W/Wells%2C%20H.%20G/The%20First%20Men%20in%20the%20Moon.epub) (1901) ★ — illustrated
 - [The Discovery of the Future](../../books/W/Wells%2C%20H.%20G/The%20Discovery%20of%20the%20Future.epub) (1902)
-- [The Sea Lady](../../books/W/Wells%2C%20H.%20G/The%20Sea%20Lady.epub) (1902) — illustrated
 - [Mankind in the Making](../../books/W/Wells%2C%20H.%20G/Mankind%20in%20the%20Making.epub) (1903)
 - [Twelve Stories and a Dream](../../books/W/Wells%2C%20H.%20G/Twelve%20Stories%20and%20a%20Dream.epub) (1903)
 - [The Food of the Gods](../../books/W/Wells%2C%20H.%20G/The%20Food%20of%20the%20Gods.epub) (1904)
@@ -309,7 +315,6 @@
 - [Joan and Peter](../../books/W/Wells%2C%20H.%20G/Joan%20and%20Peter.epub) (1918)
 - [The Undying Fire](../../books/W/Wells%2C%20H.%20G/The%20Undying%20Fire.epub) (1919)
 - [Russia in the Shadows](../../books/W/Wells%2C%20H.%20G/Russia%20in%20the%20Shadows.epub) (1920)
-- [The Outline of History](../../books/W/Wells%2C%20H.%20G/The%20Outline%20of%20History.epub) (1920) ★
 - [The New Teaching of History](../../books/W/Wells%2C%20H.%20G/The%20New%20Teaching%20of%20History.epub) (1921)
 - [The Salvaging of Civilization](../../books/W/Wells%2C%20H.%20G/The%20Salvaging%20of%20Civilization.epub) (1921)
 - [A Short History of the World](../../books/W/Wells%2C%20H.%20G/A%20Short%20History%20of%20the%20World.epub) (1922) ★
@@ -374,7 +379,6 @@
 - [Crucial Instances](../../books/W/Wharton%2C%20Edith/Crucial%20Instances.epub) (1901)
 - [The Valley of Decision](../../books/W/Wharton%2C%20Edith/The%20Valley%20of%20Decision.epub) (1902)
 - [Sanctuary](../../books/W/Wharton%2C%20Edith/Sanctuary.epub) (1903)
-- [Italian Villas and Their Gardens](../../books/W/Wharton%2C%20Edith/Italian%20Villas%20and%20Their%20Gardens.epub) (1904) — illustrated by Maxfield Parrish
 - [The Descent of Man and Other Stories](../../books/W/Wharton%2C%20Edith/The%20Descent%20of%20Man%20and%20Other%20Stories.epub) (1904)
 - [Italian Backgrounds](../../books/W/Wharton%2C%20Edith/Italian%20Backgrounds.epub) (1905)
 - [The House of Mirth](../../books/W/Wharton%2C%20Edith/The%20House%20of%20Mirth.epub) (1905) ★
@@ -402,13 +406,8 @@
 - [The Age of Innocence](../../books/W/Wharton%2C%20Edith/The%20Age%20of%20Innocence.epub) (1920) ★
 - [The Glimpses of the Moon](../../books/W/Wharton%2C%20Edith/The%20Glimpses%20of%20the%20Moon.epub) (1922)
 - [A Son at the Front](../../books/W/Wharton%2C%20Edith/A%20Son%20at%20the%20Front.epub) (1923)
-- [False Dawn (Old New York)](../../books/W/Wharton%2C%20Edith/False%20Dawn%20%28Old%20New%20York%29.epub) (1924) — Old New York: the 'Forties
-- [New Year's Day (Old New York)](../../books/W/Wharton%2C%20Edith/New%20Year%27s%20Day%20%28Old%20New%20York%29.epub) (1924) — Old New York: the 'Seventies
-- [The Old Maid (Old New York)](../../books/W/Wharton%2C%20Edith/The%20Old%20Maid%20%28Old%20New%20York%29.epub) (1924) ★ — Old New York: the 'Fifties
-- [The Spark (Old New York)](../../books/W/Wharton%2C%20Edith/The%20Spark%20%28Old%20New%20York%29.epub) (1924) — Old New York: the 'Sixties
 - [The Mother's Recompense](../../books/W/Wharton%2C%20Edith/The%20Mother%27s%20Recompense.epub) (1925)
 - [The Writing of Fiction](../../books/W/Wharton%2C%20Edith/The%20Writing%20of%20Fiction.epub) (1925)
-- [Here and Beyond](../../books/W/Wharton%2C%20Edith/Here%20and%20Beyond.epub) (1926)
 - [Twelve Poems](../../books/W/Wharton%2C%20Edith/Twelve%20Poems.epub) (1926)
 - [Twilight Sleep](../../books/W/Wharton%2C%20Edith/Twilight%20Sleep.epub) (1927)
 - [The Children](../../books/W/Wharton%2C%20Edith/The%20Children.epub) (1928)
@@ -450,10 +449,6 @@
 - [The Blazed Trail](../../books/W/White%2C%20Stewart%20Edward/The%20Blazed%20Trail.epub) (1902)
 - [The Forest](../../books/W/White%2C%20Stewart%20Edward/The%20Forest.epub) (1903)
 - [The Riverman](../../books/W/White%2C%20Stewart%20Edward/The%20Riverman.epub) (1908)
-
-## White, Walter (1893–1955)
-
-- [The Fire in the Flint](../../books/W/White%2C%20Walter/The%20Fire%20in%20the%20Flint.epub) (1924)
 
 ## White, William Allen (1868–1944)
 
@@ -505,7 +500,6 @@
 ## Whyte-Melville, G. J. (1821–1878)
 
 - [Kate Coventry](../../books/W/Whyte-Melville%2C%20G.%20J/Kate%20Coventry.epub) (1856)
-- [The Interpreter](../../books/W/Whyte-Melville%2C%20G.%20J/The%20Interpreter.epub) (1858)
 - [Market Harborough, and Inside the Bar](../../books/W/Whyte-Melville%2C%20G.%20J/Market%20Harborough%2C%20and%20Inside%20the%20Bar.epub) (1861)
 - [The Gladiators](../../books/W/Whyte-Melville%2C%20G.%20J/The%20Gladiators.epub) (1863)
 - [Katerfelto](../../books/W/Whyte-Melville%2C%20G.%20J/Katerfelto.epub) (1875)
@@ -575,6 +569,10 @@
 
 - [The Discovery of a World in the Moone](../../books/W/Wilkins%2C%20John/The%20Discovery%20of%20a%20World%20in%20the%20Moone.epub) (1638)
 
+## William of Malmesbury
+
+- [Chronicle of the Kings of England](../../books/W/William%20of%20Malmesbury/Chronicle%20of%20the%20Kings%20of%20England.epub) (1125)
+
 ## Williams, George Washington (1849–1891)
 
 - [History of the Negro Race in America from 1619 to 1880, vol. 1](../../books/W/Williams%2C%20George%20Washington/History%20of%20the%20Negro%20Race%20in%20America%20from%201619%20to%201880%20-%20Vol%201.epub) (1882)
@@ -622,6 +620,10 @@
 - [The New Freedom](../../books/W/Wilson%2C%20Woodrow/The%20New%20Freedom.epub) (1913)
 - [President Wilson's Addresses](../../books/W/Wilson%2C%20Woodrow/President%20Wilson%27s%20Addresses.epub) (1918)
 
+## Winckelmann, Johann Joachim (1717–1768)
+
+- [Reflections on the Painting and Sculpture of the Greeks](../../books/W/Winckelmann%2C%20Johann%20Joachim/Reflections%20on%20the%20Painting%20and%20Sculpture%20of%20the%20Greeks.epub) (1755)
+
 ## Winslow, Anna Green (1759–1779)
 
 - [Diary of Anna Green Winslow](../../books/W/Winslow%2C%20Anna%20Green/Diary%20of%20Anna%20Green%20Winslow.epub) (1771) — ed. Alice Morse Earle
@@ -633,7 +635,6 @@
 ## Winthrop, Theodore (1828–1861)
 
 - [John Brent](../../books/W/Winthrop%2C%20Theodore/John%20Brent.epub) (1862)
-- [Mr. Waddy's Return](../../books/W/Winthrop%2C%20Theodore/Mr.%20Waddy%27s%20Return.epub) (1904)
 
 ## Wiseman, Nicholas (1802–1865)
 
@@ -641,7 +642,6 @@
 
 ## Wister, Owen (1860–1938)
 
-- [The Dragon of Wantley](../../books/W/Wister%2C%20Owen/The%20Dragon%20of%20Wantley.epub) (1892)
 - [Red Men and White](../../books/W/Wister%2C%20Owen/Red%20Men%20and%20White.epub) (1895) — illustrated by Frederic Remington
 - [Lin McLean](../../books/W/Wister%2C%20Owen/Lin%20McLean.epub) (1897)
 - [The Jimmyjohn Boss and Other Stories](../../books/W/Wister%2C%20Owen/The%20Jimmyjohn%20Boss%20and%20Other%20Stories.epub) (1900)
@@ -661,6 +661,11 @@
 - [Shylock Reasons with Mr. Chesterton and Other Poems](../../books/W/Wolfe%2C%20Humbert/Shylock%20Reasons%20with%20Mr.%20Chesterton%20and%20Other%20Poems.epub) (1920)
 - [Circular Saws](../../books/W/Wolfe%2C%20Humbert/Circular%20Saws.epub) (1923)
 - [The Silver Cat and Other Poems](../../books/W/Wolfe%2C%20Humbert/The%20Silver%20Cat%20and%20Other%20Poems.epub) (1928)
+
+## Wolfram von Eschenbach
+
+- [Parzival, vol. 1](../../books/W/Wolfram%20von%20Eschenbach/Parzival%20-%20Vol%201.epub) (1210) ★ — Verse translation.
+- [Parzival, vol. 2](../../books/W/Wolfram%20von%20Eschenbach/Parzival%20-%20Vol%202.epub) (1210) ★ — Verse translation.
 
 ## Wollstonecraft, Mary (1759–1797)
 
@@ -766,10 +771,6 @@
 - [The Shepherd of the Hills](../../books/W/Wright%2C%20Harold%20Bell/The%20Shepherd%20of%20the%20Hills.epub) (1907)
 - [The Winning of Barbara Worth](../../books/W/Wright%2C%20Harold%20Bell/The%20Winning%20of%20Barbara%20Worth.epub) (1911)
 
-## Wycherley, William (1640–1716)
-
-- [The Plays of William Wycherley](../../books/W/Wycherley%2C%20William/The%20Plays%20of%20William%20Wycherley.epub) (1675) ★ — Mermaid edition; Love in a Wood, The Gentleman Dancing-Master, The Country Wife, The Plain Dealer
-
 ## Wyckoff, Walter A. (1865–1908)
 
 - [The Workers: The East](../../books/W/Wyckoff%2C%20Walter%20A/The%20Workers%20-%20The%20East.epub) (1897)
@@ -782,4 +783,12 @@
 ## Wylie, Elinor (1885–1928)
 
 - [Nets to Catch the Wind](../../books/W/Wylie%2C%20Elinor/Nets%20to%20Catch%20the%20Wind.epub) (1921)
+
+## Wynne, Ellis (1671–1734)
+
+- [The Sleeping Bard](../../books/W/Wynne%2C%20Ellis/The%20Sleeping%20Bard.epub) (1703)
+
+## Wyss, Johann David (1743–1818)
+
+- [The Swiss Family Robinson](../../books/W/Wyss%2C%20Johann%20David/The%20Swiss%20Family%20Robinson.epub) (1812) ★ — The Kingston version.
 

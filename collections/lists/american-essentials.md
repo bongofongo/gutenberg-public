@@ -1,27 +1,24 @@
 # American literature: the essentials
 
-About sixty books that cover American writing from the colonies to 1930, in every form. A good first shelf if you want the whole story. (9 of the 63 titles on the full list are not in this edition.)
+About sixty books that cover American writing from the colonies to 1930, in every form. A good first shelf if you want the whole story. (12 of the 63 titles on the full list are not in this edition.)
 
-55 books, 45 MB. Fetch just these with `./library get american-essentials`.
+52 books, 35 MB. Fetch just these with `./library get american-essentials`.
 
 - Mary Rowlandson — [Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson](../../books/R/Rowlandson%2C%20Mary/Narrative%20of%20the%20Captivity%20and%20Restoration%20of%20Mrs.%20Mary%20Rowlandson.epub) (1682) — A minister's wife's short account of eleven weeks as a captive during King Philip's War.
 - Thomas Paine — [Common Sense](../../books/P/Paine%2C%20Thomas/Common%20Sense.epub) (1776) — The short pamphlet that turned a tax dispute into a case for independence.
 - Alexander Hamilton — [The Federalist Papers](../../books/H/Hamilton%2C%20Alexander/The%20Federalist%20Papers.epub) (1788) — Hamilton, Madison and Jay argue for the Constitution. Start with numbers 10, 51 and 78.
-- Benjamin Franklin — [The Autobiography of Benjamin Franklin](../../books/F/Franklin%2C%20Benjamin/The%20Autobiography%20of%20Benjamin%20Franklin.epub) (1791) — A candle-maker's son explains how he made himself; the original American success story, and a funny one.
 - Washington Irving — [The Sketch-Book of Geoffrey Crayon, Gent.](../../books/I/Irving%2C%20Washington/The%20Sketch-Book%20of%20Geoffrey%20Crayon%2C%20Gent.epub) (1819) — Contains 'Rip Van Winkle' and 'The Legend of Sleepy Hollow', among essays on English life.
 - James Fenimore Cooper — [The Last of the Mohicans](../../books/C/Cooper%2C%20James%20Fenimore/The%20Last%20of%20the%20Mohicans.epub) (1826) — Hawkeye and his Mohican friends in a wilderness chase during the French and Indian War.
 - Ralph Waldo Emerson — [Essays: First Series](../../books/E/Emerson%2C%20Ralph%20Waldo/Essays%20-%20First%20Series.epub) (1841) — Includes 'Self-Reliance', 'Circles' and 'The Over-Soul': the place to begin with Emerson.
 - Edgar Allan Poe — [The Works of Edgar Allan Poe](../../books/P/Poe%2C%20Edgar%20Allan/The%20Works%20of%20Edgar%20Allan%20Poe.epub) (1845) — All the tales and poems in one volume. Start with 'The Fall of the House of Usher' and 'The Cask of Amontillado'.
 - Frederick Douglass — [Narrative of the Life of Frederick Douglass](../../books/D/Douglass%2C%20Frederick/Narrative%20of%20the%20Life%20of%20Frederick%20Douglass.epub) (1845) — His life in slavery, how he taught himself to read, and his escape; about a hundred pages.
 - Nathaniel Hawthorne — [Mosses from an Old Manse](../../books/H/Hawthorne%2C%20Nathaniel/Mosses%20from%20an%20Old%20Manse.epub) (1846) — Includes three of Hawthorne's darkest tales: 'Young Goodman Brown', 'The Birth-Mark' and 'Rappaccini's Daughter'.
-- Nathaniel Hawthorne — [The Scarlet Letter](../../books/H/Hawthorne%2C%20Nathaniel/The%20Scarlet%20Letter.epub) (1850) — A woman is branded for adultery in Puritan Boston while the father stays silent.
 - Herman Melville — [Moby-Dick](../../books/M/Melville%2C%20Herman/Moby-Dick.epub) (1851) — A whaling voyage under a captain bent on revenge; also a comedy, an encyclopaedia and a prose poem.
 - Harriet Beecher Stowe — [Uncle Tom's Cabin](../../books/S/Stowe%2C%20Harriet%20Beecher/Uncle%20Tom%27s%20Cabin.epub) (1852) — The novel that turned many Northerners against slavery: melodramatic, and still hard to put down.
 - Henry David Thoreau — [Walden, and On the Duty of Civil Disobedience](../../books/T/Thoreau%2C%20Henry%20David/Walden%2C%20and%20On%20the%20Duty%20of%20Civil%20Disobedience.epub) (1854) — Two years in a cabin by a pond, thinking about how to live; this edition adds 'Civil Disobedience'.
 - Walt Whitman — [Leaves of Grass](../../books/W/Whitman%2C%20Walt/Leaves%20of%20Grass.epub) (1855) — Whitman's life's work in its final form. Begin with 'Song of Myself' and 'Out of the Cradle'.
 - Herman Melville — [The Piazza Tales](../../books/M/Melville%2C%20Herman/The%20Piazza%20Tales.epub) (1856) — Holds 'Bartleby, the Scrivener' and 'Benito Cereno', Melville's two best-known long stories.
 - Harriet Jacobs — [Incidents in the Life of a Slave Girl](../../books/J/Jacobs%2C%20Harriet/Incidents%20in%20the%20Life%20of%20a%20Slave%20Girl.epub) (1861) — A mother hides for seven years in a crawl space to escape her enslaver; a slave narrative told from a woman's side.
-- Abraham Lincoln — [Speeches and Letters](../../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) — A one-volume selection that includes the Gettysburg Address, the Second Inaugural and many letters.
 - Louisa May Alcott — [Little Women](../../books/A/Alcott%2C%20Louisa%20May/Little%20Women.epub) (1868) — Four sisters grow up in wartime Massachusetts; both parts complete, illustrated.
 - Bret Harte — [The Luck of Roaring Camp and Other Tales](../../books/H/Harte%2C%20Bret/The%20Luck%20of%20Roaring%20Camp%20and%20Other%20Tales.epub) (1870) — The Gold Rush stories, including 'The Outcasts of Poker Flat', with Harte's parodies of famous novelists.
 - Henry James — [Washington Square](../../books/J/James%2C%20Henry/Washington%20Square.epub) (1880) — A plain heiress, a handsome suitor and a father who sees too clearly; short and exact.

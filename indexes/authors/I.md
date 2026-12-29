@@ -2,6 +2,27 @@
 
 ★ marks the core canon (tier 1). Years are first publication.
 
+## Ibsen, Henrik (1828–1906)
+
+- [Lady Inger of Östråt](../../books/I/Ibsen%2C%20Henrik/Lady%20Inger%20of%20Ostrat.epub) (1855)
+- [The Feast at Solhoug](../../books/I/Ibsen%2C%20Henrik/The%20Feast%20at%20Solhoug.epub) (1856)
+- [Love's Comedy](../../books/I/Ibsen%2C%20Henrik/Love%27s%20Comedy.epub) (1862)
+- [A Doll's House](../../books/I/Ibsen%2C%20Henrik/A%20Doll%27s%20House.epub) (1879) ★
+- [Ghosts](../../books/I/Ibsen%2C%20Henrik/Ghosts.epub) (1881) ★
+- [An Enemy of the People](../../books/I/Ibsen%2C%20Henrik/An%20Enemy%20of%20the%20People.epub) (1882) ★
+- [The Wild Duck](../../books/I/Ibsen%2C%20Henrik/The%20Wild%20Duck.epub) (1884) ★
+- [Rosmersholm](../../books/I/Ibsen%2C%20Henrik/Rosmersholm.epub) (1886) ★
+- [The Lady from the Sea](../../books/I/Ibsen%2C%20Henrik/The%20Lady%20from%20the%20Sea.epub) (1888) ★
+- [Hedda Gabler](../../books/I/Ibsen%2C%20Henrik/Hedda%20Gabler.epub) (1890) ★
+- [The Master Builder](../../books/I/Ibsen%2C%20Henrik/The%20Master%20Builder.epub) (1892) ★
+- [Little Eyolf](../../books/I/Ibsen%2C%20Henrik/Little%20Eyolf.epub) (1894)
+- [John Gabriel Borkman](../../books/I/Ibsen%2C%20Henrik/John%20Gabriel%20Borkman.epub) (1896) ★
+- [When We Dead Awaken](../../books/I/Ibsen%2C%20Henrik/When%20We%20Dead%20Awaken.epub) (1899) ★
+
+## Im Bang
+
+- [Korean Folk Tales: Imps, Ghosts and Fairies](../../books/I/Im%20Bang/Korean%20Folk%20Tales%20-%20Imps%2C%20Ghosts%20and%20Fairies.epub) (1700)
+
 ## Inchbald, Elizabeth (1753–1821)
 
 - [The Widow's Vow](../../books/I/Inchbald%2C%20Elizabeth/The%20Widow%27s%20Vow.epub) (1786)
@@ -39,6 +60,14 @@
 - [A Yellow Aster, vol. 1](../../books/I/Iota/A%20Yellow%20Aster%20-%20Vol%201.epub) (1894) — Kathleen Mannington Caffyn; New Woman novel
 - [A Yellow Aster, vol. 2](../../books/I/Iota/A%20Yellow%20Aster%20-%20Vol%202.epub) (1894)
 - [A Yellow Aster, vol. 3](../../books/I/Iota/A%20Yellow%20Aster%20-%20Vol%203.epub) (1894)
+
+## Iqbal, Muhammad (1877–1938)
+
+- [The Secrets of the Self](../../books/I/Iqbal%2C%20Muhammad/The%20Secrets%20of%20the%20Self.epub) (1915)
+
+## Iriarte, Tomás de (1750–1791)
+
+- [Literary Fables](../../books/I/Iriarte%2C%20Tomas%20de/Literary%20Fables.epub) (1782)
 
 ## Irving, Washington (1783–1859)
 

@@ -1,6 +1,6 @@
 # Novels — Other Anglophone (Canada, Australia, NZ, India, Africa, Caribbean)
 
-90 books. ★ marks the core canon (tier 1). Years are first publication.
+87 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Boldrewood, Rolf**
 
@@ -24,7 +24,6 @@
 **Cambridge, Ada**
 
 - [The Three Miss Kings](../../books/C/Cambridge%2C%20Ada/The%20Three%20Miss%20Kings.epub) (1891)
-- [A Humble Enterprise](../../books/C/Cambridge%2C%20Ada/A%20Humble%20Enterprise.epub) (1896)
 - [Materfamilias](../../books/C/Cambridge%2C%20Ada/Materfamilias.epub) (1898)
 - [Sisters](../../books/C/Cambridge%2C%20Ada/Sisters.epub) (1904)
 
@@ -202,8 +201,6 @@
 **Stringer, Arthur**
 
 - [The Prairie Wife](../../books/S/Stringer%2C%20Arthur/The%20Prairie%20Wife.epub) (1915)
-- [The Prairie Mother](../../books/S/Stringer%2C%20Arthur/The%20Prairie%20Mother.epub) (1920)
-- [The Prairie Child](../../books/S/Stringer%2C%20Arthur/The%20Prairie%20Child.epub) (1922)
 
 **Tagore, Rabindranath**
 

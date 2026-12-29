@@ -1,10 +1,9 @@
 # Myth and legend
 
-Arthur, Robin Hood, Beowulf, the Irish heroes and the Greek and Norse gods, in translations and retellings that read well. (9 of the 29 titles on the full list are not in this edition.)
+Arthur, Robin Hood, Beowulf, the Irish heroes and the Greek and Norse gods, in translations and retellings that read well. (10 of the 29 titles on the full list are not in this edition.)
 
-21 books, 22 MB. Fetch just these with `./library get myth-and-legend`.
+20 books, 21 MB. Fetch just these with `./library get myth-and-legend`.
 
-- Pearl Poet — [Sir Gawain and the Green Knight](../../books/P/Pearl%20Poet/Sir%20Gawain%20and%20the%20Green%20Knight.epub) (1390) — A green stranger offers his neck to the axe, on condition of a return blow. Prose translation.
 - Thomas Malory — [Le Morte d'Arthur, vol. 1](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%201.epub) (1485) — The main English Arthur, from the sword in the stone to the last battle. In modernised spelling.
 - Thomas Malory — [Le Morte d'Arthur, vol. 2](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%202.epub) (1485) — The main English Arthur, from the sword in the stone to the last battle. In modernised spelling.
 - Thomas Crofton Croker — [Fairy Legends and Traditions of the South of Ireland](../../books/C/Croker%2C%20Thomas%20Crofton/Fairy%20Legends%20and%20Traditions%20of%20the%20South%20of%20Ireland.epub) (1825) — An early printed collection of Irish folk tales, with banshees and changelings.

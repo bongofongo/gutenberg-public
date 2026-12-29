@@ -4,7 +4,7 @@
    "slug": "start-here",
    "group": "Start here",
    "title": "Start here",
-   "description": "Books to begin with if you have not read many classics: short, gripping or funny, from several countries and periods. Read them in this order or pick whichever sounds good. (3 of the 29 titles on the full list are not in this edition.)",
+   "description": "Books to begin with if you have not read many classics: short, gripping or funny, from several countries and periods. Read them in this order or pick whichever sounds good. (4 of the 29 titles on the full list are not in this edition.)",
    "ids": [
     48320,
     46,
@@ -14,7 +14,6 @@
     844,
     64317,
     35,
-    27780,
     308,
     23,
     1400,
@@ -33,21 +32,19 @@
     5720,
     209
    ],
-   "bytes": 33953641
+   "bytes": 32773556
   },
   {
    "slug": "essentials",
    "group": "Start here",
    "title": "The essentials",
-   "description": "One shelf to keep if you could keep only one: about a hundred works of fiction, poetry, drama and ideas from Beowulf to 1930. In order of date of writing. (11 of the 102 titles on the full list are not in this edition.)",
+   "description": "One shelf to keep if you could keep only one: about a hundred works of fiction, poetry, drama and ideas from Beowulf to 1930. In order of date of writing. (19 of the 102 titles on the full list are not in this edition.)",
    "ids": [
-    66084,
     2383,
     1251,
     1252,
     100,
     575,
-    48688,
     26,
     4200,
     131,
@@ -67,7 +64,6 @@
     10357,
     10451,
     11729,
-    20203,
     3420,
     1934,
     9622,
@@ -75,8 +71,6 @@
     158,
     41445,
     21700,
-    23684,
-    4800,
     10343,
     2276,
     2944,
@@ -87,7 +81,6 @@
     768,
     1260,
     599,
-    25344,
     2701,
     1023,
     205,
@@ -105,7 +98,6 @@
     145,
     2833,
     2834,
-    27780,
     76,
     22403,
     43,
@@ -131,7 +123,6 @@
     19810,
     416,
     541,
-    1034,
     4300,
     1429,
     78743,
@@ -140,15 +131,14 @@
     64457,
     72985
    ],
-   "bytes": 94836541
+   "bytes": 72626947
   },
   {
    "slug": "essentials-extended",
    "group": "Start here",
    "title": "The essentials, extended",
-   "description": "The wider canon: everything in the essentials list and about a hundred and fifty more works, for a reader who wants room to explore. In order of date of writing. (26 of the 255 titles on the full list are not in this edition.)",
+   "description": "The wider canon: everything in the essentials list and about a hundred and fifty more works, for a reader who wants room to explore. In order of date of writing. (37 of the 255 titles on the full list are not in this edition.)",
    "ids": [
-    66084,
     2383,
     1251,
     1252,
@@ -159,7 +149,6 @@
     100,
     4039,
     575,
-    48688,
     586,
     608,
     3207,
@@ -195,7 +184,6 @@
     383,
     147,
     3300,
-    25717,
     1929,
     6053,
     1279,
@@ -209,7 +197,6 @@
     10357,
     10451,
     11729,
-    20203,
     3420,
     1934,
     9622,
@@ -229,11 +216,9 @@
     21700,
     2048,
     35698,
-    23684,
     82,
     2040,
     3020,
-    4800,
     10343,
     2276,
     940,
@@ -251,7 +236,6 @@
     1260,
     599,
     969,
-    25344,
     43111,
     70950,
     2701,
@@ -304,7 +288,6 @@
     808,
     2833,
     2834,
-    27780,
     245,
     1441,
     76,
@@ -361,12 +344,10 @@
     974,
     2540,
     1695,
-    27805,
     5247,
     4517,
     11870,
     204,
-    3688,
     11012,
     3825,
     217,
@@ -383,7 +364,6 @@
     416,
     15776,
     541,
-    1034,
     44385,
     4300,
     1429,
@@ -398,7 +378,7 @@
     64457,
     72985
    ],
-   "bytes": 277523471
+   "bytes": 249341921
   },
   {
    "slug": "short-classics",
@@ -503,14 +483,12 @@
    "slug": "poetry-essentials",
    "group": "Forms",
    "title": "Poetry essentials",
-   "description": "The main poets in English from Beowulf to 1930, one volume each where possible, with a note on where to begin in the bigger editions. In order of date of writing. (6 of the 43 titles on the full list are not in this edition.)",
+   "description": "The main poets in English from Beowulf to 1930, one volume each where possible, with a note on where to begin in the bigger editions. In order of date of writing. (11 of the 43 titles on the full list are not in this edition.)",
    "ids": [
-    66084,
     2383,
     70717,
     72698,
     1041,
-    48688,
     26,
     9800,
     30357,
@@ -521,8 +499,6 @@
     8824,
     29091,
     21700,
-    23684,
-    4800,
     8672,
     8601,
     10031,
@@ -541,17 +517,16 @@
     2863,
     32491,
     22423,
-    1034,
     78743,
     72985
    ],
-   "bytes": 35289883
+   "bytes": 23712796
   },
   {
    "slug": "drama-essentials",
    "group": "Forms",
    "title": "Drama essentials",
-   "description": "Plays that still work on the page and the stage, from the medieval Everyman to 1930, with twelve by Shakespeare. In chronological order. (5 of the 42 titles on the full list are not in this edition.)",
+   "description": "Plays that still work on the page and the stage, from the medieval Everyman to 1930, with twelve by Shakespeare. In chronological order. (6 of the 42 titles on the full list are not in this edition.)",
    "ids": [
     779,
     1514,
@@ -569,7 +544,6 @@
     4039,
     4081,
     1540,
-    55426,
     21339,
     1292,
     21334,
@@ -591,13 +565,13 @@
     4015,
     76323
    ],
-   "bytes": 21595559
+   "bytes": 21114919
   },
   {
    "slug": "short-story-essentials",
    "group": "Forms",
    "title": "Short story essentials",
-   "description": "Collections by the writers who made the short story in English, from Washington Irving to Hemingway. In chronological order; read one or two stories from each. (6 of the 45 titles on the full list are not in this edition.)",
+   "description": "Collections by the writers who made the short story in English, from Washington Irving to Hemingway. In chronological order; read one or two stories from each. (7 of the 45 titles on the full list are not in this edition.)",
    "ids": [
     2048,
     13707,
@@ -630,7 +604,6 @@
     2776,
     2429,
     11870,
-    3688,
     204,
     1055,
     2814,
@@ -641,13 +614,13 @@
     6695,
     71002
    ],
-   "bytes": 17191582
+   "bytes": 16991696
   },
   {
    "slug": "essays-and-ideas",
    "group": "Forms",
    "title": "Essays and ideas",
-   "description": "Non-fiction that changed how people think: essays, philosophy, politics, science and criticism from Thomas More to 1930. In chronological order. (8 of the 60 titles on the full list are not in this edition.)",
+   "description": "Non-fiction that changed how people think: essays, philosophy, politics, science and criticism from Thomas More to 1930. In chronological order. (9 of the 60 titles on the full list are not in this edition.)",
    "ids": [
     2130,
     10800,
@@ -678,7 +651,6 @@
     1228,
     34901,
     36541,
-    14721,
     27083,
     4212,
     2398,
@@ -702,20 +674,19 @@
     64457,
     68611
    ],
-   "bytes": 26558944
+   "bytes": 25569731
   },
   {
    "slug": "memoirs-letters-diaries",
    "group": "Forms",
    "title": "Memoirs, letters and diaries",
-   "description": "Autobiographies, diaries, letters and biographies in which a person is vividly present on the page. In order of date of writing. (5 of the 37 titles on the full list are not in this edition.)",
+   "description": "Autobiographies, diaries, letters and biographies in which a person is vividly present on the page. In order of date of writing. (7 of the 37 titles on the full list are not in this edition.)",
    "ids": [
     12544,
     4200,
     17520,
     6018,
     15399,
-    20203,
     8918,
     9072,
     9180,
@@ -746,10 +717,9 @@
     2447,
     39585,
     33505,
-    69404,
-    79877
+    69404
    ],
-   "bytes": 30283715
+   "bytes": 24376670
   },
   {
    "slug": "reference-shelf",
@@ -783,9 +753,8 @@
    "slug": "british-essentials",
    "group": "Periods and movements",
    "title": "British literature: the essentials",
-   "description": "About eighty books that give a general reader the best of British writing from Beowulf to 1929, in date order. Irish writers such as Swift, Wilde and Joyce have their own list. (7 of the 85 titles on the full list are not in this edition.)",
+   "description": "About eighty books that give a general reader the best of British writing from Beowulf to 1929, in date order. Irish writers such as Swift, Wilde and Joyce have their own list. (14 of the 85 titles on the full list are not in this edition.)",
    "ids": [
-    66084,
     2383,
     1251,
     1252,
@@ -801,7 +770,6 @@
     4039,
     1041,
     1540,
-    48688,
     26,
     131,
     9800,
@@ -824,10 +792,8 @@
     41445,
     21700,
     82,
-    23684,
     2040,
     2276,
-    4800,
     8601,
     46,
     1260,
@@ -848,7 +814,6 @@
     155,
     145,
     107,
-    27780,
     43,
     308,
     110,
@@ -859,26 +824,23 @@
     35555,
     2084,
     974,
-    27805,
     5247,
     217,
     2775,
     22423,
     22403,
     2447,
-    1034,
     4240,
     71865
    ],
-   "bytes": 82297240
+   "bytes": 68446452
   },
   {
    "slug": "medieval-and-renaissance",
    "group": "Periods and movements",
    "title": "Medieval and Renaissance: Beowulf to Milton",
-   "description": "English writing from about 1000 to 1667 for readers new to it. The oldest texts are in translation, and Chaucer is in eased spelling with the hard words explained. (8 of the 37 titles on the full list are not in this edition.)",
+   "description": "English writing from about 1000 to 1667 for readers new to it. The oldest texts are in translation, and Chaucer is in eased spelling with the hard words explained. (11 of the 37 titles on the full list are not in this edition.)",
    "ids": [
-    66084,
     13211,
     2383,
     1251,
@@ -903,23 +865,20 @@
     4081,
     1540,
     575,
-    48688,
     586,
-    31706,
     22421,
     683,
     26
    ],
-   "bytes": 17612004
+   "bytes": 14788980
   },
   {
    "slug": "restoration-and-eighteenth-century",
    "group": "Periods and movements",
    "title": "Restoration and eighteenth century: Dryden to Blake",
-   "description": "The novels, satire, comedy, poetry and thought of 1660 to 1794 that still read well, including Irish writers such as Swift, Goldsmith and Sheridan.",
+   "description": "The novels, satire, comedy, poetry and thought of 1660 to 1794 that still read well, including Irish writers such as Swift, Goldsmith and Sheridan. (2 of the 37 titles on the full list are not in this edition.)",
    "ids": [
     4200,
-    55426,
     131,
     11488,
     29854,
@@ -948,7 +907,6 @@
     383,
     2064,
     3300,
-    25717,
     1929,
     6053,
     1279,
@@ -962,13 +920,13 @@
     11729,
     1934
    ],
-   "bytes": 35930932
+   "bytes": 30771838
   },
   {
    "slug": "romantics",
    "group": "Periods and movements",
    "title": "The Romantics, 1789 to 1837",
-   "description": "The poets, novelists and essayists of the Romantic era, with all six Austen novels and four by Scott. Works first printed long after they were written come at the end.",
+   "description": "The poets, novelists and essayists of the Romantic era, with all six Austen novels and four by Scott. Works first printed long after they were written come at the end. (2 of the 38 titles on the full list are not in this edition.)",
    "ids": [
     45315,
     3420,
@@ -997,7 +955,6 @@
     21700,
     6087,
     82,
-    23684,
     8672,
     2040,
     3020,
@@ -1005,18 +962,17 @@
     2276,
     11068,
     34238,
-    4800,
     12383,
     35698,
     42856
    ],
-   "bytes": 37677386
+   "bytes": 28802640
   },
   {
    "slug": "victorian-novels",
    "group": "Periods and movements",
    "title": "Victorian novels",
-   "description": "The Victorian fiction a reader today is most likely to enjoy, from Dickens and the Brontës to Wells, with ghosts, detectives and comedy alongside the big social novels.",
+   "description": "The Victorian fiction a reader today is most likely to enjoy, from Dickens and the Brontës to Wells, with ghosts, detectives and comedy alongside the big social novels. (1 of the 48 titles on the full list are not in this edition.)",
    "ids": [
     4558,
     1260,
@@ -1048,7 +1004,6 @@
     5231,
     7469,
     122,
-    27780,
     201,
     143,
     56562,
@@ -1067,7 +1022,7 @@
     345,
     36
    ],
-   "bytes": 89948708
+   "bytes": 88768623
   },
   {
    "slug": "victorian-poetry-and-prose",
@@ -1113,7 +1068,7 @@
     2010,
     22403
    ],
-   "bytes": 22394945
+   "bytes": 22418548
   },
   {
    "slug": "fin-de-siecle",
@@ -1157,7 +1112,7 @@
    "slug": "edwardian-and-modernist-british",
    "group": "Periods and movements",
    "title": "British writing, 1900 to 1930",
-   "description": "The best of three crowded decades, from Conrad and Forster through the war to Woolf, Lawrence and Waugh, with the comic and popular writers included. (16 of the 49 titles on the full list are not in this edition.)",
+   "description": "The best of three crowded decades, from Conrad and Forster through the war to Woolf, Lawrence and Waugh, with the comic and popular writers included. (19 of the 49 titles on the full list are not in this edition.)",
    "ids": [
     5658,
     35555,
@@ -1167,13 +1122,11 @@
     8486,
     2540,
     974,
-    27805,
     5247,
     1695,
     718,
     7308,
     204,
-    3688,
     26654,
     217,
     2863,
@@ -1184,7 +1137,6 @@
     71305,
     22423,
     2447,
-    1034,
     4240,
     4397,
     16389,
@@ -1193,13 +1145,13 @@
     71865,
     73144
    ],
-   "bytes": 16900212
+   "bytes": 15517055
   },
   {
    "slug": "modernism",
    "group": "Periods and movements",
    "title": "Modernism, 1909 to 1930",
-   "description": "The British, Irish and American books that remade fiction and poetry around the First World War, listed together because their authors read and argued with one another. (17 of the 40 titles on the full list are not in this edition.)",
+   "description": "The British, Irish and American books that remade fiction and poetry around the First World War, listed together because their authors read and argued with one another. (18 of the 40 titles on the full list are not in this edition.)",
    "ids": [
     15408,
     15396,
@@ -1222,37 +1174,33 @@
     64248,
     71865,
     64317,
-    77837,
     72985
    ],
-   "bytes": 7790454
+   "bytes": 7497983
   },
   {
    "slug": "world-war-one",
    "group": "Periods and movements",
    "title": "The First World War",
-   "description": "Poems, memoirs and novels by soldiers, nurses and those who waited, from the first enthusiasm to the disillusioned books of 1929. (13 of the 25 titles on the full list are not in this edition.)",
+   "description": "Poems, memoirs and novels by soldiers, nurses and those who waited, from the first enthusiasm to the disillusioned books of 1929. (16 of the 25 titles on the full list are not in this edition.)",
    "ids": [
-    262,
     67791,
     63895,
     22423,
     353,
     15776,
-    1034,
     66889,
     60332,
     64248,
-    67622,
-    79877
+    67622
    ],
-   "bytes": 3949010
+   "bytes": 2715076
   },
   {
    "slug": "irish-classics",
    "group": "Periods and movements",
    "title": "Irish classics: Swift to Bowen",
-   "description": "Irish writing in English from Gulliver to 1929, with the plays, folklore and poetry of the Revival at its centre. (4 of the 46 titles on the full list are not in this edition.)",
+   "description": "Irish writing in English from Gulliver to 1929, with the plays, folklore and poetry of the Revival at its centre. (5 of the 46 titles on the full list are not in this edition.)",
    "ids": [
     829,
     1080,
@@ -1296,19 +1244,18 @@
     4217,
     12871,
     32491,
-    53621,
     72987,
     4300,
     76323,
     72985
    ],
-   "bytes": 22630228
+   "bytes": 22179645
   },
   {
    "slug": "scottish-classics",
    "group": "Periods and movements",
    "title": "Scottish classics",
-   "description": "Writing by Scots from Hume and Burns to MacDiarmid, strong on ballads, history, the uncanny and adventure. Some of it uses Scots dialect. (1 of the 29 titles on the full list are not in this edition.)",
+   "description": "Writing by Scots from Hume and Burns to MacDiarmid, strong on ballads, history, the uncanny and adventure. Some of it uses Scots dialect. (2 of the 29 titles on the full list are not in this edition.)",
    "ids": [
     9662,
     2160,
@@ -1325,7 +1272,6 @@
     325,
     34339,
     11521,
-    27780,
     56562,
     43,
     344,
@@ -1339,18 +1285,17 @@
     17933,
     1329
    ],
-   "bytes": 18352277
+   "bytes": 17172192
   },
   {
    "slug": "wider-anglophone",
    "group": "Periods and movements",
    "title": "Canada, Australia, New Zealand, India, South Africa and the Caribbean",
-   "description": "English-language writing from beyond Britain, Ireland and the United States: bush stories, frontier memoirs, nationalist politics and some very good novels. (4 of the 34 titles on the full list are not in this edition.)",
+   "description": "English-language writing from beyond Britain, Ireland and the United States: bush stories, frontier memoirs, nationalist politics and some very good novels. (5 of the 34 titles on the full list are not in this edition.)",
    "ids": [
     3535,
     17851,
     4389,
-    23031,
     3424,
     23245,
     1198,
@@ -1378,13 +1323,13 @@
     44385,
     1429
    ],
-   "bytes": 9564610
+   "bytes": 9130550
   },
   {
    "slug": "women-writers",
    "group": "Periods and movements",
    "title": "Women writers: the essential books",
-   "description": "Novels, poems, memoirs and arguments by women from the fourteenth century to 1929, British, Irish, American and from further afield. (9 of the 66 titles on the full list are not in this edition.)",
+   "description": "Novels, poems, memoirs and arguments by women from the fourteenth century to 1929, British, Irish, American and from further afield. (10 of the 66 titles on the full list are not in this edition.)",
    "ids": [
     12544,
     29854,
@@ -1407,7 +1352,6 @@
     394,
     4276,
     56621,
-    23031,
     1827,
     1700,
     6688,
@@ -1445,32 +1389,29 @@
     64457,
     69730
    ],
-   "bytes": 31891865
+   "bytes": 31457805
   },
   {
    "slug": "american-essentials",
    "group": "American literature",
    "title": "American literature: the essentials",
-   "description": "About sixty books that cover American writing from the colonies to 1930, in every form. A good first shelf if you want the whole story. (9 of the 63 titles on the full list are not in this edition.)",
+   "description": "About sixty books that cover American writing from the colonies to 1930, in every form. A good first shelf if you want the whole story. (12 of the 63 titles on the full list are not in this edition.)",
    "ids": [
     851,
     147,
     1404,
-    20203,
     2048,
     940,
     2944,
     25525,
     23,
     512,
-    25344,
     2701,
     203,
     205,
     1322,
     15859,
     11030,
-    14721,
     37106,
     6373,
     2870,
@@ -1509,13 +1450,13 @@
     64317,
     69730
    ],
-   "bytes": 45100717
+   "bytes": 34659082
   },
   {
    "slug": "american-19th-century-classics",
    "group": "American literature",
    "title": "American classics of the nineteenth century",
-   "description": "The books from 1800 to 1900 that a reader today is most likely to know of and enjoy: mainly fiction, with the essential poetry, essays and life stories.",
+   "description": "The books from 1800 to 1900 that a reader today is most likely to know of and enjoy: mainly fiction, with the essential poetry, essays and life stories. (2 of the 34 titles on the full list are not in this edition.)",
    "ids": [
     2048,
     940,
@@ -1524,14 +1465,12 @@
     25525,
     23,
     512,
-    25344,
     2701,
     203,
     205,
     1322,
     15859,
     11030,
-    14721,
     37106,
     74,
     208,
@@ -1553,17 +1492,16 @@
     11057,
     233
    ],
-   "bytes": 24967497
+   "bytes": 19440352
   },
   {
    "slug": "american-colonial-and-founding",
    "group": "American literature",
    "title": "Colonial America and the founding",
-   "description": "American writing from Plymouth to the early republic: settlers, captives, preachers, revolutionaries and the first novelists. Letters and diaries are placed by when they were written. (3 of the 30 titles on the full list are not in this edition.)",
+   "description": "American writing from Plymouth to the early republic: settlers, captives, preachers, revolutionaries and the first novelists. Letters and diaries are placed by when they were written. (5 of the 30 titles on the full list are not in this edition.)",
    "ids": [
     56347,
     54162,
-    69871,
     851,
     28513,
     34632,
@@ -1580,7 +1518,6 @@
     29228,
     1404,
     3742,
-    20203,
     171,
     63678,
     3743,
@@ -1589,13 +1526,13 @@
     10075,
     13042
    ],
-   "bytes": 16697631
+   "bytes": 10564214
   },
   {
    "slug": "american-renaissance",
    "group": "American literature",
    "title": "The American Renaissance",
-   "description": "Emerson, Thoreau, Hawthorne, Melville, Poe, Whitman, Dickinson and the writers around them, about 1830 to 1865. (1 of the 27 titles on the full list are not in this edition.)",
+   "description": "Emerson, Thoreau, Hawthorne, Melville, Poe, Whitman, Dickinson and the writers around them, about 1830 to 1865. (3 of the 27 titles on the full list are not in this edition.)",
    "ids": [
     13707,
     2055,
@@ -1607,7 +1544,6 @@
     512,
     1900,
     71683,
-    25344,
     77,
     2701,
     2081,
@@ -1621,10 +1557,9 @@
     11030,
     876,
     42553,
-    14721,
     12242
    ],
-   "bytes": 26402086
+   "bytes": 20874941
   },
   {
    "slug": "american-realism-and-naturalism",
@@ -1679,7 +1614,7 @@
    "slug": "jazz-age-and-american-modernism",
    "group": "American literature",
    "title": "The Jazz Age and American modernism",
-   "description": "American writing from about 1914 to 1930: the new poetry, the lost generation, the Harlem Renaissance, and the novelists who made fun of Main Street. (22 of the 45 titles on the full list are not in this edition.)",
+   "description": "American writing from about 1914 to 1930: the new poetry, the lost generation, the Harlem Renaissance, and the novelists who made fun of Main Street. (24 of the 45 titles on the full list are not in this edition.)",
    "ids": [
     15396,
     1280,
@@ -1695,29 +1630,26 @@
     6695,
     4015,
     10623,
-    64989,
     78743,
     64317,
     65465,
     75181,
     75182,
     70543,
-    77837,
     69730,
     78747
    ],
-   "bytes": 9607683
+   "bytes": 8998646
   },
   {
    "slug": "african-american-classics",
    "group": "American literature",
    "title": "African American classics",
-   "description": "Black American writing from Phillis Wheatley and the slave narratives to the Harlem Renaissance. (13 of the 38 titles on the full list are not in this edition.)",
+   "description": "Black American writing from Phillis Wheatley and the slave narratives to the Harlem Renaissance. (15 of the 38 titles on the full list are not in this edition.)",
    "ids": [
     409,
     15399,
     16516,
-    15333,
     23,
     2046,
     202,
@@ -1736,17 +1668,16 @@
     17854,
     69255,
     11012,
-    64989,
     70543,
     78747
    ],
-   "bytes": 7134984
+   "bytes": 6722437
   },
   {
    "slug": "american-poetry",
    "group": "American literature",
    "title": "American poetry",
-   "description": "About thirty volumes, from Wheatley to Hart Crane. Most poets get one book; collected editions are placed by when the poet first became known. (13 of the 34 titles on the full list are not in this edition.)",
+   "description": "About thirty volumes, from Wheatley to Hart Crane. Most poets get one book; collected editions are placed by when the poet first became known. (15 of the 34 titles on the full list are not in this edition.)",
    "ids": [
     409,
     29700,
@@ -1765,13 +1696,11 @@
     1280,
     841,
     442,
-    64989,
     78743,
     59474,
-    70543,
-    77837
+    70543
    ],
-   "bytes": 8407861
+   "bytes": 7798824
   },
   {
    "slug": "american-short-stories",
@@ -1816,19 +1745,17 @@
    "slug": "american-thought",
    "group": "American literature",
    "title": "American thought",
-   "description": "Essays, philosophy, social criticism and political argument that shaped how Americans think, from Edwards to Dewey and Mencken. (4 of the 35 titles on the full list are not in this edition.)",
+   "description": "Essays, philosophy, social criticism and political argument that shaped how Americans think, from Edwards to Dewey and Mencken. (7 of the 35 titles on the full list are not in this edition.)",
    "ids": [
     34632,
     147,
     16780,
     56313,
     1404,
-    20203,
     2944,
     8642,
     71683,
     205,
-    14721,
     55308,
     45502,
     8813,
@@ -1844,13 +1771,12 @@
     71630,
     70677,
     852,
-    69426,
     34654,
     22994,
     65274,
     71000
    ],
-   "bytes": 20590336
+   "bytes": 13987737
   },
   {
    "slug": "american-nature-and-frontier",
@@ -1936,36 +1862,31 @@
    "slug": "american-humor",
    "group": "American literature",
    "title": "American humor",
-   "description": "Comic writing from Irving to Thurber: tall tales, dialect sketches, parody and satire. (4 of the 24 titles on the full list are not in this edition.)",
+   "description": "Comic writing from Irving to Thurber: tall tales, dialect sketches, parody and satire. (9 of the 24 titles on the full list are not in this edition.)",
    "ids": [
     13042,
     6946,
     3176,
     3135,
-    55594,
     3189,
     25648,
     35570,
     3172,
     22537,
-    25322,
     2278,
     2810,
-    8525,
-    1805,
     972,
     402,
     9151,
-    776,
-    15851
+    776
    ],
-   "bytes": 9564067
+   "bytes": 6759651
   },
   {
    "slug": "the-american-south",
    "group": "American literature",
    "title": "The American South",
-   "description": "Writing about the South by Black and white authors, from slavery times to Faulkner. (7 of the 28 titles on the full list are not in this edition.)",
+   "description": "Writing about the South by Black and white authors, from slavery times to Faulkner. (9 of the 28 titles on the full list are not in this edition.)",
    "ids": [
     23,
     11030,
@@ -1984,26 +1905,22 @@
     688,
     11228,
     2376,
-    60908,
     26316,
-    66191,
-    65566
+    66191
    ],
-   "bytes": 10635495
+   "bytes": 8073532
   },
   {
    "slug": "new-england",
    "group": "American literature",
    "title": "New England",
-   "description": "The region from the Pilgrims to Robert Frost: sermons, witches, sea towns, Concord, mill girls and stony farms. (2 of the 28 titles on the full list are not in this edition.)",
+   "description": "The region from the Pilgrims to Robert Frost: sermons, witches, sea towns, Concord, mill girls and stony farms. (4 of the 28 titles on the full list are not in this edition.)",
    "ids": [
-    69871,
     851,
     28513,
     34632,
     2944,
     512,
-    25344,
     77,
     205,
     751,
@@ -2026,13 +1943,13 @@
     4517,
     166
    ],
-   "bytes": 18704390
+   "bytes": 12947531
   },
   {
    "slug": "gothic-and-horror",
    "group": "Genres and themes",
    "title": "Gothic and horror",
-   "description": "From the haunted castles of the 1760s to H. P. Lovecraft. For readers who like dread, monsters and old houses; the ghost story proper has its own list. (1 of the 40 titles on the full list are not in this edition.)",
+   "description": "From the haunted castles of the 1760s to H. P. Lovecraft. For readers who like dread, monsters and old houses; the ghost story proper has its own list. (3 of the 40 titles on the full list are not in this edition.)",
    "ids": [
     696,
     42401,
@@ -2073,13 +1990,11 @@
     40386,
     2014,
     75827,
-    68236,
     68283,
     50133,
-    70652,
-    73181
+    70652
    ],
-   "bytes": 18718876
+   "bytes": 17961366
   },
   {
    "slug": "ghost-stories",
@@ -2162,7 +2077,7 @@
    "slug": "science-fiction",
    "group": "Genres and themes",
    "title": "Science fiction",
-   "description": "From Frankenstein to the pulp magazines and Olaf Stapledon. Includes most of the H. G. Wells that people still read. (4 of the 32 titles on the full list are not in this edition.)",
+   "description": "From Frankenstein to the pulp magazines and Olaf Stapledon. Includes most of the H. G. Wells that people still read. (7 of the 32 titles on the full list are not in this edition.)",
    "ids": [
     41445,
     18247,
@@ -2182,24 +2097,21 @@
     11870,
     62,
     139,
-    21970,
     551,
     765,
     1329,
     73376,
-    68236,
-    32530,
     79003,
     23731,
     70652
    ],
-   "bytes": 12336871
+   "bytes": 11560489
   },
   {
    "slug": "fantasy-and-fairy-tale",
    "group": "Genres and themes",
    "title": "Fantasy and fairy tales",
-   "description": "Invented worlds and retold fairy tales, from Ruskin and George MacDonald to the 1930s. A mixture of books for children and for adults. (14 of the 38 titles on the full list are not in this edition.)",
+   "description": "Invented worlds and retold fairy tales, from Ruskin and George MacDonald to the 1930s. A mixture of books for children and for adults. (16 of the 38 titles on the full list are not in this edition.)",
    "ids": [
     33673,
     897,
@@ -2219,26 +2131,23 @@
     169,
     43936,
     17314,
-    27805,
     26654,
     1605,
     2892,
-    67090,
     42183
    ],
-   "bytes": 30773829
+   "bytes": 27196410
   },
   {
    "slug": "adventure",
    "group": "Genres and themes",
    "title": "Adventure stories",
-   "description": "Shipwrecks, sword fights, lost worlds, spies and cowboys. Several of the imperial ones carry the racial attitudes of their day. (1 of the 34 titles on the full list are not in this edition.)",
+   "description": "Shipwrecks, sword fights, lost worlds, spies and cowboys. Several of the imperial ones carry the racial attitudes of their day. (2 of the 34 titles on the full list are not in this edition.)",
    "ids": [
     521,
     940,
     646,
     17460,
-    27780,
     2166,
     56562,
     3155,
@@ -2268,7 +2177,7 @@
     26862,
     1965
    ],
-   "bytes": 27367077
+   "bytes": 26186992
   },
   {
    "slug": "sea-stories",
@@ -2308,7 +2217,7 @@
    "slug": "comedy-and-satire",
    "group": "Genres and themes",
    "title": "Comedy and satire",
-   "description": "The books in the library most likely to make you laugh, from Pope and Swift to Wodehouse and Waugh. (14 of the 47 titles on the full list are not in this edition.)",
+   "description": "The books in the library most likely to make you laugh, from Pope and Swift to Wodehouse and Waugh. (15 of the 47 titles on the full list are not in this edition.)",
    "ids": [
     9800,
     829,
@@ -2336,7 +2245,6 @@
     27424,
     12986,
     972,
-    3688,
     4682,
     3533,
     3825,
@@ -2344,19 +2252,18 @@
     6840,
     25919
    ],
-   "bytes": 59585545
+   "bytes": 59385659
   },
   {
    "slug": "childrens-classics",
    "group": "Genres and themes",
    "title": "Children's classics",
-   "description": "Novels and story collections for readers of roughly 8 to 14, or for reading aloud. Picture books are in a separate list. (4 of the 46 titles on the full list are not in this edition.)",
+   "description": "Novels and story collections for readers of roughly 8 to 14, or for reading aloud. Picture books are in a separate list. (9 of the 46 titles on the full list are not in this edition.)",
    "ids": [
     20657,
     677,
     646,
     28885,
-    34378,
     37106,
     12,
     8994,
@@ -2364,7 +2271,6 @@
     74,
     271,
     1837,
-    27780,
     10148,
     56562,
     2865,
@@ -2381,21 +2287,18 @@
     498,
     60184,
     836,
-    37332,
     1874,
     837,
     15976,
     34219,
     45,
-    27805,
     26654,
     17396,
     501,
     1154,
-    61236,
-    72086
+    61236
    ],
-   "bytes": 72185089
+   "bytes": 64565337
   },
   {
    "slug": "picture-books-and-nursery",
@@ -2436,7 +2339,7 @@
    "slug": "growing-up",
    "group": "Genres and themes",
    "title": "Growing up",
-   "description": "School stories and novels of childhood, adolescence and leaving home, mostly for adult readers. (5 of the 30 titles on the full list are not in this edition.)",
+   "description": "School stories and novels of childhood, adolescence and leaving home, mostly for adult readers. (6 of the 30 titles on the full list are not in this edition.)",
    "ids": [
     1260,
     43111,
@@ -2448,7 +2351,6 @@
     1948,
     35930,
     76,
-    32501,
     7118,
     3006,
     11620,
@@ -2464,7 +2366,7 @@
     805,
     5670
    ],
-   "bytes": 34728926
+   "bytes": 32978370
   },
   {
    "slug": "love-stories",
@@ -2534,7 +2436,7 @@
    "slug": "travel-and-exploration",
    "group": "Genres and themes",
    "title": "Travel and exploration",
-   "description": "Journeys told by the people who made them, from medieval fables to the South Pole. (3 of the 34 titles on the full list are not in this edition.)",
+   "description": "Journeys told by the people who made them, from medieval fables to the South Pole. (4 of the 34 titles on the full list are not in this edition.)",
    "ids": [
     17520,
     804,
@@ -2567,20 +2469,18 @@
     63731,
     11579,
     7385,
-    5199,
-    37206
+    5199
    ],
-   "bytes": 32544078
+   "bytes": 30319406
   },
   {
    "slug": "history-and-biography",
    "group": "Genres and themes",
    "title": "History and biography",
-   "description": "Narrative histories and lives that are read for the writing as much as the facts. Modern research has overtaken most of the histories. (2 of the 25 titles on the full list are not in this edition.)",
+   "description": "Narrative histories and lives that are read for the writing as much as the facts. Modern research has overtaken most of the histories. (3 of the 25 titles on the full list are not in this edition.)",
    "ids": [
     47787,
     47791,
-    25717,
     9823,
     24218,
     8918,
@@ -2625,7 +2525,7 @@
     35461,
     63084
    ],
-   "bytes": 50357952
+   "bytes": 45679498
   },
   {
    "slug": "philosophy",
@@ -2670,7 +2570,7 @@
    "slug": "political-thought",
    "group": "Genres and themes",
    "title": "Political thought",
-   "description": "Books and documents that argued about how people should be governed, including the American founding texts. (5 of the 33 titles on the full list are not in this edition.)",
+   "description": "Books and documents that argued about how people should be governed, including the American founding texts. (6 of the 33 titles on the full list are not in this edition.)",
    "ids": [
     608,
     3207,
@@ -2688,7 +2588,6 @@
     34901,
     36541,
     5669,
-    14721,
     4351,
     27083,
     55308,
@@ -2701,7 +2600,7 @@
     15776,
     71000
    ],
-   "bytes": 10923704
+   "bytes": 9934491
   },
   {
    "slug": "science-and-nature",
@@ -2741,7 +2640,7 @@
    "slug": "religion-and-the-spirit",
    "group": "Genres and themes",
    "title": "Religion and the spirit",
-   "description": "Scripture, prayer, confession and argument in English, mostly Christian but not only. (3 of the 25 titles on the full list are not in this edition.)",
+   "description": "Scripture, prayer, confession and argument in English, mostly Christian but not only. (4 of the 25 titles on the full list are not in this edition.)",
    "ids": [
     22400,
     23772,
@@ -2757,7 +2656,6 @@
     3743,
     22088,
     9057,
-    30730,
     621,
     16769,
     340,
@@ -2767,15 +2665,14 @@
     65688,
     7452
    ],
-   "bytes": 13937833
+   "bytes": 13006158
   },
   {
    "slug": "myth-and-legend",
    "group": "Genres and themes",
    "title": "Myth and legend",
-   "description": "Arthur, Robin Hood, Beowulf, the Irish heroes and the Greek and Norse gods, in translations and retellings that read well. (9 of the 29 titles on the full list are not in this edition.)",
+   "description": "Arthur, Robin Hood, Beowulf, the Irish heroes and the Greek and Norse gods, in translations and retellings that read well. (10 of the 29 titles on the full list are not in this edition.)",
    "ids": [
-    66084,
     1251,
     1252,
     39752,
@@ -2797,7 +2694,7 @@
     2892,
     3623
    ],
-   "bytes": 22246004
+   "bytes": 21443959
   },
   {
    "slug": "christmas-reading",
@@ -2860,16 +2757,15 @@
     63073,
     69404
    ],
-   "bytes": 30619686
+   "bytes": 30643289
   },
   {
    "slug": "war-and-empire",
    "group": "Genres and themes",
    "title": "War and empire",
-   "description": "Soldiers, colonies and their critics, outside the First World War, which has its own list. Some of these defend empire and others attack it. (5 of the 30 titles on the full list are not in this edition.)",
+   "description": "Soldiers, colonies and their critics, outside the First World War, which has its own list. Some of these defend empire and others attack it. (6 of the 30 titles on the full list are not in this edition.)",
    "ids": [
     44881,
-    23031,
     41355,
     6764,
     1441,
@@ -2894,7 +2790,721 @@
     1452,
     7166
    ],
-   "bytes": 15744606
+   "bytes": 15310546
+  },
+  {
+   "slug": "world-essentials",
+   "group": "World literature",
+   "title": "World literature: the essentials",
+   "description": "What to read if you read nothing else in translation: about sixty books from every literature and period, Homer to Kafka, in order of writing. (18 of the 60 titles on the full list are not in this edition.)",
+   "ids": [
+    2199,
+    1727,
+    8604,
+    31,
+    2707,
+    2456,
+    7142,
+    1656,
+    1497,
+    3330,
+    785,
+    22456,
+    21765,
+    26073,
+    15877,
+    3296,
+    1004,
+    3726,
+    13102,
+    1232,
+    3600,
+    996,
+    6363,
+    2027,
+    46921,
+    14591,
+    5314,
+    44747,
+    1237,
+    2413,
+    135,
+    30723,
+    2554,
+    2600,
+    1399,
+    28054,
+    2542,
+    4093,
+    56528,
+    4363,
+    8387,
+    13415,
+    66048,
+    7986,
+    7178
+   ],
+   "bytes": 27834191
+  },
+  {
+   "slug": "world-start-here",
+   "group": "World literature",
+   "title": "World literature: start here",
+   "description": "Twenty-odd short or gripping books in translation to begin with, easiest first. None needs any background. (10 of the 25 titles on the full list are not in this edition.)",
+   "ids": [
+    103,
+    2465,
+    2542,
+    55024,
+    986,
+    21943,
+    1656,
+    15877,
+    1727,
+    31,
+    13415,
+    8387,
+    30723,
+    600,
+    2554
+   ],
+   "bytes": 6463027
+  },
+  {
+   "slug": "greek-classics",
+   "group": "World literature",
+   "title": "Greek classics",
+   "description": "Ancient Greek literature in English, from Homer to Marcus Aurelius: epic, tragedy, comedy, history and philosophy, in rough order of writing. (13 of the 37 titles on the full list are not in this edition.)",
+   "ids": [
+    2199,
+    1727,
+    10717,
+    8604,
+    8714,
+    31,
+    2707,
+    2456,
+    7142,
+    1170,
+    1177,
+    1656,
+    1657,
+    1658,
+    1600,
+    1497,
+    1636,
+    1974,
+    6762,
+    9060,
+    9061,
+    58242,
+    11533,
+    10661,
+    6327,
+    6585,
+    6829,
+    47242,
+    15877
+   ],
+   "bytes": 8796486
+  },
+  {
+   "slug": "roman-classics",
+   "group": "World literature",
+   "title": "Roman classics",
+   "description": "Latin literature in English, from Plautus to Boethius: the poets, historians and moralists of Rome, in rough order of writing. (6 of the 23 titles on the full list are not in this edition.)",
+   "ids": [
+    7282,
+    785,
+    20732,
+    2808,
+    2812,
+    7990,
+    232,
+    22456,
+    5432,
+    19725,
+    10907,
+    12582,
+    21765,
+    26073,
+    47677,
+    64576,
+    5225,
+    7959,
+    3296,
+    14328
+   ],
+   "bytes": 10607841
+  },
+  {
+   "slug": "epics-and-sagas",
+   "group": "World literature",
+   "title": "Epics and sagas",
+   "description": "The long heroic poems and prose sagas of the world, from Homer to Camões, with the Indian, Persian, Norse, Irish and Finnish traditions. Roughly chronological. (16 of the 27 titles on the full list are not in this edition.)",
+   "ids": [
+    2199,
+    1727,
+    22456,
+    21765,
+    26073,
+    47297,
+    47298,
+    18947,
+    1004,
+    615,
+    392,
+    32528,
+    28240
+   ],
+   "bytes": 6144244
+  },
+  {
+   "slug": "medieval-and-renaissance-europe",
+   "group": "World literature",
+   "title": "Medieval and Renaissance Europe",
+   "description": "Continental Europe from Boethius to Cervantes: romances, sagas, Dante and Boccaccio, the humanists and the first novels. Chronological. (13 of the 32 titles on the full list are not in this edition.)",
+   "ids": [
+    14328,
+    48870,
+    14244,
+    47297,
+    47298,
+    18947,
+    41085,
+    1004,
+    3726,
+    13102,
+    1653,
+    9371,
+    1232,
+    67799,
+    615,
+    17701,
+    17702,
+    17703,
+    17704,
+    17705,
+    4028,
+    3600,
+    392,
+    32528,
+    996
+   ],
+   "bytes": 34908763
+  },
+  {
+   "slug": "french-classics",
+   "group": "World literature",
+   "title": "French classics",
+   "description": "French literature from the Song of Roland to Proust: plays, moralists, novels and poems, in order of writing. (23 of the 46 titles on the full list are not in this edition.)",
+   "ids": [
+    14244,
+    3600,
+    59,
+    9105,
+    2027,
+    46921,
+    1977,
+    69891,
+    69913,
+    62519,
+    44747,
+    66374,
+    66375,
+    1237,
+    13159,
+    1559,
+    2610,
+    2465,
+    815,
+    816,
+    2413,
+    135,
+    56528,
+    13329,
+    7178,
+    4380
+   ],
+   "bytes": 12336087
+  },
+  {
+   "slug": "french-novels-19th-century",
+   "group": "World literature",
+   "title": "French novels of the nineteenth century",
+   "description": "Stendhal, Balzac, Hugo, Flaubert, Zola, Maupassant and their contemporaries: about thirty novels, in order of publication. (16 of the 34 titles on the full list are not in this edition.)",
+   "ids": [
+    44747,
+    1307,
+    2610,
+    1715,
+    1237,
+    13159,
+    1559,
+    66374,
+    66375,
+    2465,
+    12816,
+    1856,
+    2413,
+    135,
+    6626,
+    54726,
+    56528,
+    2196,
+    3804
+   ],
+   "bytes": 9501073
+  },
+  {
+   "slug": "german-classics",
+   "group": "World literature",
+   "title": "German classics",
+   "description": "Literature in German from the Nibelungenlied to Kafka and Remarque, with the philosophers kept to a few short books. In order of writing. (21 of the 41 titles on the full list are not in this edition.)",
+   "ids": [
+    47297,
+    47298,
+    2527,
+    3820,
+    1287,
+    6786,
+    6787,
+    6791,
+    31873,
+    6788,
+    14591,
+    36483,
+    78139,
+    52654,
+    5314,
+    21943,
+    31377,
+    31439,
+    31726,
+    10741,
+    34505,
+    4363,
+    66048
+   ],
+   "bytes": 19649638
+  },
+  {
+   "slug": "russian-classics",
+   "group": "World literature",
+   "title": "Russian classics",
+   "description": "Russian literature from Pushkin to Zamyatin: the great novels with the best of the stories and plays, in order of writing. (13 of the 40 titles on the full list are not in this edition.)",
+   "ids": [
+    36238,
+    3735,
+    2142,
+    8597,
+    8744,
+    47197,
+    38781,
+    54700,
+    5721,
+    7991,
+    30723,
+    4761,
+    600,
+    2554,
+    2600,
+    9911,
+    8117,
+    1399,
+    28054,
+    61172,
+    79990,
+    689,
+    986,
+    13415,
+    1938,
+    7986,
+    6722,
+    76599,
+    78332,
+    78336,
+    78360,
+    78361,
+    78377
+   ],
+   "bytes": 15145038
+  },
+  {
+   "slug": "russian-short-stories",
+   "group": "World literature",
+   "title": "Russian short stories",
+   "description": "The Russian short story from Pushkin to Bunin, with Chekhov at the centre. In order of writing. (4 of the 20 titles on the full list are not in this edition.)",
+   "ids": [
+    55024,
+    36238,
+    8597,
+    8744,
+    36034,
+    9911,
+    61172,
+    6157,
+    62555,
+    79990,
+    986,
+    13413,
+    1883,
+    13415,
+    13416,
+    13419,
+    6722
+   ],
+   "bytes": 4781591
+  },
+  {
+   "slug": "italian-classics",
+   "group": "World literature",
+   "title": "Italian classics",
+   "description": "Italian literature from Dante to Svevo: the medieval poets, the Renaissance, and the nineteenth-century novel. In order of writing. (10 of the 30 titles on the full list are not in this edition.)",
+   "ids": [
+    41085,
+    1004,
+    3726,
+    13102,
+    5000,
+    1232,
+    10827,
+    67799,
+    615,
+    4028,
+    10314,
+    25326,
+    25759,
+    26860,
+    28420,
+    28421,
+    28422,
+    31845,
+    31938,
+    32362,
+    33203,
+    392,
+    46036,
+    2981,
+    53020,
+    2792,
+    37979,
+    28961,
+    33778,
+    63962
+   ],
+   "bytes": 31618835
+  },
+  {
+   "slug": "spanish-and-portuguese-classics",
+   "group": "World literature",
+   "title": "Spanish and Portuguese classics",
+   "description": "Spain, Portugal and their former colonies from the Cid to the Mexican Revolution: picaresque novels, Cervantes, Calderón and the nineteenth-century realists. (11 of the 26 titles on the full list are not in this edition.)",
+   "ids": [
+    77820,
+    8120,
+    32528,
+    996,
+    14420,
+    6363,
+    50044,
+    2462,
+    48818,
+    74442,
+    55981,
+    6737,
+    10676,
+    14636,
+    21040
+   ],
+   "bytes": 11511969
+  },
+  {
+   "slug": "scandinavian-classics",
+   "group": "World literature",
+   "title": "Scandinavian classics",
+   "description": "The North from the Eddas and sagas to Hamsun and Undset: Ibsen and Strindberg, Andersen, Lagerlöf and the Finnish Kalevala. In order of writing. (19 of the 37 titles on the full list are not in this edition.)",
+   "ids": [
+    18947,
+    12633,
+    54845,
+    2542,
+    55389,
+    8121,
+    2446,
+    73631,
+    14347,
+    4093,
+    8387,
+    4070,
+    7214,
+    44108,
+    45375,
+    15837,
+    10935,
+    10984
+   ],
+   "bytes": 4598607
+  },
+  {
+   "slug": "central-and-eastern-europe",
+   "group": "World literature",
+   "title": "Central and Eastern Europe",
+   "description": "Polish, Hungarian, Czech, Yiddish, Ukrainian, Serbian and Baltic writing: national poems, historical novels, folk ballads and a few modern plays. In order of writing. (11 of the 24 titles on the full list are not in this edition.)",
+   "ids": [
+    28240,
+    68486,
+    34819,
+    20978,
+    37027,
+    37198,
+    37308,
+    37361,
+    37242,
+    23646,
+    2853,
+    27001,
+    75846,
+    76328,
+    76330,
+    76329,
+    30365
+   ],
+   "bytes": 16484183
+  },
+  {
+   "slug": "india-china-japan",
+   "group": "World literature",
+   "title": "India, China and Japan",
+   "description": "The classical literatures of Asia in English: Indian epic, drama and tale, the Chinese philosophers and poets, and Japan from the Heian court to Akutagawa. Grouped by country, each in order of date. (24 of the 29 titles on the full list are not in this edition.)",
+   "ids": [
+    6519,
+    3330,
+    43629,
+    9603,
+    9604,
+    73131
+   ],
+   "bytes": 2482050
+  },
+  {
+   "slug": "arabic-and-persian",
+   "group": "World literature",
+   "title": "Arabic and Persian",
+   "description": "The Koran, the Arabian Nights, the philosophers who wrote in Arabic and the Persian poets, with one Turkish jest-book. Arabic first, then Persian, each in order of date. (13 of the 18 titles on the full list are not in this edition.)",
+   "ids": [
+    50457,
+    58977,
+    73584,
+    61724,
+    57317
+   ],
+   "bytes": 1725177
+  },
+  {
+   "slug": "ancient-near-east-and-scripture",
+   "group": "World literature",
+   "title": "The ancient Near East and scripture",
+   "description": "Egyptian and Babylonian texts, and the sacred books of the Jewish, Christian, Muslim, Hindu, Buddhist and Taoist traditions other than the Bible itself, which is in the English part of the library. Roughly chronological. (25 of the 26 titles on the full list are not in this edition.)",
+   "ids": [
+    3296
+   ],
+   "bytes": 458088
+  },
+  {
+   "slug": "world-drama",
+   "group": "World literature",
+   "title": "World drama",
+   "description": "Plays in translation from Aeschylus to Pirandello: Greek tragedy and comedy, the French and Spanish classical stage, Goethe and Schiller, Ibsen, Strindberg and Chekhov. In order of writing. (21 of the 43 titles on the full list are not in this edition.)",
+   "ids": [
+    8604,
+    31,
+    7282,
+    6363,
+    2027,
+    1977,
+    3820,
+    6791,
+    6788,
+    14591,
+    3735,
+    7991,
+    2542,
+    8121,
+    73631,
+    14347,
+    4093,
+    4070,
+    13329,
+    45375,
+    7986,
+    8606
+   ],
+   "bytes": 8830777
+  },
+  {
+   "slug": "world-poetry",
+   "group": "World literature",
+   "title": "World poetry",
+   "description": "Poetry in translation, mostly verse translations that can be read as poems: the ancients, Dante and Petrarch, the Persian and Chinese poets, and the European lyric to Rilke. In order of writing. (19 of the 36 titles on the full list are not in this edition.)",
+   "ids": [
+    6130,
+    11533,
+    785,
+    20732,
+    228,
+    5432,
+    50457,
+    61724,
+    41085,
+    1004,
+    6519,
+    10314,
+    1287,
+    31726,
+    53020,
+    68486,
+    33792
+   ],
+   "bytes": 6493486
+  },
+  {
+   "slug": "world-philosophy",
+   "group": "World literature",
+   "title": "World philosophy",
+   "description": "Philosophy in translation from Plato to Freud, with the Chinese and Indian classics: the books themselves, shortest and clearest first within each thinker. In order of writing. (13 of the 46 titles on the full list are not in this edition.)",
+   "ids": [
+    1656,
+    1658,
+    1600,
+    1497,
+    6762,
+    3330,
+    785,
+    2808,
+    64576,
+    10661,
+    15877,
+    3296,
+    14328,
+    73584,
+    1232,
+    3600,
+    59,
+    70091,
+    46921,
+    3800,
+    5682,
+    4280,
+    55108,
+    10741,
+    10732,
+    47025,
+    1998,
+    4363,
+    4352,
+    26163,
+    14636,
+    38219,
+    66048
+   ],
+   "bytes": 13718877
+  },
+  {
+   "slug": "world-history-and-memoir",
+   "group": "World literature",
+   "title": "World history and memoir",
+   "description": "Historians and people writing about their own lives, from Herodotus to Kropotkin. In order of writing. (16 of the 41 titles on the full list are not in this edition.)",
+   "ids": [
+    2707,
+    2456,
+    7142,
+    1170,
+    7990,
+    19725,
+    10907,
+    12582,
+    7959,
+    3296,
+    48870,
+    77820,
+    4028,
+    8120,
+    2981,
+    52654,
+    2792,
+    815,
+    816,
+    54743,
+    54788,
+    54807,
+    54879,
+    55070,
+    55124,
+    38781,
+    54187,
+    7007,
+    76599,
+    78332,
+    78336,
+    78360,
+    78361,
+    78377,
+    8545,
+    37892,
+    44109,
+    73882,
+    6408
+   ],
+   "bytes": 27850824
+  },
+  {
+   "slug": "world-fairy-tales-and-fables",
+   "group": "World literature",
+   "title": "World fairy tales and fables",
+   "description": "Fables, fairy tales and folk tales from Aesop and the Jatakas to Andersen and Pinocchio, for reading aloud or alone. In order of date. (19 of the 26 titles on the full list are not in this edition.)",
+   "ids": [
+    43629,
+    5314,
+    62509,
+    28847,
+    6157,
+    10935,
+    8606
+   ],
+   "bytes": 4489239
+  },
+  {
+   "slug": "world-adventure-and-mystery",
+   "group": "World literature",
+   "title": "World adventure and mystery",
+   "description": "Swordsmen, castaways, submarines, master criminals and the first detectives: Dumas, Verne, Gaboriau, Leblanc, Leroux and Sienkiewicz. In order of publication. (22 of the 33 titles on the full list are not in this edition.)",
+   "ids": [
+    41659,
+    2708,
+    3748,
+    103,
+    8993,
+    37027,
+    37198,
+    37308,
+    37361,
+    2853,
+    4017,
+    30365
+   ],
+   "bytes": 8534340
+  },
+  {
+   "slug": "greek-texts",
+   "group": "World literature",
+   "title": "Greek texts",
+   "description": "The few files in the library that contain ancient Greek itself rather than only a translation. In order of the Greek author's date. (3 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    66595,
+    57629
+   ],
+   "bytes": 436894
   },
   {
    "slug": "ainsworth-essentials",
@@ -3311,13 +3921,12 @@
    "slug": "chaucer-essentials",
    "group": "Authors",
    "title": "Geoffrey Chaucer: the essentials",
-   "description": "The Tales in lightly modernised spelling, his great love story in Middle English, and a modern prose version to fall back on.",
+   "description": "The Tales in lightly modernised spelling, his great love story in Middle English, and a modern prose version to fall back on. (1 of the 3 titles on the full list are not in this edition.)",
    "ids": [
     2383,
-    257,
-    79952
+    257
    ],
-   "bytes": 8920410
+   "bytes": 1045841
   },
   {
    "slug": "chesterton-essentials",
@@ -3396,13 +4005,12 @@
    "slug": "craik-essentials",
    "group": "Authors",
    "title": "Dinah Craik: the essentials",
-   "description": "One famous mid-Victorian novel, an earlier one, and a children's story that has outlived most of her work.",
+   "description": "One famous mid-Victorian novel, an earlier one, and a children's story that has outlived most of her work. (1 of the 3 titles on the full list are not in this edition.)",
    "ids": [
     2351,
-    45975,
     22121
    ],
-   "bytes": 3055870
+   "bytes": 909541
   },
   {
    "slug": "darwin-essentials",
@@ -3483,13 +4091,12 @@
    "slug": "donne-essentials",
    "group": "Authors",
    "title": "John Donne: the essentials",
-   "description": "The poems, the meditations written on his sickbed, and a selection of letters.",
+   "description": "The poems, the meditations written on his sickbed, and a selection of letters. (1 of the 3 titles on the full list are not in this edition.)",
    "ids": [
-    48688,
     23772,
     37387
    ],
-   "bytes": 2481392
+   "bytes": 670751
   },
   {
    "slug": "douglas-essentials",
@@ -3667,18 +4274,6 @@
    "bytes": 1188112
   },
   {
-   "slug": "grahame-essentials",
-   "group": "Authors",
-   "title": "Kenneth Grahame: the essentials",
-   "description": "The Wind in the Willows and the two earlier books about childhood, which were written for adults.",
-   "ids": [
-    27805,
-    35187,
-    32501
-   ],
-   "bytes": 3747125
-  },
-  {
    "slug": "grant-allen-essentials",
    "group": "Authors",
    "title": "Grant Allen: the essentials",
@@ -3807,14 +4402,11 @@
    "slug": "w-w-jacobs-essentials",
    "group": "Authors",
    "title": "W. W. Jacobs: the essentials",
-   "description": "Comic stories of sailors and night-watchmen, with some of the neatest horror stories in English mixed in.",
+   "description": "Comic stories of sailors and night-watchmen, with some of the neatest horror stories in English mixed in. (3 of the 4 titles on the full list are not in this edition.)",
    "ids": [
-    12133,
-    5758,
-    10793,
-    12215
+    5758
    ],
-   "bytes": 2313535
+   "bytes": 430340
   },
   {
    "slug": "jefferies-essentials",
@@ -3874,14 +4466,13 @@
    "slug": "keats-essentials",
    "group": "Authors",
    "title": "John Keats: the essentials",
-   "description": "Nearly everything that matters by a poet who died at twenty-five: the great last volume, the letters, and the two earlier books.",
+   "description": "Nearly everything that matters by a poet who died at twenty-five: the great last volume, the letters, and the two earlier books. (1 of the 4 titles on the full list are not in this edition.)",
    "ids": [
-    23684,
     35698,
     8209,
     24280
    ],
-   "bytes": 8580812
+   "bytes": 814598
   },
   {
    "slug": "kipling-essentials",
@@ -3919,14 +4510,13 @@
    "slug": "r-austin-freeman-essentials",
    "group": "Authors",
    "title": "R. Austin Freeman: the essentials",
-   "description": "Dr Thorndyke, an early and convincing scientific detective. Short stories first, then two novels.",
+   "description": "Dr Thorndyke, an early and convincing scientific detective. Short stories first, then two novels. (1 of the 4 titles on the full list are not in this edition.)",
    "ids": [
     59478,
-    13882,
     11128,
     24201
    ],
-   "bytes": 2270519
+   "bytes": 961624
   },
   {
    "slug": "richard-burton-essentials",
@@ -4018,19 +4608,18 @@
    "slug": "d-h-lawrence-essentials",
    "group": "Authors",
    "title": "D. H. Lawrence: the essentials",
-   "description": "The major novels, with the best of the stories, travel writing, poems and criticism. Ordered from the most approachable to the more demanding.",
+   "description": "The major novels, with the best of the stories, travel writing, poems and criticism. Ordered from the most approachable to the more demanding. (1 of the 9 titles on the full list are not in this edition.)",
    "ids": [
     217,
     22480,
     28948,
     4240,
     78189,
-    37206,
     60337,
     73144,
     60547
    ],
-   "bytes": 5347055
+   "bytes": 3122383
   },
   {
    "slug": "lamb-essentials",
@@ -4206,15 +4795,14 @@
    "slug": "milton-essentials",
    "group": "Authors",
    "title": "John Milton: the essentials",
-   "description": "The epic, the shorter poems, the late tragedy and his defence of a free press. The shorter poems make a gentler way in for some readers.",
+   "description": "The epic, the shorter poems, the late tragedy and his defence of a free press. The shorter poems make a gentler way in for some readers. (1 of the 5 titles on the full list are not in this edition.)",
    "ids": [
     26,
-    31706,
     608,
     44733,
     58
    ],
-   "bytes": 1399626
+   "bytes": 1189288
   },
   {
    "slug": "william-morris-essentials",
@@ -4416,14 +5004,13 @@
    "slug": "reade-essentials",
    "group": "Authors",
    "title": "Charles Reade: the essentials",
-   "description": "The historical novel for which he is remembered, two campaigning novels and a short theatrical one.",
+   "description": "The historical novel for which he is remembered, two campaigning novels and a short theatrical one. (1 of the 4 titles on the full list are not in this edition.)",
    "ids": [
-    38895,
     3670,
     3067,
     4606
    ],
-   "bytes": 3693573
+   "bytes": 1591256
   },
   {
    "slug": "christina-rossetti-essentials",
@@ -4482,16 +5069,15 @@
    "slug": "saki-essentials",
    "group": "Authors",
    "title": "Saki: the essentials",
-   "description": "The short stories first, then the two novels. The stories are only a few pages each and can be read in any order.",
+   "description": "The short stories first, then the two novels. The stories are only a few pages each and can be read in any order. (1 of the 6 titles on the full list are not in this edition.)",
    "ids": [
     269,
-    3688,
     1477,
     2830,
     555,
     14540
    ],
-   "bytes": 1160265
+   "bytes": 960379
   },
   {
    "slug": "scott-essentials",
@@ -4553,13 +5139,12 @@
    "slug": "percy-shelley-essentials",
    "group": "Authors",
    "title": "Percy Bysshe Shelley: the essentials",
-   "description": "One complete volume of the verse, his essays, and a small travel book written with Mary Shelley.",
+   "description": "One complete volume of the verse, his essays, and a small travel book written with Mary Shelley. (1 of the 3 titles on the full list are not in this edition.)",
    "ids": [
-    4800,
     5428,
     52790
    ],
-   "bytes": 1388170
+   "bytes": 279638
   },
   {
    "slug": "may-sinclair-essentials",
@@ -4604,9 +5189,8 @@
    "slug": "stevenson-essentials",
    "group": "Authors",
    "title": "Robert Louis Stevenson: the essentials",
-   "description": "The adventure novels, the best stories, and samples of his travel writing, essays and poems.",
+   "description": "The adventure novels, the best stories, and samples of his travel writing, essays and poems. (1 of the 11 titles on the full list are not in this edition.)",
    "ids": [
-    27780,
     43,
     56562,
     864,
@@ -4618,7 +5202,7 @@
     136,
     380
    ],
-   "bytes": 3982992
+   "bytes": 2802907
   },
   {
    "slug": "swinburne-essentials",
@@ -4679,15 +5263,14 @@
    "slug": "edward-thomas-essentials",
    "group": "Authors",
    "title": "Edward Thomas: the essentials",
-   "description": "The poems, all written in little more than two years before he was killed in 1917, and the prose they grew out of.",
+   "description": "The poems, all written in little more than two years before he was killed in 1917, and the prose they grew out of. (1 of the 5 titles on the full list are not in this edition.)",
    "ids": [
     22423,
     22732,
     58395,
-    60760,
-    57097
+    60760
    ],
-   "bytes": 1201086
+   "bytes": 880630
   },
   {
    "slug": "trollope-essentials",
@@ -4713,16 +5296,14 @@
    "slug": "von-arnim-essentials",
    "group": "Authors",
    "title": "Elizabeth von Arnim: the essentials",
-   "description": "Sunny comedies and darker novels about marriage, alternating so you see both sides of her.",
+   "description": "Sunny comedies and darker novels about marriage, alternating so you see both sides of her. (2 of the 6 titles on the full list are not in this edition.)",
    "ids": [
     16389,
     34366,
     1327,
-    72356,
-    36295,
     73308
    ],
-   "bytes": 3533869
+   "bytes": 1722154
   },
   {
    "slug": "wallace-essentials",
@@ -4894,7 +5475,7 @@
    "slug": "melville-essentials",
    "group": "Authors",
    "title": "Herman Melville: the essentials",
-   "description": "Nine books, beginning with the short stories as a way into the prose before Moby-Dick. The early sea books and the difficult later work follow.",
+   "description": "Nine books, beginning with the short stories as a way into the prose before Moby-Dick. The early sea books and the difficult later work follow. (1 of the 9 titles on the full list are not in this edition.)",
    "ids": [
     15859,
     2701,
@@ -4902,19 +5483,17 @@
     1900,
     10712,
     8118,
-    53861,
     21816,
     12384
    ],
-   "bytes": 3837335
+   "bytes": 3514547
   },
   {
    "slug": "hawthorne-essentials",
    "group": "Authors",
    "title": "Nathaniel Hawthorne: the essentials",
-   "description": "The four major romances and the three story collections, plus one book for children and the notebooks. Alternate novels and tales as you like.",
+   "description": "The four major romances and the three story collections, plus one book for children and the notebooks. Alternate novels and tales as you like. (1 of the 9 titles on the full list are not in this edition.)",
    "ids": [
-    25344,
     512,
     77,
     13707,
@@ -4926,7 +5505,7 @@
     8088,
     8089
    ],
-   "bytes": 12219233
+   "bytes": 7681301
   },
   {
    "slug": "henry-james-essentials",
@@ -4956,25 +5535,24 @@
    "slug": "wharton-essentials",
    "group": "Authors",
    "title": "Edith Wharton: the essentials",
-   "description": "The New York society novels, the two New England tragedies, and the best of the shorter fiction. Nine books, starting with the most approachable novel.",
+   "description": "The New York society novels, the two New England tragedies, and the best of the shorter fiction. Nine books, starting with the most approachable novel. (1 of the 9 titles on the full list are not in this edition.)",
    "ids": [
     541,
     284,
     4517,
     11052,
     166,
-    61290,
     4514,
     311,
     283
    ],
-   "bytes": 2694711
+   "bytes": 2581539
   },
   {
    "slug": "cather-essentials",
    "group": "Authors",
    "title": "Willa Cather: the essentials",
-   "description": "Seven novels and one book of early stories. It opens with My Ántonia and moves from the Nebraska prairie to her spare later books.",
+   "description": "Seven novels and one book of early stories. It opens with My Ántonia and moves from the Nebraska prairie to her spare later books. (1 of the 8 titles on the full list are not in this edition.)",
    "ids": [
     19810,
     65636,
@@ -4982,10 +5560,9 @@
     24,
     65465,
     346,
-    44,
-    78501
+    44
    ],
-   "bytes": 3506880
+   "bytes": 3277476
   },
   {
    "slug": "poe-essentials",
@@ -5772,16 +6349,15 @@
    "slug": "o-henry-essentials",
    "group": "Authors",
    "title": "O. Henry: the essentials",
-   "description": "Six of his many story collections. Dip in anywhere: each story is short and most turn on their last lines.",
+   "description": "Six of his many story collections. Dip in anywhere: each story is short and most turn on their last lines. (1 of the 6 titles on the full list are not in this edition.)",
    "ids": [
     2776,
     1595,
     3707,
     1646,
-    1805,
     2777
    ],
-   "bytes": 2409644
+   "bytes": 2237003
   },
   {
    "slug": "veblen-essentials",
@@ -5900,33 +6476,28 @@
    "slug": "lovecraft-essentials",
    "group": "Authors",
    "title": "H. P. Lovecraft: the essentials",
-   "description": "Eight of the horror stories and short novels, in the order that best introduces his invented world. His racism shows in several of them.",
+   "description": "Eight of the horror stories and short novels, in the order that best introduces his invented world. His racism shows in several of them. (4 of the 8 titles on the full list are not in this edition.)",
    "ids": [
     68283,
-    68236,
-    73181,
     70652,
     50133,
-    73547,
-    79401,
     73233
    ],
-   "bytes": 4211350
+   "bytes": 2081454
   },
   {
    "slug": "howard-essentials",
    "group": "Authors",
    "title": "Robert E. Howard: the essentials",
-   "description": "Pulp sword and sorcery: five Conan stories and the first Solomon Kane. The racial attitudes are those of 1930s pulp magazines.",
+   "description": "Pulp sword and sorcery: five Conan stories and the first Solomon Kane. The racial attitudes are those of 1930s pulp magazines. (1 of the 6 titles on the full list are not in this edition.)",
    "ids": [
     42183,
     42254,
     32759,
     42259,
-    42243,
-    70570
+    42243
    ],
-   "bytes": 2319917
+   "bytes": 1842046
   },
   {
    "slug": "robert-w-chambers-essentials",
@@ -5986,15 +6557,14 @@
    "slug": "burnett-essentials",
    "group": "Authors",
    "title": "Frances Hodgson Burnett: the essentials",
-   "description": "The two children's classics, two novels for adults and the book that made her fortune.",
+   "description": "The two children's classics, two novels for adults and the book that made her fortune. (1 of the 5 titles on the full list are not in this edition.)",
    "ids": [
     17396,
-    37332,
     17226,
     506,
     479
    ],
-   "bytes": 4553401
+   "bytes": 3546930
   },
   {
    "slug": "pyle-essentials",
@@ -6183,18 +6753,16 @@
    "slug": "swift-essentials",
    "group": "Authors",
    "title": "Jonathan Swift: the essentials",
-   "description": "The great satires first, then the comic dialogues, the letters and the poems. The first two are easy to read cold; the later ones reward some interest in the period.",
+   "description": "The great satires first, then the comic dialogues, the letters and the poems. The first two are easy to read cold; the later ones reward some interest in the period. (1 of the 7 titles on the full list are not in this edition.)",
    "ids": [
     829,
     1080,
     623,
     4737,
     60186,
-    4208,
-    14353,
-    13621
+    4208
    ],
-   "bytes": 3431983
+   "bytes": 2680237
   },
   {
    "slug": "synge-essentials",
@@ -6288,15 +6856,14 @@
    "slug": "james-stephens-essentials",
    "group": "Authors",
    "title": "James Stephens: the essentials",
-   "description": "A philosophical fairy tale, a Dublin novel, retold legends, an eyewitness diary and some poems, all short.",
+   "description": "A philosophical fairy tale, a Dublin novel, retold legends, an eyewitness diary and some poems, all short. (1 of the 5 titles on the full list are not in this edition.)",
    "ids": [
     1605,
     2892,
     12871,
-    24742,
     37213
    ],
-   "bytes": 2101252
+   "bytes": 1880384
   },
   {
    "slug": "somerville-and-ross-essentials",
@@ -6311,24 +6878,6 @@
     61336
    ],
    "bytes": 1856199
-  },
-  {
-   "slug": "carleton-essentials",
-   "group": "Authors",
-   "title": "William Carleton: the essentials",
-   "description": "Fiction by a tenant farmer's son who wrote about the Irish poor before and during the Famine from the inside.",
-   "ids": [
-    16012,
-    16013,
-    16014,
-    16015,
-    16016,
-    16017,
-    16019,
-    16018,
-    16002
-   ],
-   "bytes": 7305263
   },
   {
    "slug": "goldsmith-essentials",
@@ -6401,31 +6950,28 @@
    "slug": "tagore-essentials",
    "group": "Authors",
    "title": "Rabindranath Tagore: the essentials",
-   "description": "Poems, stories, a novel, plays, memoir and lectures, all in the English versions Tagore wrote, revised or authorised.",
+   "description": "Poems, stories, a novel, plays, memoir and lectures, all in the English versions Tagore wrote, revised or authorised. (2 of the 8 titles on the full list are not in this edition.)",
    "ids": [
     7164,
     2518,
     7166,
-    6523,
     6686,
-    22217,
     40766,
     2502
    ],
-   "bytes": 1457738
+   "bytes": 1137697
   },
   {
    "slug": "mansfield-essentials",
    "group": "Authors",
    "title": "Katherine Mansfield: the essentials",
-   "description": "Her four books of stories. The first two listed are the ones that matter most; the others show the start and the end of her short career.",
+   "description": "Her four books of stories. The first two listed are the ones that matter most; the others show the start and the end of her short career. (1 of the 4 titles on the full list are not in this edition.)",
    "ids": [
     1429,
     44385,
-    66871,
     1472
    ],
-   "bytes": 1008950
+   "bytes": 794938
   },
   {
    "slug": "schreiner-essentials",
@@ -6608,6 +7154,1094 @@
     15043
    ],
    "bytes": 1527526
+  },
+  {
+   "slug": "homer-essentials",
+   "group": "Authors",
+   "title": "Homer: the essentials",
+   "description": "The two epics in Samuel Butler's plain prose, then the hymns. For a reader who wants the story told straight before trying a verse translation. (1 of the 3 titles on the full list are not in this edition.)",
+   "ids": [
+    1727,
+    2199
+   ],
+   "bytes": 995223
+  },
+  {
+   "slug": "plato-essentials",
+   "group": "Authors",
+   "title": "Plato: the essentials",
+   "description": "Twelve dialogues, from the trial of Socrates through the Republic to the late work, all in Jowett's translation. Read the first four together; they tell one story.",
+   "ids": [
+    1656,
+    1642,
+    1657,
+    1658,
+    1643,
+    1591,
+    1672,
+    1600,
+    1636,
+    1497,
+    1726,
+    1572
+   ],
+   "bytes": 2094112
+  },
+  {
+   "slug": "aristotle-essentials",
+   "group": "Authors",
+   "title": "Aristotle: the essentials",
+   "description": "The four works a general reader can take up without a teacher: on tragedy, on the good life, and on the state. (1 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    1974,
+    6762,
+    26095
+   ],
+   "bytes": 523218
+  },
+  {
+   "slug": "xenophon-essentials",
+   "group": "Authors",
+   "title": "Xenophon: the essentials",
+   "description": "The soldier's memoir first, then his recollections of Socrates and the longer histories. A plain, companionable writer and a good way into Greek prose.",
+   "ids": [
+    1170,
+    1177,
+    1181,
+    1171,
+    1173,
+    1174,
+    2085
+   ],
+   "bytes": 1569656
+  },
+  {
+   "slug": "plutarch-essentials",
+   "group": "Authors",
+   "title": "Plutarch: the essentials",
+   "description": "The parallel lives of Greek and Roman statesmen, then the essays. The Lives are the source of Shakespeare's Roman plays.",
+   "ids": [
+    14033,
+    14114,
+    14140,
+    44315,
+    23639,
+    57513
+   ],
+   "bytes": 3346267
+  },
+  {
+   "slug": "euripides-essentials",
+   "group": "Authors",
+   "title": "Euripides: the essentials",
+   "description": "Ten plays in one prose volume, then two more in Gilbert Murray's verse. The prose is literal but lets you read Medea and the Bacchae plainly. (2 of the 3 titles on the full list are not in this edition.)",
+   "ids": [
+    15081
+   ],
+   "bytes": 465534
+  },
+  {
+   "slug": "cicero-essentials",
+   "group": "Authors",
+   "title": "Cicero: the essentials",
+   "description": "The short essays first, then the philosophy, the letters and the speeches against Antony.",
+   "ids": [
+    2808,
+    47001,
+    14988,
+    2812,
+    11080
+   ],
+   "bytes": 1838654
+  },
+  {
+   "slug": "seneca-essentials",
+   "group": "Authors",
+   "title": "Seneca: the essentials",
+   "description": "The Stoic essays, the tragedies and one satire. The Letters to Lucilius are not in the library.",
+   "ids": [
+    64576,
+    3794,
+    57999,
+    10001
+   ],
+   "bytes": 1356530
+  },
+  {
+   "slug": "ovid-essentials",
+   "group": "Authors",
+   "title": "Ovid: the essentials",
+   "description": "The Metamorphoses and the three books of love poetry, all in Riley's literal prose translations.",
+   "ids": [
+    21765,
+    26073,
+    47676,
+    47677,
+    47678
+   ],
+   "bytes": 1335541
+  },
+  {
+   "slug": "virgil-essentials",
+   "group": "Authors",
+   "title": "Virgil: the essentials",
+   "description": "The Aeneid in Mackail's prose, then the two earlier poems in verse. (1 of the 3 titles on the full list are not in this edition.)",
+   "ids": [
+    22456,
+    232
+   ],
+   "bytes": 441401
+  },
+  {
+   "slug": "dante-essentials",
+   "group": "Authors",
+   "title": "Dante: the essentials",
+   "description": "The Divine Comedy in Longfellow's verse, then the two earlier books that lead up to it. (1 of the 3 titles on the full list are not in this edition.)",
+   "ids": [
+    1004,
+    41085
+   ],
+   "bytes": 810889
+  },
+  {
+   "slug": "boccaccio-essentials",
+   "group": "Authors",
+   "title": "Boccaccio: the essentials",
+   "description": "The Decameron in Rigg's complete translation, and one earlier romance. (1 of the 2 titles on the full list are not in this edition.)",
+   "ids": [
+    3726,
+    13102
+   ],
+   "bytes": 791570
+  },
+  {
+   "slug": "petrarch-essentials",
+   "group": "Authors",
+   "title": "Petrarch: the essentials",
+   "description": "The poems to Laura, then the prose in which he examines himself. (2 of the 3 titles on the full list are not in this edition.)",
+   "ids": [
+    49450
+   ],
+   "bytes": 401675
+  },
+  {
+   "slug": "cervantes-essentials",
+   "group": "Authors",
+   "title": "Cervantes: the essentials",
+   "description": "Don Quixote in Ormsby's translation, then the stories, a play and the last romance.",
+   "ids": [
+    996,
+    14420,
+    53041,
+    61561
+   ],
+   "bytes": 2328574
+  },
+  {
+   "slug": "calderon-essentials",
+   "group": "Authors",
+   "title": "Calderón: the essentials",
+   "description": "Four plays from the Spanish Golden Age stage, in nineteenth-century verse translations.",
+   "ids": [
+    6363,
+    63776,
+    6372,
+    6371
+   ],
+   "bytes": 856055
+  },
+  {
+   "slug": "blasco-ibanez-essentials",
+   "group": "Authors",
+   "title": "Vicente Blasco Ibáñez: the essentials",
+   "description": "The Valencian novels that made his name, then the bestsellers that made him famous abroad. (5 of the 7 titles on the full list are not in this edition.)",
+   "ids": [
+    29577,
+    11674
+   ],
+   "bytes": 538709
+  },
+  {
+   "slug": "perez-galdos-essentials",
+   "group": "Authors",
+   "title": "Benito Pérez Galdós: the essentials",
+   "description": "Five novels from the 1870s, the only part of his work the library has in English. (1 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    2462,
+    48818,
+    47769,
+    48752,
+    49272
+   ],
+   "bytes": 1427503
+  },
+  {
+   "slug": "pardo-bazan-essentials",
+   "group": "Authors",
+   "title": "Emilia Pardo Bazán: the essentials",
+   "description": "Four short novels of Galicia and Madrid from the 1880s. Her best-known book, The House of Ulloa, is not in the library. (1 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    54105,
+    54577,
+    54742
+   ],
+   "bytes": 835486
+  },
+  {
+   "slug": "rizal-essentials",
+   "group": "Authors",
+   "title": "José Rizal: the essentials",
+   "description": "The two novels that helped start the Philippine revolution, and two essays. Written in Spanish; their author was shot in 1896.",
+   "ids": [
+    6737,
+    10676,
+    6885,
+    35899
+   ],
+   "bytes": 1504752
+  },
+  {
+   "slug": "dannunzio-essentials",
+   "group": "Authors",
+   "title": "Gabriele D'Annunzio: the essentials",
+   "description": "The novels of the 1890s, the stories and one verse play. Ornate, sensual and self-absorbed; read one before committing to the rest. (3 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    54236,
+    54272,
+    60601
+   ],
+   "bytes": 1237261
+  },
+  {
+   "slug": "croce-essentials",
+   "group": "Authors",
+   "title": "Benedetto Croce: the essentials",
+   "description": "The Italian philosopher's main works, starting with the book on art that made his name. For readers of philosophy and criticism.",
+   "ids": [
+    54618,
+    52814,
+    54642,
+    54137,
+    54938
+   ],
+   "bytes": 2487321
+  },
+  {
+   "slug": "de-amicis-essentials",
+   "group": "Authors",
+   "title": "Edmondo De Amicis: the essentials",
+   "description": "The schoolboy's journal that generations of Italian children grew up on, and three travel books. (3 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    28961
+   ],
+   "bytes": 3087706
+  },
+  {
+   "slug": "moliere-essentials",
+   "group": "Authors",
+   "title": "Molière: the essentials",
+   "description": "Eight comedies, the best known first. The Misanthrope, Don Juan and The School for Wives are not in the library. (7 of the 8 titles on the full list are not in this edition.)",
+   "ids": [
+    2027
+   ],
+   "bytes": 118626
+  },
+  {
+   "slug": "voltaire-essentials",
+   "group": "Authors",
+   "title": "Voltaire: the essentials",
+   "description": "The tales, the book on England and the polemics. (5 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    64858
+   ],
+   "bytes": 358243
+  },
+  {
+   "slug": "balzac-essentials",
+   "group": "Authors",
+   "title": "Honoré de Balzac: the essentials",
+   "description": "Eleven books from the Human Comedy: the Paris and provincial novels that the rest are built around, with two short pieces. (2 of the 11 titles on the full list are not in this edition.)",
+   "ids": [
+    1237,
+    1715,
+    1954,
+    1307,
+    13159,
+    1559,
+    1856,
+    1380,
+    1553
+   ],
+   "bytes": 2775309
+  },
+  {
+   "slug": "stendhal-essentials",
+   "group": "Authors",
+   "title": "Stendhal: the essentials",
+   "description": "The two novels and the book on love. (1 of the 3 titles on the full list are not in this edition.)",
+   "ids": [
+    44747,
+    66374,
+    66375
+   ],
+   "bytes": 1469275
+  },
+  {
+   "slug": "hugo-essentials",
+   "group": "Authors",
+   "title": "Victor Hugo: the essentials",
+   "description": "The novels, shortest and easiest first where possible, then a volume of poems in English verse. (2 of the 7 titles on the full list are not in this edition.)",
+   "ids": [
+    2610,
+    135,
+    50010,
+    32338,
+    49372
+   ],
+   "bytes": 4017950
+  },
+  {
+   "slug": "george-sand-essentials",
+   "group": "Authors",
+   "title": "George Sand: the essentials",
+   "description": "The country tales first, then two of the earlier romantic novels and the letters exchanged with Flaubert. (4 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    12816,
+    63445
+   ],
+   "bytes": 1224496
+  },
+  {
+   "slug": "sue-essentials",
+   "group": "Authors",
+   "title": "Eugène Sue: the essentials",
+   "description": "The two huge serial novels that made him the most widely read writer of the 1840s, and a sample of the later ones. (3 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    31752
+   ],
+   "bytes": 154679
+  },
+  {
+   "slug": "merimee-essentials",
+   "group": "Authors",
+   "title": "Prosper Mérimée: the essentials",
+   "description": "Two novellas, the short stories and the letters. (1 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    2465,
+    2708,
+    67643
+   ],
+   "bytes": 829146
+  },
+  {
+   "slug": "gautier-essentials",
+   "group": "Authors",
+   "title": "Théophile Gautier: the essentials",
+   "description": "Fantastic tales, two novels, the poems and a book about his pets. (3 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    39397,
+    29521,
+    27724
+   ],
+   "bytes": 801108
+  },
+  {
+   "slug": "flaubert-essentials",
+   "group": "Authors",
+   "title": "Gustave Flaubert: the essentials",
+   "description": "The novels, the three tales and the unfinished last book. (5 of the 7 titles on the full list are not in this edition.)",
+   "ids": [
+    2413,
+    52225
+   ],
+   "bytes": 664051
+  },
+  {
+   "slug": "zola-essentials",
+   "group": "Authors",
+   "title": "Émile Zola: the essentials",
+   "description": "Ten novels, the strongest of the Rougon-Macquart series first. Each stands alone, so the series order does not matter. (5 of the 10 titles on the full list are not in this edition.)",
+   "ids": [
+    56528,
+    6626,
+    54726,
+    5744,
+    56799
+   ],
+   "bytes": 2226742
+  },
+  {
+   "slug": "maupassant-essentials",
+   "group": "Authors",
+   "title": "Guy de Maupassant: the essentials",
+   "description": "The short stories, then four novels. (4 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    3804
+   ],
+   "bytes": 377259
+  },
+  {
+   "slug": "daudet-essentials",
+   "group": "Authors",
+   "title": "Alphonse Daudet: the essentials",
+   "description": "The Provençal sketches and the Tartarin comedies, then three Paris novels. (5 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    25768
+   ],
+   "bytes": 205808
+  },
+  {
+   "slug": "verne-essentials",
+   "group": "Authors",
+   "title": "Jules Verne: the essentials",
+   "description": "Ten of the Extraordinary Voyages, the famous ones first. Translations of Verne vary a great deal; the better ones are chosen where the library has them. (7 of the 10 titles on the full list are not in this edition.)",
+   "ids": [
+    103,
+    3748,
+    8993
+   ],
+   "bytes": 1403822
+  },
+  {
+   "slug": "anatole-france-essentials",
+   "group": "Authors",
+   "title": "Anatole France: the essentials",
+   "description": "Nine books of an ironic, learned and sceptical writer, the gentlest first. (6 of the 9 titles on the full list are not in this edition.)",
+   "ids": [
+    2078,
+    49924,
+    58099
+   ],
+   "bytes": 1071609
+  },
+  {
+   "slug": "loti-essentials",
+   "group": "Authors",
+   "title": "Pierre Loti: the essentials",
+   "description": "Novels and travel writing by a French naval officer, mostly about the sea and far-off places. (3 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    2196,
+    62667,
+    3685
+   ],
+   "bytes": 653490
+  },
+  {
+   "slug": "maeterlinck-essentials",
+   "group": "Authors",
+   "title": "Maurice Maeterlinck: the essentials",
+   "description": "The symbolist plays, the book on bees and two volumes of essays.",
+   "ids": [
+    13329,
+    8606,
+    4511,
+    48217,
+    4349,
+    18214
+   ],
+   "bytes": 1346689
+  },
+  {
+   "slug": "fabre-essentials",
+   "group": "Authors",
+   "title": "Jean-Henri Fabre: the essentials",
+   "description": "A French schoolmaster's lifetime of watching insects in Provence, in the Teixeira de Mattos translations. Each book stands alone.",
+   "ids": [
+    1887,
+    3422,
+    67110,
+    66743,
+    2884,
+    66650,
+    66762
+   ],
+   "bytes": 2434694
+  },
+  {
+   "slug": "leblanc-essentials",
+   "group": "Authors",
+   "title": "Maurice Leblanc: the essentials",
+   "description": "Arsène Lupin, the gentleman burglar, in eight books in order of publication. (6 of the 8 titles on the full list are not in this edition.)",
+   "ids": [
+    4017,
+    34758
+   ],
+   "bytes": 894964
+  },
+  {
+   "slug": "rolland-essentials",
+   "group": "Authors",
+   "title": "Romain Rolland: the essentials",
+   "description": "The long novel of a musician's life, two short novels, and the wartime essays. (4 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    7979,
+    8149,
+    7967,
+    31542
+   ],
+   "bytes": 1724833
+  },
+  {
+   "slug": "taine-essentials",
+   "group": "Authors",
+   "title": "Hippolyte Taine: the essentials",
+   "description": "The history of English literature and the history of modern France, by the critic who explained writers by race, surroundings and period. (3 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    61308,
+    61382,
+    61510,
+    52980
+   ],
+   "bytes": 2183406
+  },
+  {
+   "slug": "bergson-essentials",
+   "group": "Authors",
+   "title": "Henri Bergson: the essentials",
+   "description": "The short essay on comedy first, then the two main philosophical books in the library.",
+   "ids": [
+    4352,
+    56852,
+    26163,
+    20842
+   ],
+   "bytes": 986367
+  },
+  {
+   "slug": "chateaubriand-essentials",
+   "group": "Authors",
+   "title": "Chateaubriand: the essentials",
+   "description": "The memoirs, and the short novel that made his name. (1 of the 2 titles on the full list are not in this edition.)",
+   "ids": [
+    54743,
+    54788,
+    54807,
+    54879,
+    55070,
+    55124
+   ],
+   "bytes": 4165771
+  },
+  {
+   "slug": "luther-essentials",
+   "group": "Authors",
+   "title": "Martin Luther: the essentials",
+   "description": "The short works that began the Reformation, then the catechism, the conversation and a commentary. (6 of the 7 titles on the full list are not in this edition.)",
+   "ids": [
+    1549
+   ],
+   "bytes": 323171
+  },
+  {
+   "slug": "goethe-essentials",
+   "group": "Authors",
+   "title": "Goethe: the essentials",
+   "description": "Poems, plays, novels and the autobiographical books. Faust Part Two and Elective Affinities are not in the library.",
+   "ids": [
+    2527,
+    14591,
+    1287,
+    1958,
+    15850,
+    1945,
+    36483,
+    78139,
+    53205,
+    52654,
+    33670
+   ],
+   "bytes": 12883978
+  },
+  {
+   "slug": "schiller-essentials",
+   "group": "Authors",
+   "title": "Friedrich Schiller: the essentials",
+   "description": "The plays in a reading order, then the poems and essays. The Wallenstein trilogy is three separate books here and should be read in sequence. (5 of the 10 titles on the full list are not in this edition.)",
+   "ids": [
+    6791,
+    6788,
+    6789,
+    6786,
+    6787
+   ],
+   "bytes": 2996665
+  },
+  {
+   "slug": "kant-essentials",
+   "group": "Authors",
+   "title": "Immanuel Kant: the essentials",
+   "description": "The moral philosophy first, because it is shorter and clearer, then the three Critiques. (2 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    5682,
+    4280,
+    5683,
+    48433
+   ],
+   "bytes": 1471865
+  },
+  {
+   "slug": "hegel-essentials",
+   "group": "Authors",
+   "title": "G. W. F. Hegel: the essentials",
+   "description": "Four ways in, easiest first. The Phenomenology and the Philosophy of History are not in the library.",
+   "ids": [
+    46330,
+    51635,
+    51636,
+    58169,
+    55108,
+    39064
+   ],
+   "bytes": 2659167
+  },
+  {
+   "slug": "schopenhauer-essentials",
+   "group": "Authors",
+   "title": "Arthur Schopenhauer: the essentials",
+   "description": "The essays first, in the small volumes Bailey Saunders made of them, then the main work. (2 of the 7 titles on the full list are not in this edition.)",
+   "ids": [
+    10741,
+    10715,
+    10732,
+    10714,
+    10739
+   ],
+   "bytes": 913051
+  },
+  {
+   "slug": "nietzsche-essentials",
+   "group": "Authors",
+   "title": "Friedrich Nietzsche: the essentials",
+   "description": "Eight books, starting with the clearest statement of the mature thought and saving Zarathustra until the ideas are familiar. (6 of the 8 titles on the full list are not in this edition.)",
+   "ids": [
+    4363,
+    1998
+   ],
+   "bytes": 1094165
+  },
+  {
+   "slug": "freud-essentials",
+   "group": "Authors",
+   "title": "Sigmund Freud: the essentials",
+   "description": "The lectures as an introduction, the founding books, the case histories and the late essays on society. Several are in early translations. (5 of the 11 titles on the full list are not in this edition.)",
+   "ids": [
+    38219,
+    67332,
+    66048,
+    14969,
+    41214,
+    34300
+   ],
+   "bytes": 2822880
+  },
+  {
+   "slug": "hoffmann-essentials",
+   "group": "Authors",
+   "title": "E. T. A. Hoffmann: the essentials",
+   "description": "The tales, in two collections, then the two novels the library has. (1 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    31377,
+    31439,
+    31820,
+    31668,
+    36494,
+    37005
+   ],
+   "bytes": 2408361
+  },
+  {
+   "slug": "fouque-essentials",
+   "group": "Authors",
+   "title": "Friedrich de la Motte Fouqué: the essentials",
+   "description": "German Romantic tales of knights and spirits: the four short romances he grouped by season, and a long one. (4 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    77097,
+    77098,
+    77099
+   ],
+   "bytes": 1076553
+  },
+  {
+   "slug": "wagner-essentials",
+   "group": "Authors",
+   "title": "Richard Wagner: the essentials",
+   "description": "The texts of the music dramas and the composer's own account of himself. (2 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    48214,
+    49507,
+    3835,
+    4234,
+    4523
+   ],
+   "bytes": 1132818
+  },
+  {
+   "slug": "sudermann-essentials",
+   "group": "Authors",
+   "title": "Hermann Sudermann: the essentials",
+   "description": "Novels and plays by one of the most widely read German writers of the 1890s, set largely in East Prussia. (2 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    34358,
+    33892,
+    34791,
+    34207
+   ],
+   "bytes": 1056687
+  },
+  {
+   "slug": "schnitzler-essentials",
+   "group": "Authors",
+   "title": "Arthur Schnitzler: the essentials",
+   "description": "Plays and fiction of Vienna around 1900, by a doctor who wrote about desire and self-deception. (4 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    45895,
+    29745
+   ],
+   "bytes": 791619
+  },
+  {
+   "slug": "thomas-mann-essentials",
+   "group": "Authors",
+   "title": "Thomas Mann: the essentials",
+   "description": "The early Mann: the family novel, the novella and three lesser pieces. The library has nothing after 1929. (4 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    61284
+   ],
+   "bytes": 155182
+  },
+  {
+   "slug": "engels-essentials",
+   "group": "Authors",
+   "title": "Friedrich Engels: the essentials",
+   "description": "The shorter works a reader can take without Marx's Capital beside them. (2 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    39257,
+    17306,
+    27814
+   ],
+   "bytes": 658395
+  },
+  {
+   "slug": "spyri-essentials",
+   "group": "Authors",
+   "title": "Johanna Spyri: the essentials",
+   "description": "Heidi and three more of her Swiss children's stories. (3 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    15727
+   ],
+   "bytes": 694116
+  },
+  {
+   "slug": "spinoza-essentials",
+   "group": "Authors",
+   "title": "Baruch Spinoza: the essentials",
+   "description": "The three main works, in Elwes's translation, shortest first.",
+   "ids": [
+    1016,
+    3800,
+    989,
+    990,
+    991,
+    992
+   ],
+   "bytes": 918747
+  },
+  {
+   "slug": "swedenborg-essentials",
+   "group": "Authors",
+   "title": "Emanuel Swedenborg: the essentials",
+   "description": "The visionary works of the Swedish scientist turned seer, who influenced Blake, Emerson and the elder Henry James. (2 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    17368,
+    16627
+   ],
+   "bytes": 699232
+  },
+  {
+   "slug": "andersen-essentials",
+   "group": "Authors",
+   "title": "Hans Christian Andersen: the essentials",
+   "description": "The tales, the autobiography and one travel book. (2 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    27000,
+    7007
+   ],
+   "bytes": 655897
+  },
+  {
+   "slug": "ibsen-essentials",
+   "group": "Authors",
+   "title": "Henrik Ibsen: the essentials",
+   "description": "The twelve plays that matter most: the prose dramas in the order he wrote them, then the two great verse plays. (2 of the 12 titles on the full list are not in this edition.)",
+   "ids": [
+    2542,
+    8121,
+    2446,
+    73631,
+    2289,
+    2765,
+    4093,
+    4070,
+    18792,
+    4782
+   ],
+   "bytes": 1583992
+  },
+  {
+   "slug": "strindberg-essentials",
+   "group": "Authors",
+   "title": "August Strindberg: the essentials",
+   "description": "The plays, early and late, then the fiction and the autobiographical books. (5 of the 10 titles on the full list are not in this edition.)",
+   "ids": [
+    14347,
+    45375,
+    44302,
+    44109,
+    44108
+   ],
+   "bytes": 2607827
+  },
+  {
+   "slug": "bjornson-essentials",
+   "group": "Authors",
+   "title": "Bjørnstjerne Bjørnson: the essentials",
+   "description": "The peasant tales that made him Norway's national writer, then plays, a novel and the poems. (2 of the 8 titles on the full list are not in this edition.)",
+   "ids": [
+    12633,
+    39744,
+    18110,
+    7844,
+    7366,
+    6619
+   ],
+   "bytes": 1192316
+  },
+  {
+   "slug": "hamsun-essentials",
+   "group": "Authors",
+   "title": "Knut Hamsun: the essentials",
+   "description": "The novels of the 1890s and the later book that won him the Nobel Prize. Mysteries is not in the library.",
+   "ids": [
+    8387,
+    7214,
+    74458,
+    7762,
+    10984,
+    46220
+   ],
+   "bytes": 1459362
+  },
+  {
+   "slug": "lagerlof-essentials",
+   "group": "Authors",
+   "title": "Selma Lagerlöf: the essentials",
+   "description": "Novels, legends, a children's book and a memoir by the first woman to win the Nobel Prize for literature. (2 of the 8 titles on the full list are not in this edition.)",
+   "ids": [
+    10935,
+    15837,
+    14356,
+    44818,
+    41414,
+    66906
+   ],
+   "bytes": 1702750
+  },
+  {
+   "slug": "kielland-essentials",
+   "group": "Authors",
+   "title": "Alexander Kielland: the essentials",
+   "description": "Two novels of a west Norwegian trading town and the short stories. (2 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    8663,
+    14593
+   ],
+   "bytes": 328903
+  },
+  {
+   "slug": "brandes-essentials",
+   "group": "Authors",
+   "title": "Georg Brandes: the essentials",
+   "description": "The Danish critic who introduced Ibsen and Nietzsche to Europe: his main work, three studies and a memoir. (3 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    47588,
+    49999
+   ],
+   "bytes": 823445
+  },
+  {
+   "slug": "couperus-essentials",
+   "group": "Authors",
+   "title": "Louis Couperus: the essentials",
+   "description": "The Dutch novelist of The Hague and the East Indies, mostly in Teixeira de Mattos's translations.",
+   "ids": [
+    48271,
+    34725,
+    66911,
+    34021,
+    37578,
+    34458,
+    34761,
+    37770
+   ],
+   "bytes": 2517502
+  },
+  {
+   "slug": "pushkin-essentials",
+   "group": "Authors",
+   "title": "Alexander Pushkin: the essentials",
+   "description": "The prose, the novel in verse, the play and a selection of lyrics. His verse loses a great deal in translation; the prose survives better. (2 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    5089,
+    54991
+   ],
+   "bytes": 426200
+  },
+  {
+   "slug": "gogol-essentials",
+   "group": "Authors",
+   "title": "Nikolai Gogol: the essentials",
+   "description": "The novel, the Petersburg tales, the play and the Cossack epic. (2 of the 4 titles on the full list are not in this edition.)",
+   "ids": [
+    36238,
+    3735
+   ],
+   "bytes": 328019
+  },
+  {
+   "slug": "turgenev-essentials",
+   "group": "Authors",
+   "title": "Ivan Turgenev: the essentials",
+   "description": "The six novels, the sketches and the best of the long stories, mostly in Constance Garnett's translations. (1 of the 10 titles on the full list are not in this edition.)",
+   "ids": [
+    30723,
+    8597,
+    8744,
+    9911,
+    5721,
+    6900,
+    6902,
+    40813,
+    52642,
+    9615
+   ],
+   "bytes": 3887625
+  },
+  {
+   "slug": "dostoevsky-essentials",
+   "group": "Authors",
+   "title": "Fyodor Dostoevsky: the essentials",
+   "description": "The four great novels, the prison book and the shorter fiction that leads into them. (3 of the 10 titles on the full list are not in this edition.)",
+   "ids": [
+    2554,
+    36034,
+    2197,
+    8117,
+    28054,
+    38241,
+    2302
+   ],
+   "bytes": 4572116
+  },
+  {
+   "slug": "tolstoy-essentials",
+   "group": "Authors",
+   "title": "Leo Tolstoy: the essentials",
+   "description": "The two great novels, the early books, the late stories and one religious work. Hadji Murad and A Confession are not in the library.",
+   "ids": [
+    79990,
+    1399,
+    2600,
+    2142,
+    47197,
+    4761,
+    689,
+    986,
+    6157,
+    1938,
+    43302
+   ],
+   "bytes": 5863520
+  },
+  {
+   "slug": "chekhov-essentials",
+   "group": "Authors",
+   "title": "Anton Chekhov: the essentials",
+   "description": "Seven volumes of the stories in Constance Garnett's translation, the four major plays, and the letters. (3 of the 11 titles on the full list are not in this edition.)",
+   "ids": [
+    13415,
+    1883,
+    13409,
+    13505,
+    13416,
+    13419,
+    7986,
+    6408
+   ],
+   "bytes": 2126521
+  },
+  {
+   "slug": "gorky-essentials",
+   "group": "Authors",
+   "title": "Maxim Gorky: the essentials",
+   "description": "The tramp stories, the play, two novels and the memoirs. My Childhood is not in the library. (5 of the 7 titles on the full list are not in this edition.)",
+   "ids": [
+    2709,
+    2288
+   ],
+   "bytes": 669703
+  },
+  {
+   "slug": "andreyev-essentials",
+   "group": "Authors",
+   "title": "Leonid Andreyev: the essentials",
+   "description": "Stories and plays by the most talked-of Russian writer of the 1900s, dark and intense. (3 of the 6 titles on the full list are not in this edition.)",
+   "ids": [
+    6722,
+    5779,
+    13147
+   ],
+   "bytes": 874124
+  },
+  {
+   "slug": "kropotkin-essentials",
+   "group": "Authors",
+   "title": "Peter Kropotkin: the essentials",
+   "description": "The anarchist prince's memoirs and his main arguments, most of them written in English. (1 of the 5 titles on the full list are not in this edition.)",
+   "ids": [
+    73882,
+    4341,
+    64353,
+    71308
+   ],
+   "bytes": 2262313
+  },
+  {
+   "slug": "sienkiewicz-essentials",
+   "group": "Authors",
+   "title": "Henryk Sienkiewicz: the essentials",
+   "description": "The Roman novel that won him a worldwide public, then the Polish historical novels. (1 of the 7 titles on the full list are not in this edition.)",
+   "ids": [
+    2853,
+    37027,
+    37198,
+    37308,
+    37361,
+    9473,
+    30365
+   ],
+   "bytes": 6350473
+  },
+  {
+   "slug": "jokai-essentials",
+   "group": "Authors",
+   "title": "Mór Jókai: the essentials",
+   "description": "Seven novels by Hungary's great romancer: fast, colourful and extravagant. (4 of the 7 titles on the full list are not in this edition.)",
+   "ids": [
+    20978,
+    37339,
+    39048
+   ],
+   "bytes": 1032235
   }
  ]
 }

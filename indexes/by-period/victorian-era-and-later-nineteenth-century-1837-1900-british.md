@@ -1,6 +1,6 @@
 # Victorian Era & Later Nineteenth Century (1837–1900) — British
 
-2084 books. ★ marks the core canon (tier 1). Years are first publication.
+2053 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Bulwer-Lytton, Edward**
 
@@ -161,7 +161,6 @@
 - [The Privateer's-Man](../../books/M/Marryat%2C%20Frederick/The%20Privateer%27s-Man.epub) (1846)
 - [The Children of the New Forest](../../books/M/Marryat%2C%20Frederick/The%20Children%20of%20the%20New%20Forest.epub) (1847) ★
 - [The Little Savage](../../books/M/Marryat%2C%20Frederick/The%20Little%20Savage.epub) (1848)
-- [Valerie](../../books/M/Marryat%2C%20Frederick/Valerie.epub) (1849)
 
 **Martineau, Harriet**
 
@@ -342,13 +341,6 @@
 - [On the Various Forces of Nature](../../books/F/Faraday%2C%20Michael/On%20the%20Various%20Forces%20of%20Nature.epub) (1860)
 - [The Chemical History of a Candle](../../books/F/Faraday%2C%20Michael/The%20Chemical%20History%20of%20a%20Candle.epub) (1861) ★
 
-**Shelley, Percy Bysshe**
-
-- [Complete Poetical Works](../../books/S/Shelley%2C%20Percy%20Bysshe/Complete%20Poetical%20Works.epub) (1839) ★ — Hutchinson edition, with Mary Shelley's notes; single ebook
-- [A Defence of Poetry and Other Essays](../../books/S/Shelley%2C%20Percy%20Bysshe/A%20Defence%20of%20Poetry%20and%20Other%20Essays.epub) (1840) ★
-- [Prose Works, vol. 1](../../books/S/Shelley%2C%20Percy%20Bysshe/Prose%20Works%20-%20Vol%201.epub) (1888) — Shepherd edition
-- [Prose Works, vol. 2](../../books/S/Shelley%2C%20Percy%20Bysshe/Prose%20Works%20-%20Vol%202.epub) (1888) — Shepherd edition; includes the letters from Italy
-
 **Sinclair, Catherine**
 
 - [Holiday House](../../books/S/Sinclair%2C%20Catherine/Holiday%20House.epub) (1839)
@@ -365,6 +357,12 @@
 **Barham, Richard Harris**
 
 - [The Ingoldsby Legends](../../books/B/Barham%2C%20Richard%20Harris/The%20Ingoldsby%20Legends.epub) (1840) — written as Thomas Ingoldsby; illustrated by Cruikshank and Leech
+
+**Shelley, Percy Bysshe**
+
+- [A Defence of Poetry and Other Essays](../../books/S/Shelley%2C%20Percy%20Bysshe/A%20Defence%20of%20Poetry%20and%20Other%20Essays.epub) (1840) ★
+- [Prose Works, vol. 1](../../books/S/Shelley%2C%20Percy%20Bysshe/Prose%20Works%20-%20Vol%201.epub) (1888) — Shepherd edition
+- [Prose Works, vol. 2](../../books/S/Shelley%2C%20Percy%20Bysshe/Prose%20Works%20-%20Vol%202.epub) (1888) — Shepherd edition; includes the letters from Italy
 
 **Borrow, George**
 
@@ -896,7 +894,6 @@
 - [Christian's Mistake](../../books/C/Craik%2C%20Dinah/Christian%27s%20Mistake.epub) (1865)
 - [A Noble Life](../../books/C/Craik%2C%20Dinah/A%20Noble%20Life.epub) (1866)
 - [The Adventures of a Brownie](../../books/C/Craik%2C%20Dinah/The%20Adventures%20of%20a%20Brownie.epub) (1872)
-- [The Little Lame Prince](../../books/C/Craik%2C%20Dinah/The%20Little%20Lame%20Prince.epub) (1875) — illustrated by Hope Dunlap
 - [An Unsentimental Journey through Cornwall](../../books/C/Craik%2C%20Dinah/An%20Unsentimental%20Journey%20through%20Cornwall.epub) (1884)
 
 **Hazlitt, William**
@@ -984,7 +981,6 @@
 
 - [Peter the Whaler](../../books/K/Kingston%2C%20W.%20H.%20G/Peter%20the%20Whaler.epub) (1851)
 - [From Powder Monkey to Admiral](../../books/K/Kingston%2C%20W.%20H.%20G/From%20Powder%20Monkey%20to%20Admiral.epub) (1870)
-- [The Three Midshipmen](../../books/K/Kingston%2C%20W.%20H.%20G/The%20Three%20Midshipmen.epub) (1873)
 
 **Mayhew, Henry**
 
@@ -998,7 +994,6 @@
 
 - [On the Study of Words](../../books/T/Trench%2C%20Richard%20Chenevix/On%20the%20Study%20of%20Words.epub) (1851)
 - [Proverbs and Their Lessons](../../books/T/Trench%2C%20Richard%20Chenevix/Proverbs%20and%20Their%20Lessons.epub) (1853)
-- [English Past and Present](../../books/T/Trench%2C%20Richard%20Chenevix/English%20Past%20and%20Present.epub) (1855)
 
 **Napier, William**
 
@@ -1030,7 +1025,6 @@
 - [It Is Never Too Late to Mend](../../books/R/Reade%2C%20Charles/It%20Is%20Never%20Too%20Late%20to%20Mend.epub) (1856)
 - [White Lies](../../books/R/Reade%2C%20Charles/White%20Lies.epub) (1857)
 - [Love Me Little, Love Me Long](../../books/R/Reade%2C%20Charles/Love%20Me%20Little%2C%20Love%20Me%20Long.epub) (1859)
-- [The Cloister and the Hearth](../../books/R/Reade%2C%20Charles/The%20Cloister%20and%20the%20Hearth.epub) (1861) ★ — illustrated by Evelyn Paul
 - [Hard Cash](../../books/R/Reade%2C%20Charles/Hard%20Cash.epub) (1863)
 - [Griffith Gaunt](../../books/R/Reade%2C%20Charles/Griffith%20Gaunt.epub) (1866) — volumes 1-3 in one
 - [Foul Play](../../books/R/Reade%2C%20Charles/Foul%20Play.epub) (1868) — with Dion Boucicault
@@ -1173,7 +1167,6 @@
 **Whyte-Melville, G. J.**
 
 - [Kate Coventry](../../books/W/Whyte-Melville%2C%20G.%20J/Kate%20Coventry.epub) (1856)
-- [The Interpreter](../../books/W/Whyte-Melville%2C%20G.%20J/The%20Interpreter.epub) (1858)
 - [Market Harborough, and Inside the Bar](../../books/W/Whyte-Melville%2C%20G.%20J/Market%20Harborough%2C%20and%20Inside%20the%20Bar.epub) (1861)
 - [The Gladiators](../../books/W/Whyte-Melville%2C%20G.%20J/The%20Gladiators.epub) (1863)
 - [Katerfelto](../../books/W/Whyte-Melville%2C%20G.%20J/Katerfelto.epub) (1875)
@@ -1226,10 +1219,6 @@
 - [Character](../../books/S/Smiles%2C%20Samuel/Character.epub) (1871)
 - [Thrift](../../books/S/Smiles%2C%20Samuel/Thrift.epub) (1875)
 - [Men of Invention and Industry](../../books/S/Smiles%2C%20Samuel/Men%20of%20Invention%20and%20Industry.epub) (1884)
-
-**Brown, John (of Edinburgh)**
-
-- [Horae Subsecivae: Rab and His Friends, and Other Papers](../../books/B/Brown%2C%20John%20%28of%20Edinburgh%29/Horae%20Subsecivae%20-%20Rab%20and%20His%20Friends%2C%20and%20Other%20Papers.epub) (1858)
 
 **Clough, Arthur Hugh**
 
@@ -1287,7 +1276,6 @@
 - [The Seaboard Parish](../../books/M/MacDonald%2C%20George/The%20Seaboard%20Parish.epub) (1868)
 - [Miracles of Our Lord](../../books/M/MacDonald%2C%20George/Miracles%20of%20Our%20Lord.epub) (1870)
 - [At the Back of the North Wind](../../books/M/MacDonald%2C%20George/At%20the%20Back%20of%20the%20North%20Wind.epub) (1871) ★
-- [Ranald Bannerman's Boyhood](../../books/M/MacDonald%2C%20George/Ranald%20Bannerman%27s%20Boyhood.epub) (1871)
 - [The Princess and the Goblin](../../books/M/MacDonald%2C%20George/The%20Princess%20and%20the%20Goblin.epub) (1872) ★ — illustrated by Jessie Willcox Smith
 - [The Vicar's Daughter](../../books/M/MacDonald%2C%20George/The%20Vicar%27s%20Daughter.epub) (1872)
 - [Wilfrid Cumbermede](../../books/M/MacDonald%2C%20George/Wilfrid%20Cumbermede.epub) (1872)
@@ -1353,11 +1341,6 @@
 - [The Strange Adventures of Captain Dangerous, vol. 1](../../books/S/Sala%2C%20George%20Augustus/The%20Strange%20Adventures%20of%20Captain%20Dangerous%20-%20Vol%201.epub) (1863)
 - [The Strange Adventures of Captain Dangerous, vol. 2](../../books/S/Sala%2C%20George%20Augustus/The%20Strange%20Adventures%20of%20Captain%20Dangerous%20-%20Vol%202.epub) (1863)
 - [The Strange Adventures of Captain Dangerous, vol. 3](../../books/S/Sala%2C%20George%20Augustus/The%20Strange%20Adventures%20of%20Captain%20Dangerous%20-%20Vol%203.epub) (1863)
-
-**Cochrane, Thomas**
-
-- [The Autobiography of a Seaman, vol. 1](../../books/C/Cochrane%2C%20Thomas/The%20Autobiography%20of%20a%20Seaman%20-%20Vol%201.epub) (1860) — Earl of Dundonald; a model for Hornblower and Aubrey
-- [The Autobiography of a Seaman, vol. 2](../../books/C/Cochrane%2C%20Thomas/The%20Autobiography%20of%20a%20Seaman%20-%20Vol%202.epub) (1860) — Earl of Dundonald; a model for Hornblower and Aubrey
 
 **Meredith, Owen**
 
@@ -1596,7 +1579,6 @@
 - [Perlycross](../../books/B/Blackmore%2C%20R.%20D/Perlycross.epub) (1894)
 - [Fringilla](../../books/B/Blackmore%2C%20R.%20D/Fringilla.epub) (1895)
 - [Tales from the Telling-House](../../books/B/Blackmore%2C%20R.%20D/Tales%20from%20the%20Telling-House.epub) (1896) — includes "Slain by the Doones"
-- [Dariel](../../books/B/Blackmore%2C%20R.%20D/Dariel.epub) (1897)
 
 **Bryce, James**
 
@@ -1614,11 +1596,9 @@
 - [The Game of Logic](../../books/C/Carroll%2C%20Lewis/The%20Game%20of%20Logic.epub) (1886)
 - [Sylvie and Bruno](../../books/C/Carroll%2C%20Lewis/Sylvie%20and%20Bruno.epub) (1889) — illustrated by Harry Furniss
 - [Eight or Nine Wise Words about Letter-Writing](../../books/C/Carroll%2C%20Lewis/Eight%20or%20Nine%20Wise%20Words%20about%20Letter-Writing.epub) (1890)
-- [The Nursery "Alice"](../../books/C/Carroll%2C%20Lewis/The%20Nursery%20Alice.epub) (1890) — with Tenniel's coloured illustrations
 - [Curiosa Mathematica, Part II: Pillow-Problems](../../books/C/Carroll%2C%20Lewis/Curiosa%20Mathematica%2C%20Part%20II%20-%20Pillow-Problems.epub) (1893)
 - [Sylvie and Bruno Concluded](../../books/C/Carroll%2C%20Lewis/Sylvie%20and%20Bruno%20Concluded.epub) (1893) — illustrated by Harry Furniss
 - [Symbolic Logic](../../books/C/Carroll%2C%20Lewis/Symbolic%20Logic.epub) (1896)
-- [Three Sunsets and Other Poems](../../books/C/Carroll%2C%20Lewis/Three%20Sunsets%20and%20Other%20Poems.epub) (1898)
 
 **Duff Gordon, Lucie**
 
@@ -1631,11 +1611,6 @@
 - [Lost Sir Massingberd, vol. 2](../../books/P/Payn%2C%20James/Lost%20Sir%20Massingberd%20-%20Vol%202.epub) (1864)
 - [Bred in the Bone](../../books/P/Payn%2C%20James/Bred%20in%20the%20Bone.epub) (1872)
 - [Some Private Views](../../books/P/Payn%2C%20James/Some%20Private%20Views.epub) (1881)
-
-**Praed, Winthrop Mackworth**
-
-- [Poems](../../books/P/Praed%2C%20Winthrop%20Mackworth/Poems.epub) (1864) — selected by Frederick Cooper
-- [Essays](../../books/P/Praed%2C%20Winthrop%20Mackworth/Essays.epub) (1887)
 
 **Baring-Gould, Sabine**
 
@@ -1650,7 +1625,6 @@
 - [John Herring, vol. 3](../../books/B/Baring-Gould%2C%20Sabine/John%20Herring%20-%20Vol%203.epub) (1883)
 - [Grettir the Outlaw](../../books/B/Baring-Gould%2C%20Sabine/Grettir%20the%20Outlaw.epub) (1889)
 - [Historic Oddities and Strange Events](../../books/B/Baring-Gould%2C%20Sabine/Historic%20Oddities%20and%20Strange%20Events.epub) (1889)
-- [Old Country Life](../../books/B/Baring-Gould%2C%20Sabine/Old%20Country%20Life.epub) (1890)
 - [In the Roar of the Sea](../../books/B/Baring-Gould%2C%20Sabine/In%20the%20Roar%20of%20the%20Sea.epub) (1892)
 - [The Broom-Squire](../../books/B/Baring-Gould%2C%20Sabine/The%20Broom-Squire.epub) (1896)
 - [A Book of Cornwall](../../books/B/Baring-Gould%2C%20Sabine/A%20Book%20of%20Cornwall.epub) (1899)
@@ -1771,7 +1745,6 @@
 
 - [Mrs. Overtheway's Remembrances](../../books/E/Ewing%2C%20Juliana%20Horatia/Mrs.%20Overtheway%27s%20Remembrances.epub) (1869)
 - [The Brownies and Other Tales](../../books/E/Ewing%2C%20Juliana%20Horatia/The%20Brownies%20and%20Other%20Tales.epub) (1870) — source of the Brownie Guides' name
-- [A Flat Iron for a Farthing](../../books/E/Ewing%2C%20Juliana%20Horatia/A%20Flat%20Iron%20for%20a%20Farthing.epub) (1872)
 - [Lob Lie-by-the-Fire and Other Tales](../../books/E/Ewing%2C%20Juliana%20Horatia/Lob%20Lie-by-the-Fire%20and%20Other%20Tales.epub) (1874)
 - [Six to Sixteen](../../books/E/Ewing%2C%20Juliana%20Horatia/Six%20to%20Sixteen.epub) (1875)
 - [Jan of the Windmill](../../books/E/Ewing%2C%20Juliana%20Horatia/Jan%20of%20the%20Windmill.epub) (1876)
@@ -1805,10 +1778,6 @@
 - [Tales for Christmas Eve](../../books/B/Broughton%2C%20Rhoda/Tales%20for%20Christmas%20Eve.epub) (1873)
 - [Doctor Cupid](../../books/B/Broughton%2C%20Rhoda/Doctor%20Cupid.epub) (1886)
 - [Alas!](../../books/B/Broughton%2C%20Rhoda/Alas%21.epub) (1890)
-
-**Hawker, R. S.**
-
-- [Footprints of Former Men in Far Cornwall](../../books/H/Hawker%2C%20R.%20S/Footprints%20of%20Former%20Men%20in%20Far%20Cornwall.epub) (1870)
 
 **Jenkins, Edward**
 
@@ -1878,7 +1847,6 @@
 **Buchanan, Robert**
 
 - [Saint Abe and His Seven Wives](../../books/B/Buchanan%2C%20Robert/Saint%20Abe%20and%20His%20Seven%20Wives.epub) (1872)
-- [The Martyrdom of Madeline](../../books/B/Buchanan%2C%20Robert/The%20Martyrdom%20of%20Madeline.epub) (1882) — Satirises the Aesthetes
 
 **Burnand, F. C.**
 
@@ -1926,10 +1894,6 @@
 - [Through the Dark Continent, vol. 2](../../books/S/Stanley%2C%20Henry%20M/Through%20the%20Dark%20Continent%20-%20Vol%202.epub) (1878)
 - [In Darkest Africa, vol. 1](../../books/S/Stanley%2C%20Henry%20M/In%20Darkest%20Africa%20-%20Vol%201.epub) (1890)
 - [In Darkest Africa, vol. 2](../../books/S/Stanley%2C%20Henry%20M/In%20Darkest%20Africa%20-%20Vol%202.epub) (1890)
-
-**Clare, John**
-
-- [Life and Remains of John Clare](../../books/C/Clare%2C%20John/Life%20and%20Remains%20of%20John%20Clare.epub) (1873) — ed. J. L. Cherry; letters, journal and asylum poems
 
 **Edwards, Amelia B.**
 
@@ -2167,7 +2131,6 @@
 - [Moral Emblems](../../books/S/Stevenson%2C%20Robert%20Louis/Moral%20Emblems.epub) (1882) — With Stevenson's own woodcuts
 - [New Arabian Nights](../../books/S/Stevenson%2C%20Robert%20Louis/New%20Arabian%20Nights.epub) (1882) ★
 - [The Silverado Squatters](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Silverado%20Squatters.epub) (1883)
-- [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) ★ — Illustrated by Milo Winter; unabridged
 - [A Child's Garden of Verses](../../books/S/Stevenson%2C%20Robert%20Louis/A%20Child%27s%20Garden%20of%20Verses.epub) (1885) ★
 - [Prince Otto](../../books/S/Stevenson%2C%20Robert%20Louis/Prince%20Otto.epub) (1885)
 - [The Dynamiter](../../books/S/Stevenson%2C%20Robert%20Louis/The%20Dynamiter.epub) (1885) — With Fanny Van de Grift Stevenson; also called More New Arabian Nights
@@ -2603,7 +2566,6 @@
 - [A Window in Thrums](../../books/B/Barrie%2C%20J.%20M/A%20Window%20in%20Thrums.epub) (1889)
 - [An Edinburgh Eleven](../../books/B/Barrie%2C%20J.%20M/An%20Edinburgh%20Eleven.epub) (1889)
 - [My Lady Nicotine](../../books/B/Barrie%2C%20J.%20M/My%20Lady%20Nicotine.epub) (1890) — illustrated by M. B. Prendergast
-- [The Little Minister](../../books/B/Barrie%2C%20J.%20M/The%20Little%20Minister.epub) (1891)
 - [A Holiday in Bed and Other Sketches](../../books/B/Barrie%2C%20J.%20M/A%20Holiday%20in%20Bed%20and%20Other%20Sketches.epub) (1892)
 - [Margaret Ogilvy](../../books/B/Barrie%2C%20J.%20M/Margaret%20Ogilvy.epub) (1896)
 - [Sentimental Tommy](../../books/B/Barrie%2C%20J.%20M/Sentimental%20Tommy.epub) (1896)
@@ -2641,6 +2603,10 @@
 **Lubbock, John**
 
 - [The Pleasures of Life](../../books/L/Lubbock%2C%20John/The%20Pleasures%20of%20Life.epub) (1887)
+
+**Praed, Winthrop Mackworth**
+
+- [Essays](../../books/P/Praed%2C%20Winthrop%20Mackworth/Essays.epub) (1887)
 
 **Quiller-Couch, Arthur**
 
@@ -2818,11 +2784,6 @@
 
 - [The Diary of a Nobody](../../books/G/Grossmith%2C%20George%20and%20Weedon/The%20Diary%20of%20a%20Nobody.epub) (1892) ★ — illustrated by Weedon Grossmith
 
-**Merrick, Leonard**
-
-- [The Man Who Was Good](../../books/M/Merrick%2C%20Leonard/The%20Man%20Who%20Was%20Good.epub) (1892)
-- [Cynthia](../../books/M/Merrick%2C%20Leonard/Cynthia.epub) (1896)
-
 **Watson, William**
 
 - [Poems](../../books/W/Watson%2C%20William/Poems.epub) (1892)
@@ -2865,9 +2826,6 @@
 **Grahame, Kenneth**
 
 - [Pagan Papers](../../books/G/Grahame%2C%20Kenneth/Pagan%20Papers.epub) (1893)
-- [The Golden Age](../../books/G/Grahame%2C%20Kenneth/The%20Golden%20Age.epub) (1895) ★ — illustrated by Maxfield Parrish
-- [Dream Days](../../books/G/Grahame%2C%20Kenneth/Dream%20Days.epub) (1898) ★ — illustrated by Maxfield Parrish; includes The Reluctant Dragon
-- [The Headswoman](../../books/G/Grahame%2C%20Kenneth/The%20Headswoman.epub) (1898)
 
 **Gray, John**
 
@@ -2908,7 +2866,6 @@
 **Thompson, Francis**
 
 - [Poems](../../books/T/Thompson%2C%20Francis/Poems.epub) (1893)
-- [The Hound of Heaven](../../books/T/Thompson%2C%20Francis/The%20Hound%20of%20Heaven.epub) (1893) ★ — illustrated by Stella Langdale
 - [Sister Songs](../../books/T/Thompson%2C%20Francis/Sister%20Songs.epub) (1895)
 - [New Poems](../../books/T/Thompson%2C%20Francis/New%20Poems.epub) (1897)
 
@@ -2992,7 +2949,6 @@
 - [Tales of Mean Streets](../../books/M/Morrison%2C%20Arthur/Tales%20of%20Mean%20Streets.epub) (1894) ★
 - [Chronicles of Martin Hewitt](../../books/M/Morrison%2C%20Arthur/Chronicles%20of%20Martin%20Hewitt.epub) (1895)
 - [A Child of the Jago](../../books/M/Morrison%2C%20Arthur/A%20Child%20of%20the%20Jago.epub) (1896) ★
-- [Adventures of Martin Hewitt](../../books/M/Morrison%2C%20Arthur/Adventures%20of%20Martin%20Hewitt.epub) (1896)
 - [The Dorrington Deed-Box](../../books/M/Morrison%2C%20Arthur/The%20Dorrington%20Deed-Box.epub) (1897)
 - [To London Town](../../books/M/Morrison%2C%20Arthur/To%20London%20Town.epub) (1899)
 
@@ -3101,11 +3057,6 @@
 
 - [A Shropshire Lad](../../books/H/Housman%2C%20A.%20E/A%20Shropshire%20Lad.epub) (1896) ★
 
-**Housman, Clemence**
-
-- [The Were-Wolf](../../books/H/Housman%2C%20Clemence/The%20Were-Wolf.epub) (1896) — illustrated by Laurence Housman
-- [The Unknown Sea](../../books/H/Housman%2C%20Clemence/The%20Unknown%20Sea.epub) (1898)
-
 **Jacobs, W. W.**
 
 - [Many Cargoes](../../books/J/Jacobs%2C%20W.%20W/Many%20Cargoes.epub) (1896)
@@ -3114,9 +3065,9 @@
 - [Sea Urchins](../../books/J/Jacobs%2C%20W.%20W/Sea%20Urchins.epub) (1898)
 - [A Master of Craft](../../books/J/Jacobs%2C%20W.%20W/A%20Master%20of%20Craft.epub) (1900)
 
-**Jones, Henry Arthur**
+**Merrick, Leonard**
 
-- [Michael and His Lost Angel](../../books/J/Jones%2C%20Henry%20Arthur/Michael%20and%20His%20Lost%20Angel.epub) (1896)
+- [Cynthia](../../books/M/Merrick%2C%20Leonard/Cynthia.epub) (1896)
 
 **Munro, Neil**
 
@@ -3153,7 +3104,6 @@
 **Kingsley, Mary**
 
 - [Travels in West Africa](../../books/K/Kingsley%2C%20Mary/Travels%20in%20West%20Africa.epub) (1897) ★
-- [West African Studies](../../books/K/Kingsley%2C%20Mary/West%20African%20Studies.epub) (1899)
 
 **Maitland, F. W.**
 
@@ -3212,6 +3162,10 @@
 **Graham, Harry**
 
 - [Ruthless Rhymes for Heartless Homes](../../books/G/Graham%2C%20Harry/Ruthless%20Rhymes%20for%20Heartless%20Homes.epub) (1898)
+
+**Housman, Clemence**
+
+- [The Unknown Sea](../../books/H/Housman%2C%20Clemence/The%20Unknown%20Sea.epub) (1898)
 
 **Howard, Ebenezer**
 

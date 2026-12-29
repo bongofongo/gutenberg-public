@@ -2,9 +2,40 @@
 
 ★ marks the core canon (tier 1). Years are first publication.
 
+## La Bruyère, Jean de (1645–1696)
+
+- [The Characters](../../books/L/La%20Bruyere%2C%20Jean%20de/The%20Characters.epub) (1688)
+
 ## La Flesche, Francis (1857–1932)
 
 - [The Middle Five](../../books/L/La%20Flesche%2C%20Francis/The%20Middle%20Five.epub) (1900)
+
+## La Rochefoucauld, François de (1613–1680)
+
+- [Maxims](../../books/L/La%20Rochefoucauld%2C%20Francois%20de/Maxims.epub) (1665) ★
+
+## Laboulaye, Édouard (1811–1883)
+
+- [Laboulaye's Fairy Book](../../books/L/Laboulaye%2C%20Edouard/Laboulaye%27s%20Fairy%20Book.epub) (1864)
+
+## Labriola, Antonio (1843–1904)
+
+- [Essays on the Materialistic Conception of History](../../books/L/Labriola%2C%20Antonio/Essays%20on%20the%20Materialistic%20Conception%20of%20History.epub) (1896)
+
+## Laclos, Choderlos de (1741–1803)
+
+- [Les Liaisons dangereuses, vol. 1](../../books/L/Laclos%2C%20Choderlos%20de/Les%20Liaisons%20dangereuses%20-%20Vol%201.epub) (1782) ★
+- [Les Liaisons dangereuses, vol. 2](../../books/L/Laclos%2C%20Choderlos%20de/Les%20Liaisons%20dangereuses%20-%20Vol%202.epub) (1782) ★
+
+## Lagerlöf, Selma (1858–1940)
+
+- [Jerusalem](../../books/L/Lagerlof%2C%20Selma/Jerusalem.epub) (1901) ★
+- [Christ Legends](../../books/L/Lagerlof%2C%20Selma/Christ%20Legends.epub) (1904)
+- [The Wonderful Adventures of Nils](../../books/L/Lagerlof%2C%20Selma/The%20Wonderful%20Adventures%20of%20Nils.epub) (1906) ★ — The first part; PG lacks The Further Adventures of Nils.
+- [The Girl from the Marsh Croft](../../books/L/Lagerlof%2C%20Selma/The%20Girl%20from%20the%20Marsh%20Croft.epub) (1908)
+- [The Emperor of Portugallia](../../books/L/Lagerlof%2C%20Selma/The%20Emperor%20of%20Portugallia.epub) (1914)
+- [The Outcast](../../books/L/Lagerlof%2C%20Selma/The%20Outcast.epub) (1918)
+- [Mårbacka](../../books/L/Lagerlof%2C%20Selma/Marbacka.epub) (1922)
 
 ## Lajpat Rai, Lala (1865–1928)
 
@@ -115,13 +146,10 @@
 
 ## Lardner, Ring (1885–1933)
 
-- [Bib Ballads](../../books/L/Lardner%2C%20Ring/Bib%20Ballads.epub) (1915)
 - [Gullible's Travels, Etc.](../../books/L/Lardner%2C%20Ring/Gullible%27s%20Travels%2C%20Etc.epub) (1917)
 - [My Four Weeks in France](../../books/L/Lardner%2C%20Ring/My%20Four%20Weeks%20in%20France.epub) (1918)
-- [Treat 'Em Rough](../../books/L/Lardner%2C%20Ring/Treat%20%27Em%20Rough.epub) (1918)
 - [The Real Dope](../../books/L/Lardner%2C%20Ring/The%20Real%20Dope.epub) (1919)
 - [The Young Immigrunts](../../books/L/Lardner%2C%20Ring/The%20Young%20Immigrunts.epub) (1920)
-- [Symptoms of Being 35](../../books/L/Lardner%2C%20Ring/Symptoms%20of%20Being%2035.epub) (1921)
 - [The Big Town](../../books/L/Lardner%2C%20Ring/The%20Big%20Town.epub) (1921)
 
 ## Laski, Harold J. (1893–1950)
@@ -140,6 +168,10 @@
 ## Laut, Agnes C. (1871–1936)
 
 - [Lords of the North](../../books/L/Laut%2C%20Agnes%20C/Lords%20of%20the%20North.epub) (1900)
+
+## Lavoisier, Antoine (1743–1794)
+
+- [Elements of Chemistry](../../books/L/Lavoisier%2C%20Antoine/Elements%20of%20Chemistry.epub) (1789)
 
 ## Lawless, Emily (1845–1913)
 
@@ -166,7 +198,6 @@
 - [Touch and Go](../../books/L/Lawrence%2C%20D.%20H/Touch%20and%20Go.epub) (1920)
 - [Women in Love](../../books/L/Lawrence%2C%20D.%20H/Women%20in%20Love.epub) (1920) ★
 - [Psychoanalysis and the Unconscious](../../books/L/Lawrence%2C%20D.%20H/Psychoanalysis%20and%20the%20Unconscious.epub) (1921)
-- [Sea and Sardinia](../../books/L/Lawrence%2C%20D.%20H/Sea%20and%20Sardinia.epub) (1921) ★ — illustrated in colour by Jan Juta
 - [Aaron's Rod](../../books/L/Lawrence%2C%20D.%20H/Aaron%27s%20Rod.epub) (1922)
 - [England, My England](../../books/L/Lawrence%2C%20D.%20H/England%2C%20My%20England.epub) (1922) ★ — includes Wintry Peacock
 - [Fantasia of the Unconscious](../../books/L/Lawrence%2C%20D.%20H/Fantasia%20of%20the%20Unconscious.epub) (1922)
@@ -187,10 +218,6 @@
 
 - [Guy Livingstone; or, "Thorough"](../../books/L/Lawrence%2C%20George%20Alfred/Guy%20Livingstone%3B%20or%2C%20Thorough.epub) (1857)
 - [Sword and Gown](../../books/L/Lawrence%2C%20George%20Alfred/Sword%20and%20Gown.epub) (1859)
-
-## Lawrence, T. E. (1888–1935)
-
-- [Seven Pillars of Wisdom](../../books/L/Lawrence%2C%20T.%20E/Seven%20Pillars%20of%20Wisdom.epub) (1926) ★ — illustrated; preface by A. W. Lawrence
 
 ## Lawson, Henry (1867–1922)
 
@@ -284,10 +311,6 @@
 - [Winsome Winnie](../../books/L/Leacock%2C%20Stephen/Winsome%20Winnie.epub) (1920)
 - [My Discovery of England](../../books/L/Leacock%2C%20Stephen/My%20Discovery%20of%20England.epub) (1922)
 
-## Leamy, Edmund (1848–1904)
-
-- [The Golden Spears and Other Fairy Tales](../../books/L/Leamy%2C%20Edmund/The%20Golden%20Spears%20and%20Other%20Fairy%20Tales.epub) (1890)
-
 ## Lear, Edward (1812–1888)
 
 - [A Book of Nonsense](../../books/L/Lear%2C%20Edward/A%20Book%20of%20Nonsense.epub) (1846) ★ — illustrated by the author
@@ -295,16 +318,21 @@
 - [More Nonsense](../../books/L/Lear%2C%20Edward/More%20Nonsense.epub) (1872) — illustrated by the author
 - [Laughable Lyrics](../../books/L/Lear%2C%20Edward/Laughable%20Lyrics.epub) (1877) ★ — illustrated by the author; includes The Dong with a Luminous Nose
 
+## Leblanc, Maurice (1864–1941)
+
+- [Arsène Lupin](../../books/L/Leblanc%2C%20Maurice/Arsene%20Lupin.epub) (1909) — Novelization of the play, by Edgar Jepson.
+- [The Hollow Needle](../../books/L/Leblanc%2C%20Maurice/The%20Hollow%20Needle.epub) (1909)
+- [813](../../books/L/Leblanc%2C%20Maurice/813.epub) (1910)
+- [The Frontier](../../books/L/Leblanc%2C%20Maurice/The%20Frontier.epub) (1911)
+- [The Secret of Sarek](../../books/L/Leblanc%2C%20Maurice/The%20Secret%20of%20Sarek.epub) (1919)
+- [The Tremendous Event](../../books/L/Leblanc%2C%20Maurice/The%20Tremendous%20Event.epub) (1920)
+
 ## Lecky, W. E. H. (1838–1903)
 
 - [History of European Morals, vol. 1](../../books/L/Lecky%2C%20W.%20E.%20H/History%20of%20European%20Morals%20-%20Vol%201.epub) (1869)
 - [History of European Morals, vol. 2](../../books/L/Lecky%2C%20W.%20E.%20H/History%20of%20European%20Morals%20-%20Vol%202.epub) (1869)
 - [The Map of Life](../../books/L/Lecky%2C%20W.%20E.%20H/The%20Map%20of%20Life.epub) (1899)
 - [Historical and Political Essays](../../books/L/Lecky%2C%20W.%20E.%20H/Historical%20and%20Political%20Essays.epub) (1908)
-
-## Ledwidge, Francis (1887–1917)
-
-- [Complete Poems](../../books/L/Ledwidge%2C%20Francis/Complete%20Poems.epub) (1919) ★ — introductions by Lord Dunsany
 
 ## Lee, Vernon (1856–1935)
 
@@ -345,14 +373,45 @@
 
 - [The Female Quixote](../../books/L/Lennox%2C%20Charlotte/The%20Female%20Quixote.epub) (1752) ★ — both volumes
 
+## Leonardo da Vinci
+
+- [A Treatise on Painting](../../books/L/Leonardo%20da%20Vinci/A%20Treatise%20on%20Painting.epub) (1519)
+- [The Notebooks of Leonardo da Vinci](../../books/L/Leonardo%20da%20Vinci/The%20Notebooks%20of%20Leonardo%20da%20Vinci.epub) (1519) ★
+
 ## Leonowens, Anna (1831–1915)
 
 - [The English Governess at the Siamese Court](../../books/L/Leonowens%2C%20Anna/The%20English%20Governess%20at%20the%20Siamese%20Court.epub) (1870) — source of Anna and the King of Siam
 - [The Romance of the Harem](../../books/L/Leonowens%2C%20Anna/The%20Romance%20of%20the%20Harem.epub) (1873)
 
+## Leopardi, Giacomo (1798–1837)
+
+- [The Poems of Leopardi](../../books/L/Leopardi%2C%20Giacomo/The%20Poems%20of%20Leopardi.epub) (1835) ★
+
 ## Leprohon, Rosanna (1829–1879)
 
 - [The Poetical Works of Mrs. Leprohon](../../books/L/Leprohon%2C%20Rosanna/The%20Poetical%20Works%20of%20Mrs.%20Leprohon.epub) (1881)
+
+## Leroux, Gaston (1868–1927)
+
+- [The Man with the Black Feather](../../books/L/Leroux%2C%20Gaston/The%20Man%20with%20the%20Black%20Feather.epub) (1903)
+- [The Dark Road: Further Adventures of Chéri-Bibi](../../books/L/Leroux%2C%20Gaston/The%20Dark%20Road%20-%20Further%20Adventures%20of%20Cheri-Bibi.epub) (1919)
+
+## Lesage, Alain-René
+
+- [Gil Blas, vol. 1](../../books/L/Lesage%2C%20Alain-Rene/Gil%20Blas%20-%20Vol%201.epub) (1715) ★
+- [Gil Blas, vol. 2](../../books/L/Lesage%2C%20Alain-Rene/Gil%20Blas%20-%20Vol%202.epub) (1715) ★
+- [Gil Blas, vol. 3](../../books/L/Lesage%2C%20Alain-Rene/Gil%20Blas%20-%20Vol%203.epub) (1715) ★
+
+## Leskov, Nikolai (1831–1895)
+
+- [The Steel Flea](../../books/L/Leskov%2C%20Nikolai/The%20Steel%20Flea.epub) (1881) — Also known as Lefty.
+
+## Lessing, Gotthold Ephraim (1729–1781)
+
+- [Laocoon](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Laocoon.epub) (1766) ★
+- [Minna von Barnhelm](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Minna%20von%20Barnhelm.epub) (1767)
+- [Dramatic Works](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Dramatic%20Works.epub) (1772) — Miss Sara Sampson, Philotas, Emilia Galotti, Nathan the Wise. The tragedies; includes a second translation of Nathan the Wise.
+- [Nathan the Wise (Taylor)](../../books/L/Lessing%2C%20Gotthold%20Ephraim/Nathan%20the%20Wise%20%28Taylor%29.epub) (1779) ★
 
 ## Lever, Charles (1806–1872)
 
@@ -422,7 +481,6 @@
 
 ## Lewis, Sinclair (1885–1951)
 
-- [Hike and the Aeroplane](../../books/L/Lewis%2C%20Sinclair/Hike%20and%20the%20Aeroplane.epub) (1912) — published as Tom Graham
 - [Our Mr. Wrenn](../../books/L/Lewis%2C%20Sinclair/Our%20Mr.%20Wrenn.epub) (1914)
 - [The Trail of the Hawk](../../books/L/Lewis%2C%20Sinclair/The%20Trail%20of%20the%20Hawk.epub) (1915)
 - [The Innocents](../../books/L/Lewis%2C%20Sinclair/The%20Innocents.epub) (1917)
@@ -432,11 +490,6 @@
 - [Babbitt](../../books/L/Lewis%2C%20Sinclair/Babbitt.epub) (1922) ★
 - [Arrowsmith](../../books/L/Lewis%2C%20Sinclair/Arrowsmith.epub) (1925) ★
 - [Elmer Gantry](../../books/L/Lewis%2C%20Sinclair/Elmer%20Gantry.epub) (1927) ★
-
-## Lincoln, Abraham (1809–1865)
-
-- [Speeches and Letters](../../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) ★ — one-volume selection, 1832-1865, ed. Merwin Roe
-- [The Papers and Writings of Abraham Lincoln](../../books/L/Lincoln%2C%20Abraham/The%20Papers%20and%20Writings%20of%20Abraham%20Lincoln.epub) (1906) — all seven volumes in one ebook; includes the Lincoln-Douglas debates
 
 ## Lincoln, Joseph C. (1870–1944)
 
@@ -476,9 +529,19 @@
 - [The Last Journals of David Livingstone, vol. 1](../../books/L/Livingstone%2C%20David/The%20Last%20Journals%20of%20David%20Livingstone%20-%20Vol%201.epub) (1874)
 - [The Last Journals of David Livingstone, vol. 2](../../books/L/Livingstone%2C%20David/The%20Last%20Journals%20of%20David%20Livingstone%20-%20Vol%202.epub) (1874)
 
+## Livy (-58-16)
+
+- [The History of Rome, vol. 1](../../books/L/Livy/The%20History%20of%20Rome%20-%20Vol%201.epub) (10 BC) ★ — Books 1-8.
+- [The History of Rome, vol. 2](../../books/L/Livy/The%20History%20of%20Rome%20-%20Vol%202.epub) (10 BC) ★ — Books 9-26.
+- [The History of Rome, vol. 3](../../books/L/Livy/The%20History%20of%20Rome%20-%20Vol%203.epub) (10 BC) ★ — Books 27-36.
+
 ## Lloyd, Henry Demarest (1847–1903)
 
 - [Wealth Against Commonwealth](../../books/L/Lloyd%2C%20Henry%20Demarest/Wealth%20Against%20Commonwealth.epub) (1894)
+
+## Llull, Ramon (-1316)
+
+- [The Book of the Lover and the Beloved](../../books/L/Llull%2C%20Ramon/The%20Book%20of%20the%20Lover%20and%20the%20Beloved.epub) (1283)
 
 ## Locke, David Ross (1833–1888)
 
@@ -494,7 +557,6 @@
 
 - [The Morals of Marcus Ordeyne](../../books/L/Locke%2C%20William%20J/The%20Morals%20of%20Marcus%20Ordeyne.epub) (1905)
 - [The Belovéd Vagabond](../../books/L/Locke%2C%20William%20J/The%20Beloved%20Vagabond.epub) (1906)
-- [The Joyous Adventures of Aristide Pujol](../../books/L/Locke%2C%20William%20J/The%20Joyous%20Adventures%20of%20Aristide%20Pujol.epub) (1912) — illustrated
 
 ## Locker-Lampson, Frederick (1821–1895)
 
@@ -555,9 +617,7 @@
 - [A Son of the Sun](../../books/L/London%2C%20Jack/A%20Son%20of%20the%20Sun.epub) (1912)
 - [Smoke Bellew](../../books/L/London%2C%20Jack/Smoke%20Bellew.epub) (1912)
 - [The House of Pride and Other Tales of Hawaii](../../books/L/London%2C%20Jack/The%20House%20of%20Pride%20and%20Other%20Tales%20of%20Hawaii.epub) (1912)
-- [The Scarlet Plague](../../books/L/London%2C%20Jack/The%20Scarlet%20Plague.epub) (1912) — illustrated
 - [John Barleycorn](../../books/L/London%2C%20Jack/John%20Barleycorn.epub) (1913) ★
-- [The Abysmal Brute](../../books/L/London%2C%20Jack/The%20Abysmal%20Brute.epub) (1913)
 - [The Night-Born](../../books/L/London%2C%20Jack/The%20Night-Born.epub) (1913)
 - [The Valley of the Moon](../../books/L/London%2C%20Jack/The%20Valley%20of%20the%20Moon.epub) (1913)
 - [The Mutiny of the Elsinore](../../books/L/London%2C%20Jack/The%20Mutiny%20of%20the%20Elsinore.epub) (1914)
@@ -591,6 +651,13 @@
 
 - [Letters from a Self-Made Merchant to His Son](../../books/L/Lorimer%2C%20George%20Horace/Letters%20from%20a%20Self-Made%20Merchant%20to%20His%20Son.epub) (1902) — illustrated
 
+## Loti, Pierre (1850–1923)
+
+- [A Tale of Brittany (Mon frère Yves)](../../books/L/Loti%2C%20Pierre/A%20Tale%20of%20Brittany%20%28Mon%20frere%20Yves%29.epub) (1883)
+- [An Iceland Fisherman](../../books/L/Loti%2C%20Pierre/An%20Iceland%20Fisherman.epub) (1886) ★
+- [Egypt (La Mort de Philae)](../../books/L/Loti%2C%20Pierre/Egypt%20%28La%20Mort%20de%20Philae%29.epub) (1909)
+- [The Daughter of Heaven](../../books/L/Loti%2C%20Pierre/The%20Daughter%20of%20Heaven.epub) (1911) — With Judith Gautier.
+
 ## Loudon, Jane (1807–1858)
 
 - [The Mummy! A Tale of the Twenty-Second Century](../../books/L/Loudon%2C%20Jane/The%20Mummy%21%20A%20Tale%20of%20the%20Twenty-Second%20Century.epub) (1827) — early science fiction
@@ -601,27 +668,14 @@
 
 ## Lovecraft, H. P. (1890–1937)
 
-- [The Picture in the House](../../books/L/Lovecraft%2C%20H.%20P/The%20Picture%20in%20the%20House.epub) (1921)
-- [Writings in the United Amateur](../../books/L/Lovecraft%2C%20H.%20P/Writings%20in%20the%20United%20Amateur.epub) (1922) — 1915-1922
-- [The Lurking Fear](../../books/L/Lovecraft%2C%20H.%20P/The%20Lurking%20Fear.epub) (1923)
-- [The Festival](../../books/L/Lovecraft%2C%20H.%20P/The%20Festival.epub) (1925)
-- [The Temple](../../books/L/Lovecraft%2C%20H.%20P/The%20Temple.epub) (1925)
-- [He](../../books/L/Lovecraft%2C%20H.%20P/He.epub) (1926)
-- [Pickman's Model](../../books/L/Lovecraft%2C%20H.%20P/Pickman%27s%20Model.epub) (1927)
-- [The Colour Out of Space](../../books/L/Lovecraft%2C%20H.%20P/The%20Colour%20Out%20of%20Space.epub) (1927) ★
 - [The Horror at Red Hook](../../books/L/Lovecraft%2C%20H.%20P/The%20Horror%20at%20Red%20Hook.epub) (1927)
-- [Cool Air](../../books/L/Lovecraft%2C%20H.%20P/Cool%20Air.epub) (1928)
 - [The Call of Cthulhu](../../books/L/Lovecraft%2C%20H.%20P/The%20Call%20of%20Cthulhu.epub) (1928) ★
 - [The Dunwich Horror](../../books/L/Lovecraft%2C%20H.%20P/The%20Dunwich%20Horror.epub) (1929) ★
 - [The Silver Key](../../books/L/Lovecraft%2C%20H.%20P/The%20Silver%20Key.epub) (1929)
 - [The Trap](../../books/L/Lovecraft%2C%20H.%20P/The%20Trap.epub) (1932) — with Henry S. Whitehead
-- [The Quest of Iranon](../../books/L/Lovecraft%2C%20H.%20P/The%20Quest%20of%20Iranon.epub) (1935)
 - [At the Mountains of Madness](../../books/L/Lovecraft%2C%20H.%20P/At%20the%20Mountains%20of%20Madness.epub) (1936) ★
 - [The Haunter of the Dark](../../books/L/Lovecraft%2C%20H.%20P/The%20Haunter%20of%20the%20Dark.epub) (1936)
-- [The Shadow over Innsmouth](../../books/L/Lovecraft%2C%20H.%20P/The%20Shadow%20over%20Innsmouth.epub) (1936) ★
 - [The Shunned House](../../books/L/Lovecraft%2C%20H.%20P/The%20Shunned%20House.epub) (1937)
-- [The Thing on the Doorstep](../../books/L/Lovecraft%2C%20H.%20P/The%20Thing%20on%20the%20Doorstep.epub) (1937)
-- [The Case of Charles Dexter Ward](../../books/L/Lovecraft%2C%20H.%20P/The%20Case%20of%20Charles%20Dexter%20Ward.epub) (1941) ★
 
 ## Lovelace, Ada
 
@@ -651,11 +705,9 @@
 - [My Study Windows](../../books/L/Lowell%2C%20James%20Russell/My%20Study%20Windows.epub) (1871)
 - [Among My Books, vol. 2](../../books/L/Lowell%2C%20James%20Russell/Among%20My%20Books%20-%20Vol%202.epub) (1876) — Second Series
 - [Political Essays](../../books/L/Lowell%2C%20James%20Russell/Political%20Essays.epub) (1888)
-- [American Ideas for English Readers](../../books/L/Lowell%2C%20James%20Russell/American%20Ideas%20for%20English%20Readers.epub) (1892)
 - [The Old English Dramatists](../../books/L/Lowell%2C%20James%20Russell/The%20Old%20English%20Dramatists.epub) (1892)
 - [The Complete Poetical Works](../../books/L/Lowell%2C%20James%20Russell/The%20Complete%20Poetical%20Works.epub) (1896)
 - [Lectures on English Poets](../../books/L/Lowell%2C%20James%20Russell/Lectures%20on%20English%20Poets.epub) (1897)
-- [The Function of the Poet, and Other Essays](../../books/L/Lowell%2C%20James%20Russell/The%20Function%20of%20the%20Poet%2C%20and%20Other%20Essays.epub) (1920)
 
 ## Lowell, Percival (1855–1916)
 
@@ -693,9 +745,29 @@
 - [Adventures and Enthusiasms](../../books/L/Lucas%2C%20E.%20V/Adventures%20and%20Enthusiasms.epub) (1920)
 - [Rose and Rose](../../books/L/Lucas%2C%20E.%20V/Rose%20and%20Rose.epub) (1921)
 
+## Lucian (120–180)
+
+- [Dialogues (Greek text)](../../books/L/Lucian/Dialogues%20%28Greek%20text%29.epub) (170) — Ancient Greek text of selected dialogues, edited for schools by W. H. D. Rouse, with notes in Greek.
+- [Lucian's True History (Hickes)](../../books/L/Lucian/Lucian%27s%20True%20History%20%28Hickes%29.epub) (170) — The 1634 translation, illustrated by Aubrey Beardsley and others.
+- [The Works of Lucian of Samosata, vol. 1](../../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%201.epub) (170) ★
+- [The Works of Lucian of Samosata, vol. 2](../../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%202.epub) (170) ★
+- [The Works of Lucian of Samosata, vol. 3](../../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%203.epub) (170) ★
+- [The Works of Lucian of Samosata, vol. 4](../../books/L/Lucian/The%20Works%20of%20Lucian%20of%20Samosata%20-%20Vol%204.epub) (170) ★
+
+## Lucretius (-95--55)
+
+- [On the Nature of Things](../../books/L/Lucretius/On%20the%20Nature%20of%20Things.epub) (55 BC) ★ — Verse translation.
+
 ## Lummis, Charles F. (1859–1928)
 
 - [The Man Who Married the Moon](../../books/L/Lummis%2C%20Charles%20F/The%20Man%20Who%20Married%20the%20Moon.epub) (1894)
+
+## Luther, Martin (1483–1546)
+
+- [A Treatise on Good Works](../../books/L/Luther%2C%20Martin/A%20Treatise%20on%20Good%20Works.epub) (1520)
+- [The Large Catechism](../../books/L/Luther%2C%20Martin/The%20Large%20Catechism.epub) (1529)
+- [Commentary on the Epistle to the Galatians](../../books/L/Luther%2C%20Martin/Commentary%20on%20the%20Epistle%20to%20the%20Galatians.epub) (1535) — Abridged by the translator. Written in Latin.
+- [The Smalcald Articles](../../books/L/Luther%2C%20Martin/The%20Smalcald%20Articles.epub) (1537)
 
 ## Lyall, Edna (1857–1903)
 

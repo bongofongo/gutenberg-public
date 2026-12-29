@@ -1,8 +1,8 @@
 # The Romantics, 1789 to 1837
 
-The poets, novelists and essayists of the Romantic era, with all six Austen novels and four by Scott. Works first printed long after they were written come at the end.
+The poets, novelists and essayists of the Romantic era, with all six Austen novels and four by Scott. Works first printed long after they were written come at the end. (2 of the 38 titles on the full list are not in this edition.)
 
-39 books, 38 MB. Fetch just these with `./library get romantics`.
+37 books, 29 MB. Fetch just these with `./library get romantics`.
 
 - William Blake — [The Marriage of Heaven and Hell](../../books/B/Blake%2C%20William/The%20Marriage%20of%20Heaven%20and%20Hell.epub) (1790) — Proverbs, visions and arguments in which the devils get the best lines.
 - Mary Wollstonecraft — [A Vindication of the Rights of Woman](../../books/W/Wollstonecraft%2C%20Mary/A%20Vindication%20of%20the%20Rights%20of%20Woman.epub) (1792) — An early and forceful argument for women's education and independence.
@@ -31,7 +31,6 @@ The poets, novelists and essayists of the Romantic era, with all six Austen nove
 - Lord Byron — [Don Juan](../../books/B/Byron%2C%20Lord/Don%20Juan.epub) (1819) — A long, funny, digressive poem about a young man whom women keep seducing.
 - John William Polidori — [The Vampyre](../../books/P/Polidori%2C%20John%20William/The%20Vampyre.epub) (1819) — A short tale from the same house party as Frankenstein; the first aristocratic vampire in English fiction.
 - Walter Scott — [Ivanhoe](../../books/S/Scott%2C%20Walter/Ivanhoe.epub) (1820) — Knights, outlaws and a persecuted Jewish heroine in the England of Richard I.
-- John Keats — [Lamia, Isabella, The Eve of St. Agnes, and Other Poems](../../books/K/Keats%2C%20John/Lamia%2C%20Isabella%2C%20The%20Eve%20of%20St.%20Agnes%2C%20and%20Other%20Poems.epub) (1820) — The 1820 volume: the great odes, The Eve of St Agnes and Hyperion.
 - John Clare — [Poems Chiefly from Manuscript](../../books/C/Clare%2C%20John/Poems%20Chiefly%20from%20Manuscript.epub) (1920) — Poems of birds, fields and loss by a farm labourer first published in 1820; a selection from his manuscripts.
 - Thomas De Quincey — [Confessions of an English Opium-Eater](../../books/D/De%20Quincey%2C%20Thomas/Confessions%20of%20an%20English%20Opium-Eater.epub) (1821) — A runaway schoolboy's account of London poverty, opium pleasures and opium nightmares.
 - William Hazlitt — [Table-Talk](../../books/H/Hazlitt%2C%20William/Table-Talk.epub) (1821) — Essays by a combative, clear writer, including The Indian Jugglers and On the Fear of Death.
@@ -39,7 +38,6 @@ The poets, novelists and essayists of the Romantic era, with all six Austen nove
 - James Hogg — [The Private Memoirs and Confessions of a Justified Sinner](../../books/H/Hogg%2C%20James/The%20Private%20Memoirs%20and%20Confessions%20of%20a%20Justified%20Sinner.epub) (1824) — A religious fanatic, sure he is saved, is led to murder by a stranger; told twice, two ways.
 - William Hazlitt — [The Spirit of the Age](../../books/H/Hazlitt%2C%20William/The%20Spirit%20of%20the%20Age.epub) (1825) — Sharp portraits of Hazlitt's contemporaries: Wordsworth, Coleridge, Scott, Byron, Bentham.
 - William Cobbett — [Rural Rides](../../books/C/Cobbett%2C%20William/Rural%20Rides.epub) (1830) — A radical farmer rides through southern England, praising soil and cursing the government.
-- Percy Bysshe Shelley — [Complete Poetical Works](../../books/S/Shelley%2C%20Percy%20Bysshe/Complete%20Poetical%20Works.epub) (1839) — Ozymandias, the odes, Adonais and Prometheus Unbound in one volume, with Mary Shelley's notes.
 - William Wordsworth — [Complete Poetical Works, vol. 3](../../books/W/Wordsworth%2C%20William/Complete%20Poetical%20Works%20-%20Vol%203.epub) (1849) — The long verse autobiography of a poet's boyhood, Cambridge years and time in revolutionary France.
 - John Keats — [Letters to His Family and Friends](../../books/K/Keats%2C%20John/Letters%20to%20His%20Family%20and%20Friends.epub) (1891) — Letters on poetry, friendship and illness, as alive as the poems.
 - Dorothy Wordsworth — [Journals, vol. 1](../../books/W/Wordsworth%2C%20Dorothy/Journals%20-%20Vol%201.epub) (1897) — Daily life at Alfoxden and Grasmere around 1800, in exact prose her brother borrowed from.

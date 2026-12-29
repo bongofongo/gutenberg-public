@@ -2,6 +2,10 @@
 
 ★ marks the core canon (tier 1). Years are first publication.
 
+## Maarri, Abu al-Ala al-
+
+- [The Luzumiyat](../../books/M/Maarri%2C%20Abu%20al-Ala%20al-/The%20Luzumiyat.epub) (1030) — Selections.
+
 ## Macaulay, Thomas Babington (1800–1859)
 
 - [Lays of Ancient Rome](../../books/M/Macaulay%2C%20Thomas%20Babington/Lays%20of%20Ancient%20Rome.epub) (1842) ★
@@ -37,7 +41,6 @@
 - [The Seaboard Parish](../../books/M/MacDonald%2C%20George/The%20Seaboard%20Parish.epub) (1868)
 - [Miracles of Our Lord](../../books/M/MacDonald%2C%20George/Miracles%20of%20Our%20Lord.epub) (1870)
 - [At the Back of the North Wind](../../books/M/MacDonald%2C%20George/At%20the%20Back%20of%20the%20North%20Wind.epub) (1871) ★
-- [Ranald Bannerman's Boyhood](../../books/M/MacDonald%2C%20George/Ranald%20Bannerman%27s%20Boyhood.epub) (1871)
 - [The Princess and the Goblin](../../books/M/MacDonald%2C%20George/The%20Princess%20and%20the%20Goblin.epub) (1872) ★ — illustrated by Jessie Willcox Smith
 - [The Vicar's Daughter](../../books/M/MacDonald%2C%20George/The%20Vicar%27s%20Daughter.epub) (1872)
 - [Wilfrid Cumbermede](../../books/M/MacDonald%2C%20George/Wilfrid%20Cumbermede.epub) (1872)
@@ -72,6 +75,10 @@
 - [Salted with Fire](../../books/M/MacDonald%2C%20George/Salted%20with%20Fire.epub) (1897)
 - [Far Above Rubies](../../books/M/MacDonald%2C%20George/Far%20Above%20Rubies.epub) (1898)
 
+## Mach, Ernst (1838–1916)
+
+- [Popular Scientific Lectures](../../books/M/Mach%2C%20Ernst/Popular%20Scientific%20Lectures.epub) (1895)
+
 ## Machen, Arthur (1863–1947)
 
 - [The Great God Pan](../../books/M/Machen%2C%20Arthur/The%20Great%20God%20Pan.epub) (1894) ★
@@ -85,6 +92,11 @@
 - [Far Off Things](../../books/M/Machen%2C%20Arthur/Far%20Off%20Things.epub) (1922)
 - [The Secret Glory](../../books/M/Machen%2C%20Arthur/The%20Secret%20Glory.epub) (1922)
 - [Things Near and Far](../../books/M/Machen%2C%20Arthur/Things%20Near%20and%20Far.epub) (1923)
+
+## Machiavelli, Niccolò (1469–1527)
+
+- [Discourses on the First Decade of Titus Livius](../../books/M/Machiavelli%2C%20Niccolo/Discourses%20on%20the%20First%20Decade%20of%20Titus%20Livius.epub) (1531) ★
+- [The Prince](../../books/M/Machiavelli%2C%20Niccolo/The%20Prince.epub) (1532) ★
 
 ## Mackay, Charles (1814–1889)
 
@@ -130,7 +142,30 @@
 ## Macpherson, James (1736–1796)
 
 - [Fragments of Ancient Poetry](../../books/M/Macpherson%2C%20James/Fragments%20of%20Ancient%20Poetry.epub) (1760)
-- [The Poems of Ossian](../../books/M/Macpherson%2C%20James/The%20Poems%20of%20Ossian.epub) (1773) ★
+
+## Maeterlinck, Maurice (1862–1949)
+
+- [Poems](../../books/M/Maeterlinck%2C%20Maurice/Poems.epub) (1889) — Serres chaudes and the songs.
+- [Ruysbroeck and the Mystics](../../books/M/Maeterlinck%2C%20Maurice/Ruysbroeck%20and%20the%20Mystics.epub) (1891)
+- [Pélléas and Mélisande; Alladine and Palomides; Home](../../books/M/Maeterlinck%2C%20Maurice/Pelleas%20and%20Melisande%3B%20Alladine%20and%20Palomides%3B%20Home.epub) (1892) ★
+- [The Treasure of the Humble](../../books/M/Maeterlinck%2C%20Maurice/The%20Treasure%20of%20the%20Humble.epub) (1896)
+- [Wisdom and Destiny](../../books/M/Maeterlinck%2C%20Maurice/Wisdom%20and%20Destiny.epub) (1898)
+- [The Life of the Bee](../../books/M/Maeterlinck%2C%20Maurice/The%20Life%20of%20the%20Bee.epub) (1901) ★
+- [The Buried Temple](../../books/M/Maeterlinck%2C%20Maurice/The%20Buried%20Temple.epub) (1902)
+- [Joyzelle](../../books/M/Maeterlinck%2C%20Maurice/Joyzelle.epub) (1903)
+- [Our Friend the Dog](../../books/M/Maeterlinck%2C%20Maurice/Our%20Friend%20the%20Dog.epub) (1904)
+- [The Double Garden](../../books/M/Maeterlinck%2C%20Maurice/The%20Double%20Garden.epub) (1904)
+- [The Miracle of Saint Anthony](../../books/M/Maeterlinck%2C%20Maurice/The%20Miracle%20of%20Saint%20Anthony.epub) (1904)
+- [Old Fashioned Flowers, and Other Out-of-Door Studies](../../books/M/Maeterlinck%2C%20Maurice/Old%20Fashioned%20Flowers%2C%20and%20Other%20Out-of-Door%20Studies.epub) (1905)
+- [The Blue Bird](../../books/M/Maeterlinck%2C%20Maurice/The%20Blue%20Bird.epub) (1908) ★
+- [Mary Magdalene](../../books/M/Maeterlinck%2C%20Maurice/Mary%20Magdalene.epub) (1910)
+- [Death](../../books/M/Maeterlinck%2C%20Maurice/Death.epub) (1911)
+- [Our Eternity](../../books/M/Maeterlinck%2C%20Maurice/Our%20Eternity.epub) (1913)
+- [The Unknown Guest](../../books/M/Maeterlinck%2C%20Maurice/The%20Unknown%20Guest.epub) (1914)
+- [The Wrack of the Storm](../../books/M/Maeterlinck%2C%20Maurice/The%20Wrack%20of%20the%20Storm.epub) (1916)
+- [The Betrothal](../../books/M/Maeterlinck%2C%20Maurice/The%20Betrothal.epub) (1918) — A sequel to The Blue Bird.
+- [The Burgomaster of Stilemonde](../../books/M/Maeterlinck%2C%20Maurice/The%20Burgomaster%20of%20Stilemonde.epub) (1918)
+- [Mountain Paths](../../books/M/Maeterlinck%2C%20Maurice/Mountain%20Paths.epub) (1919)
 
 ## Mahaffy, J. P. (1839–1919)
 
@@ -144,6 +179,10 @@
 - [The Influence of Sea Power upon the French Revolution and Empire, vol. 2](../../books/M/Mahan%2C%20A.%20T/The%20Influence%20of%20Sea%20Power%20upon%20the%20French%20Revolution%20and%20Empire%20-%20Vol%202.epub) (1892)
 - [From Sail to Steam](../../books/M/Mahan%2C%20A.%20T/From%20Sail%20to%20Steam.epub) (1907)
 
+## Maimonides (1135–1204)
+
+- [The Guide for the Perplexed](../../books/M/Maimonides/The%20Guide%20for%20the%20Perplexed.epub) (1190) ★
+
 ## Maine, Henry Sumner (1822–1888)
 
 - [Ancient Law](../../books/M/Maine%2C%20Henry%20Sumner/Ancient%20Law.epub) (1861)
@@ -151,6 +190,10 @@
 ## Mair, Charles (1838–1927)
 
 - [Tecumseh](../../books/M/Mair%2C%20Charles/Tecumseh.epub) (1886)
+
+## Maistre, Xavier de (1763–1852)
+
+- [A Journey Round My Room](../../books/M/Maistre%2C%20Xavier%20de/A%20Journey%20Round%20My%20Room.epub) (1794)
 
 ## Maitland, F. W. (1850–1906)
 
@@ -184,6 +227,10 @@
 - [Le Morte d'Arthur, vol. 1](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%201.epub) (1485) ★ — complete Caxton text in modernised spelling
 - [Le Morte d'Arthur, vol. 2](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%202.epub) (1485) ★ — complete Caxton text in modernised spelling
 
+## Malot, Hector (1830–1907)
+
+- [Nobody's Boy (Sans famille)](../../books/M/Malot%2C%20Hector/Nobody%27s%20Boy%20%28Sans%20famille%29.epub) (1878)
+
 ## Malthus, Thomas Robert (1766–1834)
 
 - [An Essay on the Principle of Population](../../books/M/Malthus%2C%20Thomas%20Robert/An%20Essay%20on%20the%20Principle%20of%20Population.epub) (1798) ★ — 1798 first-edition text
@@ -192,10 +239,7 @@
 
 ## Mandeville, Bernard (1670–1733)
 
-- [Aesop Dress'd](../../books/M/Mandeville%2C%20Bernard/Aesop%20Dress%27d.epub) (1704)
 - [The Fable of the Bees](../../books/M/Mandeville%2C%20Bernard/The%20Fable%20of%20the%20Bees.epub) (1714) ★
-- [An Enquiry into the Causes of the Frequent Executions at Tyburn](../../books/M/Mandeville%2C%20Bernard/An%20Enquiry%20into%20the%20Causes%20of%20the%20Frequent%20Executions%20at%20Tyburn.epub) (1725)
-- [A Letter to Dion](../../books/M/Mandeville%2C%20Bernard/A%20Letter%20to%20Dion.epub) (1732) — reply to Berkeley's Alciphron
 - [An Enquiry into the Origin of Honour](../../books/M/Mandeville%2C%20Bernard/An%20Enquiry%20into%20the%20Origin%20of%20Honour.epub) (1732)
 
 ## Maning, Frederick Edward (1812–1883)
@@ -205,6 +249,10 @@
 ## Mann, Horace (1796–1859)
 
 - [Slavery: Letters and Speeches](../../books/M/Mann%2C%20Horace/Slavery%20-%20Letters%20and%20Speeches.epub) (1851)
+
+## Mann, Thomas (1875–1955)
+
+- [Bashan and I](../../books/M/Mann%2C%20Thomas/Bashan%20and%20I.epub) (1919)
 
 ## Manning, Anne (1807–1879)
 
@@ -226,16 +274,32 @@
 - [Bliss, and Other Stories](../../books/M/Mansfield%2C%20Katherine/Bliss%2C%20and%20Other%20Stories.epub) (1920) ★ — includes Prelude and Je ne parle pas français
 - [The Garden Party, and Other Stories](../../books/M/Mansfield%2C%20Katherine/The%20Garden%20Party%2C%20and%20Other%20Stories.epub) (1922) ★
 - [Poems](../../books/M/Mansfield%2C%20Katherine/Poems.epub) (1923)
-- [The Doves' Nest, and Other Stories](../../books/M/Mansfield%2C%20Katherine/The%20Doves%27%20Nest%2C%20and%20Other%20Stories.epub) (1923)
+
+## Marcus Aurelius (121–180)
+
+- [Meditations (Chrystal)](../../books/M/Marcus%20Aurelius/Meditations%20%28Chrystal%29.epub) (175) — Based on the Foulis translation of 1742.
+- [Meditations (Long)](../../books/M/Marcus%20Aurelius/Meditations%20%28Long%29.epub) (175) ★
 
 ## Marden, Orison Swett (1848–1924)
 
 - [Pushing to the Front](../../books/M/Marden%2C%20Orison%20Swett/Pushing%20to%20the%20Front.epub) (1894)
 
+## Marguerite de Navarre
+
+- [The Heptameron, vol. 1](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%201.epub) (1558) ★
+- [The Heptameron, vol. 2](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%202.epub) (1558) ★
+- [The Heptameron, vol. 3](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%203.epub) (1558) ★
+- [The Heptameron, vol. 4](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%204.epub) (1558) ★
+- [The Heptameron, vol. 5](../../books/M/Marguerite%20de%20Navarre/The%20Heptameron%20-%20Vol%205.epub) (1558) ★
+
 ## Markham, Edwin (1852–1940)
 
 - [The Man with the Hoe and Other Poems](../../books/M/Markham%2C%20Edwin/The%20Man%20with%20the%20Hoe%20and%20Other%20Poems.epub) (1899)
 - [Lincoln and Other Poems](../../books/M/Markham%2C%20Edwin/Lincoln%20and%20Other%20Poems.epub) (1901)
+
+## Marlitt, E. (1825–1887)
+
+- [Gold Elsie](../../books/M/Marlitt%2C%20E/Gold%20Elsie.epub) (1866)
 
 ## Marlowe, Christopher (1564–1593)
 
@@ -257,7 +321,6 @@
 - [Hermione and Her Little Group of Serious Thinkers](../../books/M/Marquis%2C%20Don/Hermione%20and%20Her%20Little%20Group%20of%20Serious%20Thinkers.epub) (1916)
 - [The Cruise of the Jasper B.](../../books/M/Marquis%2C%20Don/The%20Cruise%20of%20the%20Jasper%20B.epub) (1916)
 - [Carter, and Other People](../../books/M/Marquis%2C%20Don/Carter%2C%20and%20Other%20People.epub) (1921)
-- [The Old Soak, and Hail and Farewell](../../books/M/Marquis%2C%20Don/The%20Old%20Soak%2C%20and%20Hail%20and%20Farewell.epub) (1921)
 - [The Revolt of the Oyster](../../books/M/Marquis%2C%20Don/The%20Revolt%20of%20the%20Oyster.epub) (1922)
 
 ## Marryat, Florence (1833–1899)
@@ -291,7 +354,6 @@
 - [The Privateer's-Man](../../books/M/Marryat%2C%20Frederick/The%20Privateer%27s-Man.epub) (1846)
 - [The Children of the New Forest](../../books/M/Marryat%2C%20Frederick/The%20Children%20of%20the%20New%20Forest.epub) (1847) ★
 - [The Little Savage](../../books/M/Marryat%2C%20Frederick/The%20Little%20Savage.epub) (1848)
-- [Valerie](../../books/M/Marryat%2C%20Frederick/Valerie.epub) (1849)
 
 ## Marsh, George Perkins (1801–1882)
 
@@ -352,6 +414,10 @@
 
 - [The Heather Field; and Maeve](../../books/M/Martyn%2C%20Edward/The%20Heather%20Field%3B%20and%20Maeve.epub) (1899) — introduction by George Moore
 
+## Marx, Karl (1818–1883)
+
+- [The Eighteenth Brumaire of Louis Bonaparte](../../books/M/Marx%2C%20Karl/The%20Eighteenth%20Brumaire%20of%20Louis%20Bonaparte.epub) (1852) ★
+
 ## Mason, A. E. W. (1865–1948)
 
 - [Lawrence Clavering](../../books/M/Mason%2C%20A.%20E.%20W/Lawrence%20Clavering.epub) (1897)
@@ -398,6 +464,11 @@
 - [Melmoth the Wanderer, vol. 2](../../books/M/Maturin%2C%20Charles/Melmoth%20the%20Wanderer%20-%20Vol%202.epub) (1820) ★
 - [Melmoth the Wanderer, vol. 3](../../books/M/Maturin%2C%20Charles/Melmoth%20the%20Wanderer%20-%20Vol%203.epub) (1820) ★
 - [Melmoth the Wanderer, vol. 4](../../books/M/Maturin%2C%20Charles/Melmoth%20the%20Wanderer%20-%20Vol%204.epub) (1820) ★
+
+## Maupassant, Guy de (1850–1893)
+
+- [Afloat (Sur l'eau)](../../books/M/Maupassant%2C%20Guy%20de/Afloat%20%28Sur%20l%27eau%29.epub) (1888)
+- [Pierre and Jean](../../books/M/Maupassant%2C%20Guy%20de/Pierre%20and%20Jean.epub) (1888) ★
 
 ## Maxwell, James Clerk (1831–1879)
 
@@ -458,7 +529,6 @@
 
 ## McKay, Claude (1890–1948)
 
-- [Harlem Shadows](../../books/M/McKay%2C%20Claude/Harlem%20Shadows.epub) (1922) ★
 - [A Long Way from Home](../../books/M/McKay%2C%20Claude/A%20Long%20Way%20from%20Home.epub) (1937)
 
 ## McKechnie, William Sharp (1863–1930)
@@ -468,7 +538,10 @@
 ## Meade, L. T. (1854–1914)
 
 - [A World of Girls](../../books/M/Meade%2C%20L.%20T/A%20World%20of%20Girls.epub) (1886)
-- [A Master of Mysteries](../../books/M/Meade%2C%20L.%20T/A%20Master%20of%20Mysteries.epub) (1898) — with Robert Eustace
+
+## Meinhold, Wilhelm (1797–1851)
+
+- [The Amber Witch](../../books/M/Meinhold%2C%20Wilhelm/The%20Amber%20Witch.epub) (1843)
 
 ## Melville, Herman (1819–1891)
 
@@ -485,7 +558,6 @@
 - [The Confidence-Man](../../books/M/Melville%2C%20Herman/The%20Confidence-Man.epub) (1857) ★
 - [Battle-Pieces and Aspects of the War](../../books/M/Melville%2C%20Herman/Battle-Pieces%20and%20Aspects%20of%20the%20War.epub) (1866)
 - [John Marr and Other Poems](../../books/M/Melville%2C%20Herman/John%20Marr%20and%20Other%20Poems.epub) (1888) — includes selections from other late verse
-- [The Apple-Tree Table, and Other Sketches](../../books/M/Melville%2C%20Herman/The%20Apple-Tree%20Table%2C%20and%20Other%20Sketches.epub) (1922) — magazine pieces of 1850-56, includes I and My Chimney
 - [Billy Budd, and Other Prose Pieces](../../books/M/Melville%2C%20Herman/Billy%20Budd%2C%20and%20Other%20Prose%20Pieces.epub) (1924) ★ — the 1924 first-publication text, ed. Raymond Weaver
 
 ## Mercer, Cavalié (1783–1868)
@@ -520,9 +592,19 @@
 
 - [Lucile](../../books/M/Meredith%2C%20Owen/Lucile.epub) (1860) — pen name of Robert, first Earl of Lytton
 
+## Merezhkovsky, Dmitry (1865–1941)
+
+- [The Death of the Gods](../../books/M/Merezhkovsky%2C%20Dmitry/The%20Death%20of%20the%20Gods.epub) (1895) — Christ and Antichrist, part 1: Julian the Apostate.
+- [The Romance of Leonardo da Vinci](../../books/M/Merezhkovsky%2C%20Dmitry/The%20Romance%20of%20Leonardo%20da%20Vinci.epub) (1900) — Christ and Antichrist, part 2.
+
+## Mérimée, Prosper (1803–1870)
+
+- [Short Stories](../../books/M/Merimee%2C%20Prosper/Short%20Stories.epub) (1833)
+- [Colomba](../../books/M/Merimee%2C%20Prosper/Colomba.epub) (1840)
+- [Carmen](../../books/M/Merimee%2C%20Prosper/Carmen.epub) (1845) ★
+
 ## Merrick, Leonard (1864–1939)
 
-- [The Man Who Was Good](../../books/M/Merrick%2C%20Leonard/The%20Man%20Who%20Was%20Good.epub) (1892)
 - [Cynthia](../../books/M/Merrick%2C%20Leonard/Cynthia.epub) (1896)
 - [Conrad in Quest of His Youth](../../books/M/Merrick%2C%20Leonard/Conrad%20in%20Quest%20of%20His%20Youth.epub) (1903)
 - [The Quaint Companions](../../books/M/Merrick%2C%20Leonard/The%20Quaint%20Companions.epub) (1903) — introduction by H. G. Wells
@@ -538,8 +620,6 @@
 
 - [The Moon Pool](../../books/M/Merritt%2C%20A/The%20Moon%20Pool.epub) (1919)
 - [The Metal Monster](../../books/M/Merritt%2C%20A/The%20Metal%20Monster.epub) (1920)
-- [The Ship of Ishtar](../../books/M/Merritt%2C%20A/The%20Ship%20of%20Ishtar.epub) (1924)
-- [The Face in the Abyss](../../books/M/Merritt%2C%20A/The%20Face%20in%20the%20Abyss.epub) (1931)
 
 ## Merwin, Samuel (1874–1936)
 
@@ -565,8 +645,15 @@
 ## Micheaux, Oscar (1884–1951)
 
 - [The Conquest](../../books/M/Micheaux%2C%20Oscar/The%20Conquest.epub) (1913)
-- [The Forged Note](../../books/M/Micheaux%2C%20Oscar/The%20Forged%20Note.epub) (1915)
-- [The Homesteader](../../books/M/Micheaux%2C%20Oscar/The%20Homesteader.epub) (1917)
+
+## Michelangelo Buonarroti (1475–1564)
+
+- [The Sonnets of Michelangelo and Tommaso Campanella](../../books/M/Michelangelo%20Buonarroti/The%20Sonnets%20of%20Michelangelo%20and%20Tommaso%20Campanella.epub) (1564)
+
+## Mickiewicz, Adam (1798–1855)
+
+- [Konrad Wallenrod](../../books/M/Mickiewicz%2C%20Adam/Konrad%20Wallenrod.epub) (1828)
+- [Pan Tadeusz](../../books/M/Mickiewicz%2C%20Adam/Pan%20Tadeusz.epub) (1834) ★ — Prose translation.
 
 ## Middleton, Richard (1882–1911)
 
@@ -621,13 +708,21 @@
 - [Comus](../../books/M/Milton%2C%20John/Comus.epub) (1634) — annotated edition by William Bell
 - [Areopagitica](../../books/M/Milton%2C%20John/Areopagitica.epub) (1644) ★
 - [Latin and Italian Poems](../../books/M/Milton%2C%20John/Latin%20and%20Italian%20Poems.epub) (1645) — William Cowper's verse translations
-- [Minor Poems](../../books/M/Milton%2C%20John/Minor%20Poems.epub) (1645) ★ — annotated and modernised, edited by Samuel Thurber: L'Allegro, Il Penseroso, Comus, Lycidas and others
 - [A Treatise of Civil Power in Ecclesiastical Causes](../../books/M/Milton%2C%20John/A%20Treatise%20of%20Civil%20Power%20in%20Ecclesiastical%20Causes.epub) (1659)
 - [Paradise Lost](../../books/M/Milton%2C%20John/Paradise%20Lost.epub) (1667) ★ — twelve-book text of 1674
 - [Paradise Lost (Ten-Book Text)](../../books/M/Milton%2C%20John/Paradise%20Lost%20%28Ten-Book%20Text%29.epub) (1667) — first-edition text in ten books, original spelling
 - [Paradise Regained](../../books/M/Milton%2C%20John/Paradise%20Regained.epub) (1671) ★
 - [Samson Agonistes, Comus, Lycidas, and Autobiographical Prose](../../books/M/Milton%2C%20John/Samson%20Agonistes%2C%20Comus%2C%20Lycidas%2C%20and%20Autobiographical%20Prose.epub) (1671) ★ — Hiram Corson's annotated Introduction to Milton: extracts from the prose works and letters, with the three poems complete
 - [Complete Poetical Works](../../books/M/Milton%2C%20John/Complete%20Poetical%20Works.epub) (1674) ★ — edited by H. C. Beeching, original spelling, includes Samson Agonistes; image EPUB is 63 MB, no-images version 0.5 MB
+
+## Mirbeau, Octave (1848–1917)
+
+- [A Chambermaid's Diary](../../books/M/Mirbeau%2C%20Octave/A%20Chambermaid%27s%20Diary.epub) (1900)
+
+## Mistral, Frédéric (1830–1914)
+
+- [Mirèio: A Provençal Poem](../../books/M/Mistral%2C%20Frederic/Mireio%20-%20A%20Provencal%20Poem.epub) (1859) — Written in Provençal.
+- [Memoirs of Mistral](../../books/M/Mistral%2C%20Frederic/Memoirs%20of%20Mistral.epub) (1906)
 
 ## Mitchell, Donald Grant (1822–1908)
 
@@ -636,7 +731,6 @@
 
 ## Mitchell, John Ames (1845–1918)
 
-- [The Last American](../../books/M/Mitchell%2C%20John%20Ames/The%20Last%20American.epub) (1889) — illustrated
 - [Amos Judd](../../books/M/Mitchell%2C%20John%20Ames/Amos%20Judd.epub) (1895)
 
 ## Mitchell, Langdon (1862–1935)
@@ -665,6 +759,14 @@
 
 - [Our Village](../../books/M/Mitford%2C%20Mary%20Russell/Our%20Village.epub) (1824)
 
+## Mitra, Dinabandhu (1829–1874)
+
+- [Nil Darpan, or The Indigo Planting Mirror](../../books/M/Mitra%2C%20Dinabandhu/Nil%20Darpan%2C%20or%20The%20Indigo%20Planting%20Mirror.epub) (1860)
+
+## Mitra, Peary Chand (1814–1883)
+
+- [The Spoilt Child](../../books/M/Mitra%2C%20Peary%20Chand/The%20Spoilt%20Child.epub) (1857)
+
 ## Moir, David Macbeth (1798–1851)
 
 - [The Life of Mansie Wauch](../../books/M/Moir%2C%20David%20Macbeth/The%20Life%20of%20Mansie%20Wauch.epub) (1828) — illustrated by C. Martin Hardie
@@ -677,6 +779,21 @@
 - [Four Winds Farm](../../books/M/Molesworth%2C%20Mrs/Four%20Winds%20Farm.epub) (1887) — illustrated by Walter Crane
 - [Four Ghost Stories](../../books/M/Molesworth%2C%20Mrs/Four%20Ghost%20Stories.epub) (1888)
 - [The Carved Lions](../../books/M/Molesworth%2C%20Mrs/The%20Carved%20Lions.epub) (1895) — illustrated by L. Leslie Brooke
+
+## Molière (1622–1673)
+
+- [Tartuffe](../../books/M/Moliere/Tartuffe.epub) (1664) ★
+- [Amphitryon](../../books/M/Moliere/Amphitryon.epub) (1668)
+
+## Moltke, Helmuth von (1800–1891)
+
+- [The Franco-German War of 1870-71](../../books/M/Moltke%2C%20Helmuth%20von/The%20Franco-German%20War%20of%201870-71.epub) (1891)
+
+## Mommsen, Theodor (1817–1903)
+
+- [The History of Rome](../../books/M/Mommsen%2C%20Theodor/The%20History%20of%20Rome.epub) (1854) ★
+- [The Provinces of the Roman Empire, vol. 1](../../books/M/Mommsen%2C%20Theodor/The%20Provinces%20of%20the%20Roman%20Empire%20-%20Vol%201.epub) (1885)
+- [The Provinces of the Roman Empire, vol. 2](../../books/M/Mommsen%2C%20Theodor/The%20Provinces%20of%20the%20Roman%20Empire%20-%20Vol%202.epub) (1885)
 
 ## Monkhouse, Allan (1858–1936)
 
@@ -693,6 +810,13 @@
 ## Montague, C. E. (1867–1928)
 
 - [Disenchantment](../../books/M/Montague%2C%20C.%20E/Disenchantment.epub) (1922) ★
+
+## Montaigne, Michel de (1533–1592)
+
+- [Essays](../../books/M/Montaigne%2C%20Michel%20de/Essays.epub) (1580) ★
+- [The Journal of Montaigne's Travels in Italy, vol. 1](../../books/M/Montaigne%2C%20Michel%20de/The%20Journal%20of%20Montaigne%27s%20Travels%20in%20Italy%20-%20Vol%201.epub) (1581)
+- [The Journal of Montaigne's Travels in Italy, vol. 2](../../books/M/Montaigne%2C%20Michel%20de/The%20Journal%20of%20Montaigne%27s%20Travels%20in%20Italy%20-%20Vol%202.epub) (1581)
+- [The Journal of Montaigne's Travels in Italy, vol. 3](../../books/M/Montaigne%2C%20Michel%20de/The%20Journal%20of%20Montaigne%27s%20Travels%20in%20Italy%20-%20Vol%203.epub) (1581)
 
 ## Montgomery, Florence (1843–1923)
 
@@ -747,10 +871,6 @@
 
 - [A Visit from St. Nicholas](../../books/M/Moore%2C%20Clement%20Clarke/A%20Visit%20from%20St.%20Nicholas.epub) (1823) ★ — 'Twas the Night Before Christmas; illustrated by Jessie Willcox Smith
 
-## Moore, Edward (1712–1757)
-
-- [The Gamester](../../books/M/Moore%2C%20Edward/The%20Gamester.epub) (1753)
-
 ## Moore, George (1852–1933)
 
 - [A Mummer's Wife](../../books/M/Moore%2C%20George/A%20Mummer%27s%20Wife.epub) (1885)
@@ -797,10 +917,6 @@
 - [The Shepherd of Salisbury Plain, and Other Tales](../../books/M/More%2C%20Hannah/The%20Shepherd%20of%20Salisbury%20Plain%2C%20and%20Other%20Tales.epub) (1795)
 - [Coelebs in Search of a Wife](../../books/M/More%2C%20Hannah/Coelebs%20in%20Search%20of%20a%20Wife.epub) (1808)
 
-## More, Henry (1614–1687)
-
-- [Democritus Platonissans](../../books/M/More%2C%20Henry/Democritus%20Platonissans.epub) (1646) — by the Cambridge Platonist
-
 ## More, Paul Elmer (1864–1937)
 
 - [Shelburne Essays, Third Series](../../books/M/More%2C%20Paul%20Elmer/Shelburne%20Essays%2C%20Third%20Series.epub) (1905)
@@ -808,7 +924,6 @@
 ## More, Thomas (1478–1535)
 
 - [Utopia](../../books/M/More%2C%20Thomas/Utopia.epub) (1516) ★ — Burnet's English translation from the Latin (the Robinson translation is not on PG)
-- [A Dialogue of Comfort Against Tribulation](../../books/M/More%2C%20Thomas/A%20Dialogue%20of%20Comfort%20Against%20Tribulation.epub) (1534) — lightly modernised
 
 ## Morel, E. D. (1873–1924)
 
@@ -887,7 +1002,6 @@
 - [Tales of Mean Streets](../../books/M/Morrison%2C%20Arthur/Tales%20of%20Mean%20Streets.epub) (1894) ★
 - [Chronicles of Martin Hewitt](../../books/M/Morrison%2C%20Arthur/Chronicles%20of%20Martin%20Hewitt.epub) (1895)
 - [A Child of the Jago](../../books/M/Morrison%2C%20Arthur/A%20Child%20of%20the%20Jago.epub) (1896) ★
-- [Adventures of Martin Hewitt](../../books/M/Morrison%2C%20Arthur/Adventures%20of%20Martin%20Hewitt.epub) (1896)
 - [The Dorrington Deed-Box](../../books/M/Morrison%2C%20Arthur/The%20Dorrington%20Deed-Box.epub) (1897)
 - [To London Town](../../books/M/Morrison%2C%20Arthur/To%20London%20Town.epub) (1899)
 - [The Hole in the Wall](../../books/M/Morrison%2C%20Arthur/The%20Hole%20in%20the%20Wall.epub) (1902)
@@ -921,7 +1035,6 @@
 
 - [Sandhya: Songs of Twilight](../../books/M/Mukerji%2C%20Dhan%20Gopal/Sandhya%20-%20Songs%20of%20Twilight.epub) (1917)
 - [Kari the Elephant](../../books/M/Mukerji%2C%20Dhan%20Gopal/Kari%20the%20Elephant.epub) (1922)
-- [Gay-Neck: The Story of a Pigeon](../../books/M/Mukerji%2C%20Dhan%20Gopal/Gay-Neck%20-%20The%20Story%20of%20a%20Pigeon.epub) (1927) — Newbery Medal; illustrated by Boris Artzybasheff
 
 ## Mulcaster, Richard (-1611)
 
@@ -940,6 +1053,10 @@
 - [Chips from a German Workshop, vol. 5](../../books/M/Muller%2C%20Max/Chips%20from%20a%20German%20Workshop%20-%20Vol%205.epub) (1881)
 - [India: What Can It Teach Us?](../../books/M/Muller%2C%20Max/India%20-%20What%20Can%20It%20Teach%20Us.epub) (1883)
 - [My Autobiography](../../books/M/Muller%2C%20Max/My%20Autobiography.epub) (1901)
+
+## Multatuli (1820–1887)
+
+- [Walter Pieterse](../../books/M/Multatuli/Walter%20Pieterse.epub) (1862)
 
 ## Mundy, Talbot (1879–1940)
 

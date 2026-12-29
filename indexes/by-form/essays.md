@@ -1,6 +1,6 @@
 # Essays
 
-715 books. ★ marks the core canon (tier 1). Years are first publication.
+734 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Acton, Lord**
 
@@ -21,7 +21,6 @@
 **AE**
 
 - [AE in the Irish Theosophist](../../books/A/AE/AE%20in%20the%20Irish%20Theosophist.epub) (1896) — George William Russell; early journalism
-- [The Hero in Man](../../books/A/AE/The%20Hero%20in%20Man.epub) (1909) — George William Russell
 - [Imaginations and Reveries](../../books/A/AE/Imaginations%20and%20Reveries.epub) (1915) — George William Russell
 
 **Aikin, John**
@@ -105,12 +104,6 @@
 - [A Companion to Mr. Wells's "Outline of History"](../../books/B/Belloc%2C%20Hilaire/A%20Companion%20to%20Mr.%20Wells%27s%20Outline%20of%20History.epub) (1926)
 - [Mr. Belloc Still Objects to Mr. Wells's "Outline of History"](../../books/B/Belloc%2C%20Hilaire/Mr.%20Belloc%20Still%20Objects%20to%20Mr.%20Wells%27s%20Outline%20of%20History.epub) (1926)
 
-**Benchley, Robert**
-
-- [Of All Things](../../books/B/Benchley%2C%20Robert/Of%20All%20Things.epub) (1921) — illustrated by Gluyas Williams
-- [Love Conquers All](../../books/B/Benchley%2C%20Robert/Love%20Conquers%20All.epub) (1922) — illustrated by Gluyas Williams
-- [The Early Worm](../../books/B/Benchley%2C%20Robert/The%20Early%20Worm.epub) (1927)
-
 **Bennett, Arnold**
 
 - [The Feast of St. Friend](../../books/B/Bennett%2C%20Arnold/The%20Feast%20of%20St.%20Friend.epub) (1911)
@@ -126,10 +119,6 @@
 - [From a College Window](../../books/B/Benson%2C%20A.%20C/From%20a%20College%20Window.epub) (1906)
 - [At Large](../../books/B/Benson%2C%20A.%20C/At%20Large.epub) (1908)
 - [Joyous Gard](../../books/B/Benson%2C%20A.%20C/Joyous%20Gard.epub) (1913)
-
-**Benson, E. F.**
-
-- [The Freaks of Mayfair](../../books/B/Benson%2C%20E.%20F/The%20Freaks%20of%20Mayfair.epub) (1916)
 
 **Besant, Annie**
 
@@ -162,7 +151,6 @@
 - [Youth and Life](../../books/B/Bourne%2C%20Randolph/Youth%20and%20Life.epub) (1913)
 - [Education and Living](../../books/B/Bourne%2C%20Randolph/Education%20and%20Living.epub) (1917)
 - [Untimely Papers](../../books/B/Bourne%2C%20Randolph/Untimely%20Papers.epub) (1919) — includes The State
-- [History of a Literary Radical and Other Essays](../../books/B/Bourne%2C%20Randolph/History%20of%20a%20Literary%20Radical%20and%20Other%20Essays.epub) (1920) — includes Trans-National America
 
 **Bradlaugh, Charles**
 
@@ -172,14 +160,14 @@
 
 - [Oxford Lectures on Poetry](../../books/B/Bradley%2C%20A.%20C/Oxford%20Lectures%20on%20Poetry.epub) (1909)
 
+**Brillat-Savarin, Jean Anthelme**
+
+- [The Physiology of Taste](../../books/B/Brillat-Savarin%2C%20Jean%20Anthelme/The%20Physiology%20of%20Taste.epub) (1825)
+
 **Broun, Heywood**
 
 - [Seeing Things at Night](../../books/B/Broun%2C%20Heywood/Seeing%20Things%20at%20Night.epub) (1921)
 - [Pieces of Hate](../../books/B/Broun%2C%20Heywood/Pieces%20of%20Hate.epub) (1922)
-
-**Brown, John (of Edinburgh)**
-
-- [Horae Subsecivae: Rab and His Friends, and Other Papers](../../books/B/Brown%2C%20John%20%28of%20Edinburgh%29/Horae%20Subsecivae%20-%20Rab%20and%20His%20Friends%2C%20and%20Other%20Papers.epub) (1858)
 
 **Browne, Thomas**
 
@@ -213,6 +201,10 @@
 - [Accepting the Universe](../../books/B/Burroughs%2C%20John/Accepting%20the%20Universe.epub) (1920)
 - [Under the Maples](../../books/B/Burroughs%2C%20John/Under%20the%20Maples.epub) (1921)
 - [The Last Harvest](../../books/B/Burroughs%2C%20John/The%20Last%20Harvest.epub) (1922) — includes essays on Emerson and Thoreau
+
+**Bury, Richard de**
+
+- [The Philobiblon](../../books/B/Bury%2C%20Richard%20de/The%20Philobiblon.epub) (1345)
 
 **Butler, Joseph**
 
@@ -249,6 +241,10 @@
 - [Eight or Nine Wise Words about Letter-Writing](../../books/C/Carroll%2C%20Lewis/Eight%20or%20Nine%20Wise%20Words%20about%20Letter-Writing.epub) (1890)
 - [Feeding the Mind](../../books/C/Carroll%2C%20Lewis/Feeding%20the%20Mind.epub) (1907)
 
+**Chamfort, Nicolas**
+
+- [The Cynic's Breviary: Maxims and Anecdotes](../../books/C/Chamfort%2C%20Nicolas/The%20Cynic%27s%20Breviary%20-%20Maxims%20and%20Anecdotes.epub) (1795) — A selection.
+
 **Channing, William Ellery**
 
 - [Slavery](../../books/C/Channing%2C%20William%20Ellery/Slavery.epub) (1835)
@@ -272,7 +268,6 @@
 - [Alarms and Discursions](../../books/C/Chesterton%2C%20G.%20K/Alarms%20and%20Discursions.epub) (1910)
 - [A Chesterton Calendar](../../books/C/Chesterton%2C%20G.%20K/A%20Chesterton%20Calendar.epub) (1911)
 - [A Miscellany of Men](../../books/C/Chesterton%2C%20G.%20K/A%20Miscellany%20of%20Men.epub) (1912)
-- [London](../../books/C/Chesterton%2C%20G.%20K/London.epub) (1914) — photographs by Alvin Langdon Coburn
 - [The Appetite of Tyranny](../../books/C/Chesterton%2C%20G.%20K/The%20Appetite%20of%20Tyranny.epub) (1915) — includes The Barbarism of Berlin and Letters to an Old Garibaldian
 - [Divorce versus Democracy](../../books/C/Chesterton%2C%20G.%20K/Divorce%20versus%20Democracy.epub) (1916)
 - [Utopia of Usurers and Other Essays](../../books/C/Chesterton%2C%20G.%20K/Utopia%20of%20Usurers%20and%20Other%20Essays.epub) (1917)
@@ -288,9 +283,13 @@
 
 - [Dante: An Essay](../../books/C/Church%2C%20R.%20W/Dante%20-%20An%20Essay.epub) (1850)
 
-**Cibber, Colley**
+**Cicero**
 
-- [A Letter from Mr. Cibber to Mr. Pope](../../books/C/Cibber%2C%20Colley/A%20Letter%20from%20Mr.%20Cibber%20to%20Mr.%20Pope.epub) (1742)
+- [Treatises on Friendship and Old Age](../../books/C/Cicero/Treatises%20on%20Friendship%20and%20Old%20Age.epub) (44 BC) ★
+
+**Claudel, Paul**
+
+- [The East I Know](../../books/C/Claudel%2C%20Paul/The%20East%20I%20Know.epub) (1900)
 
 **Clifford, W. K.**
 
@@ -315,6 +314,10 @@
 
 - [My Miscellanies, vol. 1](../../books/C/Collins%2C%20Wilkie/My%20Miscellanies%20-%20Vol%201.epub) (1863)
 - [My Miscellanies, vol. 2](../../books/C/Collins%2C%20Wilkie/My%20Miscellanies%20-%20Vol%202.epub) (1863)
+
+**Condorcet, Marquis de**
+
+- [On the Admission of Women to the Rights of Citizenship](../../books/C/Condorcet%2C%20Marquis%20de/On%20the%20Admission%20of%20Women%20to%20the%20Rights%20of%20Citizenship.epub) (1790)
 
 **Conrad, Joseph**
 
@@ -397,7 +400,6 @@
 
 **Debs, Eugene V.**
 
-- [Debs: His Life, Writings and Speeches](../../books/D/Debs%2C%20Eugene%20V/Debs%20-%20His%20Life%2C%20Writings%20and%20Speeches.epub) (1908)
 - [Labor and Freedom](../../books/D/Debs%2C%20Eugene%20V/Labor%20and%20Freedom.epub) (1916)
 
 **Defoe, Daniel**
@@ -407,7 +409,6 @@
 - [An Answer to a Question that Nobody Thinks Of](../../books/D/Defoe%2C%20Daniel/An%20Answer%20to%20a%20Question%20that%20Nobody%20Thinks%20Of.epub) (1713)
 - [And What if the Pretender Should Come?](../../books/D/Defoe%2C%20Daniel/And%20What%20if%20the%20Pretender%20Should%20Come.epub) (1713)
 - [Reasons Against the Succession of the House of Hanover](../../books/D/Defoe%2C%20Daniel/Reasons%20Against%20the%20Succession%20of%20the%20House%20of%20Hanover.epub) (1713)
-- [A Vindication of the Press](../../books/D/Defoe%2C%20Daniel/A%20Vindication%20of%20the%20Press.epub) (1718)
 - [Everybody's Business Is Nobody's Business](../../books/D/Defoe%2C%20Daniel/Everybody%27s%20Business%20Is%20Nobody%27s%20Business.epub) (1725)
 - [Augusta Triumphans](../../books/D/Defoe%2C%20Daniel/Augusta%20Triumphans.epub) (1728)
 - [An Humble Proposal to the People of England](../../books/D/Defoe%2C%20Daniel/An%20Humble%20Proposal%20to%20the%20People%20of%20England.epub) (1729)
@@ -429,10 +430,6 @@
 - [Eighteenth Century Vignettes](../../books/D/Dobson%2C%20Austin/Eighteenth%20Century%20Vignettes.epub) (1892)
 - [De Libris: Prose and Verse](../../books/D/Dobson%2C%20Austin/De%20Libris%20-%20Prose%20and%20Verse.epub) (1908)
 
-**Donne, John**
-
-- [Paradoxes and Problems](../../books/D/Donne%2C%20John/Paradoxes%20and%20Problems.epub) (1633) — edited by Geoffrey Keynes
-
 **Douglass, Frederick**
 
 - [Abolition Fanaticism in New York](../../books/D/Douglass%2C%20Frederick/Abolition%20Fanaticism%20in%20New%20York.epub) (1847) — speech
@@ -448,7 +445,6 @@
 **Dreiser, Theodore**
 
 - [Hey Rub-a-Dub-Dub](../../books/D/Dreiser%2C%20Theodore/Hey%20Rub-a-Dub-Dub.epub) (1920)
-- [The Color of a Great City](../../books/D/Dreiser%2C%20Theodore/The%20Color%20of%20a%20Great%20City.epub) (1923)
 
 **Drummond, Henry**
 
@@ -504,13 +500,19 @@
 - [Miscellanies](../../books/E/Emerson%2C%20Ralph%20Waldo/Miscellanies.epub) (1884) — speeches and occasional papers
 - [Natural History of Intellect, and Other Papers](../../books/E/Emerson%2C%20Ralph%20Waldo/Natural%20History%20of%20Intellect%2C%20and%20Other%20Papers.epub) (1893)
 
-**Fairless, Michael**
+**Erasmus**
 
-- [The Roadmender](../../books/F/Fairless%2C%20Michael/The%20Roadmender.epub) (1902) — illustrated by Will F. Taylor
+- [The Praise of Folly](../../books/E/Erasmus/The%20Praise%20of%20Folly.epub) (1511) ★ — The 1668 translation.
+
+**Feijoo, Benito Jerónimo**
+
+- [Essays, or Discourses, vol. 1](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%201.epub) (1730) — Selected from the Teatro crítico universal.
+- [Essays, or Discourses, vol. 2](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%202.epub) (1730) — Selected from the Teatro crítico universal.
+- [Essays, or Discourses, vol. 3](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%203.epub) (1730) — Selected from the Teatro crítico universal.
+- [Essays, or Discourses, vol. 4](../../books/F/Feijoo%2C%20Benito%20Jeronimo/Essays%2C%20or%20Discourses%20-%20Vol%204.epub) (1730) — Selected from the Teatro crítico universal.
 
 **Fern, Fanny**
 
-- [Fern Leaves from Fanny's Port-Folio, Second Series](../../books/F/Fern%2C%20Fanny/Fern%20Leaves%20from%20Fanny%27s%20Port-Folio%2C%20Second%20Series.epub) (1854)
 - [Fresh Leaves](../../books/F/Fern%2C%20Fanny/Fresh%20Leaves.epub) (1857)
 - [Folly as It Flies](../../books/F/Fern%2C%20Fanny/Folly%20as%20It%20Flies.epub) (1868)
 - [Ginger-Snaps](../../books/F/Fern%2C%20Fanny/Ginger-Snaps.epub) (1870)
@@ -563,8 +565,6 @@
 
 - [Pebbles on the Shore](../../books/G/Gardiner%2C%20A.%20G/Pebbles%20on%20the%20Shore.epub) (1916) — as "Alpha of the Plough"
 - [Leaves in the Wind](../../books/G/Gardiner%2C%20A.%20G/Leaves%20in%20the%20Wind.epub) (1918) — illustrated
-- [Windfalls](../../books/G/Gardiner%2C%20A.%20G/Windfalls.epub) (1920) — illustrated
-- [Many Furrows](../../books/G/Gardiner%2C%20A.%20G/Many%20Furrows.epub) (1924) — illustrated
 
 **Garrison, William Lloyd**
 
@@ -578,6 +578,10 @@
 
 - [Four Early Pamphlets](../../books/G/Godwin%2C%20William/Four%20Early%20Pamphlets.epub) (1783)
 - [Thoughts on Man](../../books/G/Godwin%2C%20William/Thoughts%20on%20Man.epub) (1831)
+
+**Goethe, Johann Wolfgang von**
+
+- [Maxims and Reflections](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Maxims%20and%20Reflections.epub) (1833)
 
 **Goldman, Emma**
 
@@ -594,6 +598,11 @@
 - [Three French Moralists](../../books/G/Gosse%2C%20Edmund/Three%20French%20Moralists.epub) (1918)
 - [Some Diversions of a Man of Letters](../../books/G/Gosse%2C%20Edmund/Some%20Diversions%20of%20a%20Man%20of%20Letters.epub) (1919)
 - [Aspects and Impressions](../../books/G/Gosse%2C%20Edmund/Aspects%20and%20Impressions.epub) (1922)
+
+**Gourmont, Remy de**
+
+- [Decadence, and Other Essays on the Culture of Ideas](../../books/G/Gourmont%2C%20Remy%20de/Decadence%2C%20and%20Other%20Essays%20on%20the%20Culture%20of%20Ideas.epub) (1900)
+- [Philosophic Nights in Paris](../../books/G/Gourmont%2C%20Remy%20de/Philosophic%20Nights%20in%20Paris.epub) (1905)
 
 **Grahame, Kenneth**
 
@@ -647,10 +656,6 @@
 
 - [Adventures in the Arts](../../books/H/Hartley%2C%20Marsden/Adventures%20in%20the%20Arts.epub) (1921)
 
-**Hawker, R. S.**
-
-- [Footprints of Former Men in Far Cornwall](../../books/H/Hawker%2C%20R.%20S/Footprints%20of%20Former%20Men%20in%20Far%20Cornwall.epub) (1870)
-
 **Hawthorne, Nathaniel**
 
 - [Our Old Home](../../books/H/Hawthorne%2C%20Nathaniel/Our%20Old%20Home.epub) (1863)
@@ -667,7 +672,6 @@
 - [Kokoro](../../books/H/Hearn%2C%20Lafcadio/Kokoro.epub) (1896) ★
 - [Gleanings in Buddha-Fields](../../books/H/Hearn%2C%20Lafcadio/Gleanings%20in%20Buddha-Fields.epub) (1897)
 - [Exotics and Retrospectives](../../books/H/Hearn%2C%20Lafcadio/Exotics%20and%20Retrospectives.epub) (1898)
-- [Leaves from the Diary of an Impressionist](../../books/H/Hearn%2C%20Lafcadio/Leaves%20from%20the%20Diary%20of%20an%20Impressionist.epub) (1911)
 - [Books and Habits](../../books/H/Hearn%2C%20Lafcadio/Books%20and%20Habits.epub) (1921) — Tokyo lectures
 - [Pre-Raphaelite and Other Poets](../../books/H/Hearn%2C%20Lafcadio/Pre-Raphaelite%20and%20Other%20Poets.epub) (1922) — Tokyo lectures
 
@@ -723,7 +727,6 @@
 **Hume, David**
 
 - [Essays](../../books/H/Hume%2C%20David/Essays.epub) (1741) ★ — selection of the Essays Moral and Political
-- [Political Discourses](../../books/H/Hume%2C%20David/Political%20Discourses.epub) (1752)
 
 **Huneker, James**
 
@@ -782,7 +785,6 @@
 
 - [Partial Portraits](../../books/J/James%2C%20Henry/Partial%20Portraits.epub) (1888) ★ — includes The Art of Fiction
 - [Picture and Text](../../books/J/James%2C%20Henry/Picture%20and%20Text.epub) (1893)
-- [Views and Reviews](../../books/J/James%2C%20Henry/Views%20and%20Reviews.epub) (1908)
 - [Notes on Novelists](../../books/J/James%2C%20Henry/Notes%20on%20Novelists.epub) (1914)
 - [Within the Rim and Other Essays](../../books/J/James%2C%20Henry/Within%20the%20Rim%20and%20Other%20Essays.epub) (1918)
 
@@ -821,7 +823,6 @@
 **Jerrold, Douglas**
 
 - [The Barber's Chair; and, The Hedgehog Letters](../../books/J/Jerrold%2C%20Douglas/The%20Barber%27s%20Chair%3B%20and%2C%20The%20Hedgehog%20Letters.epub) (1874)
-- [The Essays of Douglas Jerrold](../../books/J/Jerrold%2C%20Douglas/The%20Essays%20of%20Douglas%20Jerrold.epub) (1903) — illustrated by H. M. Brock
 
 **Johnson, Samuel**
 
@@ -836,10 +837,6 @@
 **Jonson, Ben**
 
 - [Timber, or Discoveries, and Some Poems](../../books/J/Jonson%2C%20Ben/Timber%2C%20or%20Discoveries%2C%20and%20Some%20Poems.epub) (1641) ★
-
-**Kettle, Tom**
-
-- [The Ways of War](../../books/K/Kettle%2C%20Tom/The%20Ways%20of%20War.epub) (1917)
 
 **Kingsley, Charles**
 
@@ -858,6 +855,14 @@
 - [Doctors](../../books/K/Kipling%2C%20Rudyard/Doctors.epub) (1908) — Address
 - [Independence](../../books/K/Kipling%2C%20Rudyard/Independence.epub) (1923) — Rectorial address at St Andrews
 
+**La Bruyère, Jean de**
+
+- [The Characters](../../books/L/La%20Bruyere%2C%20Jean%20de/The%20Characters.epub) (1688)
+
+**La Rochefoucauld, François de**
+
+- [Maxims](../../books/L/La%20Rochefoucauld%2C%20Francois%20de/Maxims.epub) (1665) ★
+
 **Lamb, Charles**
 
 - [Miscellaneous Prose](../../books/L/Lamb%2C%20Charles/Miscellaneous%20Prose.epub) (1818) — Lucas edition, vol. 1; includes essays on Shakespeare's tragedies and Rosamund Gray
@@ -874,10 +879,6 @@
 - [Angling Sketches](../../books/L/Lang%2C%20Andrew/Angling%20Sketches.epub) (1891)
 - [Essays in Little](../../books/L/Lang%2C%20Andrew/Essays%20in%20Little.epub) (1891)
 - [Adventures Among Books](../../books/L/Lang%2C%20Andrew/Adventures%20Among%20Books.epub) (1905)
-
-**Lardner, Ring**
-
-- [Symptoms of Being 35](../../books/L/Lardner%2C%20Ring/Symptoms%20of%20Being%2035.epub) (1921)
 
 **Lawrence, D. H.**
 
@@ -928,20 +929,14 @@
 - [Revolution and Other Essays](../../books/L/London%2C%20Jack/Revolution%20and%20Other%20Essays.epub) (1910)
 - [The Human Drift](../../books/L/London%2C%20Jack/The%20Human%20Drift.epub) (1917)
 
-**Lovecraft, H. P.**
-
-- [Writings in the United Amateur](../../books/L/Lovecraft%2C%20H.%20P/Writings%20in%20the%20United%20Amateur.epub) (1922) — 1915-1922
-
 **Lowell, James Russell**
 
 - [Among My Books, vol. 1](../../books/L/Lowell%2C%20James%20Russell/Among%20My%20Books%20-%20Vol%201.epub) (1870) — First Series
 - [My Study Windows](../../books/L/Lowell%2C%20James%20Russell/My%20Study%20Windows.epub) (1871)
 - [Among My Books, vol. 2](../../books/L/Lowell%2C%20James%20Russell/Among%20My%20Books%20-%20Vol%202.epub) (1876) — Second Series
 - [Political Essays](../../books/L/Lowell%2C%20James%20Russell/Political%20Essays.epub) (1888)
-- [American Ideas for English Readers](../../books/L/Lowell%2C%20James%20Russell/American%20Ideas%20for%20English%20Readers.epub) (1892)
 - [The Old English Dramatists](../../books/L/Lowell%2C%20James%20Russell/The%20Old%20English%20Dramatists.epub) (1892)
 - [Lectures on English Poets](../../books/L/Lowell%2C%20James%20Russell/Lectures%20on%20English%20Poets.epub) (1897)
-- [The Function of the Poet, and Other Essays](../../books/L/Lowell%2C%20James%20Russell/The%20Function%20of%20the%20Poet%2C%20and%20Other%20Essays.epub) (1920)
 
 **Lubbock, John**
 
@@ -994,6 +989,25 @@
 
 - [Where the Forest Murmurs](../../books/M/Macleod%2C%20Fiona/Where%20the%20Forest%20Murmurs.epub) (1906) — pseudonym of William Sharp
 
+**Maeterlinck, Maurice**
+
+- [Ruysbroeck and the Mystics](../../books/M/Maeterlinck%2C%20Maurice/Ruysbroeck%20and%20the%20Mystics.epub) (1891)
+- [The Treasure of the Humble](../../books/M/Maeterlinck%2C%20Maurice/The%20Treasure%20of%20the%20Humble.epub) (1896)
+- [Wisdom and Destiny](../../books/M/Maeterlinck%2C%20Maurice/Wisdom%20and%20Destiny.epub) (1898)
+- [The Buried Temple](../../books/M/Maeterlinck%2C%20Maurice/The%20Buried%20Temple.epub) (1902)
+- [Our Friend the Dog](../../books/M/Maeterlinck%2C%20Maurice/Our%20Friend%20the%20Dog.epub) (1904)
+- [The Double Garden](../../books/M/Maeterlinck%2C%20Maurice/The%20Double%20Garden.epub) (1904)
+- [Old Fashioned Flowers, and Other Out-of-Door Studies](../../books/M/Maeterlinck%2C%20Maurice/Old%20Fashioned%20Flowers%2C%20and%20Other%20Out-of-Door%20Studies.epub) (1905)
+- [Death](../../books/M/Maeterlinck%2C%20Maurice/Death.epub) (1911)
+- [Our Eternity](../../books/M/Maeterlinck%2C%20Maurice/Our%20Eternity.epub) (1913)
+- [The Unknown Guest](../../books/M/Maeterlinck%2C%20Maurice/The%20Unknown%20Guest.epub) (1914)
+- [The Wrack of the Storm](../../books/M/Maeterlinck%2C%20Maurice/The%20Wrack%20of%20the%20Storm.epub) (1916)
+- [Mountain Paths](../../books/M/Maeterlinck%2C%20Maurice/Mountain%20Paths.epub) (1919)
+
+**Maistre, Xavier de**
+
+- [A Journey Round My Room](../../books/M/Maistre%2C%20Xavier%20de/A%20Journey%20Round%20My%20Room.epub) (1794)
+
 **Mallock, W. H.**
 
 - [Every Man His Own Poet](../../books/M/Mallock%2C%20W.%20H/Every%20Man%20His%20Own%20Poet.epub) (1872) — parody
@@ -1001,8 +1015,6 @@
 **Mandeville, Bernard**
 
 - [The Fable of the Bees](../../books/M/Mandeville%2C%20Bernard/The%20Fable%20of%20the%20Bees.epub) (1714) ★
-- [An Enquiry into the Causes of the Frequent Executions at Tyburn](../../books/M/Mandeville%2C%20Bernard/An%20Enquiry%20into%20the%20Causes%20of%20the%20Frequent%20Executions%20at%20Tyburn.epub) (1725)
-- [A Letter to Dion](../../books/M/Mandeville%2C%20Bernard/A%20Letter%20to%20Dion.epub) (1732) — reply to Berkeley's Alciphron
 
 **Mann, Horace**
 
@@ -1062,6 +1074,10 @@
 
 - [Reveries of a Bachelor](../../books/M/Mitchell%2C%20Donald%20Grant/Reveries%20of%20a%20Bachelor.epub) (1850) — as Ik Marvel
 - [Dream Life](../../books/M/Mitchell%2C%20Donald%20Grant/Dream%20Life.epub) (1851)
+
+**Montaigne, Michel de**
+
+- [Essays](../../books/M/Montaigne%2C%20Michel%20de/Essays.epub) (1580) ★
 
 **Moore, George**
 
@@ -1174,6 +1190,11 @@
 
 - [Essays on Mankind and Political Arithmetic](../../books/P/Petty%2C%20William/Essays%20on%20Mankind%20and%20Political%20Arithmetic.epub) (1690)
 
+**Plutarch**
+
+- [Plutarch's Morals (Shilleto)](../../books/P/Plutarch/Plutarch%27s%20Morals%20%28Shilleto%29.epub) (100) — The ethical essays.
+- [The Roman Questions (Holland)](../../books/P/Plutarch/The%20Roman%20Questions%20%28Holland%29.epub) (100) — The 1603 translation, edited by F. B. Jevons.
+
 **Pokagon, Simon**
 
 - [The Red Man's Rebuke](../../books/P/Pokagon%2C%20Simon/The%20Red%20Man%27s%20Rebuke.epub) (1893)
@@ -1205,17 +1226,14 @@
 
 - [Discourses on Art](../../books/R/Reynolds%2C%20Joshua/Discourses%20on%20Art.epub) (1769) ★ — all fifteen discourses, 1769-90
 
-**Richardson, Samuel**
-
-- [Clarissa: Preface, Hints of Prefaces, and Postscript](../../books/R/Richardson%2C%20Samuel/Clarissa%20-%20Preface%2C%20Hints%20of%20Prefaces%2C%20and%20Postscript.epub) (1751)
-
 **Ritchie, Anne Thackeray**
 
 - [A Book of Sibyls](../../books/R/Ritchie%2C%20Anne%20Thackeray/A%20Book%20of%20Sibyls.epub) (1883) — Barbauld, Edgeworth, Opie, Austen
 
-**Rogers, Will**
+**Rizal, José**
 
-- [The Illiterate Digest](../../books/R/Rogers%2C%20Will/The%20Illiterate%20Digest.epub) (1924)
+- [The Indolence of the Filipino](../../books/R/Rizal%2C%20Jose/The%20Indolence%20of%20the%20Filipino.epub) (1890)
+- [The Philippines a Century Hence](../../books/R/Rizal%2C%20Jose/The%20Philippines%20a%20Century%20Hence.epub) (1890)
 
 **Roosevelt, Theodore**
 
@@ -1263,6 +1281,22 @@
 - [Character and Opinion in the United States](../../books/S/Santayana%2C%20George/Character%20and%20Opinion%20in%20the%20United%20States.epub) (1920) ★
 - [Soliloquies in England](../../books/S/Santayana%2C%20George/Soliloquies%20in%20England.epub) (1922)
 - [Some Turns of Thought in Modern Philosophy](../../books/S/Santayana%2C%20George/Some%20Turns%20of%20Thought%20in%20Modern%20Philosophy.epub) (1933)
+
+**Schopenhauer, Arthur**
+
+- [Essays: Counsels and Maxims](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20Counsels%20and%20Maxims.epub) (1851) ★
+- [Essays: On Human Nature](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20On%20Human%20Nature.epub) (1851)
+- [Essays: Religion, a Dialogue](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20Religion%2C%20a%20Dialogue.epub) (1851)
+- [Essays: Studies in Pessimism](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20Studies%20in%20Pessimism.epub) (1851) ★
+- [Essays: The Art of Controversy](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20The%20Art%20of%20Controversy.epub) (1851)
+- [Essays: The Art of Literature](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20The%20Art%20of%20Literature.epub) (1851)
+- [Essays: The Wisdom of Life](../../books/S/Schopenhauer%2C%20Arthur/Essays%20-%20The%20Wisdom%20of%20Life.epub) (1851) ★
+
+**Seneca**
+
+- [Minor Dialogues, Together with the Dialogue on Clemency](../../books/S/Seneca/Minor%20Dialogues%2C%20Together%20with%20the%20Dialogue%20on%20Clemency.epub) (50) ★
+- [Morals: Of a Happy Life, Benefits, Anger and Clemency (L'Estrange)](../../books/S/Seneca/Morals%20-%20Of%20a%20Happy%20Life%2C%20Benefits%2C%20Anger%20and%20Clemency%20%28L%27Estrange%29.epub) (60) — Abridged by the translator.
+- [On Benefits](../../books/S/Seneca/On%20Benefits.epub) (60)
 
 **Shaw, Bernard**
 
@@ -1347,9 +1381,9 @@
 
 - [Books and Characters, French and English](../../books/S/Strachey%2C%20Lytton/Books%20and%20Characters%2C%20French%20and%20English.epub) (1922)
 
-**Sumner, William Graham**
+**Strindberg, August**
 
-- [The Forgotten Man and Other Essays](../../books/S/Sumner%2C%20William%20Graham/The%20Forgotten%20Man%20and%20Other%20Essays.epub) (1918)
+- [Zones of the Spirit (A Blue Book)](../../books/S/Strindberg%2C%20August/Zones%20of%20the%20Spirit%20%28A%20Blue%20Book%29.epub) (1907)
 
 **Swift, Jonathan**
 
@@ -1389,9 +1423,9 @@
 - [John Leech's Pictures of Life and Character](../../books/T/Thackeray%2C%20William%20Makepeace/John%20Leech%27s%20Pictures%20of%20Life%20and%20Character.epub) (1854)
 - [Roundabout Papers](../../books/T/Thackeray%2C%20William%20Makepeace/Roundabout%20Papers.epub) (1863)
 
-**Theobald, Lewis**
+**Theophrastus**
 
-- [Preface to the Works of Shakespeare](../../books/T/Theobald%2C%20Lewis/Preface%20to%20the%20Works%20of%20Shakespeare.epub) (1733)
+- [The Characters](../../books/T/Theophrastus/The%20Characters.epub) (319 BC)
 
 **Thompson, Francis**
 
@@ -1407,11 +1441,21 @@
 - [A Yankee in Canada, with Anti-Slavery and Reform Papers](../../books/T/Thoreau%2C%20Henry%20David/A%20Yankee%20in%20Canada%2C%20with%20Anti-Slavery%20and%20Reform%20Papers.epub) (1866) — includes Life Without Principle, Slavery in Massachusetts, A Plea for Captain John Brown
 - [The Service](../../books/T/Thoreau%2C%20Henry%20David/The%20Service.epub) (1902)
 
+**Tolstoy, Leo**
+
+- [Bethink Yourselves!](../../books/T/Tolstoy%2C%20Leo/Bethink%20Yourselves%21.epub) (1904)
+- [Tolstoy on Shakespeare](../../books/T/Tolstoy%2C%20Leo/Tolstoy%20on%20Shakespeare.epub) (1906)
+- [Three Days in the Village and Other Sketches](../../books/T/Tolstoy%2C%20Leo/Three%20Days%20in%20the%20Village%20and%20Other%20Sketches.epub) (1910)
+
 **Trollope, Anthony**
 
 - [Hunting Sketches](../../books/T/Trollope%2C%20Anthony/Hunting%20Sketches.epub) (1865)
 - [Clergymen of the Church of England](../../books/T/Trollope%2C%20Anthony/Clergymen%20of%20the%20Church%20of%20England.epub) (1866)
 - [Travelling Sketches](../../books/T/Trollope%2C%20Anthony/Travelling%20Sketches.epub) (1866)
+
+**Trotsky, Leon**
+
+- [Our Revolution](../../books/T/Trotsky%2C%20Leon/Our%20Revolution.epub) (1906) — Full title: Our Revolution: Essays on Working-Class and International Revolution, 1904-1917.
 
 **Twain, Mark**
 
@@ -1425,6 +1469,10 @@
 - [Is Shakespeare Dead?](../../books/T/Twain%2C%20Mark/Is%20Shakespeare%20Dead.epub) (1909)
 - [Mark Twain's Speeches](../../books/T/Twain%2C%20Mark/Mark%20Twain%27s%20Speeches.epub) (1910)
 - [Europe and Elsewhere](../../books/T/Twain%2C%20Mark/Europe%20and%20Elsewhere.epub) (1923)
+
+**Unamuno, Miguel de**
+
+- [Essays and Soliloquies](../../books/U/Unamuno%2C%20Miguel%20de/Essays%20and%20Soliloquies.epub) (1924)
 
 **Underhill, Evelyn**
 
@@ -1446,6 +1494,10 @@
 **Vivekananda, Swami**
 
 - [Jnana Yoga, Part II: Seven Lectures](../../books/V/Vivekananda%2C%20Swami/Jnana%20Yoga%2C%20Part%20II%20-%20Seven%20Lectures.epub) (1902) — Part I is not on PG
+
+**Voltaire**
+
+- [Toleration and Other Essays](../../books/V/Voltaire/Toleration%20and%20Other%20Essays.epub) (1763)
 
 **Walker, David**
 

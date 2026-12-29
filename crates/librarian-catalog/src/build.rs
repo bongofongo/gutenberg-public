@@ -19,7 +19,8 @@ use std::path::{Path, PathBuf};
 use std::sync::OnceLock;
 
 /// The periods of the library and the last year of each.
-pub const PERIODS: [(i32, &str); 6] = [
+pub const PERIODS: [(i32, &str); 7] = [
+    (499, "Antiquity (before 500)"),
     (1499, "Medieval (before 1500)"),
     (1659, "Renaissance (1500–1659)"),
     (1789, "Restoration & Eighteenth Century (1660–1789)"),
@@ -48,6 +49,15 @@ pub struct Selected {
     pub volume: Option<u32>,
     #[serde(default)]
     pub note: Option<String>,
+    /// The language of the file when it is not English: `el` for Greek.
+    #[serde(default)]
+    pub language: Option<String>,
+    /// For a translation, the language the work was written in: `grc`, `la`, `fr`, `ru` ...
+    #[serde(default)]
+    pub original_language: Option<String>,
+    /// The translator as readers know them; left out, the index's names are used.
+    #[serde(default)]
+    pub translator: Option<String>,
 }
 
 impl Selected {
@@ -115,11 +125,34 @@ fn author_dates(author_sort: &str, credits: &Credits) -> Option<String> {
     None
 }
 
+/// Contributors whose work is not part of the text: the person a book is dedicated to, its printer and so on.
+const NOT_CREATORS: [&str; 6] = ["dte", "prt", "pbl", "bkp", "fmo", "pfr"];
+
 /// True when every catalogued creator died in or before 1955, false when one died later, and
-/// `None` when a date of death is not recorded.
-fn life_plus_70(credits: &Credits) -> Option<bool> {
-    let deaths: Option<Vec<i64>> = credits.author_years.as_deref().unwrap_or("").split(" | ").map(death_year).collect();
+/// `None` when a date of death is not recorded. Translators, editors and illustrators count: their
+/// work is in the file too.
+/// A translation with no translator on record cannot be shown to be free, so it is `None`.
+fn life_plus_70(credits: &Credits, translation: bool) -> Option<bool> {
+    if translation && !credits.others.as_deref().unwrap_or("").split(" | ").any(|o| o.starts_with("trl:")) { return None; }
+    let split = |s: &Option<String>| -> Vec<String> { s.as_deref().filter(|t| !t.is_empty()).map(|t| t.split(" | ").map(String::from).collect()).unwrap_or_default() };
+    let mut spans = split(&credits.author_years);
+    if spans.is_empty() { spans.push(String::new()); }
+    let (others, years) = (split(&credits.others), split(&credits.other_years));
+    for (k, o) in others.iter().enumerate() {
+        if NOT_CREATORS.contains(&o.split(':').next().unwrap_or("")) { continue; }
+        spans.push(years.get(k).cloned().unwrap_or_default());
+    }
+    let deaths: Option<Vec<i64>> = spans.iter().map(|s| death_year(s)).collect();
     deaths?.into_iter().max().map(|latest| latest <= 1955)
+}
+
+/// The translators as the index names them, turned round: `Butler, Samuel` becomes `Samuel Butler`.
+fn translators(credits: &Credits) -> Option<String> {
+    let names: Vec<String> = credits.others.as_deref().unwrap_or("").split(" | ").filter_map(|o| o.strip_prefix("trl:")).map(|n| {
+        let n = Regex::new(r"\s*\([^)]*\)").expect("a valid pattern").replace_all(n, "").into_owned();
+        match n.split_once(", ") { Some((last, first)) => format!("{first} {last}"), None => n }
+    }).collect();
+    if names.is_empty() { None } else { Some(names.join(" and ")) }
 }
 
 /// Where a book's file comes from and what is known about it.
@@ -197,6 +230,8 @@ pub fn assemble(merged: &[Entry], state: &State, previous: &[Book], index: &Inde
         }
         used.insert(path.to_lowercase());
         let credits = index.credits(i64::from(e.pg_id))?.with_context(|| format!("ebook {} is not in the Project Gutenberg index", e.pg_id))?;
+        // in copyright even in the USA; Project Gutenberg distributes it by permission
+        let copyrighted = !credits.rights.as_deref().unwrap_or("Public domain").contains("Public domain");
         let book = Book {
             id: e.pg_id,
             author_dates: author_dates(&e.author_sort, &credits),
@@ -210,7 +245,9 @@ pub fn assemble(merged: &[Entry], state: &State, previous: &[Book], index: &Inde
             tier: e.tier,
             volume: e.volume,
             note: e.note.unwrap_or_default(),
-            language: "en".to_string(),
+            language: e.language.clone().unwrap_or_else(|| "en".to_string()),
+            translator: e.translator.clone().filter(|t| !t.is_empty()).or_else(|| if e.original_language.as_deref().is_some_and(|l| l != "en") { translators(&credits) } else { None }),
+            original_language: e.original_language.clone(),
             path,
             bytes: source.bytes,
             sha256: source.sha256,
@@ -219,7 +256,8 @@ pub fn assemble(merged: &[Entry], state: &State, previous: &[Book], index: &Inde
             source_url: source.url,
             gutenberg_page: format!("https://www.gutenberg.org/ebooks/{}", e.pg_id),
             gutenberg_title: credits.title.clone().with_context(|| format!("ebook {} has no title in the index", e.pg_id))?,
-            public_domain_life_plus_70: life_plus_70(&credits),
+            public_domain_life_plus_70: if copyrighted { Some(false) } else { life_plus_70(&credits, e.original_language.as_deref().is_some_and(|l| l != "en") && e.language.is_none()) },
+            copyrighted,
             fetched: source.fetched,
         };
         assembly.books.push(Placed { book, source: source.path });
@@ -391,7 +429,7 @@ mod tests {
     use super::*;
 
     fn credits(authors: &str, years: &str) -> Credits {
-        Credits { title: Some("T".into()), authors: Some(authors.into()), author_years: Some(years.into()), issued: None }
+        Credits { title: Some("T".into()), authors: Some(authors.into()), author_years: Some(years.into()), issued: None, others: None, other_years: None, language: None, rights: None }
     }
 
     #[test]
@@ -440,11 +478,20 @@ mod tests {
 
     #[test]
     fn public_domain_needs_every_death() {
-        assert_eq!(life_plus_70(&credits("A | B", "1812-1870 | 1840-1921")), Some(true));
-        assert_eq!(life_plus_70(&credits("A | B", "1812-1870 | 1890-1976")), Some(false));
-        assert_eq!(life_plus_70(&credits("A", "1900-1955")), Some(true));
-        assert_eq!(life_plus_70(&credits("A | B", "1812-1870 | 1890-")), None);
-        assert_eq!(life_plus_70(&credits("", "")), None);
+        assert_eq!(life_plus_70(&credits("A | B", "1812-1870 | 1840-1921"), false), Some(true));
+        assert_eq!(life_plus_70(&credits("A | B", "1812-1870 | 1890-1976"), false), Some(false));
+        assert_eq!(life_plus_70(&credits("A", "1900-1955"), false), Some(true));
+        assert_eq!(life_plus_70(&credits("A | B", "1812-1870 | 1890-"), false), None);
+        assert_eq!(life_plus_70(&credits("", ""), false), None);
+        let mut c = credits("Homer", "-750--650");
+        (c.others, c.other_years) = (Some("trl:Butler, Samuel | dte:Somebody".into()), Some("1835-1902 | -".into()));
+        assert_eq!(life_plus_70(&c, false), Some(true));
+        assert_eq!(translators(&c).as_deref(), Some("Samuel Butler"));
+        c.other_years = Some("1835-1960 | -".into());
+        assert_eq!(life_plus_70(&c, false), Some(false));
+        assert_eq!(life_plus_70(&credits("Homer", "-750--650"), true), None);
+        c.other_years = Some("1835- | -".into());
+        assert_eq!(life_plus_70(&c, false), None);
     }
 
     #[test]

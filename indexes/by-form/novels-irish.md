@@ -1,6 +1,6 @@
 # Novels — Irish
 
-149 books. ★ marks the core canon (tier 1). Years are first publication.
+139 books. ★ marks the core canon (tier 1). Years are first publication.
 
 **Barrett, Eaton Stannard**
 
@@ -21,17 +21,6 @@
 
 - [Messer Marco Polo](../../books/B/Byrne%2C%20Donn/Messer%20Marco%20Polo.epub) (1921)
 - [The Wind Bloweth](../../books/B/Byrne%2C%20Donn/The%20Wind%20Bloweth.epub) (1922)
-
-**Carleton, William**
-
-- [Fardorougha the Miser](../../books/C/Carleton%2C%20William/Fardorougha%20the%20Miser.epub) (1839)
-- [Valentine M'Clutchy, the Irish Agent](../../books/C/Carleton%2C%20William/Valentine%20M%27Clutchy%2C%20the%20Irish%20Agent.epub) (1845)
-- [The Black Prophet](../../books/C/Carleton%2C%20William/The%20Black%20Prophet.epub) (1847) ★
-- [The Emigrants of Ahadarra](../../books/C/Carleton%2C%20William/The%20Emigrants%20of%20Ahadarra.epub) (1848)
-- [The Tithe-Proctor](../../books/C/Carleton%2C%20William/The%20Tithe-Proctor.epub) (1849)
-- [Willy Reilly](../../books/C/Carleton%2C%20William/Willy%20Reilly.epub) (1855)
-- [The Black Baronet](../../books/C/Carleton%2C%20William/The%20Black%20Baronet.epub) (1858)
-- [The Evil Eye; or, The Black Spectre](../../books/C/Carleton%2C%20William/The%20Evil%20Eye%3B%20or%2C%20The%20Black%20Spectre.epub) (1860)
 
 **Childers, Erskine**
 
@@ -196,7 +185,6 @@
 **Reid, Mayne**
 
 - [The Rifle Rangers](../../books/R/Reid%2C%20Mayne/The%20Rifle%20Rangers.epub) (1850)
-- [The Scalp Hunters](../../books/R/Reid%2C%20Mayne/The%20Scalp%20Hunters.epub) (1851)
 - [The Quadroon](../../books/R/Reid%2C%20Mayne/The%20Quadroon.epub) (1856) — basis of Boucicault's The Octoroon
 - [Osceola the Seminole](../../books/R/Reid%2C%20Mayne/Osceola%20the%20Seminole.epub) (1858)
 - [The Headless Horseman](../../books/R/Reid%2C%20Mayne/The%20Headless%20Horseman.epub) (1865)
@@ -245,7 +233,6 @@
 
 **Stephens, James**
 
-- [The Charwoman's Daughter](../../books/S/Stephens%2C%20James/The%20Charwoman%27s%20Daughter.epub) (1912) — published in the US as Mary, Mary; introduction by Padraic Colum
 - [The Crock of Gold](../../books/S/Stephens%2C%20James/The%20Crock%20of%20Gold.epub) (1912) ★
 - [The Demi-Gods](../../books/S/Stephens%2C%20James/The%20Demi-Gods.epub) (1914)
 - [Deirdre](../../books/S/Stephens%2C%20James/Deirdre.epub) (1923)

@@ -1,6 +1,10 @@
 # Life-writing (memoirs, letters, diaries, biography)
 
-590 books. ★ marks the core canon (tier 1). Years are first publication.
+645 books. ★ marks the core canon (tier 1). Years are first publication.
+
+**Abelard, Peter**
+
+- [Letters of Abelard and Heloise](../../books/A/Abelard%2C%20Peter/Letters%20of%20Abelard%20and%20Heloise.epub) (1135) ★ — The free 1713 version made from a French paraphrase.
 
 **Acton, Lord**
 
@@ -19,6 +23,10 @@
 
 - [Twenty Years at Hull-House](../../books/A/Addams%2C%20Jane/Twenty%20Years%20at%20Hull-House.epub) (1910) ★
 
+**Aksakov, Sergei**
+
+- [A Russian Gentleman](../../books/A/Aksakov%2C%20Sergei/A%20Russian%20Gentleman.epub) (1856) — The Family Chronicle.
+
 **Alcott, Louisa May**
 
 - [Hospital Sketches](../../books/A/Alcott%2C%20Louisa%20May/Hospital%20Sketches.epub) (1863)
@@ -27,6 +35,14 @@
 **Allen, Ethan**
 
 - [The Capture of Ticonderoga, and His Captivity](../../books/A/Allen%2C%20Ethan/The%20Capture%20of%20Ticonderoga%2C%20and%20His%20Captivity.epub) (1779)
+
+**Amiel, Henri-Frédéric**
+
+- [Amiel's Journal](../../books/A/Amiel%2C%20Henri-Frederic/Amiel%27s%20Journal.epub) (1882) — Swiss.
+
+**Andersen, Hans Christian**
+
+- [The True Story of My Life](../../books/A/Andersen%2C%20Hans%20Christian/The%20True%20Story%20of%20My%20Life.epub) (1847)
 
 **Anderson, Sherwood**
 
@@ -42,6 +58,10 @@
 
 - [Margot Asquith, an Autobiography](../../books/A/Asquith%2C%20Margot/Margot%20Asquith%2C%20an%20Autobiography.epub) (1920) — two volumes in one
 
+**Asser**
+
+- [Life of King Alfred](../../books/A/Asser/Life%20of%20King%20Alfred.epub) (893)
+
 **Aubrey, John**
 
 - [Brief Lives, vol. 1](../../books/A/Aubrey%2C%20John/Brief%20Lives%20-%20Vol%201.epub) (1696) ★ — Andrew Clark's edition, 1898
@@ -51,6 +71,14 @@
 
 - [Audubon and His Journals, vol. 1](../../books/A/Audubon%2C%20John%20James/Audubon%20and%20His%20Journals%20-%20Vol%201.epub) (1897)
 - [Audubon and His Journals, vol. 2](../../books/A/Audubon%2C%20John%20James/Audubon%20and%20His%20Journals%20-%20Vol%202.epub) (1897)
+
+**Augustine, Saint**
+
+- [The Confessions](../../books/A/Augustine%2C%20Saint/The%20Confessions.epub) (400) ★
+
+**Augustus**
+
+- [The Deeds of Augustus (Latin, Greek and English)](../../books/A/Augustus/The%20Deeds%20of%20Augustus%20%28Latin%2C%20Greek%20and%20English%29.epub) (14) — The Monumentum Ancyranum: the Latin text, its ancient Greek version, and an English translation.
 
 **Austen, Jane**
 
@@ -68,10 +96,13 @@
 
 - [Personal Reminiscences in Book-Making](../../books/B/Ballantyne%2C%20R.%20M/Personal%20Reminiscences%20in%20Book-Making.epub) (1893)
 
+**Balzac, Honoré de**
+
+- [Letters to Madame Hanska](../../books/B/Balzac%2C%20Honore%20de/Letters%20to%20Madame%20Hanska.epub) (1899)
+
 **Barbellion, W. N. P.**
 
 - [The Journal of a Disappointed Man](../../books/B/Barbellion%2C%20W.%20N.%20P/The%20Journal%20of%20a%20Disappointed%20Man.epub) (1919) ★ — introduction by H. G. Wells
-- [A Last Diary](../../books/B/Barbellion%2C%20W.%20N.%20P/A%20Last%20Diary.epub) (1920)
 
 **Baring, Maurice**
 
@@ -96,6 +127,11 @@
 - [Personal Sketches of His Own Times, vol. 1](../../books/B/Barrington%2C%20Jonah/Personal%20Sketches%20of%20His%20Own%20Times%20-%20Vol%201.epub) (1827)
 - [Personal Sketches of His Own Times, vol. 2](../../books/B/Barrington%2C%20Jonah/Personal%20Sketches%20of%20His%20Own%20Times%20-%20Vol%202.epub) (1827)
 - [Personal Sketches of His Own Times, vol. 3](../../books/B/Barrington%2C%20Jonah/Personal%20Sketches%20of%20His%20Own%20Times%20-%20Vol%203.epub) (1827)
+
+**Beethoven, Ludwig van**
+
+- [Beethoven's Letters, 1790-1826, vol. 1](../../books/B/Beethoven%2C%20Ludwig%20van/Beethoven%27s%20Letters%2C%201790-1826%20-%20Vol%201.epub) (1826)
+- [Beethoven's Letters, 1790-1826, vol. 2](../../books/B/Beethoven%2C%20Ludwig%20van/Beethoven%27s%20Letters%2C%201790-1826%20-%20Vol%202.epub) (1826)
 
 **Belloc, Hilaire**
 
@@ -138,10 +174,6 @@
 **Bibb, Henry**
 
 - [Narrative of the Life and Adventures of Henry Bibb](../../books/B/Bibb%2C%20Henry/Narrative%20of%20the%20Life%20and%20Adventures%20of%20Henry%20Bibb.epub) (1849)
-
-**Bierce, Ambrose**
-
-- [The Letters of Ambrose Bierce](../../books/B/Bierce%2C%20Ambrose/The%20Letters%20of%20Ambrose%20Bierce.epub) (1922) — ed. Bertha Clark Pope; memoir by George Sterling
 
 **Birmingham, George A.**
 
@@ -208,13 +240,14 @@
 
 - [The True Story of My Parliamentary Struggle](../../books/B/Bradlaugh%2C%20Charles/The%20True%20Story%20of%20My%20Parliamentary%20Struggle.epub) (1882)
 
+**Brantôme, Pierre de**
+
+- [Lives of Fair and Gallant Ladies, vol. 1](../../books/B/Brantome%2C%20Pierre%20de/Lives%20of%20Fair%20and%20Gallant%20Ladies%20-%20Vol%201.epub) (1666)
+- [Lives of Fair and Gallant Ladies, vol. 2](../../books/B/Brantome%2C%20Pierre%20de/Lives%20of%20Fair%20and%20Gallant%20Ladies%20-%20Vol%202.epub) (1666)
+
 **Brontë, Charlotte**
 
 - [Biographical Notes on the Pseudonymous Bells](../../books/B/Bronte%2C%20Charlotte/Biographical%20Notes%20on%20the%20Pseudonymous%20Bells.epub) (1850) — preface to the 1850 Wuthering Heights and Agnes Grey
-
-**Brown, Henry Box**
-
-- [Narrative of Henry Box Brown](../../books/B/Brown%2C%20Henry%20Box/Narrative%20of%20Henry%20Box%20Brown.epub) (1849)
 
 **Brown, William Wells**
 
@@ -280,7 +313,6 @@
 **Butler, Josephine**
 
 - [Personal Reminiscences of a Great Crusade](../../books/B/Butler%2C%20Josephine/Personal%20Reminiscences%20of%20a%20Great%20Crusade.epub) (1896)
-- [An Autobiographical Memoir](../../books/B/Butler%2C%20Josephine/An%20Autobiographical%20Memoir.epub) (1909)
 
 **Butler, Samuel**
 
@@ -314,13 +346,38 @@
 
 - [My Days and Dreams](../../books/C/Carpenter%2C%20Edward/My%20Days%20and%20Dreams.epub) (1916)
 
+**Casanova, Giacomo**
+
+- [The Memoirs of Jacques Casanova de Seingalt](../../books/C/Casanova%2C%20Giacomo/The%20Memoirs%20of%20Jacques%20Casanova%20de%20Seingalt.epub) (1798) ★ — Complete; written in French.
+
+**Cassiodorus**
+
+- [The Letters of Cassiodorus (Variae)](../../books/C/Cassiodorus/The%20Letters%20of%20Cassiodorus%20%28Variae%29.epub) (538) — Condensed translation.
+
+**Catherine of Siena**
+
+- [Letters of Saint Catherine of Siena](../../books/C/Catherine%20of%20Siena/Letters%20of%20Saint%20Catherine%20of%20Siena.epub) (1380) — Selection.
+
+**Cellini, Benvenuto**
+
+- [The Autobiography of Benvenuto Cellini](../../books/C/Cellini%2C%20Benvenuto/The%20Autobiography%20of%20Benvenuto%20Cellini.epub) (1563) ★
+
 **Chase, Owen**
 
 - [Narrative of the Shipwreck of the Whale-Ship Essex](../../books/C/Chase%2C%20Owen/Narrative%20of%20the%20Shipwreck%20of%20the%20Whale-Ship%20Essex.epub) (1821) — a source for Moby-Dick
 
-**Chesnut, Mary Boykin**
+**Chateaubriand, François-René de**
 
-- [A Diary from Dixie](../../books/C/Chesnut%2C%20Mary%20Boykin/A%20Diary%20from%20Dixie.epub) (1905) ★
+- [Memoirs from Beyond the Grave, vol. 1](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%201.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 2](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%202.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 3](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%203.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 4](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%204.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 5](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%205.epub) (1849) ★
+- [Memoirs from Beyond the Grave, vol. 6](../../books/C/Chateaubriand%2C%20Francois-Rene%20de/Memoirs%20from%20Beyond%20the%20Grave%20-%20Vol%206.epub) (1849) ★
+
+**Chekhov, Anton**
+
+- [Letters of Anton Chekhov to His Family and Friends](../../books/C/Chekhov%2C%20Anton/Letters%20of%20Anton%20Chekhov%20to%20His%20Family%20and%20Friends.epub) (1904)
 
 **Chesnutt, Charles W.**
 
@@ -371,9 +428,12 @@
 - [The Lives of the Poets of Great Britain and Ireland, vol. 4](../../books/C/Cibber%2C%20Theophilus/The%20Lives%20of%20the%20Poets%20of%20Great%20Britain%20and%20Ireland%20-%20Vol%204.epub) (1753)
 - [The Lives of the Poets of Great Britain and Ireland, vol. 5](../../books/C/Cibber%2C%20Theophilus/The%20Lives%20of%20the%20Poets%20of%20Great%20Britain%20and%20Ireland%20-%20Vol%205.epub) (1753)
 
-**Clare, John**
+**Cicero**
 
-- [Life and Remains of John Clare](../../books/C/Clare%2C%20John/Life%20and%20Remains%20of%20John%20Clare.epub) (1873) — ed. J. L. Cherry; letters, journal and asylum poems
+- [Letters of Marcus Tullius Cicero](../../books/C/Cicero/Letters%20of%20Marcus%20Tullius%20Cicero.epub) (50 BC) — A selection.
+- [Letters to Atticus, vol. 1](../../books/C/Cicero/Letters%20to%20Atticus%20-%20Vol%201.epub) (50 BC)
+- [Letters to Atticus, vol. 2](../../books/C/Cicero/Letters%20to%20Atticus%20-%20Vol%202.epub) (50 BC)
+- [Letters to Atticus, vol. 3](../../books/C/Cicero/Letters%20to%20Atticus%20-%20Vol%203.epub) (50 BC)
 
 **Clough, Arthur Hugh**
 
@@ -383,23 +443,20 @@
 
 - [Life of Frances Power Cobbe, as Told by Herself](../../books/C/Cobbe%2C%20Frances%20Power/Life%20of%20Frances%20Power%20Cobbe%2C%20as%20Told%20by%20Herself.epub) (1894)
 
-**Cochrane, Thomas**
-
-- [The Autobiography of a Seaman, vol. 1](../../books/C/Cochrane%2C%20Thomas/The%20Autobiography%20of%20a%20Seaman%20-%20Vol%201.epub) (1860) — Earl of Dundonald; a model for Hornblower and Aubrey
-- [The Autobiography of a Seaman, vol. 2](../../books/C/Cochrane%2C%20Thomas/The%20Autobiography%20of%20a%20Seaman%20-%20Vol%202.epub) (1860) — Earl of Dundonald; a model for Hornblower and Aubrey
-
 **Coleridge, Samuel Taylor**
 
 - [Table Talk](../../books/C/Coleridge%2C%20Samuel%20Taylor/Table%20Talk.epub) (1835)
 - [Anima Poetae](../../books/C/Coleridge%2C%20Samuel%20Taylor/Anima%20Poetae.epub) (1895) — from the unpublished notebooks
 - [Letters, vol. 1](../../books/C/Coleridge%2C%20Samuel%20Taylor/Letters%20-%20Vol%201.epub) (1895) — E. H. Coleridge edition
 - [Letters, vol. 2](../../books/C/Coleridge%2C%20Samuel%20Taylor/Letters%20-%20Vol%202.epub) (1895) — E. H. Coleridge edition
-- [Biographia Epistolaris, vol. 1](../../books/C/Coleridge%2C%20Samuel%20Taylor/Biographia%20Epistolaris%20-%20Vol%201.epub) (1911) — letters with biographical supplement, ed. Turnbull
-- [Biographia Epistolaris, vol. 2](../../books/C/Coleridge%2C%20Samuel%20Taylor/Biographia%20Epistolaris%20-%20Vol%202.epub) (1911) — letters with biographical supplement, ed. Turnbull
 
 **Collingwood, W. G.**
 
 - [The Life of John Ruskin](../../books/C/Collingwood%2C%20W.%20G/The%20Life%20of%20John%20Ruskin.epub) (1893)
+
+**Columbus, Christopher**
+
+- [Select Letters of Christopher Columbus](../../books/C/Columbus%2C%20Christopher/Select%20Letters%20of%20Christopher%20Columbus.epub) (1493) ★ — The letters on his four voyages, with other original documents.
 
 **Colvin, Sidney**
 
@@ -425,10 +482,6 @@
 **Craft, William**
 
 - [Running a Thousand Miles for Freedom](../../books/C/Craft%2C%20William/Running%20a%20Thousand%20Miles%20for%20Freedom.epub) (1860) — with Ellen Craft
-
-**Crane, Hart**
-
-- [The Letters of Hart Crane, 1916-1932](../../books/C/Crane%2C%20Hart/The%20Letters%20of%20Hart%20Crane%2C%201916-1932.epub) (1952) — edited by Brom Weber
 
 **Crockett, Davy**
 
@@ -475,10 +528,6 @@
 
 - [An Appeal to Honour and Justice](../../books/D/Defoe%2C%20Daniel/An%20Appeal%20to%20Honour%20and%20Justice.epub) (1715)
 - [The History of the Remarkable Life of John Sheppard](../../books/D/Defoe%2C%20Daniel/The%20History%20of%20the%20Remarkable%20Life%20of%20John%20Sheppard.epub) (1724)
-
-**Dewey, John**
-
-- [Letters from China and Japan](../../books/D/Dewey%2C%20John/Letters%20from%20China%20and%20Japan.epub) (1920) — with Alice Chipman Dewey
 
 **Dickens, Charles**
 
@@ -539,6 +588,10 @@
 - [Letters from the Cape](../../books/D/Duff%20Gordon%2C%20Lucie/Letters%20from%20the%20Cape.epub) (1864)
 - [Letters from Egypt](../../books/D/Duff%20Gordon%2C%20Lucie/Letters%20from%20Egypt.epub) (1865)
 
+**Dürer, Albrecht**
+
+- [Records of Journeys to Venice and the Low Countries](../../books/D/Durer%2C%20Albrecht/Records%20of%20Journeys%20to%20Venice%20and%20the%20Low%20Countries.epub) (1521)
+
 **Eastman, Charles**
 
 - [Indian Boyhood](../../books/E/Eastman%2C%20Charles/Indian%20Boyhood.epub) (1902) ★
@@ -553,6 +606,10 @@
 
 - [Life and Letters, vol. 1](../../books/E/Edgeworth%2C%20Maria/Life%20and%20Letters%20-%20Vol%201.epub) (1894) — ed. Augustus J. C. Hare
 - [Life and Letters, vol. 2](../../books/E/Edgeworth%2C%20Maria/Life%20and%20Letters%20-%20Vol%202.epub) (1894) — ed. Augustus J. C. Hare
+
+**Einhard**
+
+- [Early Lives of Charlemagne](../../books/E/Einhard/Early%20Lives%20of%20Charlemagne.epub) (830) — Einhard's Life and Notker the Stammerer's.
 
 **Eliot, George**
 
@@ -590,10 +647,6 @@
 
 - [The Journal of a Voyage to Lisbon](../../books/F/Fielding%2C%20Henry/The%20Journal%20of%20a%20Voyage%20to%20Lisbon.epub) (1755)
 
-**Fiennes, Celia**
-
-- [Through England on a Side Saddle in the Time of William and Mary](../../books/F/Fiennes%2C%20Celia/Through%20England%20on%20a%20Side%20Saddle%20in%20the%20Time%20of%20William%20and%20Mary.epub) (1702)
-
 **Figgis, Darrell**
 
 - [A Chronicle of Jails](../../books/F/Figgis%2C%20Darrell/A%20Chronicle%20of%20Jails.epub) (1917)
@@ -621,10 +674,6 @@
 - [The Journal of George Fox, vol. 1](../../books/F/Fox%2C%20George/The%20Journal%20of%20George%20Fox%20-%20Vol%201.epub) (1694)
 - [The Journal of George Fox, vol. 2](../../books/F/Fox%2C%20George/The%20Journal%20of%20George%20Fox%20-%20Vol%202.epub) (1694)
 
-**Franklin, Benjamin**
-
-- [The Autobiography of Benjamin Franklin](../../books/F/Franklin%2C%20Benjamin/The%20Autobiography%20of%20Benjamin%20Franklin.epub) (1791) ★ — ed. F. W. Pine; illustrated by E. Boyd Smith
-
 **Freeman, Edward A.**
 
 - [William the Conqueror](../../books/F/Freeman%2C%20Edward%20A/William%20the%20Conqueror.epub) (1888)
@@ -640,10 +689,6 @@
 - [Memoirs of Margaret Fuller Ossoli, vol. 1](../../books/F/Fuller%2C%20Margaret/Memoirs%20of%20Margaret%20Fuller%20Ossoli%20-%20Vol%201.epub) (1852) — ed. Emerson, W. H. Channing and J. F. Clarke
 - [Memoirs of Margaret Fuller Ossoli, vol. 2](../../books/F/Fuller%2C%20Margaret/Memoirs%20of%20Margaret%20Fuller%20Ossoli%20-%20Vol%202.epub) (1852) — ed. Emerson, W. H. Channing and J. F. Clarke
 
-**Gale, Zona**
-
-- [When I Was a Little Girl](../../books/G/Gale%2C%20Zona/When%20I%20Was%20a%20Little%20Girl.epub) (1913)
-
 **Galt, John**
 
 - [The Life of Benjamin West](../../books/G/Galt%2C%20John/The%20Life%20of%20Benjamin%20West.epub) (1816)
@@ -656,6 +701,10 @@
 **Gardiner, S. R.**
 
 - [Oliver Cromwell](../../books/G/Gardiner%2C%20S.%20R/Oliver%20Cromwell.epub) (1901)
+
+**Garibaldi, Giuseppe**
+
+- [The Life of General Garibaldi](../../books/G/Garibaldi%2C%20Giuseppe/The%20Life%20of%20General%20Garibaldi.epub) (1859)
 
 **Garland, Hamlin**
 
@@ -670,6 +719,10 @@
 **Geronimo**
 
 - [Geronimo's Story of His Life](../../books/G/Geronimo/Geronimo%27s%20Story%20of%20His%20Life.epub) (1906) — as told to S. M. Barrett
+
+**Ghazali, al-**
+
+- [The Confessions of Al Ghazzali](../../books/G/Ghazali%2C%20al-/The%20Confessions%20of%20Al%20Ghazzali.epub) (1108)
 
 **Gibbon, Edward**
 
@@ -689,6 +742,11 @@
 
 - [Memoirs of the Author of A Vindication of the Rights of Woman](../../books/G/Godwin%2C%20William/Memoirs%20of%20the%20Author%20of%20A%20Vindication%20of%20the%20Rights%20of%20Woman.epub) (1798)
 
+**Goethe, Johann Wolfgang von**
+
+- [Autobiography: Truth and Poetry from My Own Life](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Autobiography%20-%20Truth%20and%20Poetry%20from%20My%20Own%20Life.epub) (1811) ★
+- [Letters from Switzerland and Travels in Italy](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Letters%20from%20Switzerland%20and%20Travels%20in%20Italy.epub) (1816) — The Italian Journey.
+
 **Goldman, Emma**
 
 - [My Disillusionment in Russia](../../books/G/Goldman%2C%20Emma/My%20Disillusionment%20in%20Russia.epub) (1923)
@@ -699,6 +757,11 @@
 - [Raleigh](../../books/G/Gosse%2C%20Edmund/Raleigh.epub) (1886)
 - [Father and Son](../../books/G/Gosse%2C%20Edmund/Father%20and%20Son.epub) (1907) ★
 - [Henrik Ibsen](../../books/G/Gosse%2C%20Edmund/Henrik%20Ibsen.epub) (1907)
+
+**Gozzi, Carlo**
+
+- [The Memoirs of Count Carlo Gozzi, vol. 1](../../books/G/Gozzi%2C%20Carlo/The%20Memoirs%20of%20Count%20Carlo%20Gozzi%20-%20Vol%201.epub) (1797)
+- [The Memoirs of Count Carlo Gozzi, vol. 2](../../books/G/Gozzi%2C%20Carlo/The%20Memoirs%20of%20Count%20Carlo%20Gozzi%20-%20Vol%202.epub) (1797)
 
 **Grant, Ulysses S.**
 
@@ -794,10 +857,6 @@
 
 - [Liber Amoris](../../books/H/Hazlitt%2C%20William/Liber%20Amoris.epub) (1823)
 
-**Hearn, Lafcadio**
-
-- [Letters from the Raven](../../books/H/Hearn%2C%20Lafcadio/Letters%20from%20the%20Raven.epub) (1907)
-
 **Hendrick, Burton J.**
 
 - [The Life and Letters of Walter H. Page, vol. 1](../../books/H/Hendrick%2C%20Burton%20J/The%20Life%20and%20Letters%20of%20Walter%20H.%20Page%20-%20Vol%201.epub) (1922)
@@ -815,6 +874,15 @@
 **Henson, Matthew**
 
 - [A Negro Explorer at the North Pole](../../books/H/Henson%2C%20Matthew/A%20Negro%20Explorer%20at%20the%20North%20Pole.epub) (1912)
+
+**Herzen, Alexander**
+
+- [My Past and Thoughts, vol. 1](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%201.epub) (1868) ★
+- [My Past and Thoughts, vol. 2](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%202.epub) (1868) ★
+- [My Past and Thoughts, vol. 3](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%203.epub) (1868) ★
+- [My Past and Thoughts, vol. 4](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%204.epub) (1868) ★
+- [My Past and Thoughts, vol. 5](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%205.epub) (1868) ★
+- [My Past and Thoughts, vol. 6](../../books/H/Herzen%2C%20Alexander/My%20Past%20and%20Thoughts%20-%20Vol%206.epub) (1868) ★
 
 **Higginson, Thomas Wentworth**
 
@@ -880,10 +948,6 @@
 
 - [A Small Boy and Others](../../books/J/James%2C%20Henry/A%20Small%20Boy%20and%20Others.epub) (1913) ★
 - [Notes of a Son and Brother](../../books/J/James%2C%20Henry/Notes%20of%20a%20Son%20and%20Brother.epub) (1914) ★
-- [The Middle Years (Autobiography)](../../books/J/James%2C%20Henry/The%20Middle%20Years%20%28Autobiography%29.epub) (1917)
-- [The Letters of Henry James, vol. 1](../../books/J/James%2C%20Henry/The%20Letters%20of%20Henry%20James%20-%20Vol%201.epub) (1920) — ed. Percy Lubbock
-- [The Letters of Henry James, vol. 2](../../books/J/James%2C%20Henry/The%20Letters%20of%20Henry%20James%20-%20Vol%202.epub) (1920) — ed. Percy Lubbock
-- [A Most Unholy Trade](../../books/J/James%2C%20Henry/A%20Most%20Unholy%20Trade.epub) (1923) — letters on the drama
 
 **James, William**
 
@@ -926,9 +990,17 @@
 
 - [Adventures in the Rifle Brigade](../../books/K/Kincaid%2C%20John/Adventures%20in%20the%20Rifle%20Brigade.epub) (1830)
 
+**Kropotkin, Peter**
+
+- [Memoirs of a Revolutionist](../../books/K/Kropotkin%2C%20Peter/Memoirs%20of%20a%20Revolutionist.epub) (1899) ★ — Written in English.
+
 **La Flesche, Francis**
 
 - [The Middle Five](../../books/L/La%20Flesche%2C%20Francis/The%20Middle%20Five.epub) (1900)
+
+**Lagerlöf, Selma**
+
+- [Mårbacka](../../books/L/Lagerlof%2C%20Selma/Marbacka.epub) (1922)
 
 **Lamb, Charles**
 
@@ -954,10 +1026,6 @@
 **Lawless, Emily**
 
 - [A Garden Diary](../../books/L/Lawless%2C%20Emily/A%20Garden%20Diary.epub) (1901)
-
-**Lawrence, T. E.**
-
-- [Seven Pillars of Wisdom](../../books/L/Lawrence%2C%20T.%20E/Seven%20Pillars%20of%20Wisdom.epub) (1926) ★ — illustrated; preface by A. W. Lawrence
 
 **Lee, Vernon**
 
@@ -1034,6 +1102,10 @@
 
 - [Old New Zealand](../../books/M/Maning%2C%20Frederick%20Edward/Old%20New%20Zealand.epub) (1863) ★ — with the History of the War in the North
 
+**Mann, Thomas**
+
+- [Bashan and I](../../books/M/Mann%2C%20Thomas/Bashan%20and%20I.epub) (1919)
+
 **Manningham, John**
 
 - [The Diary of John Manningham](../../books/M/Manningham%2C%20John/The%20Diary%20of%20John%20Manningham.epub) (1603) — records an early Twelfth Night
@@ -1060,6 +1132,10 @@
 
 - [My Schools and Schoolmasters](../../books/M/Miller%2C%20Hugh/My%20Schools%20and%20Schoolmasters.epub) (1854)
 
+**Mistral, Frédéric**
+
+- [Memoirs of Mistral](../../books/M/Mistral%2C%20Frederic/Memoirs%20of%20Mistral.epub) (1906)
+
 **Montagu, Elizabeth**
 
 - [Elizabeth Montagu, the Queen of the Blue-Stockings: Her Correspondence](../../books/M/Montagu%2C%20Elizabeth/Elizabeth%20Montagu%2C%20the%20Queen%20of%20the%20Blue-Stockings%20-%20Her%20Correspondence.epub) (1761) — both volumes, 1720-61; ed. Climenson
@@ -1071,6 +1147,12 @@
 **Montague, C. E.**
 
 - [Disenchantment](../../books/M/Montague%2C%20C.%20E/Disenchantment.epub) (1922) ★
+
+**Montaigne, Michel de**
+
+- [The Journal of Montaigne's Travels in Italy, vol. 1](../../books/M/Montaigne%2C%20Michel%20de/The%20Journal%20of%20Montaigne%27s%20Travels%20in%20Italy%20-%20Vol%201.epub) (1581)
+- [The Journal of Montaigne's Travels in Italy, vol. 2](../../books/M/Montaigne%2C%20Michel%20de/The%20Journal%20of%20Montaigne%27s%20Travels%20in%20Italy%20-%20Vol%202.epub) (1581)
+- [The Journal of Montaigne's Travels in Italy, vol. 3](../../books/M/Montaigne%2C%20Michel%20de/The%20Journal%20of%20Montaigne%27s%20Travels%20in%20Italy%20-%20Vol%203.epub) (1581)
 
 **Moodie, Susanna**
 
@@ -1161,6 +1243,10 @@
 
 - [Milton](../../books/P/Pattison%2C%20Mark/Milton.epub) (1879)
 
+**Pellico, Silvio**
+
+- [My Ten Years' Imprisonment](../../books/P/Pellico%2C%20Silvio/My%20Ten%20Years%27%20Imprisonment.epub) (1832)
+
 **Pennington, James W. C.**
 
 - [The Fugitive Blacksmith](../../books/P/Pennington%2C%20James%20W.%20C/The%20Fugitive%20Blacksmith.epub) (1849)
@@ -1178,6 +1264,13 @@
 - [Anecdotes of the Late Samuel Johnson](../../books/P/Piozzi%2C%20Hester%20Lynch/Anecdotes%20of%20the%20Late%20Samuel%20Johnson.epub) (1786)
 - [Autobiography, Letters and Literary Remains](../../books/P/Piozzi%2C%20Hester%20Lynch/Autobiography%2C%20Letters%20and%20Literary%20Remains.epub) (1861) — ed. Hayward
 
+**Plutarch**
+
+- [Plutarch's Lives (Stewart and Long), vol. 1](../../books/P/Plutarch/Plutarch%27s%20Lives%20%28Stewart%20and%20Long%29%20-%20Vol%201.epub) (100)
+- [Plutarch's Lives (Stewart and Long), vol. 2](../../books/P/Plutarch/Plutarch%27s%20Lives%20%28Stewart%20and%20Long%29%20-%20Vol%202.epub) (100)
+- [Plutarch's Lives (Stewart and Long), vol. 3](../../books/P/Plutarch/Plutarch%27s%20Lives%20%28Stewart%20and%20Long%29%20-%20Vol%203.epub) (100)
+- [Plutarch's Lives (Stewart and Long), vol. 4](../../books/P/Plutarch/Plutarch%27s%20Lives%20%28Stewart%20and%20Long%29%20-%20Vol%204.epub) (100)
+
 **Polidori, John William**
 
 - [The Diary of Dr. John William Polidori](../../books/P/Polidori%2C%20John%20William/The%20Diary%20of%20Dr.%20John%20William%20Polidori.epub) (1911) — 1816, relating to Byron and Shelley; ed. W. M. Rossetti
@@ -1190,6 +1283,11 @@
 
 - [The History of Mary Prince](../../books/P/Prince%2C%20Mary/The%20History%20of%20Mary%20Prince.epub) (1831) — first published life of a Black woman in Britain; born in Bermuda
 
+**Rémusat, Madame de**
+
+- [Memoirs of the Empress Josephine, vol. 1](../../books/R/Remusat%2C%20Madame%20de/Memoirs%20of%20the%20Empress%20Josephine%20-%20Vol%201.epub) (1880)
+- [Memoirs of the Empress Josephine, vol. 2](../../books/R/Remusat%2C%20Madame%20de/Memoirs%20of%20the%20Empress%20Josephine%20-%20Vol%202.epub) (1880)
+
 **Repplier, Agnes**
 
 - [In Our Convent Days](../../books/R/Repplier%2C%20Agnes/In%20Our%20Convent%20Days.epub) (1905)
@@ -1197,6 +1295,10 @@
 **Reynolds, Stephen**
 
 - [A Poor Man's House](../../books/R/Reynolds%2C%20Stephen/A%20Poor%20Man%27s%20House.epub) (1908)
+
+**Richthofen, Manfred von**
+
+- [The Red Battle Flyer](../../books/R/Richthofen%2C%20Manfred%20von/The%20Red%20Battle%20Flyer.epub) (1917)
 
 **Riis, Jacob**
 
@@ -1223,10 +1325,6 @@
 - [Life of John Keats](../../books/R/Rossetti%2C%20William%20Michael/Life%20of%20John%20Keats.epub) (1887)
 - [Præraphaelite Diaries and Letters](../../books/R/Rossetti%2C%20William%20Michael/Praeraphaelite%20Diaries%20and%20Letters.epub) (1900)
 
-**Rowe, Nicholas**
-
-- [Some Account of the Life of Mr. William Shakespear](../../books/R/Rowe%2C%20Nicholas/Some%20Account%20of%20the%20Life%20of%20Mr.%20William%20Shakespear.epub) (1709) — the first biography of Shakespeare
-
 **Rowlandson, Mary**
 
 - [Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson](../../books/R/Rowlandson%2C%20Mary/Narrative%20of%20the%20Captivity%20and%20Restoration%20of%20Mrs.%20Mary%20Rowlandson.epub) (1682) ★
@@ -1251,6 +1349,10 @@
 **Sabatini, Rafael**
 
 - [The Life of Cesare Borgia](../../books/S/Sabatini%2C%20Rafael/The%20Life%20of%20Cesare%20Borgia.epub) (1912)
+
+**Said, Omar ibn**
+
+- [The Life of Omar ibn Said](../../books/S/Said%2C%20Omar%20ibn/The%20Life%20of%20Omar%20ibn%20Said.epub) (1831)
 
 **Saintsbury, George**
 
@@ -1280,10 +1382,6 @@
 **Scully, W. C.**
 
 - [Reminiscences of a South African Pioneer](../../books/S/Scully%2C%20W.%20C/Reminiscences%20of%20a%20South%20African%20Pioneer.epub) (1913)
-
-**Seacole, Mary**
-
-- [Wonderful Adventures of Mrs. Seacole in Many Lands](../../books/S/Seacole%2C%20Mary/Wonderful%20Adventures%20of%20Mrs.%20Seacole%20in%20Many%20Lands.epub) (1857) ★
 
 **Shackleton, Ernest**
 
@@ -1411,6 +1509,12 @@
 - [Eminent Victorians](../../books/S/Strachey%2C%20Lytton/Eminent%20Victorians.epub) (1918) ★
 - [Queen Victoria](../../books/S/Strachey%2C%20Lytton/Queen%20Victoria.epub) (1921) ★ — illustrated
 
+**Strindberg, August**
+
+- [The Growth of a Soul](../../books/S/Strindberg%2C%20August/The%20Growth%20of%20a%20Soul.epub) (1886)
+- [The Son of a Servant](../../books/S/Strindberg%2C%20August/The%20Son%20of%20a%20Servant.epub) (1886) ★
+- [The Inferno](../../books/S/Strindberg%2C%20August/The%20Inferno.epub) (1897) ★
+
 **Sturt, George**
 
 - [Memoirs of a Surrey Labourer](../../books/S/Sturt%2C%20George/Memoirs%20of%20a%20Surrey%20Labourer.epub) (1907)
@@ -1430,7 +1534,6 @@
 
 **Tagore, Rabindranath**
 
-- [My Reminiscences](../../books/T/Tagore%2C%20Rabindranath/My%20Reminiscences.epub) (1917) — English version by Surendranath Tagore
 - [Glimpses of Bengal](../../books/T/Tagore%2C%20Rabindranath/Glimpses%20of%20Bengal.epub) (1921) — letters 1885-1895, authorized English version
 
 **Tanner, John**
@@ -1447,6 +1550,14 @@
 
 - [Destruction and Reconstruction](../../books/T/Taylor%2C%20Richard/Destruction%20and%20Reconstruction.epub) (1879)
 
+**Tchaikovsky, Modest**
+
+- [The Life and Letters of Peter Ilich Tchaikovsky](../../books/T/Tchaikovsky%2C%20Modest/The%20Life%20and%20Letters%20of%20Peter%20Ilich%20Tchaikovsky.epub) (1901) — Abridged by the translator.
+
+**Teresa of Ávila**
+
+- [The Life of St. Teresa of Jesus](../../books/T/Teresa%20of%20Avila/The%20Life%20of%20St.%20Teresa%20of%20Jesus.epub) (1565) ★
+
 **Terry, Ellen**
 
 - [The Story of My Life](../../books/T/Terry%2C%20Ellen/The%20Story%20of%20My%20Life.epub) (1908)
@@ -1460,6 +1571,14 @@
 - [Journal, vol. 1](../../books/T/Thoreau%2C%20Henry%20David/Journal%20-%20Vol%201.epub) (1837) — 1837-1846
 - [Journal, vol. 2](../../books/T/Thoreau%2C%20Henry%20David/Journal%20-%20Vol%202.epub) (1850) — 1850 to September 1851; later volumes are not on PG
 - [Familiar Letters](../../books/T/Thoreau%2C%20Henry%20David/Familiar%20Letters.epub) (1865)
+
+**Tocqueville, Alexis de**
+
+- [Recollections](../../books/T/Tocqueville%2C%20Alexis%20de/Recollections.epub) (1893)
+
+**Tolstoy, Ilya**
+
+- [Reminiscences of Tolstoy](../../books/T/Tolstoy%2C%20Ilya/Reminiscences%20of%20Tolstoy.epub) (1914)
 
 **Traill, Catharine Parr**
 
@@ -1482,10 +1601,6 @@
 - [What I Remember, vol. 1](../../books/T/Trollope%2C%20Thomas%20Adolphus/What%20I%20Remember%20-%20Vol%201.epub) (1887) — memoirs of Anthony Trollope's brother; the 1889 third volume is not on PG
 - [What I Remember, vol. 2](../../books/T/Trollope%2C%20Thomas%20Adolphus/What%20I%20Remember%20-%20Vol%202.epub) (1887) — memoirs of Anthony Trollope's brother; the 1889 third volume is not on PG
 
-**Turner, Nat**
-
-- [The Confessions of Nat Turner](../../books/T/Turner%2C%20Nat/The%20Confessions%20of%20Nat%20Turner.epub) (1831) — recorded by Thomas R. Gray
-
 **Twain, Mark**
 
 - [Chapters from My Autobiography](../../books/T/Twain%2C%20Mark/Chapters%20from%20My%20Autobiography.epub) (1906) ★ — North American Review text
@@ -1500,6 +1615,23 @@
 
 - [Faraday as a Discoverer](../../books/T/Tyndall%2C%20John/Faraday%20as%20a%20Discoverer.epub) (1868)
 
+**Vasari, Giorgio**
+
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 1](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2001.epub) (1568) ★
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 2](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2002.epub) (1568) ★
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 3](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2003.epub) (1568) ★
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 4](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2004.epub) (1568) ★
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 5](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2005.epub) (1568) ★
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 6](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2006.epub) (1568) ★
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 7](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2007.epub) (1568) ★
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 8](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2008.epub) (1568) ★
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 9](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2009.epub) (1568) ★
+- [Lives of the Most Eminent Painters, Sculptors and Architects, vol. 10](../../books/V/Vasari%2C%20Giorgio/Lives%20of%20the%20Most%20Eminent%20Painters%2C%20Sculptors%20and%20Architects%20-%20Vol%2010.epub) (1568) ★
+
+**Vespucci, Amerigo**
+
+- [The Letters of Amerigo Vespucci](../../books/V/Vespucci%2C%20Amerigo/The%20Letters%20of%20Amerigo%20Vespucci.epub) (1504)
+
 **Victoria, Queen**
 
 - [Leaves from the Journal of Our Life in the Highlands](../../books/V/Victoria%2C%20Queen/Leaves%20from%20the%20Journal%20of%20Our%20Life%20in%20the%20Highlands.epub) (1868)
@@ -1507,6 +1639,15 @@
 - [The Letters of Queen Victoria, vol. 2](../../books/V/Victoria%2C%20Queen/The%20Letters%20of%20Queen%20Victoria%20-%20Vol%202.epub) (1907) — 1844-1853
 - [The Letters of Queen Victoria, vol. 3](../../books/V/Victoria%2C%20Queen/The%20Letters%20of%20Queen%20Victoria%20-%20Vol%203.epub) (1907) — 1854-1861
 - [The Girlhood of Queen Victoria, vol. 1](../../books/V/Victoria%2C%20Queen/The%20Girlhood%20of%20Queen%20Victoria%20-%20Vol%201.epub) (1912) — diaries 1832-1840, edited by Viscount Esher; PG lacks volume 2
+
+**Vigée Le Brun, Élisabeth**
+
+- [The Memoirs of Madame Vigée Lebrun](../../books/V/Vigee%20Le%20Brun%2C%20Elisabeth/The%20Memoirs%20of%20Madame%20Vigee%20Lebrun.epub) (1835)
+
+**Wagner, Richard**
+
+- [Correspondence of Wagner and Liszt, vol. 1](../../books/W/Wagner%2C%20Richard/Correspondence%20of%20Wagner%20and%20Liszt%20-%20Vol%201.epub) (1887)
+- [Correspondence of Wagner and Liszt, vol. 2](../../books/W/Wagner%2C%20Richard/Correspondence%20of%20Wagner%20and%20Liszt%20-%20Vol%202.epub) (1887)
 
 **Walpole, Horace**
 
@@ -1599,6 +1740,10 @@
 - [Recollections of a Tour Made in Scotland](../../books/W/Wordsworth%2C%20Dorothy/Recollections%20of%20a%20Tour%20Made%20in%20Scotland.epub) (1874) — written 1803
 - [Journals, vol. 1](../../books/W/Wordsworth%2C%20Dorothy/Journals%20-%20Vol%201.epub) (1897) ★ — Knight edition; includes the Alfoxden and Grasmere journals
 - [Journals, vol. 2](../../books/W/Wordsworth%2C%20Dorothy/Journals%20-%20Vol%202.epub) (1897) ★ — Knight edition; includes the Alfoxden and Grasmere journals
+
+**Xenophon**
+
+- [Agesilaus](../../books/X/Xenophon/Agesilaus.epub) (360 BC)
 
 **Yeats, John Butler**
 

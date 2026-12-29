@@ -1,8 +1,8 @@
 # Growing up
 
-School stories and novels of childhood, adolescence and leaving home, mostly for adult readers. (5 of the 30 titles on the full list are not in this edition.)
+School stories and novels of childhood, adolescence and leaving home, mostly for adult readers. (6 of the 30 titles on the full list are not in this edition.)
 
-25 books, 35 MB. Fetch just these with `./library get growing-up`.
+24 books, 33 MB. Fetch just these with `./library get growing-up`.
 
 - Charlotte Brontë — [Jane Eyre](../../books/B/Bronte%2C%20Charlotte/Jane%20Eyre.epub) (1847) — An unloved orphan becomes a governess and insists on her own terms.
 - Charles Dickens — [David Copperfield](../../books/D/Dickens%2C%20Charles/David%20Copperfield.epub) (1850) — Parts of Dickens's own childhood turned into fiction, including his time in a blacking factory.
@@ -14,7 +14,6 @@ School stories and novels of childhood, adolescence and leaving home, mostly for
 - Thomas Bailey Aldrich — [The Story of a Bad Boy](../../books/A/Aldrich%2C%20Thomas%20Bailey/The%20Story%20of%20a%20Bad%20Boy.epub) (1870) — Pranks and freedom in a New Hampshire port; a forerunner of Tom Sawyer.
 - Richard Jefferies — [Bevis: The Story of a Boy](../../books/J/Jefferies%2C%20Richard/Bevis%20-%20The%20Story%20of%20a%20Boy.epub) (1882) — Two boys make a lake into an unknown country, with a raft, a gun and a hut.
 - Mark Twain — [Adventures of Huckleberry Finn](../../books/T/Twain%2C%20Mark/Adventures%20of%20Huckleberry%20Finn.epub) (1884) — Huck and the escaped slave Jim go down the Mississippi on a raft.
-- Kenneth Grahame — [The Golden Age](../../books/G/Grahame%2C%20Kenneth/The%20Golden%20Age.epub) (1895) — Five children regard adults as stupid Olympians. Short sketches by the author of The Wind in the Willows.
 - Henry James — [What Maisie Knew](../../books/J/James%2C%20Henry/What%20Maisie%20Knew.epub) (1897) — A little girl is passed between divorced parents and sees more than they think.
 - Rudyard Kipling — [Stalky & Co.](../../books/K/Kipling%2C%20Rudyard/Stalky%20and%20Co.epub) (1899) — Three clever schoolboys wage war on their masters. Unsentimental and often cruel.
 - Miles Franklin — [My Brilliant Career](../../books/F/Franklin%2C%20Miles/My%20Brilliant%20Career.epub) (1901) — A bush girl in Australia wants a career and refuses the obvious husband. Written in the author's teens.

@@ -1,10 +1,9 @@
 # Medieval and Renaissance: Beowulf to Milton
 
-English writing from about 1000 to 1667 for readers new to it. The oldest texts are in translation, and Chaucer is in eased spelling with the hard words explained. (8 of the 37 titles on the full list are not in this edition.)
+English writing from about 1000 to 1667 for readers new to it. The oldest texts are in translation, and Chaucer is in eased spelling with the hard words explained. (11 of the 37 titles on the full list are not in this edition.)
 
-31 books, 18 MB. Fetch just these with `./library get medieval-and-renaissance`.
+28 books, 15 MB. Fetch just these with `./library get medieval-and-renaissance`.
 
-- Pearl Poet — [Sir Gawain and the Green Knight](../../books/P/Pearl%20Poet/Sir%20Gawain%20and%20the%20Green%20Knight.epub) (1390) — A knight's strange New Year bargain with a stranger who survives beheading; Jessie Weston's modern prose version.
 - Pearl Poet — [Pearl](../../books/P/Pearl%20Poet/Pearl.epub) (1390) — A father dreams of his dead daughter across a river; a medieval elegy in modern English verse.
 - Geoffrey Chaucer — [The Canterbury Tales and Other Poems](../../books/C/Chaucer%2C%20Geoffrey/The%20Canterbury%20Tales%20and%20Other%20Poems.epub) (1400) — Pilgrims swap stories bawdy, pious and comic; the spelling is lightly modernised and hard words are explained.
 - Thomas Malory — [Le Morte d'Arthur, vol. 1](../../books/M/Malory%2C%20Thomas/Le%20Morte%20d%27Arthur%20-%20Vol%201.epub) (1485) — The source of most later Arthur stories: Lancelot, Guinevere, the Grail and the fall of the Round Table.
@@ -29,9 +28,7 @@ English writing from about 1000 to 1667 for readers new to it. The oldest texts 
 - Ben Jonson — [The Alchemist](../../books/J/Jonson%2C%20Ben/The%20Alchemist.epub) (1610) — Three swindlers set up shop in a plague-emptied London house and fleece all comers.
 - William Shakespeare — [The Tempest](../../books/S/Shakespeare%2C%20William/The%20Tempest.epub) (1611) — An exiled magician strands his enemies on his island; a late play about power and letting it go.
 - Francis Bacon — [Essays](../../books/B/Bacon%2C%20Francis/Essays.epub) (1625) — Short, hard-headed pieces on ambition, revenge, friendship, gardens and getting on in the world.
-- John Donne — [Poems, vol. 1](../../books/D/Donne%2C%20John/Poems%20-%20Vol%201.epub) (1633) — Love poems and holy sonnets that argue, joke and plead; original spelling, with The Flea and Death be not proud.
 - Thomas Browne — [Religio Medici, Hydriotaphia, and the Letter to a Friend](../../books/B/Browne%2C%20Thomas/Religio%20Medici%2C%20Hydriotaphia%2C%20and%20the%20Letter%20to%20a%20Friend.epub) (1643) — A doctor reflects on faith, burial and mortality in some of the richest prose in English.
-- John Milton — [Minor Poems](../../books/M/Milton%2C%20John/Minor%20Poems.epub) (1645) — L'Allegro, Il Penseroso, Comus and Lycidas, with modern spelling and notes.
 - Robert Herrick — [Hesperides and Noble Numbers](../../books/H/Herrick%2C%20Robert/Hesperides%20and%20Noble%20Numbers.epub) (1648) — Hundreds of short lyrics on girls, flowers and passing time, including Gather ye rosebuds.
 - Izaak Walton — [The Compleat Angler](../../books/W/Walton%2C%20Izaak/The%20Compleat%20Angler.epub) (1653) — A gentle book of fishing, songs and country inns, first published in 1653, after the Civil War.
 - John Milton — [Paradise Lost](../../books/M/Milton%2C%20John/Paradise%20Lost.epub) (1667) — Satan's rebellion and the fall of Adam and Eve, told in blank verse.

@@ -1,14 +1,13 @@
 # Adventure stories
 
-Shipwrecks, sword fights, lost worlds, spies and cowboys. Several of the imperial ones carry the racial attitudes of their day. (1 of the 34 titles on the full list are not in this edition.)
+Shipwrecks, sword fights, lost worlds, spies and cowboys. Several of the imperial ones carry the racial attitudes of their day. (2 of the 34 titles on the full list are not in this edition.)
 
-33 books, 27 MB. Fetch just these with `./library get adventure`.
+32 books, 26 MB. Fetch just these with `./library get adventure`.
 
 - Daniel Defoe — [Robinson Crusoe](../../books/D/Defoe%2C%20Daniel/Robinson%20Crusoe.epub) (1719) — A castaway keeps himself alive for twenty-eight years by method and stubbornness.
 - James Fenimore Cooper — [The Last of the Mohicans](../../books/C/Cooper%2C%20James%20Fenimore/The%20Last%20of%20the%20Mohicans.epub) (1826) — A flight through the forest in the French and Indian War, with Hawkeye as guide.
 - R. M. Ballantyne — [The Coral Island](../../books/B/Ballantyne%2C%20R.%20M/The%20Coral%20Island.epub) (1857) — Three boys, one island, pirates and cannibals. Lord of the Flies was written in answer to it.
 - R. D. Blackmore — [Lorna Doone](../../books/B/Blackmore%2C%20R.%20D/Lorna%20Doone.epub) (1869) — A farmer falls in love with a girl from an outlaw clan on Exmoor.
-- Robert Louis Stevenson — [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) — A map, a mutiny and Long John Silver.
 - H. Rider Haggard — [King Solomon's Mines](../../books/H/Haggard%2C%20H.%20Rider/King%20Solomon%27s%20Mines.epub) (1885) — Three Englishmen cross a desert to find a lost diamond mine. It set the pattern for lost-world novels.
 - Robert Louis Stevenson — [Kidnapped](../../books/S/Stevenson%2C%20Robert%20Louis/Kidnapped.epub) (1886) — A boy is kidnapped to sea by his uncle and escapes across the Highlands with a Jacobite.
 - H. Rider Haggard — [She](../../books/H/Haggard%2C%20H.%20Rider/She.epub) (1887) — Explorers find an African city ruled by a woman two thousand years old.

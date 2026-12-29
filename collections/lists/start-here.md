@@ -1,8 +1,8 @@
 # Start here
 
-Books to begin with if you have not read many classics: short, gripping or funny, from several countries and periods. Read them in this order or pick whichever sounds good. (3 of the 29 titles on the full list are not in this edition.)
+Books to begin with if you have not read many classics: short, gripping or funny, from several countries and periods. Read them in this order or pick whichever sounds good. (4 of the 29 titles on the full list are not in this edition.)
 
-26 books, 34 MB. Fetch just these with `./library get start-here`.
+25 books, 33 MB. Fetch just these with `./library get start-here`.
 
 - Arthur Conan Doyle — [The Adventures of Sherlock Holmes](../../books/D/Doyle%2C%20Arthur%20Conan/The%20Adventures%20of%20Sherlock%20Holmes.epub) (1892) — Twelve self-contained detective cases; read one tonight and see if you want another.
 - Charles Dickens — [A Christmas Carol](../../books/D/Dickens%2C%20Charles/A%20Christmas%20Carol.epub) (1843) — Four ghosts, one miser, one night.
@@ -12,7 +12,6 @@ Books to begin with if you have not read many classics: short, gripping or funny
 - Oscar Wilde — [The Importance of Being Earnest](../../books/W/Wilde%2C%20Oscar/The%20Importance%20of%20Being%20Earnest.epub) (1895) — Two men invent the same false name to get engaged.
 - F. Scott Fitzgerald — [The Great Gatsby](../../books/F/Fitzgerald%2C%20F.%20Scott/The%20Great%20Gatsby.epub) (1925) — A mysterious millionaire gives parties to win back a married woman.
 - H. G. Wells — [The Time Machine](../../books/W/Wells%2C%20H.%20G/The%20Time%20Machine.epub) (1895) — A Victorian inventor visits the far future and finds two human species.
-- Robert Louis Stevenson — [Treasure Island](../../books/S/Stevenson%2C%20Robert%20Louis/Treasure%20Island.epub) (1883) — A map, a mutiny and Long John Silver.
 - Jerome K. Jerome — [Three Men in a Boat](../../books/J/Jerome%2C%20Jerome%20K/Three%20Men%20in%20a%20Boat.epub) (1889) — Three idle friends and a dog fail to manage a boat.
 - Frederick Douglass — [Narrative of the Life of Frederick Douglass](../../books/D/Douglass%2C%20Frederick/Narrative%20of%20the%20Life%20of%20Frederick%20Douglass.epub) (1845) — A short account of slavery and of how learning to read led him out of it.
 - Charles Dickens — [Great Expectations](../../books/D/Dickens%2C%20Charles/Great%20Expectations.epub) (1861) — A blacksmith's boy is given money by an unknown hand and becomes ashamed of home.

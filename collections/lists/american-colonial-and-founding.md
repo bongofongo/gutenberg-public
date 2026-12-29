@@ -1,12 +1,11 @@
 # Colonial America and the founding
 
-American writing from Plymouth to the early republic: settlers, captives, preachers, revolutionaries and the first novelists. Letters and diaries are placed by when they were written. (3 of the 30 titles on the full list are not in this edition.)
+American writing from Plymouth to the early republic: settlers, captives, preachers, revolutionaries and the first novelists. Letters and diaries are placed by when they were written. (5 of the 30 titles on the full list are not in this edition.)
 
-27 books, 17 MB. Fetch just these with `./library get american-colonial-and-founding`.
+25 books, 11 MB. Fetch just these with `./library get american-colonial-and-founding`.
 
 - John Smith — [The General History of Virginia, New England and the Summer Isles, vol. 1](../../books/S/Smith%2C%20John/The%20General%20History%20of%20Virginia%2C%20New%20England%20and%20the%20Summer%20Isles%20-%20Vol%201.epub) (1624) — John Smith's own colourful account of Jamestown, including the Pocahontas story. Only this first volume is available.
 - Thomas Morton — [The New English Canaan](../../books/M/Morton%2C%20Thomas/The%20New%20English%20Canaan.epub) (1637) — A hostile neighbour's comic attack on the Puritans, by the man who put up the maypole at Merrymount.
-- William Bradford — [Of Plymouth Plantation (Modern English)](../../books/B/Bradford%2C%20William/Of%20Plymouth%20Plantation%20%28Modern%20English%29.epub) (1651) — The Plymouth governor's history of his colony, in a modern-English version that is much easier than the original spelling.
 - Mary Rowlandson — [Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson](../../books/R/Rowlandson%2C%20Mary/Narrative%20of%20the%20Captivity%20and%20Restoration%20of%20Mrs.%20Mary%20Rowlandson.epub) (1682) — A minister's wife's short account of eleven weeks as a captive during King Philip's War.
 - Cotton Mather — [The Wonders of the Invisible World](../../books/M/Mather%2C%20Cotton/The%20Wonders%20of%20the%20Invisible%20World.epub) (1693) — Mather's defence of the Salem witch trials, written while they were still raw. Read it as evidence rather than for pleasure.
 - Jonathan Edwards — [Selected Sermons](../../books/E/Edwards%2C%20Jonathan/Selected%20Sermons.epub) (1741) — Includes 'Sinners in the Hands of an Angry God' and the gentler 'A Divine and Supernatural Light'.
@@ -23,7 +22,6 @@ American writing from Plymouth to the early republic: settlers, captives, preach
 - Royall Tyler — [The Contrast](../../books/T/Tyler%2C%20Royall/The%20Contrast.epub) (1787) — An early American comedy: a plain New Yorker against an Anglophile fop, with the first stage Yankee.
 - Alexander Hamilton — [The Federalist Papers](../../books/H/Hamilton%2C%20Alexander/The%20Federalist%20Papers.epub) (1788) — Hamilton, Madison and Jay argue for the Constitution. Start with numbers 10, 51 and 78.
 - Thomas Paine — [Rights of Man](../../books/P/Paine%2C%20Thomas/Rights%20of%20Man.epub) (1791) — Paine's answer to Burke on the French Revolution, and an early argument for pensions and public welfare.
-- Benjamin Franklin — [The Autobiography of Benjamin Franklin](../../books/F/Franklin%2C%20Benjamin/The%20Autobiography%20of%20Benjamin%20Franklin.epub) (1791) — A candle-maker's son explains how he made himself; the original American success story, and a funny one.
 - Susanna Rowson — [Charlotte Temple](../../books/R/Rowson%2C%20Susanna/Charlotte%20Temple.epub) (1791) — A British schoolgirl is seduced and abandoned in New York; a short tear-jerker that sold for decades.
 - William Bartram — [Travels](../../books/B/Bartram%2C%20William/Travels.epub) (1791) — A botanist's lush travels among the alligators, springs and Native towns of the South; Coleridge borrowed from it.
 - Thomas Paine — [The Age of Reason](../../books/P/Paine%2C%20Thomas/The%20Age%20of%20Reason.epub) (1794) — Paine's plain-spoken attack on organised religion, which cost him many of his American friends.

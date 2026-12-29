@@ -17,16 +17,17 @@
 - [Friendship Village](../../books/G/Gale%2C%20Zona/Friendship%20Village.epub) (1908)
 - [Friendship Village Love Stories](../../books/G/Gale%2C%20Zona/Friendship%20Village%20Love%20Stories.epub) (1909)
 - [Mothers to Men](../../books/G/Gale%2C%20Zona/Mothers%20to%20Men.epub) (1911)
-- [Christmas](../../books/G/Gale%2C%20Zona/Christmas.epub) (1912)
-- [When I Was a Little Girl](../../books/G/Gale%2C%20Zona/When%20I%20Was%20a%20Little%20Girl.epub) (1913)
 - [Neighborhood Stories](../../books/G/Gale%2C%20Zona/Neighborhood%20Stories.epub) (1914)
 - [Heart's Kindred](../../books/G/Gale%2C%20Zona/Heart%27s%20Kindred.epub) (1915)
-- [A Daughter of the Morning](../../books/G/Gale%2C%20Zona/A%20Daughter%20of%20the%20Morning.epub) (1917)
 - [Peace in Friendship Village](../../books/G/Gale%2C%20Zona/Peace%20in%20Friendship%20Village.epub) (1919)
 - [Miss Lulu Bett](../../books/G/Gale%2C%20Zona/Miss%20Lulu%20Bett.epub) (1920) ★
 - [Miss Lulu Bett (play)](../../books/G/Gale%2C%20Zona/Miss%20Lulu%20Bett%20%28play%29.epub) (1921) — Pulitzer Prize
 - [The Secret Way](../../books/G/Gale%2C%20Zona/The%20Secret%20Way.epub) (1921)
 - [Yellow Gentians and Blue](../../books/G/Gale%2C%20Zona/Yellow%20Gentians%20and%20Blue.epub) (1927)
+
+## Galilei, Galileo (1564–1642)
+
+- [The Sidereal Messenger](../../books/G/Galilei%2C%20Galileo/The%20Sidereal%20Messenger.epub) (1610) ★
 
 ## Galsworthy, John (1867–1933)
 
@@ -79,16 +80,22 @@
 - [Freedom's Battle](../../books/G/Gandhi%2C%20Mohandas%20K/Freedom%27s%20Battle.epub) (1922)
 - [The Wheel of Fortune](../../books/G/Gandhi%2C%20Mohandas%20K/The%20Wheel%20of%20Fortune.epub) (1922)
 
+## Garcilaso de la Vega
+
+- [The Works of Garcilaso de la Vega](../../books/G/Garcilaso%20de%20la%20Vega/The%20Works%20of%20Garcilaso%20de%20la%20Vega.epub) (1543)
+
 ## Gardiner, A. G. (1865–1946)
 
 - [Pebbles on the Shore](../../books/G/Gardiner%2C%20A.%20G/Pebbles%20on%20the%20Shore.epub) (1916) — as "Alpha of the Plough"
 - [Leaves in the Wind](../../books/G/Gardiner%2C%20A.%20G/Leaves%20in%20the%20Wind.epub) (1918) — illustrated
-- [Windfalls](../../books/G/Gardiner%2C%20A.%20G/Windfalls.epub) (1920) — illustrated
-- [Many Furrows](../../books/G/Gardiner%2C%20A.%20G/Many%20Furrows.epub) (1924) — illustrated
 
 ## Gardiner, S. R. (1829–1902)
 
 - [Oliver Cromwell](../../books/G/Gardiner%2C%20S.%20R/Oliver%20Cromwell.epub) (1901)
+
+## Garibaldi, Giuseppe (1807–1882)
+
+- [The Life of General Garibaldi](../../books/G/Garibaldi%2C%20Giuseppe/The%20Life%20of%20General%20Garibaldi.epub) (1859)
 
 ## Garland, Hamlin (1860–1940)
 
@@ -130,9 +137,20 @@
 - [The Grey Woman and Other Tales](../../books/G/Gaskell%2C%20Elizabeth/The%20Grey%20Woman%20and%20Other%20Tales.epub) (1865) — also Six Weeks at Heppenheim, Libbie Marsh's Three Eras, etc.
 - [Wives and Daughters](../../books/G/Gaskell%2C%20Elizabeth/Wives%20and%20Daughters.epub) (1866) ★
 
+## Gautier, Judith (1845–1917)
+
+- [The Usurper: An Episode in Japanese History](../../books/G/Gautier%2C%20Judith/The%20Usurper%20-%20An%20Episode%20in%20Japanese%20History.epub) (1875)
+
+## Gautier, Théophile (1811–1872)
+
+- [One of Cleopatra's Nights and Other Fantastic Romances](../../books/G/Gautier%2C%20Theophile/One%20of%20Cleopatra%27s%20Nights%20and%20Other%20Fantastic%20Romances.epub) (1838) — Includes Clarimonde, The Mummy's Foot and King Candaules.
+- [Wanderings in Spain](../../books/G/Gautier%2C%20Theophile/Wanderings%20in%20Spain.epub) (1843)
+- [Enamels and Cameos and Other Poems](../../books/G/Gautier%2C%20Theophile/Enamels%20and%20Cameos%20and%20Other%20Poems.epub) (1852)
+- [The Romance of a Mummy and Egypt](../../books/G/Gautier%2C%20Theophile/The%20Romance%20of%20a%20Mummy%20and%20Egypt.epub) (1858)
+- [Charles Baudelaire, His Life](../../books/G/Gautier%2C%20Theophile/Charles%20Baudelaire%2C%20His%20Life.epub) (1868) — With selections from Baudelaire.
+
 ## Gay, John (1685–1732)
 
-- [Three Hours after Marriage](../../books/G/Gay%2C%20John/Three%20Hours%20after%20Marriage.epub) (1717) — collaboration with Pope and Arbuthnot
 - [The Beggar's Opera](../../books/G/Gay%2C%20John/The%20Beggar%27s%20Opera.epub) (1728) ★ — with the music to each song
 
 ## Gayley, Charles Mills (1858–1932)
@@ -153,9 +171,12 @@
 - [Modes and Morals](../../books/G/Gerould%2C%20Katharine%20Fullerton/Modes%20and%20Morals.epub) (1920)
 - [Valiant Dust](../../books/G/Gerould%2C%20Katharine%20Fullerton/Valiant%20Dust.epub) (1922)
 
+## Ghazali, al-
+
+- [The Confessions of Al Ghazzali](../../books/G/Ghazali%2C%20al-/The%20Confessions%20of%20Al%20Ghazzali.epub) (1108)
+
 ## Gibbon, Edward (1737–1794)
 
-- [The History of the Decline and Fall of the Roman Empire](../../books/G/Gibbon%2C%20Edward/The%20History%20of%20the%20Decline%20and%20Fall%20of%20the%20Roman%20Empire.epub) (1776) ★ — all six volumes in one ebook, with Milman's notes
 - [Private Letters, vol. 1](../../books/G/Gibbon%2C%20Edward/Private%20Letters%20-%20Vol%201.epub) (1794) — written 1753-94, ed. Prothero
 - [Private Letters, vol. 2](../../books/G/Gibbon%2C%20Edward/Private%20Letters%20-%20Vol%202.epub) (1794) — written 1753-94, ed. Prothero
 - [Memoirs of My Life and Writings](../../books/G/Gibbon%2C%20Edward/Memoirs%20of%20My%20Life%20and%20Writings.epub) (1796) ★
@@ -169,6 +190,10 @@
 - [The Madman](../../books/G/Gibran%2C%20Kahlil/The%20Madman.epub) (1918)
 - [The Forerunner](../../books/G/Gibran%2C%20Kahlil/The%20Forerunner.epub) (1920)
 - [The Prophet](../../books/G/Gibran%2C%20Kahlil/The%20Prophet.epub) (1923) ★ — with the author's drawings
+
+## Gide, André (1869–1951)
+
+- [Prometheus Illbound](../../books/G/Gide%2C%20Andre/Prometheus%20Illbound.epub) (1899)
 
 ## Gilbert, W. S. (1836–1911)
 
@@ -201,6 +226,11 @@
 - [The Man-Made World; or, Our Androcentric Culture](../../books/G/Gilman%2C%20Charlotte%20Perkins/The%20Man-Made%20World%3B%20or%2C%20Our%20Androcentric%20Culture.epub) (1911)
 - [Herland](../../books/G/Gilman%2C%20Charlotte%20Perkins/Herland.epub) (1915) ★
 
+## Ginzberg, Louis (1873–1953)
+
+- [The Legends of the Jews, vol. 1](../../books/G/Ginzberg%2C%20Louis/The%20Legends%20of%20the%20Jews%20-%20Vol%201.epub) (1909) — Narrative volumes 1-4; the notes volumes are not on PG.
+- [The Legends of the Jews, vol. 2](../../books/G/Ginzberg%2C%20Louis/The%20Legends%20of%20the%20Jews%20-%20Vol%202.epub) (1909) — Narrative volumes 1-4; the notes volumes are not on PG.
+
 ## Gissing, George (1857–1903)
 
 - [The Unclassed](../../books/G/Gissing%2C%20George/The%20Unclassed.epub) (1884)
@@ -227,10 +257,6 @@
 - [Veranilda](../../books/G/Gissing%2C%20George/Veranilda.epub) (1904) — Unfinished historical novel
 - [Will Warburton](../../books/G/Gissing%2C%20George/Will%20Warburton.epub) (1905)
 - [The House of Cobwebs, and Other Stories](../../books/G/Gissing%2C%20George/The%20House%20of%20Cobwebs%2C%20and%20Other%20Stories.epub) (1906) — Introductory survey by Thomas Seccombe
-
-## Glanville, Ernest (1856–1925)
-
-- [Tales from the Veld](../../books/G/Glanville%2C%20Ernest/Tales%20from%20the%20Veld.epub) (1897)
 
 ## Glasgow, Ellen (1873–1945)
 
@@ -288,6 +314,33 @@
 - [Thoughts on Man](../../books/G/Godwin%2C%20William/Thoughts%20on%20Man.epub) (1831)
 - [Lives of the Necromancers](../../books/G/Godwin%2C%20William/Lives%20of%20the%20Necromancers.epub) (1834)
 
+## Goethe, Johann Wolfgang von (1749–1832)
+
+- [The Sorrows of Young Werther](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/The%20Sorrows%20of%20Young%20Werther.epub) (1774) ★
+- [Iphigenia in Tauris](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Iphigenia%20in%20Tauris.epub) (1787)
+- [Egmont](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Egmont.epub) (1788)
+- [Poems](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Poems.epub) (1790) ★
+- [Wilhelm Meister's Apprenticeship and Travels, vol. 1](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Wilhelm%20Meister%27s%20Apprenticeship%20and%20Travels%20-%20Vol%201.epub) (1796) ★
+- [Wilhelm Meister's Apprenticeship and Travels, vol. 2](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Wilhelm%20Meister%27s%20Apprenticeship%20and%20Travels%20-%20Vol%202.epub) (1796) ★
+- [Hermann and Dorothea](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Hermann%20and%20Dorothea.epub) (1797)
+- [Xenions](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Xenions.epub) (1797) — With Schiller; a selection.
+- [Faust, Part One](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Faust%2C%20Part%20One.epub) (1808) ★ — Part One only; verse translation in the original metres.
+- [Theory of Colours](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Theory%20of%20Colours.epub) (1810)
+- [Autobiography: Truth and Poetry from My Own Life](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Autobiography%20-%20Truth%20and%20Poetry%20from%20My%20Own%20Life.epub) (1811) ★
+- [Letters from Switzerland and Travels in Italy](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Letters%20from%20Switzerland%20and%20Travels%20in%20Italy.epub) (1816) — The Italian Journey.
+- [The Princess and the Tiger (Novelle)](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/The%20Princess%20and%20the%20Tiger%20%28Novelle%29.epub) (1828)
+- [Maxims and Reflections](../../books/G/Goethe%2C%20Johann%20Wolfgang%20von/Maxims%20and%20Reflections.epub) (1833)
+
+## Gogol, Nikolai (1809–1852)
+
+- [Cossack Tales](../../books/G/Gogol%2C%20Nikolai/Cossack%20Tales.epub) (1832) — The Night of Christmas Eve and Taras Bulba, 1860 translation.
+- [The Inspector-General](../../books/G/Gogol%2C%20Nikolai/The%20Inspector-General.epub) (1836) ★
+- [The Mantle and Other Stories](../../books/G/Gogol%2C%20Nikolai/The%20Mantle%20and%20Other%20Stories.epub) (1842) — The Overcoat, The Nose, Memoirs of a Madman, A May Night, The Viy.
+
+## Goldberg, Isaac
+
+- [Brazilian Tales](../../books/G/Goldberg%2C%20Isaac/Brazilian%20Tales.epub) (1921) — Machado de Assis, Medeiros e Albuquerque, Coelho Netto, Carmen Dolores.
+
 ## Goldman, Emma (1869–1940)
 
 - [Anarchism and Other Essays](../../books/G/Goldman%2C%20Emma/Anarchism%20and%20Other%20Essays.epub) (1910) ★
@@ -303,6 +356,10 @@
 - [Complete Poetical Works](../../books/G/Goldsmith%2C%20Oliver/Complete%20Poetical%20Works.epub) (1770) ★ — Oxford edition, ed. Austin Dobson; includes The Deserted Village
 - [She Stoops to Conquer](../../books/G/Goldsmith%2C%20Oliver/She%20Stoops%20to%20Conquer.epub) (1773) ★
 
+## Goncharov, Ivan (1812–1891)
+
+- [Oblomov](../../books/G/Goncharov%2C%20Ivan/Oblomov.epub) (1859) ★ — Abridged by the translator.
+
 ## Gordon, Adam Lindsay (1833–1870)
 
 - [Poems of Adam Lindsay Gordon](../../books/G/Gordon%2C%20Adam%20Lindsay/Poems%20of%20Adam%20Lindsay%20Gordon.epub) (1870) ★ — collected poems, including Bush Ballads and Galloping Rhymes
@@ -310,6 +367,14 @@
 ## Gore, Catherine (1799–1861)
 
 - [Theresa Marchmont, or The Maid of Honour](../../books/G/Gore%2C%20Catherine/Theresa%20Marchmont%2C%20or%20The%20Maid%20of%20Honour.epub) (1824) — the only Gore fiction on PG
+
+## Gorky, Maxim (1868–1936)
+
+- [Orlóff and His Wife: Tales of the Barefoot Brigade](../../books/G/Gorky%2C%20Maxim/Orloff%20and%20His%20Wife%20-%20Tales%20of%20the%20Barefoot%20Brigade.epub) (1897)
+- [Tales from Gorky](../../books/G/Gorky%2C%20Maxim/Tales%20from%20Gorky.epub) (1898)
+- [Foma Gordeyev](../../books/G/Gorky%2C%20Maxim/Foma%20Gordeyev.epub) (1899) — Translated as "The Man Who Was Afraid".
+- [The Spy: The Story of a Superfluous Man](../../books/G/Gorky%2C%20Maxim/The%20Spy%20-%20The%20Story%20of%20a%20Superfluous%20Man.epub) (1908)
+- [Through Russia](../../books/G/Gorky%2C%20Maxim/Through%20Russia.epub) (1915)
 
 ## Gosse, Edmund (1849–1928)
 
@@ -328,22 +393,27 @@
 - [Omphalos](../../books/G/Gosse%2C%20Philip%20Henry/Omphalos.epub) (1857)
 - [A Year at the Shore](../../books/G/Gosse%2C%20Philip%20Henry/A%20Year%20at%20the%20Shore.epub) (1865)
 
+## Gourmont, Remy de (1858–1915)
+
+- [Decadence, and Other Essays on the Culture of Ideas](../../books/G/Gourmont%2C%20Remy%20de/Decadence%2C%20and%20Other%20Essays%20on%20the%20Culture%20of%20Ideas.epub) (1900)
+- [Philosophic Nights in Paris](../../books/G/Gourmont%2C%20Remy%20de/Philosophic%20Nights%20in%20Paris.epub) (1905)
+
 ## Gower, John (-1408)
 
 - [Confessio Amantis](../../books/G/Gower%2C%20John/Confessio%20Amantis.epub) (1390) — Middle English text from the Macaulay edition
 
+## Gozzi, Carlo (1720–1806)
+
+- [The Memoirs of Count Carlo Gozzi, vol. 1](../../books/G/Gozzi%2C%20Carlo/The%20Memoirs%20of%20Count%20Carlo%20Gozzi%20-%20Vol%201.epub) (1797)
+- [The Memoirs of Count Carlo Gozzi, vol. 2](../../books/G/Gozzi%2C%20Carlo/The%20Memoirs%20of%20Count%20Carlo%20Gozzi%20-%20Vol%202.epub) (1797)
+
 ## Graham, Harry (1874–1936)
 
 - [Ruthless Rhymes for Heartless Homes](../../books/G/Graham%2C%20Harry/Ruthless%20Rhymes%20for%20Heartless%20Homes.epub) (1898)
-- [Misrepresentative Men](../../books/G/Graham%2C%20Harry/Misrepresentative%20Men.epub) (1904)
 
 ## Grahame, Kenneth (1859–1932)
 
 - [Pagan Papers](../../books/G/Grahame%2C%20Kenneth/Pagan%20Papers.epub) (1893)
-- [The Golden Age](../../books/G/Grahame%2C%20Kenneth/The%20Golden%20Age.epub) (1895) ★ — illustrated by Maxfield Parrish
-- [Dream Days](../../books/G/Grahame%2C%20Kenneth/Dream%20Days.epub) (1898) ★ — illustrated by Maxfield Parrish; includes The Reluctant Dragon
-- [The Headswoman](../../books/G/Grahame%2C%20Kenneth/The%20Headswoman.epub) (1898)
-- [The Wind in the Willows](../../books/G/Grahame%2C%20Kenneth/The%20Wind%20in%20the%20Willows.epub) (1908) ★ — illustrated by Paul Bransom
 
 ## Grand, Sarah (1854–1943)
 
@@ -430,7 +500,6 @@
 
 ## Greene, Robert (-1592)
 
-- [Six Plays](../../books/G/Greene%2C%20Robert/Six%20Plays.epub) (1592) — includes Friar Bacon and Friar Bungay and James the Fourth
 - [The Third and Last Part of Conny-Catching](../../books/G/Greene%2C%20Robert/The%20Third%20and%20Last%20Part%20of%20Conny-Catching.epub) (1592)
 
 ## Greenwood, James (1832–1929)
@@ -440,6 +509,10 @@
 ## Greg, Percy (1836–1889)
 
 - [Across the Zodiac](../../books/G/Greg%2C%20Percy/Across%20the%20Zodiac.epub) (1880)
+
+## Gregory of Tours
+
+- [History of the Franks](../../books/G/Gregory%20of%20Tours/History%20of%20the%20Franks.epub) (594) — Selections.
 
 ## Gregory, John (1724–1773)
 
@@ -452,7 +525,6 @@
 - [Gods and Fighting Men](../../books/G/Gregory%2C%20Lady/Gods%20and%20Fighting%20Men.epub) (1904) ★ — preface by W. B. Yeats
 - [Seven Short Plays](../../books/G/Gregory%2C%20Lady/Seven%20Short%20Plays.epub) (1909) ★ — includes Spreading the News, The Rising of the Moon, The Workhouse Ward
 - [The Kiltartan History Book](../../books/G/Gregory%2C%20Lady/The%20Kiltartan%20History%20Book.epub) (1909)
-- [The Kiltartan Wonder Book](../../books/G/Gregory%2C%20Lady/The%20Kiltartan%20Wonder%20Book.epub) (1910)
 - [New Comedies](../../books/G/Gregory%2C%20Lady/New%20Comedies.epub) (1913)
 - [Our Irish Theatre](../../books/G/Gregory%2C%20Lady/Our%20Irish%20Theatre.epub) (1913) ★
 - [The Kiltartan Poetry Book](../../books/G/Gregory%2C%20Lady/The%20Kiltartan%20Poetry%20Book.epub) (1918) — prose translations from the Irish
@@ -510,7 +582,6 @@
 - [Imperium in Imperio](../../books/G/Griggs%2C%20Sutton%20E/Imperium%20in%20Imperio.epub) (1899) ★
 - [Overshadowed](../../books/G/Griggs%2C%20Sutton%20E/Overshadowed.epub) (1901)
 - [Unfettered](../../books/G/Griggs%2C%20Sutton%20E/Unfettered.epub) (1902)
-- [The Hindered Hand](../../books/G/Griggs%2C%20Sutton%20E/The%20Hindered%20Hand.epub) (1905)
 
 ## Grimké, Angelina (1805–1879)
 
@@ -520,6 +591,11 @@
 ## Grimké, Sarah (1792–1873)
 
 - [Letters on the Equality of the Sexes](../../books/G/Grimke%2C%20Sarah/Letters%20on%20the%20Equality%20of%20the%20Sexes.epub) (1838)
+
+## Grimm, Jacob and Wilhelm (1785–1863)
+
+- [Household Stories (Crane)](../../books/G/Grimm%2C%20Jacob%20and%20Wilhelm/Household%20Stories%20%28Crane%29.epub) (1812) — A selection, illustrated by Walter Crane.
+- [Household Tales (Hunt)](../../books/G/Grimm%2C%20Jacob%20and%20Wilhelm/Household%20Tales%20%28Hunt%29.epub) (1812) ★ — The complete collection.
 
 ## Grinnell, George Bird (1849–1938)
 
@@ -556,6 +632,10 @@
 - [History of Greece, vol. 11](../../books/G/Grote%2C%20George/History%20of%20Greece%20-%20Vol%2011.epub) (1853)
 - [History of Greece, vol. 12](../../books/G/Grote%2C%20George/History%20of%20Greece%20-%20Vol%2012.epub) (1856)
 
+## Grotius, Hugo (1583–1645)
+
+- [The Freedom of the Seas](../../books/G/Grotius%2C%20Hugo/The%20Freedom%20of%20the%20Seas.epub) (1609)
+
 ## Grove, Frederick Philip (1879–1948)
 
 - [Over Prairie Trails](../../books/G/Grove%2C%20Frederick%20Philip/Over%20Prairie%20Trails.epub) (1922) ★
@@ -573,12 +653,25 @@
 
 - [Myths of the Norsemen](../../books/G/Guerber%2C%20H.%20A/Myths%20of%20the%20Norsemen.epub) (1908) — illustrated
 
+## Guerrazzi, Francesco Domenico (1804–1873)
+
+- [Isabella Orsini](../../books/G/Guerrazzi%2C%20Francesco%20Domenico/Isabella%20Orsini.epub) (1844)
+
 ## Guiney, Louise Imogen (1861–1920)
 
 - [Goose-Quill Papers](../../books/G/Guiney%2C%20Louise%20Imogen/Goose-Quill%20Papers.epub) (1885)
 - [A Little English Gallery](../../books/G/Guiney%2C%20Louise%20Imogen/A%20Little%20English%20Gallery.epub) (1894)
 - [Patrins](../../books/G/Guiney%2C%20Louise%20Imogen/Patrins.epub) (1897)
 - [Happy Ending: Collected Lyrics](../../books/G/Guiney%2C%20Louise%20Imogen/Happy%20Ending%20-%20Collected%20Lyrics.epub) (1909)
+
+## Guizot, François (1787–1874)
+
+- [A Popular History of France from the Earliest Times, vol. 1](../../books/G/Guizot%2C%20Francois/A%20Popular%20History%20of%20France%20from%20the%20Earliest%20Times%20-%20Vol%201.epub) (1872)
+- [A Popular History of France from the Earliest Times, vol. 2](../../books/G/Guizot%2C%20Francois/A%20Popular%20History%20of%20France%20from%20the%20Earliest%20Times%20-%20Vol%202.epub) (1872)
+- [A Popular History of France from the Earliest Times, vol. 3](../../books/G/Guizot%2C%20Francois/A%20Popular%20History%20of%20France%20from%20the%20Earliest%20Times%20-%20Vol%203.epub) (1872)
+- [A Popular History of France from the Earliest Times, vol. 4](../../books/G/Guizot%2C%20Francois/A%20Popular%20History%20of%20France%20from%20the%20Earliest%20Times%20-%20Vol%204.epub) (1872)
+- [A Popular History of France from the Earliest Times, vol. 5](../../books/G/Guizot%2C%20Francois/A%20Popular%20History%20of%20France%20from%20the%20Earliest%20Times%20-%20Vol%205.epub) (1872)
+- [A Popular History of France from the Earliest Times, vol. 6](../../books/G/Guizot%2C%20Francois/A%20Popular%20History%20of%20France%20from%20the%20Earliest%20Times%20-%20Vol%206.epub) (1872)
 
 ## Gurney, Ivor (1890–1937)
 

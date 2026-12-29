@@ -6,12 +6,12 @@ use library_core::{pyjson, Book};
 use std::path::Path;
 
 /// The note at the head of `catalog.json`.
-pub const COMMENT: &str = "One entry per EPUB. Files are byte-identical to Project Gutenberg downloads (sha256 recorded at fetch time). id = Project Gutenberg ebook number. tier: 1 core canon, 2 important, 3 completeness. public_domain_life_plus_70: true when every catalogued creator died in or before 1955 (all files are public domain in the USA).";
+pub const COMMENT: &str = "One entry per EPUB. Files are byte-identical to Project Gutenberg downloads (sha256 recorded at fetch time). id = Project Gutenberg ebook number. tier: 1 core canon, 2 important, 3 completeness. public_domain_life_plus_70: true when every catalogued creator (author, translator, editor, illustrator) died in or before 1955 (all files are public domain in the USA).";
 
 /// The columns of `catalog.csv`.
-pub const CSV_COLUMNS: [&str; 15] = [
+pub const CSV_COLUMNS: [&str; 18] = [
     "id", "author_sort", "title", "volume", "year", "form", "tradition", "period", "tier", "path", "bytes", "sha256", "illustrated_build",
-    "public_domain_life_plus_70", "note",
+    "public_domain_life_plus_70", "note", "language", "original_language", "translator",
 ];
 
 /// `catalog.json` for these books: a comment, a count, and one record per book.
@@ -42,6 +42,9 @@ pub fn catalog_csv(books: &[Book]) -> String {
             flag(b.illustrated_build),
             b.public_domain_life_plus_70.map(flag).unwrap_or_default(),
             b.note.clone(),
+            b.language.clone(),
+            b.original_language.clone().unwrap_or_default(),
+            b.translator.clone().unwrap_or_default(),
         ]));
     }
     out

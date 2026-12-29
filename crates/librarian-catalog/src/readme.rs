@@ -30,7 +30,7 @@ const FORMS: [(&str, &str); 11] = [
     ("collected-works", "Collected works"),
     ("scripture", "Scripture and liturgy"),
 ];
-const TRADITIONS: [(&str, &str); 4] = [("British", "British"), ("American", "American"), ("Irish", "Irish"), ("Other", "Other Anglophone")];
+const TRADITIONS: [(&str, &str); 5] = [("British", "British"), ("American", "American"), ("Irish", "Irish"), ("Other", "Other Anglophone"), ("World", "World literature in translation")];
 /// How many authors the "most-represented" sentence names.
 const TOP_AUTHORS: usize = 24;
 
@@ -138,7 +138,7 @@ impl Front {
         };
         Front {
             title: "Gutenberg Library".into(),
-            about: "English-language literature from *Beowulf* to 1930 as Project Gutenberg EPUBs. All of Dickens. The major American writers complete. The British and Irish and wider Anglophone books still read or taught or alluded to. One edition per work: complete and readable.".into(),
+            about: "English-language literature from *Beowulf* to 1930 as Project Gutenberg EPUBs. All of Dickens. The major American writers complete. The British and Irish and wider Anglophone books still read or taught or alluded to. The classics of other languages in English translation. One edition per work: complete and readable.".into(),
             repository: packs["repository"].as_str().unwrap_or("OWNER/NAME").to_string(),
             collections: json("collections/collections.json")["collections"].as_array().map(|c| c.len()).unwrap_or(0),
             rights: "Every book: public domain in the United States. {{not_life_plus_70}} by authors dead after 1955 and possibly still in copyright under life-plus-70 terms; `--worldwide` for the others alone. A guide and not legal advice: [details](docs/ABOUT.md#copyright).".into(),

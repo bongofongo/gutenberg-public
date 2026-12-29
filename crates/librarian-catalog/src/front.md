@@ -31,7 +31,7 @@ A small clone: indexes and tools but no books until `get`. First run of `./libra
 
 `NAME`: a collection by any unambiguous part of its name (`dickens`) or a filter: `--author Austen` · `--tier 1` · `--form poetry` · `--from 1850 --until 1900` · `--worldwide`. Several at once too.
 
-**Every command and flag: [docs/COMMANDS.md](docs/COMMANDS.md).**
+**Commands and flags: [docs/COMMANDS.md](docs/COMMANDS.md).**
 
 One-page guides: [e-reader](docs/guides/ereader.md) · [browser](docs/guides/browser.md) · [scripting](docs/guides/scripting.md) · [maintaining](docs/guides/maintaining.md).
 

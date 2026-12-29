@@ -146,7 +146,7 @@ fn names(lib: &Library) -> Vec<String> {
 fn select<'a>(ed: &Edition, books: &'a [Book], cols: &Collections) -> Result<Vec<&'a Book>> {
     let resolver = Resolver::new(books);
     let chosen: HashSet<u32> = resolver.resolve(&ed.select, cols)?.iter().map(|b| b.id).collect();
-    Ok(books.iter().filter(|b| chosen.contains(&b.id) && (!ed.worldwide_only || b.worldwide())).collect())
+    Ok(books.iter().filter(|b| chosen.contains(&b.id) && !b.copyrighted && (!ed.worldwide_only || b.worldwide())).collect())
 }
 
 struct Built {
@@ -273,7 +273,7 @@ fn front(ed: &Edition, collections: usize, kinds: &[&str]) -> cat::readme::Front
         repository: if ed.repository.is_empty() { "OWNER/NAME".into() } else { ed.repository.clone() },
         collections,
         rights: if ed.worldwide_only {
-            "Every book by authors dead by the end of 1955: public domain in the United States and under terms of life plus 70 years or less. Longer terms in a few countries. A guide and not legal advice: [details](docs/ABOUT.md#copyright).".into()
+            "Every book is by authors and translators and illustrators dead by the end of 1955: public domain in the United States and under terms of life plus 70 years or less. Longer terms in a few countries: [details](docs/ABOUT.md#copyright).".into()
         } else {
             cat::readme::Front::of_library(Path::new("")).rights
         },
@@ -385,6 +385,7 @@ fn build(lib: &Library, name: &str, to: Option<&Path>) -> Result<Built> {
     // what was built must be what was asked for
     let made = Library::at(&main);
     let check = made.books()?;
+    if let Some(b) = check.iter().find(|b| b.copyrighted) { bail!("book {} ({}) is in copyright and must not be in an edition", b.id, b.title); }
     if ed.worldwide_only {
         if let Some(b) = check.iter().find(|b| !b.worldwide()) { bail!("book {} ({}) is not marked public domain under life plus 70 but is in the edition", b.id, b.title); }
     }

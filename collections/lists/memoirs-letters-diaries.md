@@ -1,15 +1,14 @@
 # Memoirs, letters and diaries
 
-Autobiographies, diaries, letters and biographies in which a person is vividly present on the page. In order of date of writing. (5 of the 37 titles on the full list are not in this edition.)
+Autobiographies, diaries, letters and biographies in which a person is vividly present on the page. In order of date of writing. (7 of the 37 titles on the full list are not in this edition.)
 
-38 books, 30 MB. Fetch just these with `./library get memoirs-letters-diaries`.
+36 books, 24 MB. Fetch just these with `./library get memoirs-letters-diaries`.
 
 - Dorothy Osborne — [Love Letters to Sir William Temple](../../books/O/Osborne%2C%20Dorothy/Love%20Letters%20to%20Sir%20William%20Temple.epub) (1654) — A clever young woman writes to the man her family will not let her marry, during Cromwell's rule.
 - Samuel Pepys — [The Diary of Samuel Pepys](../../books/P/Pepys%2C%20Samuel/The%20Diary%20of%20Samuel%20Pepys.epub) (1669) — A London official's private record of plague, fire, theatre and his own misbehaviour; complete, so dip.
 - Lady Mary Wortley Montagu — [Turkish Embassy Letters](../../books/M/Montagu%2C%20Mary%20Wortley%2C%20Lady/Turkish%20Embassy%20Letters.epub) (1763) — A lively Englishwoman reports from Ottoman Turkey, including the baths and smallpox inoculation.
 - James Boswell — [The Journal of a Tour to the Hebrides](../../books/B/Boswell%2C%20James/The%20Journal%20of%20a%20Tour%20to%20the%20Hebrides.epub) (1785) — Two friends travel through the Scottish islands in 1773; a shorter way into Boswell and Johnson.
 - Olaudah Equiano — [The Interesting Narrative of the Life of Olaudah Equiano](../../books/E/Equiano%2C%20Olaudah/The%20Interesting%20Narrative%20of%20the%20Life%20of%20Olaudah%20Equiano.epub) (1789) — A kidnapped boy survives slavery, buys his freedom and joins the campaign against the trade.
-- Benjamin Franklin — [The Autobiography of Benjamin Franklin](../../books/F/Franklin%2C%20Benjamin/The%20Autobiography%20of%20Benjamin%20Franklin.epub) (1791) — A runaway apprentice makes himself a printer, scientist and statesman, and tells you how.
 - James Boswell — [The Life of Samuel Johnson, vol. 1](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%201.epub) (1791) — A biography built from remembered talk; six volumes including notes, so dip into the conversations.
 - James Boswell — [The Life of Samuel Johnson, vol. 2](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%202.epub) (1791) — A biography built from remembered talk; six volumes including notes, so dip into the conversations.
 - James Boswell — [The Life of Samuel Johnson, vol. 3](../../books/B/Boswell%2C%20James/The%20Life%20of%20Samuel%20Johnson%20-%20Vol%203.epub) (1791) — A biography built from remembered talk; six volumes including notes, so dip into the conversations.
@@ -41,4 +40,3 @@ Autobiographies, diaries, letters and biographies in which a person is vividly p
 - W. N. P. Barbellion — [The Journal of a Disappointed Man](../../books/B/Barbellion%2C%20W.%20N.%20P/The%20Journal%20of%20a%20Disappointed%20Man.epub) (1919) — A young naturalist with multiple sclerosis records his ambition and rage.
 - W. B. Yeats — [The Trembling of the Veil](../../books/Y/Yeats%2C%20W.%20B/The%20Trembling%20of%20the%20Veil.epub) (1922) — Yeats on his friends of the 1890s, including Wilde, Morris and the doomed poets.
 - Jack Black — [You Can't Win](../../books/B/Black%2C%20Jack/You%20Can%27t%20Win.epub) (1926) — A burglar and railway tramp tells his own story, without boasting or excuses.
-- T. E. Lawrence — [Seven Pillars of Wisdom](../../books/L/Lawrence%2C%20T.%20E/Seven%20Pillars%20of%20Wisdom.epub) (1926) — The Arab revolt told as an epic by a tormented participant.

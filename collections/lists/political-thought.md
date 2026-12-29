@@ -1,8 +1,8 @@
 # Political thought
 
-Books and documents that argued about how people should be governed, including the American founding texts. (5 of the 33 titles on the full list are not in this edition.)
+Books and documents that argued about how people should be governed, including the American founding texts. (6 of the 33 titles on the full list are not in this edition.)
 
-28 books, 11 MB. Fetch just these with `./library get political-thought`.
+27 books, 10 MB. Fetch just these with `./library get political-thought`.
 
 - John Milton — [Areopagitica](../../books/M/Milton%2C%20John/Areopagitica.epub) (1644) — Milton's case against licensing the press.
 - Thomas Hobbes — [Leviathan](../../books/H/Hobbes%2C%20Thomas/Leviathan.epub) (1651) — Why people would agree to obey an absolute power. Written in the wake of civil war.
@@ -20,7 +20,6 @@ Books and documents that argued about how people should be governed, including t
 - John Stuart Mill — [On Liberty](../../books/M/Mill%2C%20John%20Stuart/On%20Liberty.epub) (1859) — The liberal case for letting people think and live as they choose.
 - John Ruskin — [Unto This Last](../../books/R/Ruskin%2C%20John/Unto%20This%20Last.epub) (1860) — Ruskin's attack on the economics of his day. Gandhi said it changed his life.
 - John Stuart Mill — [Considerations on Representative Government](../../books/M/Mill%2C%20John%20Stuart/Considerations%20on%20Representative%20Government.epub) (1861) — How elected assemblies work, how they fail and who should vote.
-- Abraham Lincoln — [Speeches and Letters](../../books/L/Lincoln%2C%20Abraham/Speeches%20and%20Letters.epub) (1865) — A one-volume selection of Lincoln's speeches and letters, from 1832 to 1865.
 - Walter Bagehot — [The English Constitution](../../books/B/Bagehot%2C%20Walter/The%20English%20Constitution.epub) (1867) — How British government really worked behind the ceremony, with a cool eye for the difference.
 - John Stuart Mill — [The Subjection of Women](../../books/M/Mill%2C%20John%20Stuart/The%20Subjection%20of%20Women.epub) (1869) — Mill argues that marriage law keeps wives in a form of slavery.
 - Henry George — [Progress and Poverty](../../books/G/George%2C%20Henry/Progress%20and%20Poverty.epub) (1879) — Why poverty persists amid wealth, and the case for a single tax on land.
